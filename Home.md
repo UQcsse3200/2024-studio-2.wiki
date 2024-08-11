@@ -4,13 +4,14 @@ You can use the navigation bar on the right to find the page you're looking for.
 **A recommended starting place is [Getting Started](Getting-Started).**
 
 ## Game Engine Links:
-* Entities and Components
+* Entities, Components and Items
   * [Entity Component System (ECS)](Entity-Component-System-(ECS))
   * [Entities](Entities)
   * [Lion (NPC)](Lion (NPC))
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
+  * [Items](Items)
 * [Service Locator](Service-Locator)
 * [Loading Resources](Loading-Resources): Batch loading game resources through the Resource Service.
 * [Logging](Logging): 
