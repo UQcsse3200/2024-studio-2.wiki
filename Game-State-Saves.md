@@ -4,8 +4,8 @@ The game will make use of saving and loading for various features, including set
 
 
 ## Key Components
-* **GameState** - Contains all save file data structs as members.
-* **SaveHandler** - Handles saving and loading of GameState as JSON files.
+* [**GameState**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/GameState.java) - Contains all save file data structs as members.
+* [**SaveHandler**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/SaveHandler.java) - Handles saving and loading of GameState as JSON files.
 
 # Usage
 
