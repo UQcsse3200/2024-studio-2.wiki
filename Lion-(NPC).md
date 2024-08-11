@@ -1,1 +1,1 @@
-A non=playable character (NPC) of a lion. The lion comes from the land kingdom and may provide useful hints on storyline progression or provide a way for quests to be given to the player. Lions will free roam around the map and move towards the player when in close proximity.
+A non-playable character (NPC) of a lion. The lion comes from the land kingdom and may provide useful hints on storyline progression or provide a way for quests to be given to the player. Lions will free roam around the map and move towards the player when in close proximity.
