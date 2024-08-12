@@ -1,0 +1,1 @@
+A non-playable character (NPC) of a cow. The cow comes from the land kingdom and may provide useful hints on storyline progression or provide a way for quests to be given to the player. Cows will free roam around the map and pause when player is in close proximity.
