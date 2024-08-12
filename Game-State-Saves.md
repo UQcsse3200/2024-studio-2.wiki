@@ -20,7 +20,7 @@ To save all fields in GameState:
 ``` Java
   SaveHandler.save();
 ```
-Save files are currently saved to "/<user>/CSSE3200/..", consistent with the settings file default.
+Save files are currently saved to "/'user'/CSSE3200/..", consistent with the settings file default.
 
 To load all fields in GameState:
 ``` Java
