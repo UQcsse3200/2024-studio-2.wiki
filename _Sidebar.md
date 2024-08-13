@@ -14,6 +14,13 @@
   * [Events](Event-System)
 </details>
 
+<details>
+  <summary>Inventory and Items</summary>
+
+  * [Inventory](Inventory)
+  * [Items](Items)
+</details>
+
 [Service Locator](Service-Locator)
 
 [Loading Resources](Loading-Resources)
