@@ -1,8 +1,13 @@
 [Consumable Items](Consumable-Item) is a subclass of **[Abstract Item](Abstract-Item)** class. Consumable items represent items in game that have limited amount of uses. Other classes such as Potions, Artefacts and Food will be subclasses of this class.
 
-This class handles the quantity of the item after each usage of the consumable item.
+* The ConsumableItem class represents the subclass from **[Abstract Item](Abstract-Item)**. Consumable items represent items in the game that have a limited amount of uses. Other classes such as Potions, Artefacts and Food will be subclasses of this class.
+
+* Unlike other items, Consumable items will have a limited quantity of uses which is decreased for every time the item is used (i.e. there are 3 potions and potions are used 3 times, thus, the quantity of potions is now 0 and the player can no longer use the item until they acquire more).
+
+* For this purpose of managing the quantity the function useItem has been modified to update the count of quantity for each call. The effects for each consumable item will be later implemented in its subclasses.
 
 Other subclasses of [Consumable Items](Consumable-Item) include:
 * [Potions](Potion)
 * [Food](Food)
 * [Artefacts](Artefacts)
+
