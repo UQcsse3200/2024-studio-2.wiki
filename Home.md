@@ -13,7 +13,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
 * Inventory and Items
-  * [Inventory](Base-Inventory)
+  * [Inventory](Inventory)
   * [Items](Items)
 * [Service Locator](Service-Locator)
 * [Loading Resources](Loading-Resources): Batch loading game resources through the Resource Service.
