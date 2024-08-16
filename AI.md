@@ -20,8 +20,8 @@ Using the AI task component is as simple as attaching it to an entity and giving
 ```java
 public Entity createEnemy() {
   AITaskComponent aiComponent = new AITaskComponent()
-    .addTask(new WanderTask(new Vector2(2f, 2f), 2f))) // Vector area to wander in 
-    .addTask(new ChaseTask(player));
+    .addTask(new WanderTask(new Vector2(2f, 2f), 2f))); // Vector area to wander in 
+    .addTask(new ChaseTask(player)); // Entity in which to chase
     .addTask(new PauseTask(target, 10, 2f, 1f)); // entity to Target, Priority, viewDistance, maxPauseDistance
     .addTask(new AvoidTask(target, 10, 2f, 1f)); // entity to Target, Priority, viewDistance, minAvoidDistance
   return new Entity()
