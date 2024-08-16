@@ -1,1 +1,2 @@
-this is a template
+  * [Lion (NPC)](Lion (NPC))
+  * [Cow (NPC)](Cow (NPC))
