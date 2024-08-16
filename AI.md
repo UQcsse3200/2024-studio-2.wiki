@@ -7,7 +7,7 @@ For example, the ghost enemy AI has the following tasks:
 * `AvoidTask` with a low priority if an entity is not visible, but a high priority if the player is visible.
 * `PauseTask` with a low priority if the player is not visible, but a high priority if the player is visible.
 
-This allows the ghost to chase the player only while they are in line of sight. The wander task is made up of two smaller tasks:
+This allows an entity to chase the player only while they are in line of sight, avoid an entity if they are in the line of sight or pause when a player is in the line of sight. The wander task is made up of two smaller tasks:
 
 * `MoveTask` to move to a random location.
 * `WaitTask` to wait for a bit before moving again.
