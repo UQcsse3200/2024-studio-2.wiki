@@ -1,15 +1,89 @@
-The game currently has available a Cow, a Lion, a Turtle, a Snake and an Eagle. These animals do not have a bounce box and are not interested by the player. However, these Friendly non-playable characters do avoid entities. 
+# Overview #
+
+The game features a range of Friendly Non-Playable Characters (NPCs) designed to enhance the immersive experience for the player and contribute to the game's dynamic environment. The game currently includes the following NPCs: Cow, Lion, Turtle, Snake, and Eagle. These NPCs do not interact directly with the player nor possess a bounce box, but play a crucial role in the gameplay, avoiding other entities and moving around in a natural manner.
  
- * [Lion (NPC)](Lion (NPC))
+## Specific NPC Documentation ## 
  * [Cow (NPC)](Cow (NPC))
- * [Eagle (NPC)](Eagle (NPC))
+ * [Lion (NPC)](Lion (NPC))
  * [Turtle (NPC)](Turtle (NPC))
  * [Snake (NPC)](Snake (NPC))
+ * [Eagle (NPC)](Eagle (NPC))
 
 
-What to put in the wiki:
-Orverview, 
-Descriptions,
-Key Components, 
-Testing Plan @Julian,
-UML Diagram
+## Key Components ## 
+
+### AI and Behaviour ### 
+Each NPC is controlled by a simple AI system responsible for managing its movement and avoidance behaviours. The AI ensures that NPCs navigate the game world realistically, avoiding obstacles and other entities while engaging in their designated routines.
+
+###  Environmental Interaction ### 
+NPCs do not interact with the player. Instead they add to the overall atmosphere of the game and reflect natural behaviour. The player can interact with NPCs that have been designed to deliver quests and/or progression hints.
+
+### Pixel-Art Design ### 
+The NPCs are designed with a pixel-art aesthetic that matches the game's visual style, making them visually cohesive with the rest of the world.
+
+## Example NPC: Turtle
+A simple NPC implementation:
+```java
+public static Entity createTurtle(Entity target, List<Entity> enemies) {
+    Entity turtle = createFriendlyBaseNPC(target, enemies);
+    TurtleConfig config = configs.turtle;
+
+    // Will need to replace sprites for turtle instead of the ghost.
+    AnimationRenderComponent animator =
+            new AnimationRenderComponent(
+                    ServiceLocator.getResourceService().getAsset("images/ghost.atlas", TextureAtlas.class));
+    animator.addAnimation("float", 0.1f, Animation.PlayMode.LOOP);
+
+    turtle
+            .addComponent(new CombatStatsComponent(config.health, config.baseAttack))
+            .addComponent(animator)
+            .addComponent(new FriendlyNPCAnimationController());
+
+    turtle.getComponent(AnimationRenderComponent.class).scaleEntity();
+
+    return turtle;
+  }
+```
+
+1. `createFriendlyBaseNPC` initializes common base properties between all friendly NPCS.
+2. `TurtleConfig` provides specific settings for the Turtle, such as health and attack stats.
+3. `AnimationRenderComponent` is used to manage the Turtle NPC's animations.
+4. `CombatStatsComponent` and `FriendlyNPCAnimationController` are added to handle combat attributes and animation events.
+- `FriendlyNPCAnimationController` listens for specific events to trigger animations, such as when the Turtle is wandering.
+
+### TurtleConfig Class ### 
+Below is a simple class outlining the Turtle's configurations, including the NPCs `favouritefood`, `health` and `baseAttack` stats. All NPCs have a similar class, with differing values for their corresponding statistics.
+
+```java
+public class TurtleConfig extends BaseEntityConfig {
+    public String favouriteFood = "Algae";
+
+    public int health = 20;
+
+    public int baseAttack = 0;
+}
+```
+
+### NPC Configurations ### 
+NPCS are configured using the `NPCConfigs` class, which holds various configuration settings for different types of NPCs. This class is responsible for loading and providing access to these configurations, which are defined in JSON files.
+```java
+public class NPCConfigs {
+  public BaseEntityConfig ghost = new BaseEntityConfig();
+  public GhostKingConfig ghostKing = new GhostKingConfig();
+  public CowConfig cow = new CowConfig();
+  public LionConfig lion = new LionConfig();
+  public TurtleConfig turtle = new TurtleConfig();
+  public EagleConfig eagle = new EagleConfig();
+}
+```
+We can see the configurations for all the NPCs above. This class is used by the `NPCFactory` to create NPC entities with the appropriate settings.
+
+This class is crucial for managing NPCs, allowing for easy configuration and management of the multiple NPC types included in the game. Each NPC type will have its own set of parameters such as health, attack power, which are all specified in the respective configuration classes (CowConfig, TurtleConfig, etc.).
+
+## Testing Plan ## 
+
+- **Movement:** Verify NPC moves correctly 
+- **Interaction:** Insure NPCs can interact with player when required 
+- Check that animations and NPC creations work properly 
+
+## UML Diagram ## 
