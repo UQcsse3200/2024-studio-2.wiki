@@ -1,1 +1,0 @@
-A non-playable character (NPC) of a turtle. The turtle comes from the water kingdom and may provide useful hints on storyline progression, or provide a way for quests to be given to the player. Turtles will free roam around the map and pause when in close proximity to the player.
