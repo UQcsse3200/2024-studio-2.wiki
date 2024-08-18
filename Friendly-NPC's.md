@@ -2,6 +2,10 @@ The game currently has available a Cow, a Lion, a Turtle, a Snake and an Eagle. 
  
  * [Lion (NPC)](Lion (NPC))
  * [Cow (NPC)](Cow (NPC))
+ * [Eagle (NPC)](Eagle (NPC))
+ * [Turtle (NPC)](Turtle (NPC))
+ * [Snake (NPC)](Snake (NPC))
+
 
 What to put in the wiki:
 Orverview, 
