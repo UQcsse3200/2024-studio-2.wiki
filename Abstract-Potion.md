@@ -27,6 +27,7 @@ public class HealingPotion extends AbstractPotion {
 ```
 
 In this example, HealingPotion is a concrete implementation that applies a healing effect when used.
+
 **Integration**
 * **Subclasses:** Extend AbstractPotion to create different potion types. Each subclass should initialize the potion with a specific set of effects and implement applyEffect() method to define its unique behaviour
 * **Usage:** When the useItem() method is called on a potion, the effects defined in the possibleEffects list are applied in order. The potion's usage decremented with each use.
