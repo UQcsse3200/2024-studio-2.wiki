@@ -1,6 +1,6 @@
 # Overview #
 
-The game features a range of Friendly Non-Playable Characters (NPCs) designed to enhance the immersive experience for the player and contribute to the game's dynamic environment. The game currently includes the following NPCs: Cow, Lion, Turtle, Snake, and Eagle. These NPCs do not interact directly with the player nor possess a bounce box, but play a crucial role in the gameplay, avoiding other entities and moving around in a natural manner.
+The game features a range of Friendly Non-Playable Characters (NPCs) designed to enhance the immersive experience for the player and contribute to the game's dynamic environment. The game currently includes the following NPCs: Cow, Lion, Turtle, Snake, and Eagle. These NPCs may interact directly with the player giving helpful hints and may provide quests to the player. They do not possess a bounce box, but play a crucial role in the gameplay, avoiding other entities and moving around in a natural manner.
  
 ## Specific NPC Documentation ## 
  * [Cow (NPC)](Cow (NPC))
