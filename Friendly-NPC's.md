@@ -3,17 +3,19 @@
 The game features a range of Friendly Non-Playable Characters (NPCs) designed to enhance the immersive experience for the player and contribute to the game's dynamic environment. The game currently includes the following NPCs: Cow, Lion, Turtle, Snake, and Eagle. Some NPCs may interact directly with the player giving helpful hints and may provide quests to the player. They do not possess a bounce box, but play a crucial role in the gameplay, avoiding other entities and moving around in a natural manner.
  
 ## Specific NPC Documentation ## 
+Details specific to the NPCs, including their respective quests and progression tasks can be found below.
  * [Cow (NPC)](Cow (NPC))
  * [Lion (NPC)](Lion (NPC))
  * [Turtle (NPC)](Turtle (NPC))
  * [Snake (NPC)](Snake (NPC))
  * [Eagle (NPC)](Eagle (NPC))
 
-
 ## Key Components ## 
 
 ### AI and Behaviour ### 
 Each NPC is controlled by a simple AI system responsible for managing its movement and avoidance behaviours. The AI ensures that NPCs navigate the game world realistically, avoiding obstacles and other entities while engaging in their designated routines.
+
+Details on the AI can be found here: [NPC AI Details](https://github.com/UQcsse3200/2024-studio-2/wiki/AI)
 
 ###  Environmental Interaction ### 
 NPCs do not interact with the player. Instead they add to the overall atmosphere of the game and reflect natural behaviour. The player can interact with NPCs that have been designed to deliver quests and/or progression hints.
