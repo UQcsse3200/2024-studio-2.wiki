@@ -81,7 +81,7 @@ We can see the configurations for all the NPCs above. This class is used by the 
 This class is crucial for managing NPCs, allowing for easy configuration and management of the multiple NPC types included in the game. Each NPC type will have its own set of parameters such as health, attack power, which are all specified in the respective configuration classes (CowConfig, TurtleConfig, etc.).
 
 ## Testing Plan ## 
-
+- **Creation:** Ensure NPC's are created properly with correct stats and components
 - **Movement:** Verify NPC moves correctly 
 - **Interaction:** Insure NPCs can interact with player when required 
 - Check that animations and NPC creations work properly 
