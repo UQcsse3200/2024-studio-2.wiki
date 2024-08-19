@@ -19,6 +19,7 @@
 
   * [Inventory](Inventory)
   * [Items](Items)
+  * [Effects](Effects)
 </details>
 
 [Service Locator](Service-Locator)
