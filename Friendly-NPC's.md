@@ -83,7 +83,7 @@ This class is crucial for managing NPCs, allowing for easy configuration and man
 ## Testing Plan ## 
 - **Creation:** Ensure NPC's are created properly with correct stats and components
 - **Movement:** Verify NPC moves correctly 
-- **Interaction:** Insure NPCs can interact with player when required 
+- **Interaction:** Ensure NPCs can interact with player when required 
 - Check that animations and NPC creations work properly 
 
 ## UML Diagram ## 
