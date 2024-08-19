@@ -7,7 +7,7 @@
 * For managing the quantity, the function useItem has been modified to update the quantity count for each call. The effects for each consumable item will be later implemented in its subclasses.
 
 Other subclasses of [Consumable Items](Consumable-Item) include:
-* [AbstractPotion](Abstract Potion)
+* [Abstract Potion](AbstractPotion)
 * [Food](Food)
 * [Artefacts](Artefacts)
 
