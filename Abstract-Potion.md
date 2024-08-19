@@ -10,7 +10,8 @@ The AbstractPotion class is a foundational component designed to manage the core
 
 To create a specific potion type, extend AbstractPotion and implement the applyEffect() method:
 
-`public class HealingPotion extends AbstractPotion {
+`
+public class HealingPotion extends AbstractPotion {
 
     public HealingPotion(int quantity) {
         super(quantity, List.of(new HealEffect(50)));
@@ -22,7 +23,8 @@ To create a specific potion type, extend AbstractPotion and implement the applyE
             effect.apply();
         }
     }
-}`
+}
+`
 
 In this example, HealingPotion is a concrete implementation that applies a healing effect when used.
 **Integration**
