@@ -3,6 +3,8 @@
 ## Overview
 The `Inventory` class and `InventoryInterface` manage a player's item collection in the game. They handle adding, removing, and using items, as well as checking inventory status. In future this InventoryInterface can be generalised to model all containers (e.g. chests etc.) in the game and the current `Inventory` class can be abstracted as a base class for all containers (ie `useItem` would be moved to a concrete subclass, since a general container would not support this functionality).
 
+The `InventoryManager` class handles functionality for sorting an inventory by name, item code and category. In future, it will also allow for multi-level sorting, categorisation of items and searching through items.
+
 ## InventoryInterface
 
 **Package:** `com.csse3200.game.inventory`
@@ -27,3 +29,10 @@ The `Inventory` class and `InventoryInterface` manage a player's item collection
 **Package:** `com.csse3200.game.inventory`
 
 The `Inventory` class implements `InventoryInterface`, providing the core functionality for managing items within the player's inventory.
+
+## InventoryManager class
+
+**Package:** `com.csse3200.game.inventory`
+
+### Methods:
+- `List<AbstractItem> sortBy(String sortCriteria)`: sorts items in the inventory according to the given sortCriteria
