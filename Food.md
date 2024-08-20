@@ -5,8 +5,8 @@ Food is a subclass of [Consumable Items](Consumable-Item). It represents the ite
 * To apply the effects to hunger stats, the food apply effects will have to interact with (INSERT PLAYER STATS WIKI HERE)
 
 Other subclasses of Food are:
-* Carrot
-* Steak
-* Chicken leg
-* Apple
-* Candy
+* [Carrot](Carrot)
+* [Steak](Steak)
+* [Chicken leg](Chicken leg)
+* [Apple](Apple)
+* [Candy](Candy)
