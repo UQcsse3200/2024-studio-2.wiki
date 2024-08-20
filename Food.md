@@ -7,6 +7,6 @@ Food is a subclass of [Consumable Items](Consumable-Item). It represents the ite
 Other subclasses of Food are:
 * [Carrot](Carrot)
 * [Steak](Steak)
-* [Chicken leg](Chicken leg)
+* [Chicken leg](Chicken-leg)
 * [Apple](Apple)
 * [Candy](Candy)
