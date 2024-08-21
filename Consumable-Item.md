@@ -4,7 +4,7 @@
 
 * Unlike other infintie items, Consumable items will have a limited quantity of uses which is decreased for every time the item is used (i.e. there are 3 potions and potions are used 3 times, thus, the quantity of potions is now 0 and the player can no longer use the item until they acquire more).
 
-* For managing the quantity, the function `@useIteM` as been modified to update the quantity count for each call. The effects for each consumable item will be later implemented in its subclasses.
+* For managing the quantity, the function `@useItem` as been modified to update the quantity count for each call. The effects for each consumable item will be later implemented in its subclasses.
 
 Other subclasses of [Consumable Items](Consumable-Item) include:
 * [Abstract Potion](AbstractPotion)
