@@ -1,5 +1,5 @@
 # Usage
-Carrot is a subclass of the Food class. This item provides values for the quantity, limit, texture, name, and item code of this specific item.
+Carrot is a subclass of the [Food](Food) class. This item provides values for the quantity, limit, texture, name, and item code of this specific item.
 
 # Creating item 
 ```java
