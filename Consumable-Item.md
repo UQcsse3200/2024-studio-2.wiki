@@ -23,5 +23,5 @@ This class overrides the useItem function by subtracting the quantity for each f
  }
 ```
 
-Items can be deemed consumable if they have a quantity greater than 0.
+Items can be deemed consumable if they have a quantity greater than 0. Once items reach quantity of zero they are removed from the [Inventory](Inventory)
 
