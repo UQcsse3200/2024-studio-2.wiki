@@ -1,6 +1,9 @@
 # Usage
 Chicken Leg is a subclass of the [Food](Food) class. This item provides values for the quantity, limit, texture, name, effect, and item code of this specific item. Its effects and quantity are ranked equally as high as [Meat](Meat).
 
+# Expected Behaviour
+The item should be able to increase the player's hunger stat by 7 and should be deleted from inventory after 3 uses
+
 # Creating item 
 ```java
 public ChickenLeg(Texture foodTexture) {
