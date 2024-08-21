@@ -7,7 +7,7 @@
 * For managing the quantity, the function `@useItem` has been modified to update the quantity count for each call. The effects for each consumable item will be later implemented in its subclasses.
 
 #Expected Behaviour
-* After `useItem` has been applied to the Consumable item it will decrease quantity. If the quantity has reached 0, a ConsumableException will be thrown.
+* After `@useItem` has been applied to the Consumable item it will decrease quantity. If the quantity has reached 0, a `@ConsumableException` will be thrown.
 
 Other subclasses of [Consumable Items](Consumable-Item) include:
 * [Abstract Potion](AbstractPotion)
