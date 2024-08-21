@@ -1,8 +1,9 @@
 Food is a subclass of [Consumable Items](Consumable-Item). It represents the items that can resolve the hunger of the player's animal in the game. The actual items used will extend from this class while implementing their own texture.
 
+**Expected Behaviour**
 * To manage the effects, the function useItem has been modified to apply the effects for each call. The effects for each consumable item will be later implemented in its subclasses.
-
-* To apply the effects to hunger stats, the food apply effects will have to interact with 
+* To apply the effects to hunger stats, the food apply effects will have to interact with the player stats using function `applyEffect()`
+* Usage Tracking: The class tracks the number of uses left for the potion. Each use tracks the number of uses left for the potion. Each use decreases the available quantity, eventually rendering the potion useless once the quantity reaches zero.
 
 Other subclasses of Food are:
 * [Carrot](Carrot)
