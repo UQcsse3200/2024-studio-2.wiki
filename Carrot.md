@@ -1,3 +1,13 @@
-Carrot is a subclass of the Food class. This item provides values for the quantity, limit, texture, name and item code for this specific item.
+# Usage
+Carrot is a subclass of the Food class. This item provides values for the quantity, limit, texture, name, and item code of this specific item.
 
-![image](https://github.com/user-attachments/assets/8df9fd7a-143d-4648-a164-7c8804abe1ff)
+# Creating item 
+```java
+public Carrot(Texture foodTexture) {
+        super("Carrot", 6, 10, 5, new FeedEffect(3));
+        this.carrotTexture = new Texture("foodTexture/carrot.png");
+    }
+```
+
+# Image of Carrot
+![image](https://github.com/user-attachments/assets/6b269f97-221a-46e0-9687-372a4519d5b8)
