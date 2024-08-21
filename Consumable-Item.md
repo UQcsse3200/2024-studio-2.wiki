@@ -11,3 +11,17 @@ Other subclasses of [Consumable Items](Consumable-Item) include:
 * [Food](Food)
 * [Artefacts](Artefacts)
 
+# Usage
+This class overrides the useItem function by subtracting the quantity for each function call. 
+```java
+ @Override
+ public void useItem(ItemUsageContext context) {
+     if (super.isEmpty()) {
+        throw new ConsumedException();
+     }
+     this.quantity--;
+ }
+```
+
+Items can be deemed consumable if they have a quantity greater than 0.
+
