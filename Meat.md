@@ -2,6 +2,9 @@
 Meat is a subclass of the [Food](Food) class. This item provides values for the quantity, limit, texture, name, and item code of this specific item.
 The effects of meat are higher than those smaller foods such as [Carrot](Carrot) and [Apple](Apple) however still less than (Candy)[Candy] effects
 
+# Expected Behaviour
+The item should be able to increase the player's hunger stat by 7 and should be deleted from inventory after 3 uses
+
 # Creating item 
 ```java
 public Meat(Texture foodTexture) {
