@@ -2,7 +2,7 @@ Food is a subclass of [Consumable Items](Consumable-Item). It represents the ite
 
 * To manage the effects, the function useItem has been modified to apply the effects for each call. The effects for each consumable item will be later implemented in its subclasses.
 
-* To apply the effects to hunger stats, the food apply effects will have to interact with (INSERT PLAYER STATS WIKI HERE)
+* To apply the effects to hunger stats, the food apply effects will have to interact with 
 
 Other subclasses of Food are:
 * [Carrot](Carrot)
