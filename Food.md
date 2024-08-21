@@ -5,6 +5,27 @@ Food is a subclass of [Consumable Items](Consumable-Item). It represents the ite
 * To apply the effects to hunger stats, the food apply effects will have to interact with the player stats using function `applyEffect()`
 * Usage Tracking: The class tracks the number of uses left for the potion. Each use tracks the number of uses left for the potion. Each use decreases the available quantity, eventually rendering the potion useless once the quantity reaches zero.
 
+# Usage 
+```java
+public class AbstractFood extends ConsumableItem {
+    /**
+     * The feeding effect that food can apply on animals
+     */
+    protected AbstractEffect feedingEffect;
+
+    public AbstractFood(String name, int itemCode, int limit, int quantity, FeedEffect feedingEffect) {
+        super(name, itemCode, limit, quantity);
+        this.feedingEffect = feedingEffect;
+    }
+    public AbstractEffect getFeedingEffect() {
+        return this.feedingEffect;
+    }
+
+    public void applyFeedingEffect() {
+        this.feedingEffect.apply();
+    }
+```
+
 Other subclasses of Food are:
 * [Carrot](Carrot)
 * [Meat](Meat)
