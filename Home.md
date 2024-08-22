@@ -9,6 +9,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Entity Component System (ECS)](Entity-Component-System-(ECS))
   * [Entities](Entities)
   * [Friendly NPC's](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPC's)
+  * [Enemy NPC's] (https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC's)
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
