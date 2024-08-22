@@ -1,6 +1,6 @@
 # Overview #
 
-Description of Task
+Description of enemy feature
  
 ## Enemy NPC Documentation ## 
 A list of enemy NPCs that can be found in the game, as well as their respective stats, attacks and other details can be found below.
