@@ -29,10 +29,3 @@ The `InventoryManager` class handles functionality for sorting an inventory by n
 **Package:** `com.csse3200.game.inventory`
 
 The `Inventory` class implements `InventoryInterface`, providing the core functionality for managing items within the player's inventory.
-
-## InventoryManager class
-
-**Package:** `com.csse3200.game.inventory`
-
-### Methods:
-- `List<AbstractItem> sortBy(String sortCriteria)`: sorts items in the inventory according to the given sortCriteria
