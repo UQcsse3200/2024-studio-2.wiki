@@ -56,6 +56,7 @@
   <summary>Game Screens and Areas</summary>
 
   * [Game Screens](Game-Screens)
+  * [Preserving Screens](Preserving-Screens)
   * [Game Area](Game-Areas)
 </details>
 
