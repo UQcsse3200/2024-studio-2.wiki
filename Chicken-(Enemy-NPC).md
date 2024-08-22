@@ -1,5 +1,5 @@
 ## Overview ##
-- chicken art 
+- chicken sprite animation spreadsheet
 - brief description, can be found in land kingdom 
 
 ## Attack Moves ##
