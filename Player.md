@@ -1,9 +1,9 @@
-#Player
+# Player
 
-##Overview
+## Overview
 This game has a main playable character, which changes depending on which animal the player chooses. The player feature involves many aspects related to the player, including their starting stats, animations and camera positioning. Currently the player can choose between 3 starting animals with differing stats.
 
-##Methods for Stats
+## Methods for Stats
 
 **package:** `com.csse3200.game.components`
 
