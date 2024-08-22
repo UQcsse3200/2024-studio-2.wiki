@@ -4,8 +4,8 @@ Description of Task
  
 ## Enemy NPC Documentation ## 
 A list of enemy NPCs that can be found in the game, as well as their respective stats, attacks and other details can be found below.
- * [Chicken (Enemy NPC)]()
- * [Frog (Enemy NPC)]()
+ * [Chicken (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Chicken-(Enemy-NPC))
+ * [Frog (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Frog-(Enemy-NPC))
 
 ## General Components ##
 ### NPC Design ###
