@@ -6,8 +6,8 @@ New screen can be created without having to dispose of the current screen.
 ### Creating New Screen
 In the GdxGame.java (source\core\src\main\com\csse3200\game\GdxGame.java), first add a method following this format:
 ```
-  public void overlay<YOUR_SCREEN>() {
-    overlayScreen(ScreenType.<YOUR_SCREEN_NAME>, getScreen());
+  public void add<YOUR_SCREEN>() {
+    addScreen(ScreenType.<YOUR_SCREEN_NAME>, getScreen());
    }
 ```
 Second, add <YOUR_SCREEN_NAME> to the ScreenType enum.
