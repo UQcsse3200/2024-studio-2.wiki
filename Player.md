@@ -5,6 +5,7 @@ This game has a main playable character, which changes depending on which animal
 
 ##Methods for Stats
 **package:** 'com.csse3200.game.components'
+
 'int getHealth()': returns health of Entity.
 'void setHealth(int health)': sets the health of Entity.
 'void addHealth(int health)': adds health to Entity.
