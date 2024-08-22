@@ -14,8 +14,8 @@ A list of enemy NPCs implemented in the game, as well as their respective stats,
 ### Player Interaction
 Enemy NPCs remain invisible and dormant until the player enters a designated proximity radius, at which point they spawn and give chase. Upon reaching a specific distance from the player, they engage the player in battle (developed in conjunction with the combat feature team). 
 Details about each sub-feature functionality can be found below: 
- * [Spawn Enemy NPCs]
- * [Initiating Combat with Player]
+ * [Spawn Enemy NPCs](link to page)
+ * [Initiating Combat with Player](link to page)
 
 ## Enemy NPC Implementation ##
 
