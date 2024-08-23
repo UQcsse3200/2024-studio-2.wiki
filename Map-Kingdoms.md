@@ -1,5 +1,5 @@
 ### Kingdoms in Animal Kingdom
-Within Animal Kingdom we will experience the different Environemnts of the Earth through the Forest, Sky and Ocean Kingdom.
+Within Animal Kingdom we will get to experience the different environemnts we know and love of the Earth through the Forest, Sky and Ocean Kingdom.
 
 ### Forest Kingdom 
 There is a lot of grass
