@@ -1,3 +1,5 @@
+This details the tests run for the creation of a cow entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` from lines 87 to 219.
+
 # Testing Plan #
 ## Creation Tests ##
 - `TestEagleCreation()`: Tests the creation of a eagle and ensures that the eagle is not null.
