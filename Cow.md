@@ -8,7 +8,7 @@ A message box is used to interact and engage with the player.
 ### Quest and Progression Hints ###
 
 * Details on quests and how the quest is being started etc.
-* Progression Hints and how those are being given etc.
+* Each NPC is able to give out hints which may help guide the player in the quest they are progressing though. They also may give out some general hints for the game.
 * TBC
 
 # Base NPC Statistics
