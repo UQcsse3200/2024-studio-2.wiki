@@ -8,7 +8,7 @@ A message box is used to interact and engage with the player.
 ### Quest and Progression Hints ###
 
 * Details on quests and how the quest is being started etc.
-* Progression Hints and how those are being given etc.
+* Each NPC is able to give out hints which may help guide the player in the quest they are progressing though. They also may give out some general hints for the game.
 * TBC
 
 # Base NPC Statistics
@@ -16,6 +16,6 @@ A message box is used to interact and engage with the player.
  - Base Attack: 0
  - Favourite Food: Meat
 
-### Drawing Cow ###
-Details on Cow animation <br>
+### Drawing Lion ###
+Details on Lion animation <br>
 ![Cow copy](https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/lion.png)
