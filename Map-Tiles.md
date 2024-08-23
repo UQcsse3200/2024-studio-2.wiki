@@ -26,7 +26,7 @@ In the game, the world is built from tiles that form different regions, like the
 
 #### Static Objects (trees, rocks)
 Static objects, such as trees or rocks, are placed on tiles in a similar way by creating the object and positioning it on the map.
-    ```java
+
     Entity rock = ObstacleFactory.createRock();
     spawnEntityAt(rock, new GridPoint2(4, 2), true, false);
 
@@ -34,14 +34,13 @@ Static objects, such as trees or rocks, are placed on tiles in a similar way by 
 Dynamic objects, such as enemies or NPCs, can also be placed on tiles. For example, placing an enemy on a tile would look like this,
 
     
-    ```java
     GridPoint2 enemyTilePos = new GridPoint2(8, 6);  // Tile position
     Entity ghost = NPCFactory.createGhost(player);  // Create the ghost entity
     spawnEntityAt(ghost, enemyTilePos, true, true);  // Place the ghost
 
 ### Tile and Terrain Interaction
 Tiles can also affect gameplay depending on the terrain type. For example, moving onto a water tile could slow down the player's movement,
-    ```java
+
     if (currentTileType == TileType.WATER) {
         playerEntity.getComponent(MovementComponent.class).setSpeed(WATER_SLOW_SPEED);
     }
