@@ -91,5 +91,7 @@ This class is crucial for managing NPCs, allowing for easy configuration and man
 Refer to the following for specific testing methods:
 - [Cow Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Cow-Testing)
 - [Lion Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Lion-Testing)
-
+- [Turtle Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Turtle-Testing)
+- [Snake Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing)
+- [Eagle Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Eagle-Testing)
 ## UML Diagram ## 
