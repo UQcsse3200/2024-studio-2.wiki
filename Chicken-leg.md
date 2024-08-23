@@ -14,3 +14,4 @@ public ChickenLeg(Texture foodTexture) {
 
 # Image of Chicken Leg
 ![image](https://github.com/user-attachments/assets/e5f90170-536b-4661-bd41-bca9ab231ab7)
+from https://www.newgrounds.com/art/view/gamesmashdash/pixel-art-chicken-leg
