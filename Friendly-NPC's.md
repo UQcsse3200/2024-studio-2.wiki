@@ -89,7 +89,7 @@ This class is crucial for managing NPCs, allowing for easy configuration and man
 - Check that animations and NPC creations work properly 
 
 Refer to the following for specific testing methods:
-- [Cow Testing](Cow Testing)
+- [Cow Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Cow-Testing)
 - [Lion Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Lion-Testing)
 
 ## UML Diagram ## 
