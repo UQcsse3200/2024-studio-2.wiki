@@ -21,6 +21,7 @@ In the game, the world is built from tiles that form different regions, like the
     ```java
     Entity tree = ObstacleFactory.createTree();
     spawnEntityAt(tree, tilePos, true, false);
+    ```
 
 ### Handling Different Objects
 
