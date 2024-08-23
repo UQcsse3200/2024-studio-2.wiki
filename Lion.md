@@ -8,7 +8,7 @@ A non-playable character (NPC) of a lion. The lion comes from the land kingdom a
 ## Key Components ## 
 
 ### Message Box ### 
-A message box is used to interact and engage with the player. 
+A message box is used to interact and engage with the player.
 
 ### Quest and Progression Hints ###
 
