@@ -1,10 +1,11 @@
-### Different Tiles
-The map will be constructed through groupings of a set of tiles. Below are the tiles grouped by their respective regions.
+### Placing Objects on Tiles
 
-### Forest Kingdom (spawn area)
-![bridge-grasswater](https://github.com/user-attachments/assets/5166cb54-e135-4974-8876-0507f070dc7c)
-Some bridge to connect between Forest Kingdom and Ocean Kingdom
+In the game, the world is built from tiles that form different regions, like the Forest Kingdom, Sky Kingdom, or Ocean Kingdom. Each tile represents a small part of the map and can hold various objects, such as trees, obstacles, or characters.
 
-### Sky Kingdom
+#### How to Place Objects on Specific Tiles
 
-### Ocean Kingdom 
+1. **Identify the Tile's Position**:  
+   Tiles are located using grid coordinates (e.g., `(x, y)`). These coordinates map the tile’s position in the world. The tile’s size and orientation (orthogonal, isometric, or hexagonal) determine how the grid coordinates are converted to world coordinates.
+
+   ```java
+   GridPoint2 tilePos = new GridPoint2(5, 3);  // Example tile position
