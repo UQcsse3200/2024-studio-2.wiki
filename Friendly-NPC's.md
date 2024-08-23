@@ -88,4 +88,7 @@ This class is crucial for managing NPCs, allowing for easy configuration and man
 - **Interaction:** Ensure NPCs can interact with player when required 
 - Check that animations and NPC creations work properly 
 
+Refer to the following for specific testing methods:
+- [Lion](Lion Testing)
+
 ## UML Diagram ## 
