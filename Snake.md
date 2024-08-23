@@ -3,7 +3,7 @@ A non-playable character (NPC) of a snake. The snake comes from the land kingdom
 # Base NPC Statistics
  - Health: 20
  - Base Attack: 0
- - Favourite Food: Egg
+ - Favourite Food: Apple
 
 ## Key Components ## 
 
