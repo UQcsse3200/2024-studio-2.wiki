@@ -1,7 +1,7 @@
 A non-playable character (NPC) of a snake. The snake comes from the land kingdom and may provide useful hints on storyline progression, or provide a way for quests to be given to the player. A Snake will free roam around the map and pause when in close proximity to the player.
 
 # Base NPC Statistics
- - Health: 20
+ - Health: 30
  - Base Attack: 0
  - Favourite Food: Apple
 
