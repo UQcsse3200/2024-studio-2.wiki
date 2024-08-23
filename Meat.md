@@ -14,4 +14,5 @@ public Meat(Texture foodTexture) {
 ```
 
 # Image of Meat
-![image](https://github.com/user-attachments/assets/f78a20c8-e27d-4e46-afdf-7446f3410963)
+![image](https://github.com/user-attachments/assets/f78a20c8-e27d-4e46-afdf-7446f3410963) 
+downloaded from https://en.ac-illust.com/clip-art/24140526/pixel-art-cartoon-meat-half-eaten and edited by #Team3
