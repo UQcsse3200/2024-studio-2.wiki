@@ -18,4 +18,4 @@ A message box is used to interact and engage with the player.
 
 ### Drawing Cow ###
 Details on Cow animation <br>
-![Cow copy](https://github.com/user-attachments/assets/65f0f57c-6f20-496d-91f9-77b2e29d1210)
+![Cow copy](https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/lion.png)
