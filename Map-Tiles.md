@@ -18,7 +18,6 @@ In the game, the world is built from tiles that form different regions, like the
 
 3. **Placing the Object**:
     After converting the position, create the entity (e.g., a tree, obstacle, or enemy) and place it on the desired tile
-    
     ```java
     Entity tree = ObstacleFactory.createTree();
     spawnEntityAt(tree, tilePos, true, false);
