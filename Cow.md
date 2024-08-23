@@ -11,6 +11,11 @@ A message box is used to interact and engage with the player.
 * Progression Hints and how those are being given etc.
 * TBC
 
+# Base NPC Statistics
+ - Health: 30
+ - Base Attack: 0
+ - Favourite Food: Hay
+
 ### Drawing Cow ###
 Details on Cow animation <br>
 ![Cow copy](https://github.com/user-attachments/assets/65f0f57c-6f20-496d-91f9-77b2e29d1210)
