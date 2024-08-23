@@ -17,6 +17,6 @@ This details the tests run for the creation of a lion entity. It tests various f
 - `TestLionSetPosition()`: Tests the lion is spawned in the correct location.
 
 ## Interaction Tests ##
-        - `TestLionGetInitialHintLevel()`: Tests the lion's hint system by getting the initial hint level from which the hints cycle from.
-        - `TestUpdateLionHint()`: Tests the hint levels change so the same hint is displayed one after another.
-        - `TestLionHintIsNotNull()`: Tests the hint exists.
+- `TestLionGetInitialHintLevel()`: Tests the lion's hint system by getting the initial hint level from which the hints cycle from.
+- `TestUpdateLionHint()`: Tests the hint levels change so the same hint is displayed one after another.
+- `TestLionHintIsNotNull()`: Tests the hint exists.
