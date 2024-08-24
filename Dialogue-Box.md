@@ -16,9 +16,27 @@ The ChatOverlay class is used to create a chat overlay in the game, allowing for
 - `void handleBackwardButtonClick()`
 - `void dispose()`
 
-## Example Usage
+## Example Usage: Cow
+A ChatOverlay is created with two hints in the CowConfig, for the Cow NPC. The player can navigate through these hints using the forward and backward buttons. 
+```java
+public CowConfig() {
+        this.hints = Map.of(
+                0, new String[]{"Welcome to Animal Kingdom!", "I am Charlie the Cow."},
+                1, new String[]{"This is cow specific hint 2.", "We hope you're having fun"}
+        );;
+```
 
-tbc
+The class is then used in the PauseTask, so that the dialogue box will appear when the player has stopped near a paused NPC.
+```java
+protected void createChatOverlay() {
+        if (this.hint == null) {
+            BaseEntityConfig config = this.config;
+            String[] hintText = config.getStringHintLevel();
+            String name = ((BaseEntityConfig) this.config).getAnimalName();
+            hint = new ChatOverlay(hintText);
+        }
+    }
+```
 
 ## Drawing Dialogue Boxes
 ### Buttons  
@@ -30,3 +48,8 @@ The following is the default art style for a message box.
 ![blue-bar copy](https://github.com/user-attachments/assets/e447d146-731f-4a81-9f70-74baa947a46b)
 
 - npc specific boxes (for future)
+## Testing
+* **Creation:** Ensure the ChatOverlay is created properly with correct label texts, components and positioning.
+* **Navigation:** Verify that the forward and backward buttons cycle through the messages as expected.
+* **Integration:** Ensure the ChatOverlay integrates correctly with other classes like PauseTask.
+* **Memory Cleanup:** Confirm that the dispose method correctly cleans up all resources to prevent memory leaks.
