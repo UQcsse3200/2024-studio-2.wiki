@@ -1,4 +1,4 @@
-This details the tests run for the creation of a turtle entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` from lines 498 to 629.
+This details the tests run for the creation of a [turtle](https://github.com/UQcsse3200/2024-studio-2/wiki/Turtle) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` from lines 498 to 629.
 
 # Testing Plan #
 ## Creation Tests ##
@@ -15,8 +15,3 @@ This details the tests run for the creation of a turtle entity. It tests various
 ## Movement Tests ##
 - `TestTurtleHasAnimation()`: Tests the has a working idle animation.
 - `TestTurtleSetPosition()`: Tests the turtle is spawned in the correct location.
-
-## Interaction Tests ##
-- `TestTurtleGetInitialHintLevel()`: Tests the turtle's hint system by getting the initial hint level from which the hints cycle from.
-- `TestUpdateTurtleHint()`: Tests the hint levels change so the same hint is displayed one after another.
-- `TestTurtleHintIsNotNull()`: Tests the hint exists.
