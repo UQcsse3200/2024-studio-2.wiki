@@ -16,6 +16,9 @@ A message box is used to interact and engage with the player.
 * Each NPC is able to give out hints which may help guide the player in the quest they are progressing though. They also may give out some general hints for the game.
 * TBC
 
-### Drawing Snake###
+### Drawing Snake ###
 Details on Snake animation <br>
 ![Cow copy](https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/snake.png)
+
+### Testing Plan ###
+[Snake Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing)
