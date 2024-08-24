@@ -2,6 +2,19 @@
 
 In the game, the world is built from tiles that form different regions, like the Forest Kingdom, Sky Kingdom, or Ocean Kingdom. Each tile represents a small part of the map and can hold various objects, such as trees, obstacles, or characters.
 
+basic tiles as follow:
+
+1.grass tile:
+![grass tile](https://github.com/user-attachments/assets/885ccb48-090d-41b8-bf30-2e6164d478f8)
+
+2.dynamic water tile:
+![water](https://github.com/user-attachments/assets/b7da640f-0056-48e5-9af8-3fcc48e191d3)
+
+3.sand tile:
+![sand tile](https://github.com/user-attachments/assets/5bbe3055-6278-4e59-afa4-6ec36905ab20)
+
+
+
 #### How to Place Objects on Specific Tiles
 
 1. **Identify the Tile's Position**:  
