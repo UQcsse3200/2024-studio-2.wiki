@@ -1,4 +1,4 @@
-This details the tests run for the creation of a lion entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` from lines 224 to 356.
+This details the tests run for the creation of a [lion](https://github.com/UQcsse3200/2024-studio-2/wiki/Lion) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` from lines 224 to 356.
 
 # Testing Plan #
 ## Creation Tests ##
@@ -15,8 +15,3 @@ This details the tests run for the creation of a lion entity. It tests various f
 ## Movement Tests ##
 - `TestLionHasAnimation()`: Tests the has a working idle animation.
 - `TestLionSetPosition()`: Tests the lion is spawned in the correct location.
-
-## Interaction Tests ##
-- `TestLionGetInitialHintLevel()`: Tests the lion's hint system by getting the initial hint level from which the hints cycle from.
-- `TestUpdateLionHint()`: Tests the hint levels change so the same hint is displayed one after another.
-- `TestLionHintIsNotNull()`: Tests the hint exists.
