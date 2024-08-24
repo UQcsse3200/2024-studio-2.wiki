@@ -1,4 +1,4 @@
-This details the tests run for the creation of a snake entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` from lines 633 to 764.
+This details the tests run for the creation of a [snake](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` from lines 633 to 764.
 
 # Testing Plan #
 ## Creation Tests ##
@@ -15,8 +15,3 @@ This details the tests run for the creation of a snake entity. It tests various 
  ## Movement Tests ##
 - `TestSnakeHasAnimation()`: Tests the has a working idle animation.
 - `TestSnakeSetPosition()`: Tests the snake is spawned in the correct location.
-
-## Interaction Tests ##
-- `TestSnakeGetInitialHintLevel()`: Tests the snake's hint system by getting the initial hint level from which the hints cycle from.
-- `TestUpdateSnakeHint()`: Tests the hint levels change so the same hint is displayed one after another.
-- `TestSnakeHintIsNotNull()`: Tests the hint exists.
