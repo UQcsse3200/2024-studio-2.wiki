@@ -19,3 +19,6 @@ A message box is used to interact and engage with the player.
 ### Drawing Lion ###
 Details on Lion animation <br>
 ![Cow copy](https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/lion.png)
+
+### Testing Plan ###
+[Lion Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Lion-Testing)
