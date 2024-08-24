@@ -9,7 +9,6 @@ Details specific to the NPCs, including their respective quests and progression 
  * [Turtle (NPC)](Turtle (NPC))
  * [Snake (NPC)](Snake (NPC))
  * [Eagle (NPC)](Eagle (NPC))
- * [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
 
 ## Key Components ## 
 
@@ -17,6 +16,11 @@ Details specific to the NPCs, including their respective quests and progression 
 Each NPC is controlled by a simple AI system responsible for managing its movement and avoidance behaviours. The AI ensures that NPCs navigate the game world realistically, avoiding obstacles and other entities while engaging in their designated routines.
 
 Details on the AI can be found here: [NPC AI Details](https://github.com/UQcsse3200/2024-studio-2/wiki/AI)
+
+Interactive Dialogue Box For Aiding Quest Progression
+Each NPC has an entity-specific message that appears in a message box, with buttons to accomodate switching between the displayed messages. This feature is crucial for the main functionality of the NPCs: providing hints and progression quests.
+
+Details on the Dialogue Box can be found here: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
 
 ###  Environmental Interaction ### 
 NPCs do not interact with the player. Instead they add to the overall atmosphere of the game and reflect natural behaviour. The player can interact with NPCs that have been designed to deliver quests and/or progression hints.
