@@ -13,7 +13,8 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
-  * [Quests] (https://github.com/UQcsse3200/2024-studio-2/wiki/Quests)
+  * [Quests](https://github.com/UQcsse3200/2024-studio-2/wiki/Quests)
+
 * Inventory and Items
   * [Inventory](Inventory)
   * [Items](Items)
