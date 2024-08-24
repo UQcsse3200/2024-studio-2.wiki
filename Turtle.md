@@ -19,3 +19,6 @@ A message box is used to interact and engage with the player.
 ### Drawing Turtle ###
 Details on Turtle animation <br>
 ![Turtle copy](https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/turtle.png)
+
+### Testing Plan ###
+[Turtle Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Turtle-Testing)
