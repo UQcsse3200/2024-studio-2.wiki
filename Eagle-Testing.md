@@ -1,4 +1,4 @@
-This details the tests run for the creation of a cow entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` from lines 363 to 494.
+This details the tests run for the creation of a [eagle](https://github.com/UQcsse3200/2024-studio-2/wiki/Eagle) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` from lines 363 to 494.
 
 # Testing Plan #
 ## Creation Tests ##
@@ -15,8 +15,3 @@ This details the tests run for the creation of a cow entity. It tests various fe
 ## Movement Tests ##
 - `TestEagleHasAnimation()`: Tests the has a working idle animation.
 - `TestEagleSetPosition()`: Tests the eagle is spawned in the correct location.
-
-## Interaction Tests ##
-- `TestEagleGetInitialHintLevel()`: Tests the eagle's hint system by getting the initial hint level from which the hints cycle from.
-- `TestUpdateEagleHint()`: Tests the hint levels change so the same hint is displayed one after another.
-- `TestEagleHintIsNotNull()`: Tests the hint exists.
