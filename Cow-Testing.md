@@ -15,8 +15,3 @@ This details the tests run for the creation of a [cow](https://github.com/UQcsse
 ## Movement Tests ##
 - `TestCowHasAnimation()`: Tests the has a working idle animation.
 - `TestCowSetPosition()`: Tests the cow is spawned in the correct location.
-
-## Interaction Tests ##
-- `TestCowGetInitialHintLevel()`: Tests the cow's hint system by getting the initial hint level from which the hints cycle from.
-- `TestUpdateCowHint()`: Tests the hint levels change so the same hint is displayed one after another.
-- `TestCowHintIsNotNull()`: Tests the hint exists.
