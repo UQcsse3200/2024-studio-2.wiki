@@ -39,7 +39,6 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Game Area](Game-Areas)
 * [Map](Map)
   * [Map Tiles](Map-Tiles)
-  * [Map Kingdoms](Map-Kingdoms)
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 * [Settings](Settings): The Settings Screen.
 
