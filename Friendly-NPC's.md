@@ -21,6 +21,7 @@ Interactive Dialogue Box For Aiding Quest Progression
 Each NPC has an entity-specific message that appears in a message box, with buttons to accomodate switching between the displayed messages. This feature is crucial for the main functionality of the NPCs: providing hints and progression quests.
 
 Details on the Dialogue Box can be found here: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
+Details on how the Entities access the Dialogue box can be found here: [Service Locator (EntityChatService)](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
 
 ###  Environmental Interaction ### 
 NPCs do not initiate interaction with the player. Instead, they add to the overall atmosphere of the game and reflect natural behaviour. The player can interact with NPCs that have been designed to deliver quests and/or progression hints.
