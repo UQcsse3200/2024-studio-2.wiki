@@ -37,6 +37,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Game State Saves](Game-State-Saves): The same handler for the state of the game between sessions.
 * Game Screens and Areas
   * [Game Screens](Game-Screens)
+  * [Preserving Screens](Preserving-Screens)
   * [Game Area](Game-Areas)
 * [Map](Map)
   * [Map Tiles](Map-Tiles)
