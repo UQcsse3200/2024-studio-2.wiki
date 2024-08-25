@@ -40,24 +40,53 @@ A simple NPC implementation:
   }
 ```
 
+It is important to note that on the forest game area the sounds need to be loaded separately:
+
+```java
+  public void unloadAssets() {
+    logger.debug("Unloading assets");
+    ResourceService resourceService = ServiceLocator.getResourceService();
+    resourceService.unloadAssets(forestTextures);
+    resourceService.unloadAssets(forestTextureAtlases);
+    resourceService.unloadAssets(forestSounds);
+    for (String[] sounds : soundArrays) {
+      resourceService.unloadAssets(sounds);
+    }
+    resourceService.unloadAssets(forestMusic);
+  }
+```
+Where soundArrays is 
+```java
+  private static final List<String[]> soundArrays = List.of(
+          new String[] {"sounds/mooing-cow.mp3"},
+          new String[] {"sounds/tiger-roar.mp3"},
+          new String[] {"sounds/turtle-hiss.mp3"},
+          new String[] {"sounds/snake-hiss.mp3"},
+          new String[] {"sounds/eagle-scream.mp3"}
+  );
+
+```
+
 1. `createFriendlyBaseNPC` initializes common base properties between all friendly NPCS. This includes attaching entities for the sound and EnitytChatService
 2. `TurtleConfig` provides specific settings for the Turtle, such as health and attack stats.
-3. `AnimationRenderComponent` is used to manage the Turtle NPC's animations.
-4. `CombatStatsComponent` and `FriendlyNPCAnimationController` are added to handle combat attributes and animation events.
-- `FriendlyNPCAnimationController` listens for specific events to trigger animations, such as when the Turtle is wandering.
 
 ### TurtleConfig Class ### 
-Below is a simple class outlining the Turtle's configurations, including the NPCs `favouritefood`, `health` and `baseAttack` stats. All NPCs have a similar class, with differing values for their corresponding statistics.
+Below is a simple class outlining the Turtle's configurations, including the NPCs 'baseAttack', 'animalName', etc. All NPCs have a similar class, with differing values for their corresponding statistics as demonstrated by inheriting from BaseEntityConfig. This allowed for far more flexible implementation of the code above.
 
 ```java
 public class TurtleConfig extends BaseEntityConfig {
-    public String favouriteFood = "Algae";
-
-    public int health = 20;
-
-    public int baseAttack = 0;
+    protected TurtleConfig() {
+        this.baseHint = new String[]{"Welcome to Animal Kingdom!", "I am Tilly the Turtle."};
+        this.soundPath = new String[] {"sounds/turtle-hiss.mp3"};
+        this.health = 20;
+        this.baseAttack = 0;
+        this.animalName = "Turtle";
+    }
 }
+
 ```
+
+
 
 ### NPC Configurations ### 
 NPCS are configured using the `NPCConfigs` class, which holds various configuration settings for different types of NPCs. This class is responsible for loading and providing access to these configurations, which are defined in JSON files.
