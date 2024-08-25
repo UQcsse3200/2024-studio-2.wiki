@@ -16,26 +16,12 @@ The ChatOverlay class is used to create a chat overlay in the game, allowing for
 - `void handleBackwardButtonClick()`
 - `void dispose()`
 
-## Example Usage: Cow
-A ChatOverlay is created with two hints in the CowConfig, for the Cow NPC. The player can navigate through these hints using the forward and backward buttons. 
-```java
-public CowConfig() {
-        this.hints = Map.of(
-                0, new String[]{"Welcome to Animal Kingdom!", "I am Charlie the Cow."},
-                1, new String[]{"This is cow specific hint 2.", "We hope you're having fun"}
-        );;
-```
+## Example Usage:
+The ChatEntityService directly utilises the ChatOverlay class as multiple entities are sharing the class and will need to be required over multiple screens and places. A ChatOverlay is created with the specific hint you want to show broken up into parts stored as a String[].
 
-The class is then used in the PauseTask, so that the dialogue box will appear when the player has stopped near a paused NPC.
+In the ChatEntityService a String[] hint text is parsed through on its creation and to utilise the ChatOverlay all that is required is" 
 ```java
-protected void createChatOverlay() {
-        if (this.hint == null) {
-            BaseEntityConfig config = this.config;
-            String[] hintText = config.getStringHintLevel();
-            String name = ((BaseEntityConfig) this.config).getAnimalName();
-            hint = new ChatOverlay(hintText);
-        }
-    }
+ChatOverlay currentOverlay = new ChatOverlay(hintText);
 ```
 
 ## Drawing Dialogue Boxes
