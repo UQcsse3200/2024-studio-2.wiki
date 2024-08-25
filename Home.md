@@ -34,7 +34,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Audio](Audio-System): Playing audio.
 * [AI](AI): Adding AI to entities.
 * [Physics](Physics): The physics Engine.
-* [Game State Saves](Game-State-Saves): The same handler for the state of the game between sessions.
+* [Game State Saves](Game-State-Saves): The save handler for the state of the game between sessions.
 * Game Screens and Areas
   * [Game Screens](Game-Screens)
   * [Preserving Screens](Preserving-Screens)
