@@ -15,8 +15,6 @@ This entity has an event listener for when it is paused by a character's proximi
 ### Quest and Progression Hints ###
 * The quest information is collected from the QuestManager which is passed through the event handler in the pause task as it is entity-specific and needs to only occur when paused.
 * Each FNPC is able to give out hints which may help guide the player in the quest they are progressing though. They also may give out some general hints for the game.
-* TBC
-
 
 ### Drawing Lion ###
 Details on Lion animation <br>
