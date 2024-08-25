@@ -1,0 +1,66 @@
+# Introduction
+The game has a Statistics Tracking System, which works off of the [events](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System) system.
+
+The system is made up of the StatManager and Stat classes. The StatManager is a Component which is currently added to the Player entity. The StatManager allows adding of multiple Stat. 
+
+Each stat has a statName that is used as the string for events listeners and a description that is used to display the stat information to the player. A stat currently holds one value, with a second optional max value and provides a handler to update the value on an event being triggered.
+
+
+# Usage
+Stat currently has two constructors, usage depends on if there is a max value for the stat
+```java
+    
+    //This will display as ("{}: {}", description, current) in the stat display screen
+    public Stat(String statName, String description) {
+        this.statName = statName;
+        this.description = description;
+        this.hasMax = false;
+        this.current = 0;
+    }
+
+    //This will display as ("{}: {} / {}", description, current, max) in the stat display screen
+    public Stat(String statName, String description, int max) {
+        this.statName = statName;
+        this.description = description;
+        this.max = max;
+        this.hasMax = true;
+        this.current = 0;
+    }
+```
+Stats can be instantiated by:
+```java
+    stat = new Stat("Tracking", "Stats are being tracked");
+    //or
+    stat = new Stat("Tracking", "Stats are being tracked", 10);
+    
+    // This can be done in the PlayerConfig class if needed
+```
+
+And added to the statManager component in the player factory
+```java
+  
+    player.getComponent(StatManager.class).addStat(stat);
+
+```
+statManager will place stat in a hashmap and register its listener with the global event service
+```java
+    public void addStat(Stat stat) {
+        stats.put(stat.getStatName(), stat);
+        eventService.globalEventHandler.addListener(stat.getStatName(), this::updateStat);
+    }
+```
+
+To update the stat call
+```java
+    //this currently sets the current value to the int arg, functionality will be added to increase/decrease/increment etc
+    entity.getEvents().trigger("Tracking", 1);
+```
+
+# Testing
+Unit Tests are complete for all Stat functionality and in progress for StatManager.
+
+# Expanding the System
+The player will be able to pull up an overlay to see their stats. On completion of a boss battle, final stats will be shown.
+
+As a component this system can be added to any entity, once Player stat tracking is fully implemented we can look to track other entities as required.
+
