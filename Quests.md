@@ -16,6 +16,7 @@ Each quest consists of:
 
 # Extra Documentation
 [QuestManager](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestManager)
+
 [QuestDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestDisplay)
 
 # Key Components:
