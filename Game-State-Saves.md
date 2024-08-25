@@ -4,12 +4,13 @@ The game will make use of saving and loading for various features, including set
 
 
 ## Key Components
-* [**GameState**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/GameState.java) - Contains all save file data structs as members.
+* [**GameState**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/GameState.java) - Contains all non run-shared save file data structs as members.
+* [**Achievements**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/Achievements.java) - Contains all run-shared save file data structs as members.
 * [**SaveHandler**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/SaveHandler.java) - Handles saving and loading of GameState as JSON files.
 
 # Usage
 
-Add your data struct as a static field in GameState and instantiate it:
+Add your data struct as a static field in GameState/Achievements and instantiate it:
 ``` Java
 public class GameState {
     public static EnvironmentVariables env = new EnvironmentVariables();
@@ -18,16 +19,16 @@ public class GameState {
 
 To save all fields in GameState:
 ``` Java
-  SaveHandler.save();
+  SaveHandler.save(GameState.class, "saves");
 ```
-Save files are currently saved to "/'user'/CSSE3200/..", consistent with the settings file default.
+Save files are currently saved to "<projectlocaldir>/assets/", consistent with the libgdx local file default.
 
 To load all fields in GameState:
 ``` Java
-  SaveHandler.loadAll();
+  SaveHandler.load(GameState.class, "saves");
 ```
 
 To clear saves:
 ``` Java
-  SaveHandler.clearAll();
+  SaveHandler.delete(GameState.class, "saves");
 ```
