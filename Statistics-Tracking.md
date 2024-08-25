@@ -52,8 +52,11 @@ statManager will place stat in a hashmap and register its listener with the glob
 
 To update the stat call
 ```java
-    //this currently sets the current value to the int arg, functionality will be added to increase/decrease/increment etc
-    entity.getEvents().trigger("Tracking", 1);
+    // Arguments are (String statName, String operation, int value)
+    // currently "set", "add" amd "subtract" are valid operator strings
+    entity.getEvents().trigger("Tracking", "set",  1);
+    entity.getEvents().trigger("Tracking", "subtract",  1);
+    entity.getEvents().trigger("Tracking", "add",  1);
 ```
 
 # Testing
