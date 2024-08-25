@@ -3,18 +3,19 @@ A non-playable character (NPC) of an eagle. The eagle comes from the sky kingdom
 # Base NPC Statistics
  - Health: 25
  - Base Attack: 0
- - Favourite Food: Fish
+ - baseHint: {"Welcome to Animal Kingdom!", "I am Ethan the Eagle."}
+ - animalName: "Eagle"
+ - soundPath: {"sounds/eagle-scream.mp3"}
 
 ## Key Components ## 
 
 ### Message Box ### 
-A message box is used to interact and engage with the player. 
+This entity has an event listener for when it is paused by a character's proximity. On initial pause the FNPC triggers initiateDialogue which creates a dialogue box from the ChatEntityService and initiates that animals sound bite. 
 
 ### Quest and Progression Hints ###
+* The quest information is collected from the QuestManager which is passed through the event handler in the pause task as it is entity-specific and needs to only occur when paused.
+* Each FNPC is able to give out hints which may help guide the player in the quest they are progressing though. They also may give out some general hints for the game.
 
-* Details on quests and how the quest is being started etc.
-* Each NPC is able to give out hints which may help guide the player in the quest they are progressing though. They also may give out some general hints for the game.
-* TBC
 
 ### Drawing Eagle###
 Details on Eagle animation <br>
