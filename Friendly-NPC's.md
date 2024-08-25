@@ -31,28 +31,16 @@ The NPCs are designed with a pixel-art aesthetic that matches the game's visual 
 ## Example NPC: Turtle
 A simple NPC implementation:
 ```java
-public static Entity createTurtle(Entity target, List<Entity> enemies) {
-    Entity turtle = createFriendlyBaseNPC(target, enemies);
+  /**
+   * Creates a Turtle NPC.
+   */
+  public static Entity createTurtle(Entity target, List<Entity> enemies) {
     TurtleConfig config = configs.turtle;
-
-    // Will need to replace sprites for turtle instead of the ghost.
-    AnimationRenderComponent animator =
-            new AnimationRenderComponent(
-                    ServiceLocator.getResourceService().getAsset("images/ghost.atlas", TextureAtlas.class));
-    animator.addAnimation("float", 0.1f, Animation.PlayMode.LOOP);
-
-    turtle
-            .addComponent(new CombatStatsComponent(config.health, config.baseAttack))
-            .addComponent(animator)
-            .addComponent(new FriendlyNPCAnimationController());
-
-    turtle.getComponent(AnimationRenderComponent.class).scaleEntity();
-
-    return turtle;
+    return createFriendlyNPC(target, enemies, "images/turtle.atlas", 0.5f, config);
   }
 ```
 
-1. `createFriendlyBaseNPC` initializes common base properties between all friendly NPCS.
+1. `createFriendlyBaseNPC` initializes common base properties between all friendly NPCS. This includes attaching entities for the sound and EnitytChatService
 2. `TurtleConfig` provides specific settings for the Turtle, such as health and attack stats.
 3. `AnimationRenderComponent` is used to manage the Turtle NPC's animations.
 4. `CombatStatsComponent` and `FriendlyNPCAnimationController` are added to handle combat attributes and animation events.
