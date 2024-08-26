@@ -94,8 +94,34 @@ Initialise a basic quest with the values of your choice:
 
 
 ## QuestDisplay
+
+// Create a new instance of QuestDisplay
+
+`QuestDisplay questDisplay = new QuestDisplay();`
+
+
+// Initialise and create the display
+
+`questDisplay.create();`
+
+
 ## QuestPopup
-        `
+
+// Create an instance of QuestPopup
+
+`QuestPopup questPopup = new QuestPopup();`
+
+// Initialise the popup UI component
+
+`questPopup.create();`
+
+// Update and draw 
+
+`questPopup.update();`
+
+`questPopup.draw(new SpriteBatch());`
+
+
 
 # Testing plan:
 The testing plan is as follow:
