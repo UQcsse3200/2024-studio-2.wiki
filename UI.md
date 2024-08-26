@@ -119,4 +119,16 @@ public void draw(SpriteBatch batch) {
 }
 ```
 
-Add 
+Set a color for a background:
+``` Java
+Pixmap pixmap = new Pixmap(1, 1, Pixmap.Format.RGBA8888);
+pixmap.setColor(Color.WHITE); // Set color to white
+pixmap.fill();
+// Create a Drawable from the Pixmap
+Drawable backgroundDrawable = new TextureRegionDrawable(new TextureRegion(new Texture(pixmap)));
+// Dispose of the Pixmap after creating the texture
+pixmap.dispose();
+
+table.setSize(1980, 1080);
+table.setBackground(backgroundDrawable);
+```
