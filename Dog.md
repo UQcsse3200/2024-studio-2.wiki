@@ -1,5 +1,3 @@
-# Dog
-
 ## Overview
 The dog is a playable character in **Attack on Animals** with unique attributes suited for certain types of gameplay.
 
