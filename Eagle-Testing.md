@@ -11,6 +11,8 @@ This details the tests run for the creation of a [eagle](https://github.com/UQcs
 - `TestEagleHasConfigComponent()`: Tests the eagle has a config component to ensure correct stats.
 - `TestEagleHasCorrectHP()`: Tests the eagle has the correct HP (30HP).
 - `TestEagleHasCorrectBaseAttack()`: Tests the eagle has the correct base attack stat (Default for all friendly NPC's should be 0).
+- `TestEagleHasCorrectSoundPath()`: Tests that the eagle has the correct sound path which will indicate the NPC's dialogue use.
+- `TestEagleHasCorrectBaseHint()`: Tests that the eagle's base hint is correct.
 
 ## Movement Tests ##
 - `TestEagleHasAnimation()`: Tests the has a working idle animation.
