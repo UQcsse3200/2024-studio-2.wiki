@@ -11,6 +11,8 @@ This details the tests run for the creation of a [cow](https://github.com/UQcsse
 - `TestCowHasConfigComponent()`: Tests the cow has a config component to ensure correct stats.
 - `TestCowHasCorrectHP()`: Tests the cow has the correct HP (30HP).
 - `TestCowHasCorrectBaseAttack()`: Tests the cow has the correct base attack stat (Default for all friendly NPC's should be 0).
+- `TestCowHasCorrectSoundPath()`: Tests that the cow has the correct sound path which will indicate the NPC's dialogue use.
+- `TestCowHasCorrectBaseHint()`: Tests that the cow's base hint is correct.
 
 ## Movement Tests ##
 - `TestCowHasAnimation()`: Tests the has a working idle animation.
