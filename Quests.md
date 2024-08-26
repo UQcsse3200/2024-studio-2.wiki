@@ -16,7 +16,9 @@ Each quest consists of:
 
 **Tasks:** Individual tasks that must be accomplished as part of the quest.
 
-**Hints:** Provided by NPCs or through dialogue boxes to aid players in completing objectives.
+**Hints:** Provided through the quest display (through the pause menu opened by pressing 'esc' key or pressing 'q').
+
+**Dialogue:** String arrays to be given to players by NPCs through dialogue boxes to aid players in completing objectives.
 
 **Completion Criteria:** Conditions that must be met for the quest to be considered complete i.e. tasks and triggers.
 
@@ -90,7 +92,7 @@ This UML diagram represents an overview of the Quests and Overlays classes in th
 ## Package: com.csse3200.game.components.quests;
 This package contains all the classes for quests in the game.
 
-AbstractQuest: (extended by QuestBasic) 
+### AbstractQuest: (extended by QuestBasic) 
 Attributes:
 
 `questName`
@@ -121,7 +123,7 @@ Methods:
 `isActive()`
 `getDialogue(String npcName) `
 
-Task: 
+### Task: 
 
 Attributes:
 
@@ -144,7 +146,7 @@ Methods:
 `failTask()`
 `handleEvent()`
 
-QuestManager: (extends component) 
+### QuestManager: (extends component) 
 
 Attributes:
 `quests`
@@ -178,7 +180,7 @@ Methods:
 `getDialogue(String npcName)`
 
 
-QuestPopup: (extended Component)
+### QuestPopup: (extended Component)
 Attributes:
 
 `showing` Flag to see if popup is displaying
@@ -202,7 +204,7 @@ Methods:
 
 ## Package: com.csse3200.game.Overlays;
 
-* QuestDisplay: Represents quests menu display and logic for managing and displaying quests onto screen. 
+### QuestDisplay: Represents quests menu display and logic for managing and displaying quests onto screen. 
 
  **Attributes:**
 
