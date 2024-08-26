@@ -14,7 +14,7 @@ The NPC enemy design will be consistent using pixel art for enemies which aligni
 ### Player Interaction
 Enemy NPCs remain invisible and dormant until the player enters a designated proximity radius, at which point they spawn and give chase. Upon reaching a specific distance from the player, they engage the player in battle (developed in conjunction with the combat feature team). 
 Details about each sub-feature functionality can be found below: 
- * [Enemy NPC Spawns](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Spawns)
+ * [Enemy NPC Spawns](https://github.com/UQcsse3200/2024-studio-2/wiki/Spawn-animation)
  * [Enemy NPC Player Detection](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Player-Detection)
  * [Initiating Combat with Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Combat-Initiation)
 
