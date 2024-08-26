@@ -63,13 +63,14 @@ This UML diagram represents an overview of the Quests and Overlays classes in th
 * QuestDisplay: Represents quests menu display and logic for managing and displaying quests onto screen. 
 
  **Attributes:**
+
  `logger:` Logger for debugging quests.
 
  `background:` Background table for UI elements.
 
 `rootTable:` Root table for UI elements. 
 
-Methods:
+**Methods:**
 
 `questComparator()`
 
