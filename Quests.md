@@ -45,12 +45,19 @@ This UML diagram represents an overview of the Quests and Overlays classes in th
 
 ## Class Descriptions:
 `* com.csse3200.game.components.AbstractQuest`
+
 `* com.csse3200.game.components.DialogueKey`
+
 `* com.csse3200.game.components.QuestBasic `
+
 `* com.csse3200.game.components.QuestManager`
+
 `* com.csse3200.game.components.QuestPopup`
+
 `* com.csse3200.game.components.Task `
+
 `* com.csse3200.game.components.QuestDisplay`
+
 `* com.csse3200.game.components.QuestOverlay `
 
 
@@ -180,33 +187,31 @@ Methods:
 
 **Methods:**
 
-`questComparator()`
+`questComparator()`: Comparator to sort quests.
 
-`QuestDisplay()`
+`QuestDisplay()`Displays the quests.
 
-`create()`
+`create()`Creates the display.
 
-`makeSliders()`
+`makeSliders()`Creates and updates a table with slider.
 
-`addQuestsCompletedLabel(Table table)`
+`addQuestsCompletedLabel(Table table)`Creates and adds a label to the table that shows the number of completed quests.
 
-`addQuestComponents(Table table, AbstractQuest quest)`
+`addQuestComponents(Table table, AbstractQuest quest)` Adds quest components to display. 
 
-`determineQuestColor(AbstractQuest quest)`
+`determineQuestColor(AbstractQuest quest)` Returns the color representing the quests' status.
 
-`addQuestInfo(Table table, AbstractQuest quest)`
+`addQuestInfo(Table table, AbstractQuest quest)` Adds quest description and hint labels
 
-`updateQuestsCompletedLabel(Table table, List<QuestBasic> questList)`
+`updateQuestsCompletedLabel(Table table, List<QuestBasic> questList)` Updates and displays the number of quests completed.
 
-`makeMenuBtns()`
+`makeMenuBtns()` Creates and returns a table containing menu buttons
 
-`addActors()`
+`addActors()` Adds actors to the stage for displaying the quest UI components.
 
-`draw(SpriteBatch batch)`
+`update()` Updates the quest UI based on time.
 
-`update()`
-
-`dispose()`
+`dispose()` Disposes of assets used by the quest display.
  
 
 
