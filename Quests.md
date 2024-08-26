@@ -67,7 +67,7 @@ The testing plan is as follow:
 
 **Progression:** Verify that quests progress correctly through task completions.
 
-**Completion:** Test that quests are marked as complete when all criteria are met.
+**Completion:** Test that quests are marked as complete when all criteria are met, not report false completions.
 
 **Interactions:** Check that NPC interactions and dialogue boxes function as expected.
 
@@ -101,112 +101,94 @@ This package contains all the classes for quests in the game.
 ### AbstractQuest (extended by QuestBasic): An abstract Quest class that contains the design for Quest classes that store quest and subtask progression (# of subtasks completed), descriptions and hints.
 **Attributes:**
 
-`questName`
-`questDescription`
-`tasks`
-`isAchievement `
-`isSecretQuest `
-`isActive `
-`questDialogue`
-`taskCompletionTriggers `
+* `quest Name`
+* `questDescription`
+* `tasks`
+* `isAchievement `
+* `isSecretQuest `
+* `isActive `
+* `questDialogue`
+* `taskCompletionTriggers `
 
 **Methods:**
 
-`getQuestName()`
-`getTasks()`
-`isQuestCompleted()`
-`getProgression()`
-`getCurrentTaskDescription()`
-`getCurrentTaskHint()`
-`progressQuest()`
-`isFailed()`
-`failQuest()`
-`getQuestDescription()`
-`getNumTasksToComplete()`
-`getNumQuestTasks()`
-`isAchievement()`
-`isSecret()`
-`isActive()`
-`getDialogue(String npcName) `
+* `getQuestName()`
+* `getTasks()`
+* `isQuestCompleted()`
+* `getProgression()`
+* `getCurrentTaskDescription()`
+* `getCurrentTaskHint()`
+* `progressQuest()`
+* `isFailed()`
+* `failQuest()`
+* `getQuestDescription()`
+* `getNumTasksToComplete()`
+* `getNumQuestTasks()`
+* `isAchievement()`
+* `isSecret()`
+* `isActive()`
+* `getDialogue(String npcName) `
 
 ### Task: Handles the tasks for each quest.
 
 **Attributes:**
 
-`taskName `
-`description `
-`hint `
-`requiredTriggers `
-`triggerCount`
-`completed`
+* `taskName `
+* `description `
+* `hint `
+* `requiredTriggers `
+* `triggerCount`
+* `completed`
 
 **Methods:**
 
-`getTaskName() `
-`getDescription()`
-`getHint()`
-`isCompleted() `
-`getTriggerCount()`
-`getRequiredTriggers()`
-`isFailed()`
-`failTask()`
-`handleEvent()`
+* `getTaskName() `
+* `getDescription()`
+* `getHint()`
+* `isCompleted() `
+* `getTriggerCount()`
+* `getRequiredTriggers()`
+* `isFailed()`
+* `failTask()`
+* `handleEvent()`
 
 ### QuestManager (extends component): Manages, tracks and updates the quests within the game. Handles the storage and retrieval of quests and integrates with the event system. 
 
 **Attributes:**
-`quests`
-`eventService`
-`logger`
-`questComplete `
-`relevantQuests`
+* `quests`
+* `eventService`
+* `logger`
+* `questComplete `
+* `relevantQuests`
 
 **Methods:**
-
-`testQuests()`
-
-`subscribeToQuestEvents(QuestBasic quest)`
-
-`addQuest(QuestBasic quest)`
-
-`getAllQuests()`
-
-`getQuest(String questName)`
-
-`failQuest(String questName)`
-
-`progressQuest(String questName, String taskName)`
-
-`canProgressQuest(QuestBasic quest, String taskName)`
-
-`completeTask(QuestBasic quest)`
-
-`handleQuestCompletion(QuestBasic quest)`
-
-`getDialogue(String npcName)`
+* `testQuests()`
+* `subscribeToQuestEvents(QuestBasic quest)`
+* `addQuest(QuestBasic quest)`
+* `getAllQuests()`
+* `getQuest(String questName)`
+* `failQuest(String questName)`
+* `progressQuest(String questName, String taskName)`
+* `canProgressQuest(QuestBasic quest, String taskName)`
+* `completeTask(QuestBasic quest)`
+* `handleQuestCompletion(QuestBasic quest)`
+* `getDialogue(String npcName)`
 
 
 ### QuestPopup (extended Component) :  popup UI that displays a popup message when a quest is completed.
 **Attributes:**
 
-`showing` Flag to see if popup is displaying
-
-`questCompleted` Label for quest completion. 
-
-`eventService`  Event service for UI.
-
-`fontScale` Scale of font size.
+* `showing` Flag to see if popup is displaying
+* `questCompleted` Label for quest completion. 
+* `eventService`  Event service for UI.
+* `fontScale` Scale of font size.
 
 **Methods:**
 
-`addActors()` Adds the listener for the label to trigger the popup.
-
-`create()` Initializes the component and adds event listener.
-
-`showQuestCompletedPopup()` Displays the label popup and draws it.
-
-`draw(SpriteBatch batch)` Draws the popup message and creates label.
-
+* `addActors()` Adds the listener for the label to trigger the popup.
+* `create()` Initializes the component and adds event listener.
+* `showQuestCompletedPopup()` Displays the label popup and draws it.
+* `draw(SpriteBatch batch)` Draws the popup message and creates label.
 
 ## Package: com.csse3200.game.Overlays;
 
@@ -214,43 +196,25 @@ This package contains all the classes for quests in the game.
 
  **Attributes:**
 
- `logger:` Logger for debugging quests.
-
- `background:` Background table for UI elements.
-
-`rootTable:` Root table for UI elements. 
+* `logger:` Logger for debugging quests.
+* `background:` Background table for UI elements.
+* `rootTable:` Root table for UI elements. 
 
 **Methods:**
 
-`questComparator()`: Comparator to sort quests.
-
-`QuestDisplay()`Displays the quests.
-
-`create()`Creates the display.
-
-`makeSliders()`Creates and updates a table with slider.
-
-`addQuestsCompletedLabel(Table table)`Creates and adds a label to the table that shows the number of completed quests.
-
-`addQuestComponents(Table table, AbstractQuest quest)` Adds quest components to display. 
-
-`determineQuestColor(AbstractQuest quest)` Returns the color representing the quests' status.
-
-`addQuestInfo(Table table, AbstractQuest quest)` Adds quest description and hint labels
-
-`updateQuestsCompletedLabel(Table table, List<QuestBasic> questList)` Updates and displays the number of quests completed.
-
-`makeMenuBtns()` Creates and returns a table containing menu buttons
-
-`addActors()` Adds actors to the stage for displaying the quest UI components.
-
-`update()` Updates the quest UI based on time.
-
-`dispose()` Disposes of assets used by the quest display.
- 
-
-
-
+* `questComparator()`: Comparator to sort quests.
+* `QuestDisplay()`Displays the quests.
+* `create()`Creates the display.
+* `makeSliders()`Creates and updates a table with slider.
+* `addQuestsCompletedLabel(Table table)`Creates and adds a label to the table that shows the number of completed quests.
+* `addQuestComponents(Table table, AbstractQuest quest)` Adds quest components to display. 
+* `determineQuestColor(AbstractQuest quest)` Returns the color representing the quests' status.
+* `addQuestInfo(Table table, AbstractQuest quest)` Adds quest description and hint labels
+* `updateQuestsCompletedLabel(Table table, List<QuestBasic> questList)` Updates and displays the number of quests completed.
+* `makeMenuBtns()` Creates and returns a table containing menu buttons
+* `addActors()` Adds actors to the stage for displaying the quest UI components.
+* `update()` Updates the quest UI based on time.
+* `dispose()` Disposes of assets used by the quest display.
 
 
 
