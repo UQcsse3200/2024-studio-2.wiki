@@ -3,7 +3,7 @@ The game contains several screen which which each implement libgdx's [ScreenAdap
 
 Only one screen is shown at a time and `GDXGame.java` contains functionality for transitioning between screens. Screen transitions are triggered by the current screen. 
 
-Within the base game, there are 4 screens: Main Menu Screen, Main Game Screen, Settings Screen and Loading Screen. The Main Menu Screen is the starting screen. When you click "Start", it will navigate you to the Loading Screen prior to the Main Game Screen.
+Within the base game, there are 3 screens: Main Menu Screen, Main Game Screen, and Loading Screen. The Main Menu Screen is the starting screen. When you click "Start", it will navigate you to the Loading Screen prior to the Main Game Screen. The Setting Screen is now a pop-up window instead of a new screen.
 
 <p align="center">
 <img src="https://github.com/UQdeco2800/game-engine/blob/c2f88416b6713d2c7059dcdafedd404cd2576a60/assets/wiki/Screens.PNG" width="1000">
