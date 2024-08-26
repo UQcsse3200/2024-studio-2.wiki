@@ -29,12 +29,6 @@ Each quest consists of:
 
 **Completion Criteria:** Conditions that must be met for the quest to be considered complete i.e. tasks and triggers.
 
-
-# Extra Documentation
-[QuestManager](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestManager)
-
-[QuestDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestDisplay)
-
 # Example usage:
 ## Tasks
 Tasks are initialized like: `Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
@@ -53,10 +47,52 @@ To map up NPC character dialogue for test tasks to the dialogue string arrays:
         );`
 
 ## QuestBasic (extents AbstractQuest)
-Initialise a basic quest with the values of your choice: `QuestBasic finalQuest = new QuestBasic("Final Boss", "Complete quest 1 and 2 to summon the boss", tasks3, false,false,null,null);
+Initialise a basic quest with the values of your choice:
+
+`QuestBasic finalQuest = new QuestBasic("Final Boss", "Complete quest 1 and 2 to summon the boss", tasks3, false,false,null,null);`
 
 
-## QuestManager
+## QuestManager (extends Component) 
+
+**Initialise quests:**
+
+`List<QuestBasic> allQuests = List.of(firstStepsQuest, taskQuest, finalBossQuest);`
+
+`QuestManager questManager = new QuestManager(allQuests);`
+
+`//creates single task quest`
+`List<Task> tasks = List.of(stepsTask);`
+
+`QuestBasic firstStepsQuest = new QuestBasic("First Steps","Take your first steps in this world!", tasks, false,false,null,null);`
+
+`addQuest(firstStepsQuest);`
+
+`//creates 2 task quest`
+`String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", "Here let me help with your quest...","Press Spacebar!"};`
+
+`String[] test2StepTextProg2 = new String[]{"Yippeee!", "You completed your Quest!"};`
+
+**Managing dialogue:**
+
+`DialogueKey dialogueKey = new DialogueKey("Cow", 1);`
+
+`String[] npcDialogue = questManager.getDialogue(dialogueKey);`
+
+`displayDialogue(npcDialogue);`
+
+
+**Completing and updating quests:**
+
+`if (questManager.isQuestComplete("Final Boss")) {`
+
+    `questManager.triggerFinalBoss();`
+
+`}`
+
+`questManager.updateQuestDisplay();`
+
+
+
 ## QuestDisplay
 ## QuestPopup
         `
