@@ -11,7 +11,7 @@ Each quest consists of:
 
 **Hints:** Provided by NPCs or through dialogue boxes to aid players in completing objectives.
 
-**Completion Criteria:** Conditions that must be met for the quest to be considered complete
+**Completion Criteria:** Conditions that must be met for the quest to be considered complete i.e. tasks and triggers.
 
 
 # Extra Documentation
