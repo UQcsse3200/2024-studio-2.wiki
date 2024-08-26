@@ -24,7 +24,13 @@ Each quest consists of:
 
 
 # Example:
-
+## Tasks
+`Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);
+ Task attackTask = new Task("attack", "Swing your first sword", "Just Attack!", 1);
+  Task testKangaTask = new Task("spawnKangaBoss", "He is Coming...", "RUN", 1);
+`
+## QuestBasic (extents AbstractQuest)
+``
 
 # Testing plan:
 The testing plan is as follow:
