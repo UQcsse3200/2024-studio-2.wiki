@@ -47,7 +47,7 @@ To map up NPC character dialogue for test tasks to the dialogue string arrays:
         );`
 
 ## QuestBasic (extents AbstractQuest)
-Initialise a basic quest with the values of your choice:
+To initialise a basic quest with the values of your choice:
 
 `QuestBasic finalQuest = new QuestBasic("Final Boss", "Complete quest 1 and 2 to summon the boss", tasks3, false,false,null,null);`
 
@@ -60,17 +60,17 @@ Initialise a basic quest with the values of your choice:
 
 `QuestManager questManager = new QuestManager(allQuests);`
 
-`//creates single task quest`
+**How to create a single task quest:**
+
 `List<Task> tasks = List.of(stepsTask);`
 
 `QuestBasic firstStepsQuest = new QuestBasic("First Steps","Take your first steps in this world!", tasks, false,false,null,null);`
 
 `addQuest(firstStepsQuest);`
 
-`//creates 2 task quest`
-`String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", "Here let me help with your quest...","Press Spacebar!"};`
+**How to create a 2 step task:**
 
-`String[] test2StepTextProg2 = new String[]{"Yippeee!", "You completed your Quest!"};`
+`String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", "Here let me help with your quest...","Press Spacebar!"};`
 
 **Managing dialogue:**
 
@@ -95,27 +95,27 @@ Initialise a basic quest with the values of your choice:
 
 ## QuestDisplay
 
-// Create a new instance of QuestDisplay
+**How to create a new instance of QuestDisplay:**
 
 `QuestDisplay questDisplay = new QuestDisplay();`
 
 
-// Initialise and create the display
+**How to initialise and create the display:**
 
 `questDisplay.create();`
 
 
 ## QuestPopup
 
-// Create an instance of QuestPopup
+**How to create an instance of QuestPopup:**
 
 `QuestPopup questPopup = new QuestPopup();`
 
-// Initialise the popup UI component
+**Initialise the popup UI component:**
 
 `questPopup.create();`
 
-// Update and draw 
+**How to update and draw:**
 
 `questPopup.update();`
 
