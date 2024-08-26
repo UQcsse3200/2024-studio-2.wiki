@@ -31,4 +31,4 @@ The alligator is a formidable land and water character in **Attack on Animals**,
 ![croc](https://github.com/user-attachments/assets/102666f2-48dc-47a6-8d5c-3bc19122822e)
 
 
-[Back to Main Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
+[Back to player page](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
