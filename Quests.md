@@ -34,22 +34,24 @@ Each quest consists of:
 
 # Example usage:
 ## Tasks
-`Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
+Tasks are initialized like: `Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
+
+First, initialize a Task list with some tasks: `List<Task> tasks = List.of(stepsTask);`
+
 ## DialogueKey
-`String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", 
-"Here let me help with your quest...","Press Spacebar!"};`
+To set up dialogue string arrays, e.g.: 
+* `String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", "Here let me help with your quest...","Press Spacebar!"};`
+* `String[] test2StepTextProg2 = new String[]{"Yippeee!", "You completed your Quest!"};`
 
-`String[] test2StepTextProg2 = new String[]{"Yippeee!", "You completed your Quest!"};`
-
+To map up NPC character dialogue for test tasks to the dialogue string arrays:
 `Map<DialogueKey, String[]> test2TaskQuestDialogue = Map.of(
                 new DialogueKey("Cow", 1), test2StepTextProg1,
                 new DialogueKey("Cow", 2), test2StepTextProg2
         );`
 
 ## QuestBasic (extents AbstractQuest)
-First, inisialise a Task list with some tasks: `List<Task> tasks = List.of(stepsTask);`
-
-Initialise a basic quest with the values of your choice: `QuestBasic firstStepsQuest = new QuestBasic("First Steps","Take your first steps in this world!", tasks, false,false,null,null);`
+Initialise a basic quest with the values of your choice: `QuestBasic finalQuest = new QuestBasic("Final Boss", "Complete quest 1 and 2 to summon the boss", tasks3, false,false,null,null);
+        `
 
 # Testing plan:
 The testing plan is as follow:
