@@ -46,4 +46,4 @@ You can use the navigation bar on the right to find the page you're looking for.
 
 * Snake Mini-Game
   * [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
-  * [Snake Component] (https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
+  * [Snake Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
