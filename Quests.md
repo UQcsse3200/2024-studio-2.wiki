@@ -39,3 +39,76 @@ The testing plan is as follow:
 
 
 # UML Diagram:
+
+
+This UML diagram represents an overview of the Quests and Overlays classes in the game, detailing their structure and interactions within the project. 
+
+## Class Descriptions:
+`* com.csse3200.game.components.AbstractQuest`
+`* com.csse3200.game.components.DialogueKey`
+`* com.csse3200.game.components.QuestBasic `
+`* com.csse3200.game.components.QuestManager`
+`* com.csse3200.game.components.QuestPopup`
+`* com.csse3200.game.components.Task `
+`* com.csse3200.game.components.QuestDisplay`
+`* com.csse3200.game.components.QuestOverlay `
+
+
+## Package: com.csse3200.game.components.quests;
+
+
+
+## Package: com.csse3200.game.Overlays;
+
+* QuestDisplay: Represents quests menu display and logic for managing and displaying quests onto screen. 
+
+ **Attributes:**
+ `logger:` Logger for debugging quests.
+
+ `background:` Background table for UI elements.
+
+`rootTable:` Root table for UI elements. 
+
+Methods:
+
+`questComparator()`
+
+`QuestDisplay()`
+
+`create()`
+
+`makeSliders()`
+
+`addQuestsCompletedLabel(Table table)`
+
+`addQuestComponents(Table table, AbstractQuest quest)`
+
+`determineQuestColor(AbstractQuest quest)`
+
+`addQuestInfo(Table table, AbstractQuest quest)`
+
+`updateQuestsCompletedLabel(Table table, List<QuestBasic> questList)`
+
+`makeMenuBtns()`
+
+`addActors()`
+
+`draw(SpriteBatch batch)`
+
+`update()`
+
+`dispose()`
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
