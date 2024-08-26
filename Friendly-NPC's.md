@@ -37,7 +37,7 @@ A simple NPC implementation:
    */
   public static Entity createTurtle(Entity target, List<Entity> enemies) {
     TurtleConfig config = configs.turtle;
-    return createFriendlyNPC(target, enemies, "images/turtle.atlas", 0.5f, config);
+    return createFriendlyNPC(target, enemies, config);
   }
 ```
 
@@ -78,6 +78,8 @@ Below is a simple class outlining the Turtle's configurations, including the NPC
 public class TurtleConfig extends BaseEntityConfig {
     protected TurtleConfig() {
         this.baseHint = new String[]{"Welcome to Animal Kingdom!", "I am Tilly the Turtle."};
+        this.spritePath = "images/turtle.atlas";
+        this.animationSpeed = 0.5f;
         this.soundPath = new String[] {"sounds/turtle-hiss.mp3"};
         this.health = 20;
         this.baseAttack = 0;
@@ -134,10 +136,14 @@ This package contains the configuration classes for different NPCs in the game. 
   - `+int baseAttack = 0`: The base attack value of the entity.
   - `#String animalName = ""`: The name of the entity (specific to animals).
   - `#String[] baseHint = null`: Array of hints related to the entity.
+  - `#String spritePath = null`: Sprite path related to the entity.
+  - `#float animationSpeed = 0.1f`: Sprite path related to the entity.
   - `#String[] soundPath = null`: Array of sound paths related to the entity.
 
 - **Methods:**
   - `#BaseEntityConfig()`: Constructor for the class.
+  - `+String getSpritePath()`: Returns the sprite path associated with the entity.
+  - `+float getAnimationSpeed()`: Returns the animation speed associated with the entity.
   - `+String[] getSoundPath()`: Returns the sound paths associated with the entity.
   - `+int getHealth()`: Returns the health of the entity.
   - `+String getAnimalName()`: Returns the animal name of the entity.
