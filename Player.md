@@ -22,5 +22,7 @@ Attack on Animals is a game that allows players to select from three distinct ch
 Note: none of these values can go below 0, or the old value is used.
 
 ## Players
-[Player](#player)
+[Dog](dog.md)
+[Alligator](alligator.md)
+[Bird](bird.mg)
 
