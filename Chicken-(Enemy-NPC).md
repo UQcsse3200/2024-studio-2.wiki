@@ -1,7 +1,8 @@
 ## Overview ##
-- chicken sprite animation spreadsheet
-![image](https://github.com/user-attachments/assets/6656ddd0-438e-46a1-a244-f6de527f2f91)
-- brief description, can be found in land kingdom 
+
+
+The chicken NPC is a fast and agile enemy that roams the Land Kingdom. Its speed is its greatest asset, moving twice as fast as the Ghost entity. This allows it to quickly close the distance to its target and catch them off guard.
+![CluckingChickenIdleSide](https://github.com/user-attachments/assets/d641a169-0b5f-44c7-bde9-b65e4d23dd96) 
 
 
 ## Attack Moves ##
@@ -10,7 +11,3 @@
 ## Enemy Stats ##
 - Health 
 - Speed
-- ???
-
-
-
