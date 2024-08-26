@@ -26,13 +26,13 @@ Configurations:
   public GhostKingConfig ghostKing = new GhostKingConfig();
   public ChickenConfig chicken = new ChickenConfig();
   public FrogConfig frog = new FrogConfig();
-}```
+}
 
 Implementation for a basic new enemy entity:
 ``` public static Entity createChicken(Entity target) {
     // Create a new entity called chicken that accepts the target's properties
     Entity chicken = createBaseNPC(target);
-    BaseEntityConfig config = configs.chicken; //references chicken configs (i.e. stats);```
+    BaseEntityConfig config = configs.chicken; //references chicken configs (i.e. stats);
 
 ## Testing Plan ##
 We plan to test the following sub-feature functionalities visually and using JUnit tests:
