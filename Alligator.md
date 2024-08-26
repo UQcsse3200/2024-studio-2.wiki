@@ -1,5 +1,3 @@
-# Alligator
-
 ## Overview
 The alligator is a powerful character with strong defense and attack capabilities.
 
