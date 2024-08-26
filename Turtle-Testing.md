@@ -11,6 +11,8 @@ This details the tests run for the creation of a [turtle](https://github.com/UQc
 - `TestTurtleHasConfigComponent()`: Tests the turtle has a config component to ensure correct stats.
 - `TestTurtleHasCorrectHP()`: Tests the turtle has the correct HP (30HP).
 - `TestTurtleHasCorrectBaseAttack()`: Tests the turtle has the correct base attack stat (Default for all friendly NPC's should be 0).
+- `TestTurtleHasCorrectSoundPath()`: Tests that the turtle has the correct sound path which will indicate the NPC's dialogue use.
+- `TestTurtleHasCorrectBaseHint()`: Tests that the turtle's base hint is correct.
 
 ## Movement Tests ##
 - `TestTurtleHasAnimation()`: Tests the has a working idle animation.
