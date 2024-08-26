@@ -1,5 +1,17 @@
 The combat functionality of the game will handle fight or combat sequences between players and enemies. 
 
+## Entering Combat Sequence of Events
+
+This section covers how a combat screen is triggered and resolved. This example will use The interaction between `Player` and default game `Entity` `Ghost` and will reference from the simplified UML class diagram below:
+
+
+![image](https://github.com/user-attachments/assets/6305557b-1758-4303-bc98-d51c04765620)
+
+The sequence of events is as followed:
+* The [event system](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System) is used to trigger an event `"startCombat"` that will start combat such as the one attached to the `TouchAttackComponent` that the `Ghost` has as a component by default
+* The PlayerActions which has a listener for `"startCombat"` that the `Player` has as a component by default that calls the function `startCombat(Entity enemyToFight)` which calls `game.addCombatScreen(enemyToFight)`
+* a new `Screen CombatScreen` is created in `GdxGame` that saves the state of the game before setting the screen to be `CombatScreen`
+
 ## Combat Screen
 
 The combat screen is the screen that will be loaded when players are required to engage in a fight or combat sequence against enemies. It will be loaded from the main game screen once the player comes into contact with an enemy character. This is achieved through adding a listener to Class `PlayerActions` and adding a trigger to another Entity's component such as the class `TouchAttackComponent`. 
@@ -20,6 +32,3 @@ The combat screen is the screen that will be loaded when players are required to
 
 _Rough Wireframe Design for Combat Screen_
 ![image](https://github.com/user-attachments/assets/9bafbdbd-3c2b-4988-90e1-d4fda5a888d3)
-
-#### Simple UML class diagram between Combat Screen, Entities and the Game class
-![image](https://github.com/user-attachments/assets/6305557b-1758-4303-bc98-d51c04765620)
