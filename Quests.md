@@ -60,65 +60,65 @@ This package contains all the classes for quests in the game.
 AbstractQuest: (extended by QuestBasic) 
 Attributes:
 
-questName
-questDescription
-tasks
-isAchievement 
-isSecretQuest 
-isActive 
-questDialogue
-taskCompletionTriggers 
+`questName`
+`questDescription`
+`tasks`
+`isAchievement `
+`isSecretQuest `
+`isActive `
+`questDialogue`
+`taskCompletionTriggers `
 
 Methods:
 
-getQuestName()
-getTasks()
-isQuestCompleted()
-getProgression()
-getCurrentTaskDescription()
-getCurrentTaskHint()
-progressQuest()
-isFailed()
-failQuest()
-getQuestDescription()
-getNumTasksToComplete()
-getNumQuestTasks()
-isAchievement()
-isSecret()
-isActive()
-getDialogue(String npcName) 
+`getQuestName()`
+`getTasks()`
+`isQuestCompleted()`
+`getProgression()`
+`getCurrentTaskDescription()`
+`getCurrentTaskHint()`
+`progressQuest()`
+`isFailed()`
+`failQuest()`
+`getQuestDescription()`
+`getNumTasksToComplete()`
+`getNumQuestTasks()`
+`isAchievement()`
+`isSecret()`
+`isActive()`
+`getDialogue(String npcName) `
 
 Task: 
 
 Attributes:
 
-taskName 
-description 
-hint 
-requiredTriggers 
-triggerCount
-completed
+`taskName `
+`description `
+`hint `
+`requiredTriggers `
+`triggerCount`
+`completed`
 
 Methods:
 
-getTaskName() 
-getDescription()
-getHint()
-isCompleted() 
-getTriggerCount()
-getRequiredTriggers()
-isFailed()
-failTask()
-handleEvent()
+`getTaskName() `
+`getDescription()`
+`getHint()`
+`isCompleted() `
+`getTriggerCount()`
+`getRequiredTriggers()`
+`isFailed()`
+`failTask()`
+`handleEvent()`
 
 QuestManager: (extends component) 
 
 Attributes:
-quests
-eventService
-logger
-questComplete 
-relevantQuests
+`quests`
+`eventService`
+`logger`
+`questComplete `
+`relevantQuests`
 
 Methods:
 
