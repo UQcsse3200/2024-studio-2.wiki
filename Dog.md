@@ -2,14 +2,18 @@
 The dog is one of the prominent land characters in Attack on Animals, known for its versatility and unique set of special abilities. With a balanced combination of speed and strength, the dog excels in various gameplay scenarios, making it a favorite choice for players who prefer agile and adaptive strategies.
 
 ## Dog Stats
-- Health []
-- Speed []
-- Defence []
+- Health: 70
+- Strength: 70
+- Defense: 50
+- Speed: 50
+
 
 ## Abilities
-- **Speed:** High
-- **Strength:** Medium
-- **Defense:** Low
+- **Health:** High
+- **Strength:** High
+- **Defense:** Medium
+- **Speed:** Medium
+
 
 ## Strengths and Weaknesses
 Strengths:
