@@ -6,10 +6,3 @@ The spawn animation for enemy NPCs is designed to enhance the realism of the gam
 <img src="https://github.com/user-attachments/assets/5c02d15e-0bfd-4213-9d69-ef469a4a1ab0" width="450" height="350">
 <img src="https://github.com/user-attachments/assets/a7c828d4-bfdb-458a-a76e-c022ca27e275" width="450" height="350">
 <img src="https://github.com/user-attachments/assets/011a3921-807a-4a4a-badb-86278349f9a5" width="450" height="350">
-
-## Attack Moves ##
-- Moves and Damage
-
-## Enemy Stats ##
-- Health
-- Speed
