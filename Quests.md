@@ -101,33 +101,33 @@ This package contains all the classes for quests in the game.
 ### AbstractQuest (extended by QuestBasic): An abstract Quest class that contains the design for Quest classes that store quest and subtask progression (# of subtasks completed), descriptions and hints.
 **Attributes:**
 
-* `quest Name`
-* `questDescription`
-* `tasks`
-* `isAchievement `
-* `isSecretQuest `
-* `isActive `
-* `questDialogue`
-* `taskCompletionTriggers `
+* `quest Name` The name of the quest.
+* `questDescription` A description of the task.
+* `tasks` taskArray indexing corresponds to number of tests completed and each entry consists of the task to be completed during this step.
+* `isAchievement` True if quest achievement has been unlocked.
+* `isSecretQuest` True if the quest is hidden (possible xp and levels).
+* `isActive` True if quest is active (not completed or failed).
+* `questDialogue`questDialogue is a dict that relatesDialogueKey(String npcName, Integer ProgressionLevel) to a dialogue map relevant to the npc
+* `taskCompletionTriggers` Triggers for task completion. 
 
 **Methods:**
 
-* `getQuestName()`
-* `getTasks()`
-* `isQuestCompleted()`
-* `getProgression()`
-* `getCurrentTaskDescription()`
-* `getCurrentTaskHint()`
-* `progressQuest()`
-* `isFailed()`
-* `failQuest()`
-* `getQuestDescription()`
-* `getNumTasksToComplete()`
-* `getNumQuestTasks()`
-* `isAchievement()`
-* `isSecret()`
-* `isActive()`
-* `getDialogue(String npcName) `
+* `getQuestName()` Returns quest name. 
+* `getTasks()` Returns task array for quest subtasks. 
+* `isQuestCompleted()` Returns true if quest is completed. 
+* `getProgression()` Returns number of quest subtasks completed.
+* `getCurrentTaskDescription()` Returns the description of the current subtask being completed for a test or "QUEST COMPLETED" if the quest is completed.
+* `getCurrentTaskHint()` Returns the hint for the current subtask being completed for a test or "QUEST COMPLETED" if the quest is completed.
+* `progressQuest()` Progress (increments) number of quest subtasks completed.
+* `isFailed()` Returns true if quest is failed.
+* `failQuest()` Earmarks quest as having failed.
+* `getQuestDescription()` Returns a description of the quest.
+* `getNumTasksToComplete()` Returns the number of tasks to be completed for an individual test.
+* `getNumQuestTasks()` Returns the number of tasks for a quest.
+* `isAchievement()` Returns true if quest achievement has been unlocked.
+* `isSecret()` Returns true if the quest is secret (e.g. progression, XP, etc). 
+* `isActive()` Returns true if the quest is active.
+* `getDialogue(String npcName)`  Returns the current quest dialogue for the given npc.
 
 ### Task: Handles the tasks for each quest.
 
