@@ -154,24 +154,25 @@ Methods:
 
 QuestPopup: (extended Component)
 Attributes:
-`showing`
 
-`questCompleted`
+`showing` Flag to see if popup is displaying
 
-`eventService`
+`questCompleted` Label for quest completion. 
 
-`fontScale`
+`eventService`  Event service for UI.
+
+`fontScale` Scale of font size.
 
 Methods:
-`addActors()`
 
-`create()`
+`addActors()` Adds the listener for the label to trigger the popup.
 
-`showQuestCompletedPopup()`
+`create()` Initializes the component and adds event listener.
 
-`draw(SpriteBatch batch)`
+`showQuestCompletedPopup()` Displays the label popup and draws it.
 
-`dispose()`
+`draw(SpriteBatch batch)` Draws the popup message and creates label.
+
 
 ## Package: com.csse3200.game.Overlays;
 
