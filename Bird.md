@@ -1,5 +1,3 @@
-# Bird
-
 ## Overview
 The bird is a swift character with high speed and agility, ideal for exploration.
 
