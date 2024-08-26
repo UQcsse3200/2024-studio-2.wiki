@@ -11,6 +11,8 @@ This details the tests run for the creation of a [lion](https://github.com/UQcss
 - `TestLionHasConfigComponent()`: Tests the lion has a config component to ensure correct stats.
 - `TestLionHasCorrectHP()`: Tests the lion has the correct HP (30HP).
 - `TestLionHasCorrectBaseAttack()`: Tests the lion has the correct base attack stat (Default for all friendly NPC's should be 0).
+- `TestLionHasCorrectSoundPath()`: Tests that the lion has the correct sound path which will indicate the NPC's dialogue use.
+- `TestLionHasCorrectBaseHint()`: Tests that the lion's base hint is correct.
 
 ## Movement Tests ##
 - `TestLionHasAnimation()`: Tests the has a working idle animation.
