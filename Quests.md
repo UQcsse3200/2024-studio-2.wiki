@@ -155,24 +155,24 @@ This package contains all the classes for quests in the game.
 ### QuestManager (extends component): Manages, tracks and updates the quests within the game. Handles the storage and retrieval of quests and integrates with the event system. 
 
 **Attributes:**
-* `quests`
-* `eventService`
-* `logger`
-* `questComplete `
-* `relevantQuests`
+* `quests` Map to store quests.
+* `eventService` Event service to handle global events.
+* `logger` Logger for logging quest related attributes. 
+* `questComplete` Sound effect for quest completion.
+* `relevantQuests` Map of relevant quests. As of Sprint 1 the String[] should contain only one quest as only one is accessed.
 
 **Methods:**
-* `testQuests()`
-* `subscribeToQuestEvents(QuestBasic quest)`
-* `addQuest(QuestBasic quest)`
-* `getAllQuests()`
-* `getQuest(String questName)`
-* `failQuest(String questName)`
-* `progressQuest(String questName, String taskName)`
-* `canProgressQuest(QuestBasic quest, String taskName)`
-* `completeTask(QuestBasic quest)`
-* `handleQuestCompletion(QuestBasic quest)`
-* `getDialogue(String npcName)`
+* `testQuests()` Sets up the tasks for the quests and dialogues.
+* `subscribeToQuestEvents(QuestBasic quest)` Subscribes to event notifications for tasks quest.
+* `addQuest(QuestBasic quest)` Adds a new quest to the manager.
+* `getAllQuests()` Gets a list of all quests in QuestManager.
+* `getQuest(String questName)` Returns a quest by name.
+* `failQuest(String questName)` Checks if quest is failed.
+* `progressQuest(String questName, String taskName)` Progresses the  quest based on completion and updates the quest status.
+* `canProgressQuest(QuestBasic quest, String taskName)` Determines if a quest can be progressed based on its current state and the provided task name.
+* `completeTask(QuestBasic quest)` Completes the task of the updates the quest progression.
+* `handleQuestCompletion(QuestBasic quest)` Handle quest completion.
+* `getDialogue(String npcName)` Returns all the dialogue for all quests for the given npc. In sprint 2 will return a struct containing all dialogue for (String questName : npcRelevantQuests). Need to have null checks for npcName being in npcRelevantQuests
 
 
 ### QuestPopup (extended Component) :  popup UI that displays a popup message when a quest is completed.
