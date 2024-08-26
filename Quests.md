@@ -24,11 +24,14 @@ Each quest consists of:
 
 
 # Example:
+
+***
+
 ## Tasks
 `Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
 ## QuestBasic (extents AbstractQuest)
-` List<Task> tasks = List.of(stepsTask); \n
-QuestBasic firstStepsQuest = new QuestBasic("First Steps","Take your first steps in this world!", tasks, false,false,null,null);`
+`List<Task> tasks = List.of(stepsTask);`
+`QuestBasic firstStepsQuest = new QuestBasic("First Steps","Take your first steps in this world!", tasks, false,false,null,null);`
 
 # Testing plan:
 The testing plan is as follow:
