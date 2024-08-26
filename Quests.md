@@ -259,6 +259,12 @@ This package contains all the classes for quests in the game.
 
 ## Package: com.csse3200.game.Overlays;
 
+This UML diagram represents an overview of the Overlays classes in the game, detailing their structure and interactions within the project.
+
+> <img width="991" alt="uml2" src="https://github.com/user-attachments/assets/6acfa1c5-60b5-4494-9d0e-8c96c72bed55">
+
+
+
 ### QuestDisplay: Represents quests menu display and logic for managing and displaying quests onto screen. 
 
  **Attributes:**
