@@ -289,7 +289,7 @@ This UML diagram represents an overview of the Overlays classes in the game, det
 * `update()` Updates the quest UI based on time.
 * `dispose()` Disposes of assets used by the quest display.
 
-
+These diagrams help to visualise the design and interactions between the quest management, tasks and UI elements in the game.
 
 
 
