@@ -56,11 +56,98 @@ This UML diagram represents an overview of the Quests and Overlays classes in th
 
 ## Package: com.csse3200.game.components.quests;
 This package contains all the classes for quests in the game.
+
+AbstractQuest: (extended by QuestBasic) 
 Attributes:
 
+questName
+questDescription
+tasks
+isAchievement 
+isSecretQuest 
+isActive 
+questDialogue
+taskCompletionTriggers 
+
+Methods:
+
+getQuestName()
+getTasks()
+isQuestCompleted()
+getProgression()
+getCurrentTaskDescription()
+getCurrentTaskHint()
+progressQuest()
+isFailed()
+failQuest()
+getQuestDescription()
+getNumTasksToComplete()
+getNumQuestTasks()
+isAchievement()
+isSecret()
+isActive()
+getDialogue(String npcName) 
+
+Task: 
+
+Attributes:
+
+taskName 
+description 
+hint 
+requiredTriggers 
+triggerCount
+completed
+
+Methods:
+
+getTaskName() 
+getDescription()
+getHint()
+isCompleted() 
+getTriggerCount()
+getRequiredTriggers()
+isFailed()
+failTask()
+handleEvent()
+
+QuestManager: (extends component) 
+
+Attributes:
+quests
+eventService
+logger
+questComplete 
+relevantQuests
+
+Methods:
+
+testQuests()
+subscribeToQuestEvents(QuestBasic quest)
+addQuest(QuestBasic quest)
+getAllQuests()
+getQuest(String questName)
+failQuest(String questName)
+progressQuest(String questName, String taskName)
+canProgressQuest(QuestBasic quest, String taskName)
+completeTask(QuestBasic quest)
+handleQuestCompletion(QuestBasic quest)
+getDialogue(String npcName)
 
 
+QuestPopup: (extended Component)
+Attributes:
+showing
+questCompleted
+eventService
+fontScale
 
+Methods:
+addActors()
+create()
+showQuestCompletedPopup()
+draw(SpriteBatch batch)
+dispose()
 
 ## Package: com.csse3200.game.Overlays;
 
