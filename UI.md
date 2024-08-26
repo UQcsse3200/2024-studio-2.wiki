@@ -101,7 +101,7 @@ private void addActors() {
 @Override
 public void update() {
     super.update();
-    progress += 0.05f;
+    progress += 0.05f; //progress should equal to resourceService.Progress(), but this is just an example.  
     System.out.println(progress);
     progressBar.setValue(progress);
         
