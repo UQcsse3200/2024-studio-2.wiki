@@ -2,7 +2,7 @@ The combat functionality of the game will handle fight or combat sequences betwe
 
 ## Combat Screen
 
-The combat screen is the screen that will be loaded when players are required to engage in a fight or combat sequence against enemies. It will be loaded from the main game screen once the player comes into contact with an enemy character. 
+The combat screen is the screen that will be loaded when players are required to engage in a fight or combat sequence against enemies. It will be loaded from the main game screen once the player comes into contact with an enemy character. This is achieved through adding a listener to class 'PlayerActions' and adding a trigger to another Entity's component such as the class 'TouchAttackComponent'. 
 
 #### Class `Combat Screen`
 * Loads combat screen and instantiates resource, physics, and rendering services.
