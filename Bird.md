@@ -2,14 +2,17 @@
 The bird is a swift character with high speed and agility, ideal for exploration and quick maneuvers. Its ability to soar through the skies allows players to access areas and vantage points that are unreachable by other characters, making it perfect for scouting and aerial combat.
 
 ## Bird Stats
-- **Health:** []
-- **Speed:** []
-- **Defense:** []
+- Health: 60
+- Strength: 40
+- Defense: 60
+- Speed: 100
+
 
 ## Abilities
-- **Speed:** Very High
-- **Strength:** Low
+- **Health:** Medium
+- **Strength:** Medium
 - **Defense:** Medium
+- **Speed:** Very High
 
 ## Strengths and Weaknesses
 
