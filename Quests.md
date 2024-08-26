@@ -98,8 +98,8 @@ This UML diagram represents an overview of the Quests and Overlays classes in th
 ## Package: com.csse3200.game.components.quests;
 This package contains all the classes for quests in the game.
 
-### AbstractQuest: (extended by QuestBasic) 
-Attributes:
+### AbstractQuest (extended by QuestBasic): An abstract Quest class that contains the design for Quest classes that store quest and subtask progression (# of subtasks completed), descriptions and hints.
+**Attributes:**
 
 `questName`
 `questDescription`
@@ -110,7 +110,7 @@ Attributes:
 `questDialogue`
 `taskCompletionTriggers `
 
-Methods:
+**Methods:**
 
 `getQuestName()`
 `getTasks()`
@@ -129,9 +129,9 @@ Methods:
 `isActive()`
 `getDialogue(String npcName) `
 
-### Task: 
+### Task: Handles the tasks for each quest.
 
-Attributes:
+**Attributes:**
 
 `taskName `
 `description `
@@ -140,7 +140,7 @@ Attributes:
 `triggerCount`
 `completed`
 
-Methods:
+**Methods:**
 
 `getTaskName() `
 `getDescription()`
@@ -152,16 +152,16 @@ Methods:
 `failTask()`
 `handleEvent()`
 
-### QuestManager: (extends component) 
+### QuestManager (extends component): Manages, tracks and updates the quests within the game. Handles the storage and retrieval of quests and integrates with the event system. 
 
-Attributes:
+**Attributes:**
 `quests`
 `eventService`
 `logger`
 `questComplete `
 `relevantQuests`
 
-Methods:
+**Methods:**
 
 `testQuests()`
 
@@ -186,8 +186,8 @@ Methods:
 `getDialogue(String npcName)`
 
 
-### QuestPopup: (extended Component)
-Attributes:
+### QuestPopup (extended Component) :  popup UI that displays a popup message when a quest is completed.
+**Attributes:**
 
 `showing` Flag to see if popup is displaying
 
@@ -197,7 +197,7 @@ Attributes:
 
 `fontScale` Scale of font size.
 
-Methods:
+**Methods:**
 
 `addActors()` Adds the listener for the label to trigger the popup.
 
