@@ -20,3 +20,5 @@ Attack on Animals is a game that allows players to select from three distinct ch
 - `int getStrength()`: gets the strength of Entity.
 - `void setStrength(int attack)`: sets the strength of Entity.
 Note: none of these values can go below 0, or the old value is used.
+
+## Extra Documentation
