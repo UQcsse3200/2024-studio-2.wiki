@@ -33,9 +33,6 @@ Each quest consists of:
 
 
 # Example usage:
-
-***
-
 ## Tasks
 `Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
 ## DialogueKey
