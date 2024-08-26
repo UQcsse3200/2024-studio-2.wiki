@@ -133,24 +133,25 @@ This package contains all the classes for quests in the game.
 
 **Attributes:**
 
-* `taskName `
-* `description `
-* `hint `
-* `requiredTriggers `
-* `triggerCount`
-* `completed`
+* `taskName` The name of the task.
+* `description` A description of what the task involves.
+* `hint` A hint  related to completing the task.
+* `requiredTriggers` The number of triggers required to complete task.
+* `triggerCount` Number of times a task has been triggered.
+* `completed` True if the task is completed. 
+* `failed` True if the task has failed.
 
 **Methods:**
 
-* `getTaskName() `
-* `getDescription()`
-* `getHint()`
-* `isCompleted() `
-* `getTriggerCount()`
-* `getRequiredTriggers()`
-* `isFailed()`
-* `failTask()`
-* `handleEvent()`
+* `getTaskName()` Returns the task name.
+* `getDescription()` Returns the description for tasks.
+* `getHint()` Returns the hint for tasks.
+* `isCompleted()` Checks if quest is completed.
+* `getTriggerCount()` Returns how many times task is triggered.
+* `getRequiredTriggers()` Returns the number of triggers required to complete this task.
+* `isFailed()` Checks if task is failed.
+* `failTask()` Marks the task as failed.
+* `handleEvent()` Handles an event related to the task.
 
 ### QuestManager (extends component): Manages, tracks and updates the quests within the game. Handles the storage and retrieval of quests and integrates with the event system. 
 
