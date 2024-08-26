@@ -35,10 +35,6 @@ Each quest consists of:
 
 [QuestDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestDisplay)
 
-# Key Components:
-
-
-
 # Example usage:
 ## Tasks
 Tasks are initialized like: `Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
@@ -58,6 +54,11 @@ To map up NPC character dialogue for test tasks to the dialogue string arrays:
 
 ## QuestBasic (extents AbstractQuest)
 Initialise a basic quest with the values of your choice: `QuestBasic finalQuest = new QuestBasic("Final Boss", "Complete quest 1 and 2 to summon the boss", tasks3, false,false,null,null);
+
+
+## QuestManager
+## QuestDisplay
+## QuestPopup
         `
 
 # Testing plan:
