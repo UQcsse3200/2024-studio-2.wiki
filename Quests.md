@@ -23,15 +23,27 @@ Each quest consists of:
 
 
 
-# Example:
+# Example usage:
 
 ***
 
 ## Tasks
 `Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
+## DialogueKey
+`String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", 
+"Here let me help with your quest...","Press Spacebar!"};`
+
+`String[] test2StepTextProg2 = new String[]{"Yippeee!", "You completed your Quest!"};`
+
+`Map<DialogueKey, String[]> test2TaskQuestDialogue = Map.of(
+                new DialogueKey("Cow", 1), test2StepTextProg1,
+                new DialogueKey("Cow", 2), test2StepTextProg2
+        );`
+
 ## QuestBasic (extents AbstractQuest)
-`List<Task> tasks = List.of(stepsTask);`
-`QuestBasic firstStepsQuest = new QuestBasic("First Steps","Take your first steps in this world!", tasks, false,false,null,null);`
+First, inisialise a Task list with some tasks: `List<Task> tasks = List.of(stepsTask);`
+
+Initialise a basic quest with the values of your choice: `QuestBasic firstStepsQuest = new QuestBasic("First Steps","Take your first steps in this world!", tasks, false,false,null,null);`
 
 # Testing plan:
 The testing plan is as follow:
