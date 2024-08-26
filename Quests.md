@@ -1,6 +1,13 @@
 # Overview:
 The quest system in the game is designed to provide the players with engaging quests and tasks in order to progress through the game. The quests are integrated into the gameplay, offering a dynamic and immersive experience. Here’s an overview of how the quest system is structured:
 
+# Quest list (at the end of sprint 1)
+The quests at the end of sprint 1 are mainly designed to test desired functionality, such as events triggering quest progression, completion and summoning the final boss. The 3 quests that are playable in the game at the end of the first sprint are:
+1. **First steps:** a quest designed to get the player used to the movement functionality of the game by listening for whether or not the player has started moving (taken 5 steps). 
+2. **2 Task quest:** a quest designed to get the player used to the movement and attack functionality of the game by listening for whether or not the player has started moving, entered the attack field of any entity and started attacking the said entity. 
+3. **Final Boss:** a quest designed to introduce the player to the final boss, "kangaboss" and to summon him to the map. 
+
+
 
 # Quest Structure:
 Each quest consists of:
