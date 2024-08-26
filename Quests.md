@@ -122,32 +122,49 @@ relevantQuests
 
 Methods:
 
-testQuests()
-subscribeToQuestEvents(QuestBasic quest)
-addQuest(QuestBasic quest)
-getAllQuests()
-getQuest(String questName)
-failQuest(String questName)
-progressQuest(String questName, String taskName)
-canProgressQuest(QuestBasic quest, String taskName)
-completeTask(QuestBasic quest)
-handleQuestCompletion(QuestBasic quest)
-getDialogue(String npcName)
+`testQuests()`
+
+`subscribeToQuestEvents(QuestBasic quest)`
+
+`addQuest(QuestBasic quest)`
+
+`getAllQuests()`
+
+`getQuest(String questName)`
+
+`failQuest(String questName)`
+
+`progressQuest(String questName, String taskName)`
+
+`canProgressQuest(QuestBasic quest, String taskName)`
+
+`completeTask(QuestBasic quest)`
+
+`handleQuestCompletion(QuestBasic quest)`
+
+`getDialogue(String npcName)`
 
 
 QuestPopup: (extended Component)
 Attributes:
-showing
-questCompleted
-eventService
-fontScale
+`showing`
+
+`questCompleted`
+
+`eventService`
+
+`fontScale`
 
 Methods:
-addActors()
-create()
-showQuestCompletedPopup()
-draw(SpriteBatch batch)
-dispose()
+`addActors()`
+
+`create()`
+
+`showQuestCompletedPopup()`
+
+`draw(SpriteBatch batch)`
+
+`dispose()`
 
 ## Package: com.csse3200.game.Overlays;
 
