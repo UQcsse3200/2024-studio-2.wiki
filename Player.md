@@ -1,7 +1,8 @@
 # Player
 
 ## Overview
-This game has a main playable character, which changes depending on which animal the player chooses. The player feature involves many aspects related to the player, including their starting stats, animations and camera positioning. Currently the player can choose between 3 starting animals with differing stats.
+Attack on Animals is a game that allows players to select from three distinct characters: a dog, an alligator, and a bird. Each character is equipped with unique attributes and abilities, offering a variety of gameplay experiences. Players can explore different environments, complete quests, and engage in battles using their chosen character. The game is designed to provide a rich and immersive experience through these diverse animal avatars.
+
 
 ## Methods for Stats
 
