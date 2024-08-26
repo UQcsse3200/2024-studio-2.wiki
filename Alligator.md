@@ -2,14 +2,17 @@
 The alligator is a formidable land and water character in **Attack on Animals**, known for its brute strength and resilience. Unlike more agile characters, the alligator excels in raw power and durability, making it an excellent choice for players who prefer a more aggressive and tank-like approach to gameplay.
 
 ## Alligator Stats
-- **Health:** []
-- **Speed:** []
-- **Defense:** []
+- Health: 90
+- Strength: 90
+- Defense: 70
+- Speed: 30
+
 
 ## Abilities
-- **Strength:** High
+- **Health:** Very High
+- **Strength:** Very High
 - **Defense:** High
-- **Speed:** Medium
+- **Speed:** Low
 
 ## Strengths and Weaknesses
 
