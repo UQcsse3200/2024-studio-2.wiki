@@ -9,7 +9,7 @@ This section covers how a combat screen is triggered and resolved. This example 
 
 The sequence of events is as followed:
 * The [event system](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System) is used to trigger an event `"startCombat"` that signals the start of moving over to the Combat Screen. The trigger `"startCombat"` is attached to the `TouchAttackComponent` that the `Ghost` has as a component by default
-* The PlayerActions which has a listener for `"startCombat"` that the `Player` has as a component by default that calls the function `startCombat(Entity enemyToFight)` which calls `game.addCombatScreen(enemyToFight)`
+* The `PlayerActions` which has a listener for `"startCombat"` that the `Player` has as a component by default that calls the function `startCombat(Entity enemyToFight)` which calls `game.addCombatScreen(enemyToFight)`
 * a new `Screen CombatScreen` is created in `GdxGame` that saves the state of the game before setting the screen to be `CombatScreen`
 
 ## Combat Screen
