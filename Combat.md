@@ -19,4 +19,7 @@ The combat screen is the screen that will be loaded when players are required to
 `source/core/assets/images/combatBase.atlas // Texture Atlas file to accompany and control positioning of combat_base.png`
 
 _Rough Wireframe Design for Combat Screen_
-![image](https://github.com/user-attachments/assets/9bafbdbd-3c2b-4988-90e1-d4fda5a888d3) 
+![image](https://github.com/user-attachments/assets/9bafbdbd-3c2b-4988-90e1-d4fda5a888d3)
+
+#### Simple UML class diagram between Combat Screen, Entities and the Game class
+![image](https://github.com/user-attachments/assets/6305557b-1758-4303-bc98-d51c04765620)
