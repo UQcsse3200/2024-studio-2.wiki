@@ -107,3 +107,14 @@ public void update() {
         
 }
 ```
+
+Add background image by using `draw()`:
+``` Java
+@Override
+public void draw(SpriteBatch batch) {
+    batch = new SpriteBatch();
+    batch.begin();
+    batch.draw(backgroundTexture, 0, 0, Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+    batch.end();
+}
+```
