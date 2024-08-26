@@ -34,4 +34,4 @@ Weaknesses:
 ![dog](https://github.com/user-attachments/assets/481822c8-0f66-4560-93b5-375c6ce723ab)
 
 
-[Back to Main Documentation](Player.md)
+[Back to Main Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
