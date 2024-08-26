@@ -55,6 +55,10 @@ This UML diagram represents an overview of the Quests and Overlays classes in th
 
 
 ## Package: com.csse3200.game.components.quests;
+This package contains all the classes for quests in the game.
+Attributes:
+
+
 
 
 
