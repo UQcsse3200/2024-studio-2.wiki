@@ -81,3 +81,29 @@ Remove actors from the stage in `dispose()`:
   }
 }
 ```
+
+Add loading bar and update its progress by using `update()`:
+``` Java
+    private void addActors() {
+        table = new Table();
+        table.setFillParent(true);
+
+        loadingLabel = new Label("Loading...", skin);
+        progressBar = new ProgressBar(0, 1, 0.01f, false, skin);
+        progressBar.setValue(0);
+
+        table.add(loadingLabel).expandX().padTop(50);
+        table.row();
+        table.add(progressBar).width(300).padTop(20);
+
+        stage.addActor(table);
+    }
+    @Override
+    public void update() {
+        super.update();
+        progress += 0.05f;
+        System.out.println(progress);
+        progressBar.setValue(progress);
+        
+    }
+```
