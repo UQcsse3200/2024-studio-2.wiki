@@ -51,3 +51,4 @@ We plan to test the following sub-feature functionalities visually and using JUn
  * Combat Initiation
     * Enemy NPCs initiate combat depending on player vicinity and correctly triggers the combat functionality
 ## UML Diagram ##
+https://app.diagrams.net/?src=about#G13Lg-GFjGIDFUxJXVp2gWFWbUtIachVYz#%7B%22pageId%22%3A%22dXNSxf_BK2U--S1mxvdj%22%7D
