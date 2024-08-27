@@ -1,8 +1,3 @@
-# AnimalSelectionScreen Class
-
-## Overview
-The `AnimalSelectionScreen` class is responsible for displaying the animal selection screen.
-
 ## Attributes
 - **private Stage stage**: Represents the UI stage where all UI elements are added and rendered.
 - **private AnimalSelectionDisplay display**: A reference to the `AnimalSelectionDisplay` object that manages the UI elements specific to animal selection.
