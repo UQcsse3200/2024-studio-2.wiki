@@ -7,6 +7,7 @@ The quest system in the game is designed to provide the players with engaging qu
 * **DialogueKeys:** are map NPCs and quest progression (number of tasks completed) to dialogue arrays (designed to assist players in the progression of quest (through introductory/explanatory messages including quest task hints).
 * **QuestDisplay:** the UI for the quest menu accessed through the pause menu (pressing 'esc' mid-game) or through the quest screen (pressing 'q' mid-game).
 * **QuestPopup:** the UI that prints 'Quest Completed' to the game screen when a quest has been completed.
+* **QuestOverlay:** Represents an overlay that displays quest-related information.
 
 # Quest list (at the end of sprint 1)
 The quests at the end of sprint 1 are mainly designed to test desired functionality, such as events triggering quest progression, completion and summoning the final boss. Throughout the project, these quests will be developed in accordance with the design document found at: [Quest Design Principles](https://docs.google.com/document/d/1wU8tCjtxcwhCAz9ChNnB_ZTt52dNG77u0xnt-aH6nrA/edit#heading=h.kep2koeo5cvc). The 3 quests that are playable in the game at the end of the first sprint are:
@@ -288,6 +289,23 @@ This UML diagram represents an overview of the Overlays classes in the game, det
 * `addActors()` Adds actors to the stage for displaying the quest UI components.
 * `update()` Updates the quest UI based on time.
 * `dispose()` Disposes of assets used by the quest display.
+
+
+### QuestOverlay: Represents an overlay that displays quest-related information.
+
+**Attributes:**
+
+* `logger:` Logger for debugging quests.
+* `stage:` The Stage object used to display UI components.
+* `ui:` Entity holding the quest display components and input decorator.
+
+**Methods:**
+
+* `QuestOverlay()`: Constructor for initializing the QuestOverlay. It sets up the UI and logs the initialization.
+* `rest():` Handles the rest state of the overlay. Logs the transition to the rest state and calls the superclass method.
+* `wake():` Handles the wake state of the overlay. Logs the transition to the wake state and calls the superclass method.
+* `createUI():` Creates and sets up the UI components for the quest overlay. 
+
 
 These diagrams help to visualise the design and interactions between the quest management, tasks and UI elements in the game.
 
