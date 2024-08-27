@@ -1,4 +1,4 @@
-# ChatOverlay Class
+# DialogueBox Class
 The ChatOverlay class is used to create a chat overlay in the game, allowing for quest hints and messages to be displayed to the player. This class leverages LibGDX's Scene2D UI framework to create and manage the overlay, including text labels and navigation buttons. This is triggered when the player stops near a paused friendly NPC, the buttons allowing the player to switch back and forth between the contents of the message box at their own pace. 
 
 ## Key Components 
