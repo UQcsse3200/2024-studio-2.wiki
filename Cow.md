@@ -6,6 +6,8 @@ A non-playable character (NPC) representing a cow. The cow originates from the l
  - baseHint: {"Welcome to Animal Kingdom!", "I am Charlie the Cow."}
  - animalName: "Cow"
  - soundPath: "sounds/mooing-cow.mp3"
+ - spritePath: "images/Cow.atlas"
+ - AnimationSpeed: 0.2f
 
 ## Key Components ## 
 
