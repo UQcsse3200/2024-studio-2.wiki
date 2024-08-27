@@ -88,3 +88,6 @@ The `SnakeGame` class is responsible for:
   - `boolean`: `true` if the snake's head has collided with its own body, `false` otherwise.
 - **Description:**
   - Determines if the snake has run into itself. A collision results in the game ending.
+
+### Sequence Diagram
+<img width="844" alt="Screenshot 2024-08-27 at 12 02 11 PM" src="https://github.com/user-attachments/assets/12dcf5bb-df60-4485-aec3-e0c107eaceea">
