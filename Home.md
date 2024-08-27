@@ -34,7 +34,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Using the Input System](Using-the-Input-System)
 * [UI](UI): Rendering UI elements on the game screen.
   * [Main Game Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Game-Screen)
-  * [Main 
+  * [Main Character Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Character-Statistics)
 * [Animations](Animations): Adding animations to entities.
 * [Audio](Audio-System): Playing audio.
 * [AI](AI): Adding AI to entities.
