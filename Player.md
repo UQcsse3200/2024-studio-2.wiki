@@ -40,4 +40,4 @@ The **Animal Selection Screen** is a key component of the game, allowing players
 ## UML Diagram
 <img width="647" alt="image" src="https://github.com/user-attachments/assets/73296d68-132e-48bb-81e9-15dbab47bab5">
 
-This UML diagram provides an overview of the `AnimalSelectionScreen`, `AnimalSelectionActions`, and `AnimalSelectionDisplay` classes, detailing their attributes, methods, and relationships.
+This UML diagram provides an overview of the `AnimalSelectionScreen`, `AnimalSelectionActions`, and `AnimalSelectionDisplay` classes, detailing their attributes, methods, and relationships. For more information, click the class' link above. 
