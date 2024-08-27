@@ -6,3 +6,28 @@ The spawn animation for enemy NPCs is designed to enhance the realism of the gam
 <img src="https://github.com/user-attachments/assets/5c02d15e-0bfd-4213-9d69-ef469a4a1ab0" width="450" height="350">
 <img src="https://github.com/user-attachments/assets/a7c828d4-bfdb-458a-a76e-c022ca27e275" width="450" height="350">
 <img src="https://github.com/user-attachments/assets/011a3921-807a-4a4a-badb-86278349f9a5" width="450" height="350">
+
+
+### Loads a texture atlas for the chicken from the game's assets using a resource service.
+```java
+  public static Entity createChicken(Entity target) {
+    Entity chicken = createBaseNPC(target);
+    BaseEntityConfig config = configs.chicken;
+
+    TextureAtlas chickenAtlas = ServiceLocator.getResourceService().getAsset("images/chicken.atlas", TextureAtlas.class);
+
+    AnimationRenderComponent animator = new AnimationRenderComponent(chickenAtlas);
+
+    animator.addAnimation("spawn", 1.0f, Animation.PlayMode.NORMAL);
+    animator.addAnimation("walk", 0.25f, Animation.PlayMode.LOOP);
+
+    chicken
+            .addComponent(animator)
+            .addComponent(new CombatStatsComponent(config.health, config.baseAttack))
+            .addComponent(new ChickenAnimationController());
+
+    chicken.getComponent(AnimationRenderComponent.class).scaleEntity();
+
+    return chicken;
+  }
+```
