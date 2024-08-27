@@ -28,10 +28,6 @@ Attack on Animals is a game that allows players to select from three distinct ch
 
 Note: none of these values can go below 0, or the old value is used.
 
-## Animal Selection Screen
-
-The **Animal Selection Screen** is a key component of the game, allowing players to choose their preferred animal character. This screen is composed of several classes that manage the display, interactions, and overall functionality of the animal selection process.
-
 ### Classes
 - [AnimalSelectionScreen](AnimalSelectionScreen)
 - [AnimalSelectionActions](AnimalSelectionActions)
