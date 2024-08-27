@@ -6,6 +6,8 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 - `TerrainLoaderComponent`: This component is responsible for dynamically loading and unloading terrain chunks based on the player's position, ensuring that only the relevant sections of the terrain are rendered as the player moves through the game world.
 - `TerrainTile`: Represents a single tile in the terrain. This can be modified to add features like walking speed, particle effects, and sound effects.
 
+## UML Diagram
+
 ## Orientations
 ### Orthogonal
 <img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/terrain/orthogonal.png" width="500"/>
