@@ -12,6 +12,6 @@ Other **abstract** subclasses of [Abstract Item](Abstract-Item) include:
 - TBC etc....
 
 ## Player interaction
-The expected interaction between player and items is that when user comes in certain range (2.0f) of the item the functionality `@pickUpItem` can be activated which is also displayed as a pop up dialog using [ChatOverlay](ChatOverlay) to inform user can pick up certain item in range using key command "P"
+The expected interaction between the player and items is that when a user comes in a certain range (2.0f) of the item the functionality `@pickUpItem` can be activated which is also displayed as a pop-up dialogue using [ChatOverlay](ChatOverlay) to inform user can pick up the certain item in range using key command "P". This is all handled in `ItemProximityTask` and `ItemFactory`
 
 ![image](https://github.com/user-attachments/assets/96964670-4512-4577-8b1c-8d68f43eeb47)
