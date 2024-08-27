@@ -14,6 +14,32 @@ This allows an entity to chase the player only while they are in line of sight, 
 
 Note that these tasks do not need priorities, since they are run repeatedly in a sequence inside the wander task. `MoveTask` is also used inside of `ChaseTask` to let the ghost move towards the player. By splitting the AI's actions into smaller tasks, we can reuse the same code in multiple places! 
 
+# Overview of Added Tasks (PauseTask and AvoidTask)
+**Package:** `com.csse3200.game.components.tasks`
+
+This package contains task components that define specific behaviours for entities in the game. Tasks in this package extend from the base `ChaseTask` class, adding specialised functionality such as pausing near a target or avoiding a target entity.
+
+## PauseTask
+The `PauseTask` class allows an entity to pause near a target entity until the target moves too far away or out of sight. This class extends the `ChaseTask` to include pausing behaviour.
+
+###  Methods
+* `start()`: Initialises the pause behaviour and triggers the pause event.
+* `update()`: Continuously checks the distance to the target entity, determining whether to approach, pause, or end the pause state.
+* `getPriority()`: Returns the priority level of the pause behaviour, depending on whether the task is active or inactive.
+* `getActivePriority()`: Returns the priority when the behaviour is active. If the distance to the target is greater than the view distance or the target is not visible, the task stops.
+* `getInactivePriority()`: Returns the priority when the behaviour is inactive. If the distance to the target is less than the view distance and the target is visible, the task activates.
+
+## AvoidTask
+The `AvoidTask` class enables an entity to move away from a target entity until a safe distance is reached or the line of sight is lost. This class extends the `ChaseTask` but reverses the behaviour to avoid rather than chase.
+
+###  Methods
+* `start()`: Begins the avoidance behaviour by initialising the movement task and triggering the "avoidStart" event.
+* `update()`: Updates the avoidance behaviour by adjusting the movement target and restarting the task if necessary.
+* `getPriority()`: Determines the priority level of the avoidance behaviour, based on whether the task is active or inactive.
+* `getActivePriority()`: Returns the priority when avoidance is active. The task stops if the safe distance is reached or the target is no longer visible.
+* `getInactivePriority()`: Returns the priority when avoidance is inactive. The task activates if the target is within the safe distance and is visible.
+* `getAvoidanceTarget()`: Calculates the target position for avoidance based on the entity's current position, the target's position, and the minimum avoidance distance.
+
 # Usage
 Using the AI task component is as simple as attaching it to an entity and giving it the priority tasks you want it to run. It will always run the highest priority one available. For example:
 
