@@ -6,6 +6,8 @@ A non-playable character (NPC) of a lion. The lion comes from the land kingdom a
  - baseHint: {"Welcome to Animal Kingdom!", "I am Lenny the Lion."}
  - animalName: "Lion"
  - soundPath: "sounds/tiger-roar.mp3"
+ - spritePath: "images/lion.atlas"
+ - AnimationSpeed: 0.2f
 
 ## Key Components ## 
 
