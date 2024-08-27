@@ -6,7 +6,9 @@ A non-playable character (NPC) of an eagle. The eagle comes from the sky kingdom
  - baseHint: {"Welcome to Animal Kingdom!", "I am Ethan the Eagle."}
  - animalName: "Eagle"
  - soundPath: {"sounds/eagle-scream.mp3"}
-
+ - spritePath: "images/eagle.atlas"
+ - AnimationSpeed: 0.1f
+        
 ## Key Components ## 
 
 ### Message Box ### 
