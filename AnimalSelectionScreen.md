@@ -14,4 +14,4 @@ The `AnimalSelectionScreen` class is responsible for displaying the animal selec
 - **public void resize(int width, int height)**: Adjusts the screen size and updates the viewport.
 - **public void dispose()**: Cleans up resources when the screen is no longer needed.
 
-[Back to Main Documentation](GitHub.com)
+[Back](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
