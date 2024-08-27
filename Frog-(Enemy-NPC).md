@@ -9,4 +9,3 @@ The frog NPC is an agile enemy that roams the Land Kingdom. It is a slow speed e
 ## Enemy Stats ##
 - Health 
 - Speed
-- ???
