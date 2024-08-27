@@ -6,6 +6,8 @@ A non-playable character (NPC) of a turtle. The turtle comes from the water king
  - baseHint: {"Welcome to Animal Kingdom!", "I am Tilly the Turtle."}
  - animalName: "Turtle"
  - soundPath: {"sounds/turtle-hiss.mp3"}
+ - spritePath: "images/turtle.atlas"
+ - AnimationSpeed: 0.5f
 
 ## Key Components ## 
 
