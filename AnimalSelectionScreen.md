@@ -1,3 +1,6 @@
+# Overview
+The **Animal Selection Screen** is a key component of the game, allowing players to choose their preferred animal character. This screen is composed of several classes that manage the display, interactions, and overall functionality of the animal selection process.
+
 ## Attributes
 - **private Stage stage**: Represents the UI stage where all UI elements are added and rendered.
 - **private AnimalSelectionDisplay display**: A reference to the `AnimalSelectionDisplay` object that manages the UI elements specific to animal selection.
