@@ -30,7 +30,7 @@ We plan to test the following sub-feature functionalities visually and using JUn
     * All enemy NPCs are created properly with corresponding stats and show up in game 
     * Animations are loaded correctly
  * Enemy Spawn
-    * Enemy NPCs correctly change visibility states depending on player vicinity 
+    * Enemy NPCs rise from the ground based on player vicinity 
  * Player Detection
     * Enemy NPCs correctly detect and react to player
  * Combat Initiation
