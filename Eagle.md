@@ -1,6 +1,6 @@
 A non-playable character (NPC) of an eagle. The eagle comes from the sky kingdom and may provide useful hints on storyline progression, or provide a way for quests to be given to the player. The Eagle will free roam and fly around the map, pausing when in close proximity to the player.
 
-# Base NPC Statistics
+# Base NPC Attributes
  - Health: 25
  - Base Attack: 0
  - baseHint: {"Welcome to Animal Kingdom!", "I am Ethan the Eagle."}
