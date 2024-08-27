@@ -1,5 +1,5 @@
-# DialogueBox Class
-The ChatOverlay class is used to create a chat overlay in the game, allowing for quest hints and messages to be displayed to the player. This class leverages LibGDX's Scene2D UI framework to create and manage the overlay, including text labels and navigation buttons. This is triggered when the player stops near a paused friendly NPC, the buttons allowing the player to switch back and forth between the contents of the message box at their own pace. 
+# Overview
+The `DialogueBox` class is used to create a chat overlay in the game, allowing for quest hints and messages to be displayed to the player. This class leverages LibGDX's Scene2D UI framework to create and manage the overlay, including text labels and navigation buttons. This is triggered when the player stops near a paused friendly NPC, the buttons allowing the player to switch back and forth between the contents of the message box at their own pace. 
 
 ## Key Components 
 
@@ -9,6 +9,7 @@ The ChatOverlay class is used to create a chat overlay in the game, allowing for
 - **Label:** A `Label` widget used to display the current hint or message. It is positioned dynamically based on the background image.
 - **Forward and Backward Buttons:** Navigation buttons that allow the player to cycle through the available hints. These buttons are styled using custom images and are positioned relative to the label and background.
 
+**Package:** `com.csse3200.game.ui`
 ### Methods
 - `void createBackgroundImage(String backgroundPath, float desiredHeight)`
 - `void createButtons(float labelX, float labelY, float newWidth)`
@@ -33,7 +34,6 @@ There are two states for a dialogue box button. The default state (left) and sta
 The following is the default art style for a message box.
 ![blue-bar copy](https://github.com/user-attachments/assets/e447d146-731f-4a81-9f70-74baa947a46b)
 
-- npc specific boxes (for future)
 ## Testing
 * **Creation:** Ensure the ChatOverlay is created properly with correct label texts, components and positioning.
 * **Navigation:** Verify that the forward and backward buttons cycle through the messages as expected.
