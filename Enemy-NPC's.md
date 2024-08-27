@@ -19,24 +19,9 @@ Details about each sub-feature functionality can be found below:
  * [Initiating Combat with Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Combat-Initiation)
 
 ## Enemy NPC Implementation ##
-### Example Chicken NPC ###
-Enemies are under the NPC category and is configured through NPC configs, where enemy configs inherits Base Entity. 
 Configurations:
 ``` java 
-public class NPCConfigs {
-  public BaseEntityConfig ghost = new BaseEntityConfig();
-  public GhostKingConfig ghostKing = new GhostKingConfig();
-  public ChickenConfig chicken = new ChickenConfig();
-  public FrogConfig frog = new FrogConfig();
-} 
-```
 
-Implementation for a basic new enemy entity:
-```java
-public static Entity createChicken(Entity target) {
-    // Create a new entity called chicken that accepts the target's properties
-    Entity chicken = createBaseNPC(target);
-    BaseEntityConfig config = configs.chicken; //references chicken configs (i.e. stats);
 ```
 
 ## Testing Plan ##
