@@ -7,6 +7,8 @@ A non-playable character (NPC) of a snake. The snake comes from the land kingdom
  - baseHint: {"Welcome to Animal Kingdom!", "I am Sam the Snake."}
  - animalName: "Snake"
  - soundPath: {"sounds/snake-hiss.mp3"}
+ - spritePath: "images/snake.atlas"
+ - AnimationSpeed: 0.1f
 
 ## Key Components ## 
 
