@@ -120,151 +120,125 @@ Refer to the following for specific testing methods:
 - [Snake Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing)
 - [Eagle Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Eagle-Testing)
 ## UML Diagram ## 
-![NPC_and_Configs_UML](https://github.com/user-attachments/assets/e6a82b0b-3ea1-40c9-886f-696f2d7a49c2)
-### Overview
+![Configs_UML_v2](https://github.com/user-attachments/assets/85850392-5104-458b-965e-817341dc64d6)
 
-The following UML diagram represents the structure of the **NPC Configuration and Factory** in the game. The diagram is divided into two main packages: `com.csse3200.game.entities.configs` and `com.csse3200.game.entities.factories`. These packages contain classes responsible for configuring various non-playable characters (NPCs) and for creating instances of these NPCs during the game.
+### UML Diagram: NPC Configuration and Factory Design
 
-### Package: `com.csse3200.game.entities.configs`
+#### **Class `BaseEntityConfig`**:
+- **Attributes**:
+  - `health`: The health points of the entity, defaulting to 1.
+  - `baseAttack`: The base attack strength of the entity, defaulting to 0.
+  - `animalName`: (Protected) The name of the animal.
+  - `baseHint`: (Protected) Array of hint strings related to the entity.
+  - `soundPath`: (Protected) Array of paths for the entity's sounds.
+- **Methods**:
+  - `getSoundPath()`: Returns the paths to the entity's sound files.
+  - `getHealth()`: Returns the entity's health points.
+  - `getAnimalName()`: Returns the animal's name.
+  - `getBaseAttack()`: Returns the entity's base attack value.
+  - `getBaseHint()`: Returns the hint strings.
 
-This package contains the configuration classes for different NPCs in the game. All these configurations inherit from the `BaseEntityConfig` class.
+#### **Class `NPCConfigs`**:
+- **Attributes**:
+  - Instances of various entity configurations such as `GhostKingConfig`, `CowConfig`, `LionConfig`, `TurtleConfig`, `EagleConfig`, and `SnakeConfig`.
 
-#### `BaseEntityConfig`
+#### **Class `NPCFactory`**:
+- **Attributes**:
+  - `configs`: Static instance of `NPCConfigs` holding all NPC configurations.
+- **Methods**:
+  - `createBaseNPC(Entity target)`: Creates a base NPC entity.
+  - `createFriendlyBaseNPC(Entity target, List<Entity> enemies)`: Creates a friendly base NPC entity.
+  - `createGhost(Entity target)`: Creates a Ghost NPC.
+  - `createGhostKing(Entity target)`: Creates a Ghost King NPC.
+  - `createCow(Entity target, List<Entity> enemies)`: Creates a Cow NPC.
+  - `createLion(Entity target, List<Entity> enemies)`: Creates a Lion NPC.
+  - `createTurtle(Entity target, List<Entity> enemies)`: Creates a Turtle NPC.
+  - `createEagle(Entity target, List<Entity> enemies)`: Creates an Eagle NPC.
+  - `createSnake(Entity target, List<Entity> enemies)`: Creates a Snake NPC.
 
-- **Attributes:**
-  - `+int health = 1`: The health value of the entity.
-  - `+int baseAttack = 0`: The base attack value of the entity.
-  - `#String animalName = ""`: The name of the entity (specific to animals).
-  - `#String[] baseHint = null`: Array of hints related to the entity.
-  - `#String spritePath = null`: Sprite path related to the entity.
-  - `#float animationSpeed = 0.1f`: Sprite path related to the entity.
-  - `#String[] soundPath = null`: Array of sound paths related to the entity.
+#### **Class `Entity`**:
+- **Methods**:
+  - `addComponent(Component component)`: Adds a component to the entity.
 
-- **Methods:**
-  - `#BaseEntityConfig()`: Constructor for the class.
-  - `+String getSpritePath()`: Returns the sprite path associated with the entity.
-  - `+float getAnimationSpeed()`: Returns the animation speed associated with the entity.
-  - `+String[] getSoundPath()`: Returns the sound paths associated with the entity.
-  - `+int getHealth()`: Returns the health of the entity.
-  - `+String getAnimalName()`: Returns the animal name of the entity.
-  - `+int getBaseAttack()`: Returns the base attack value of the entity.
-  - `+String[] getBaseHint()`: Returns the hints associated with the entity.
+#### **Class `EntityChatService`**:
+- **Methods**:
+  - `updateText(String[] text)`: Updates the chat overlay with new text.
+  - `disposeCurrentOverlay()`: Disposes of the current chat overlay.
 
-#### Derived Classes
+#### **Class `ServiceLocator`**:
+- **Methods**:
+  - `getEntityChatService()`: Provides access to the `EntityChatService`.
+  - `getRenderService()`: Provides access to the `RenderService`.
+  - `getResourceService()`: Provides access to the `ResourceService`.
 
-The following classes inherit from `BaseEntityConfig` and are used to configure specific NPC types:
+### Relationships:
+- The `NPCFactory` class **uses** the `NPCConfigs` class to access various configurations.
+- The `NPCFactory` class **depends** on `Entity` for creating NPC instances and on `ServiceLocator` to access required services.
+- The `EntityChatService` class is used within the context of NPC interactions for handling dialogues.
 
-- **`CowConfig`**
-  - `+CowConfig()`: Constructor specific to Cow configuration.
-  
-- **`GhostKingConfig`**
-  - `+GhostKingConfig()`: Constructor specific to Ghost King configuration.
-  
-- **`LionConfig`**
-  - `+LionConfig()`: Constructor specific to Lion configuration.
-  
-- **`TurtleConfig`**
-  - `+TurtleConfig()`: Constructor specific to Turtle configuration.
-  
-- **`EagleConfig`**
-  - `+EagleConfig()`: Constructor specific to Eagle configuration.
-  
-- **`SnakeConfig`**
-  - `+SnakeConfig()`: Constructor specific to Snake configuration.
-
-#### `NPCConfigs`
-
-This class aggregates all the different NPC configurations. It has attributes representing each type of NPC:
-
-- **Attributes:**
-  - `+BaseEntityConfig ghost`: Configuration for a generic ghost.
-  - `+GhostKingConfig ghostKing`: Configuration for the Ghost King.
-  - `+CowConfig cow`: Configuration for a cow.
-  - `+LionConfig lion`: Configuration for a lion.
-  - `+TurtleConfig turtle`: Configuration for a turtle.
-  - `+EagleConfig eagle`: Configuration for an eagle.
-  - `+SnakeConfig snake`: Configuration for a snake.
-
-### Package: `com.csse3200.game.entities.factories`
-
-This package contains the factory class responsible for creating NPC instances using the configurations provided in the `com.csse3200.game.entities.configs` package.
-
-#### `NPCFactory`
-
-- **Attributes:**
-  - `-NPCConfigs configs`: Reference to `NPCConfigs` which contains all the configurations.
-
-- **Methods:**
-  - `+Entity createGhost(Entity target)`: Creates a ghost NPC.
-  - `+Entity createGhostKing(Entity target)`: Creates a Ghost King NPC.
-  - `+Entity createCow(Entity target, List<Entity> enemies)`: Creates a cow NPC.
-  - `+Entity createLion(Entity target, List<Entity> enemies)`: Creates a lion NPC.
-  - `+Entity createTurtle(Entity target, List<Entity> enemies)`: Creates a turtle NPC.
-  - `+Entity createEagle(Entity target, List<Entity> enemies)`: Creates an eagle NPC.
-  - `+Entity createSnake(Entity target, List<Entity> enemies)`: Creates a snake NPC.
-  - `+Entity createFriendlyNPC(Entity target, List<Entity> enemies, String atlasPath, float animationSpeed, BaseEntityConfig config)`: Creates a friendly NPC with specific parameters.
-  - `+Entity createFriendlyBaseNPC(Entity target, List<Entity> enemies)`: Creates a basic friendly NPC.
-  - `+Entity createBaseNPC(Entity target)`: Creates a basic NPC.
-
-### Relationships
-
-- **`NPCFactory` → `NPCConfigs`**: The `NPCFactory` class uses the `NPCConfigs` class to access the various configurations for NPC creation.
-- **`NPCFactory` → `BaseEntityConfig`**: The factory methods in `NPCFactory` create instances of NPCs using the `BaseEntityConfig` and its derived classes.
-
-Overall, this UML diagram provides a clear representation of how NPC configurations are structured and utilised within the game's entity system. By separating the configuration from the creation logic, the system is designed to be flexible and maintainable, allowing for easy adjustments or extensions to NPC behaviour and attributes.
-
+This diagram illustrates the clear separation between configuration data and the logic responsible for creating NPCs, allowing for easy extension and maintenance of NPC types in the game.
 ***
+![ChatOverlay_EntityChatService_UML_v2](https://github.com/user-attachments/assets/1b9cac30-f9f9-4991-8d28-6b6f6e491741)
 
-![ChatOverlay_EntityChatService_UML](https://github.com/user-attachments/assets/6d627ae7-7f2c-4cc2-99d5-88010b1c49c9)
+### UML Diagram: Entity Chat Service and Chat Overlay
 
-## UML Diagram: Chat Overlay and Entity Chat Service
+This UML diagram represents the interaction between the `EntityChatService` and the `ChatOverlay` components within the game. The design is organised into two primary packages: `com.csse3200.game.entities` and `com.csse3200.game.ui`.
 
-This UML diagram provides an overview of the `ChatOverlay` and `EntityChatService` classes in the game, detailing their structure and interactions with other components.
+#### 1. **Package: `com.csse3200.game.entities`**
 
-### **Class Descriptions**
+This package contains the `EntityChatService` class, which is responsible for managing chat overlays within the game.
 
-- **`com.badlogic.gdx.scenes.scene2d.Stage`**: Represents the stage where UI elements are rendered.
-- **`com.badlogic.gdx.scenes.scene2d.ui.Skin`**: Manages the styling of UI components.
-- **`com.badlogic.gdx.scenes.scene2d.ui.Label`**: Displays text within the UI.
-- **`com.badlogic.gdx.scenes.scene2d.ui.TextButton`**: Provides clickable button functionality.
-- **`com.badlogic.gdx.scenes.scene2d.ui.Image`**: Displays images within the UI.
-- **`com.badlogic.gdx.graphics.Texture`**: Represents textures used for rendering images.
-
-### **Package: `com.csse3200.game.ui`**
-
-- **`ChatOverlay`**: Controls the chat interface in the game.
+- **`EntityChatService`**:
   - **Attributes**:
-    - `stage`: The UI stage for rendering elements.
-    - `skin`: The visual skin for UI components.
-    - `backgroundTexture`: Texture for the background image.
-    - `backgroundImage`: Background image for the overlay.
-    - `label`: Text label for displaying messages.
-    - `forwardButton`, `backwardButton`: Buttons for navigating chat history.
-    - `screenWidth`: Width of the screen.
-    - `hints`: Array of hint texts.
-    - `currentHint`: Index of the currently displayed hint.
+    - `static final Logger logger`: A logger instance used for logging purposes.
+    - `ChatOverlay currentOverlay`: The current chat overlay being displayed.
   - **Methods**:
-    - `ChatOverlay(String[] labelText)`: Initialises the overlay with the provided labels.
-    - `createBackgroundImage(String backgroundPath, float desiredHeight)`: Sets up the background image.
-    - `createButtons(float labelX, float labelY, float newWidth)`: Configures and positions navigation buttons.
-    - `handleForwardButtonClick()`: Handles forward button clicks.
-    - `handleBackwardButtonClick()`: Handles backward button clicks.
-    - `dispose()`: Cleans up resources.
+    - `EntityChatService()`: Constructor that initialises the `EntityChatService` object.
+    - `void disposeCurrentOverlay()`: Disposes of the current chat overlay if one exists.
+    - `void updateText(String[] text)`: Updates the chat overlay with new text, replacing the current overlay.
 
-### **Package: `com.csse3200.game.entities`**
+- **Relationships**:
+  - `EntityChatService` **uses**:
+    - `ChatOverlay`: To manage and display chat overlays.
+    - `Logger`: For logging activities.
+    - `LoggerFactory`: To create the logger instance.
 
-- **`EntityChatService`**: Manages chat overlays for game entities.
+#### 2. **Package: `com.csse3200.game.ui`**
+
+This package contains the `ChatOverlay` class, which handles the display and interaction of chat messages in the game.
+
+- **`ChatOverlay`**:
   - **Attributes**:
-    - `logger`: Logger for debugging and tracking events.
-    - `currentOverlay`: The active chat overlay.
+    - `Stage stage`: The stage used to display UI elements.
+    - `Skin skin`: A skin for styling the UI components.
+    - `Texture backgroundTexture`: The texture used for the background of the chat overlay.
+    - `Image backgroundImage`: An image created from the background texture.
+    - `Label label`: A label for displaying chat messages or hints.
+    - `TextButton forwardButton`: A button for navigating to the next chat message.
+    - `TextButton backwardButton`: A button for navigating to the previous chat message.
+    - `final int screenWidth`: The width of the screen, used to position elements.
+    - `String[] hints`: An array of strings containing hints or messages to display.
+    - `int currentHint`: An index that tracks the current hint being displayed.
   - **Methods**:
-    - `EntityChatService()`: Constructs the chat service.
-    - `disposeCurrentOverlay()`: Disposes of the current overlay.
-    - `updateText(String[] text)`: Updates the overlay with new text.
+    - `ChatOverlay(String[] labelText)`: Constructor that initialises the chat overlay with the provided text.
+    - `void createBackgroundImage(String backgroundPath, float desiredHeight)`: Creates and positions the background image for the chat overlay.
+    - `void createButtons(float labelX, float labelY, float newWidth)`: Creates the navigation buttons for the chat overlay.
+    - `void handleForwardButtonClick()`: Handles the logic when the forward button is clicked.
+    - `void handleBackwardButtonClick()`: Handles the logic when the backward button is clicked.
+    - `void dispose()`: Disposes of resources used by the chat overlay.
 
-### **Relationships**
+- **Relationships**:
+  - `ChatOverlay` **uses**:
+    - `Stage`: To render UI elements.
+    - `Skin`: To apply styles to UI components.
+    - `Texture`: For managing the background image texture.
+    - `Image`: To display the background image.
+    - `Label`: To display chat text.
+    - `TextButton`: For forward and backward navigation buttons.
+    - `InputListener`: To handle user input for the buttons.
+    - `TextureRegionDrawable`: For creating drawable regions from textures.
+    - `Gdx`: To access global game resources.
+    - `ServiceLocator`: To retrieve services needed by the overlay.
+    - `Align`: To align UI components within the overlay.
 
-- **`EntityChatService`** uses **`ChatOverlay`**: Indicates that `EntityChatService` creates and manages instances of `ChatOverlay`.
-- **`ChatOverlay`** depends on **`Stage`**, **`Skin`**, **`Label`**, **`TextButton`**, **`Image`**, and **`Texture`**: Shows the UI components that `ChatOverlay` utilises for rendering and interaction.
-
-This diagram helps to visualise the design and interactions between the chat UI and entity management components in the game.
+This diagram illustrates the integration between the `EntityChatService` and `ChatOverlay` classes, highlighting the responsibilities and dependencies within the chat system of the game.
