@@ -1,6 +1,6 @@
 A non-playable character (NPC) representing a cow. The cow originates from the land kingdom and may provide useful hints on storyline progression or serve as a quest giver to the player. Cows will roam freely around the map and will pause when the player is in close proximity.
 
-# Base NPC Statistics
+# Base NPC Attributes
  - Health: 30
  - Base Attack: 0
  - baseHint: {"Welcome to Animal Kingdom!", "I am Charlie the Cow."}
