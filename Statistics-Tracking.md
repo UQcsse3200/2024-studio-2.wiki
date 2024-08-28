@@ -59,6 +59,24 @@ To update the stat call
     entity.getEvents().trigger("Tracking", "add",  1);
 ```
 
+# Event Handling
+## Event Service Integration
+The StatManager integrates with the EventService by registering event listeners for each stat using its statName. When an event with the matching name is triggered, updateStat is invoked, modifying the corresponding stat based on the provided operation.
+
+```java
+eventService.globalEventHandler.addListener(stat.getStatName(), this::updateStat);
+```
+
+## Logging
+StatManager uses logging to provide information when updating stats. This is for debugging and tracking operations during gameplay:
+```java
+logger.info("Updating {} with {} to {}", stat.getStatName(), operation, value);
+```
+If a stat does not exist, a log entry is generated:
+```java
+logger.info("stat not found in stats");
+```
+
 # Complete Methods for Accessing Stats
 
 **package:** `com.csse3200.game.components`
