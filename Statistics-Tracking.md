@@ -59,7 +59,7 @@ To update the stat call
     entity.getEvents().trigger("Tracking", "add",  1);
 ```
 
-# Complete Methods for Stats
+# Complete Methods for Accessing Stats
 
 **package:** `com.csse3200.game.components`
 
