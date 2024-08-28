@@ -48,6 +48,7 @@ The following components are being tested as part of the enemy creation and comb
 ## Spawn Task ## 
 ### Method ###
 ```SpawnTask(Vector2 spawnPosition, float spawnDuration)```: Constructor for the SpawnTask class, initialises the task with the spawn position and duration
+
 ```getSpawnPosition()```: Returns the position where the entity will be spawned
 
 ```getSpawnDuration()```: Returns the duration of the spawn task
