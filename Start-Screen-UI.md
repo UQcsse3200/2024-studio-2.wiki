@@ -124,3 +124,10 @@ private void sizeTable() {
     }
 }
 ```
+
+## Testing
+Since this was a UI component testing was completed visually. Here is a video displaying all displays working correctly:
+
+
+https://github.com/user-attachments/assets/a4113732-1d95-4df8-b0fa-8b62732fdb29
+
