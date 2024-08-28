@@ -54,9 +54,8 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
 * Mini-Games
-  * Scoring and Medals
+  * Scoring and Medals(https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeMiniGame-Scoring-and-Medals)
   * Snake Mini-Game
-    * [ScoringandMedals](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeMiniGame-Scoring-and-Medals)
     * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
     * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
     * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
