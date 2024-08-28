@@ -32,6 +32,7 @@ The `PopupDialogBox` class is designed to create a flexible popup dialog box wit
   <p><em>Figure 1: UML Diagram for Animal Selection Classes</em></p>
 </div>
 
+P.S. - The DialogHelper class was renamed to PopUpHelper.
 
 #### Example Usage
 
@@ -44,12 +45,12 @@ PopupDialogBox dialogBox = new PopupDialogBox(titles, content, "images/animal.pn
 dialogBox.display(stage);
 ```
 
-### DialogHelper Class Documentation
+### PopUpHelper Class Documentation
 
 **Package**: `com.csse3200.game.ui.DialogueBox`
 
 #### Introduction
-The `DialogHelper` class acts as a utility to simplify the creation and display of `PopupDialogBox` instances. This class abstracts the complexities involved in initializing and showing a dialog box, allowing developers to easily integrate popup dialogs into various parts of the game.
+The `PopUpHelper` class acts as a utility to simplify the creation and display of `PopupDialogBox` instances. This class abstracts the complexities involved in initializing and showing a dialog box, allowing developers to easily integrate popup dialogs into various parts of the game.
 
 #### Class Overview
 
@@ -65,11 +66,11 @@ The `DialogHelper` class acts as a utility to simplify the creation and display 
 
 #### Example Usage
 
-The `DialogHelper` class can be used to easily display a popup dialog box within the game, such as when an animal is selected on the screen or if there is an interaction between an NPC and the main player.
+The `PopUpHelper` class can be used to easily display a popup dialog box within the game, such as when an animal is selected on the screen or if there is an interaction between an NPC and the main player.
 
 ```java
-DialogHelper dialogHelper = new DialogHelper(skin, stage);
-dialogHelper.displayDialog("Animal Selected", "You have selected a strong animal.", "images/animal.png", 900f, 400f);
+PopUpHelper dialogHelper = new DialogHelper(skin, stage);
+PopUpHelper.displayDialog("Animal Selected", "You have selected a strong animal.", "images/animal.png", 900f, 400f);
 ```
 
 ### Example Usage in AnimalSelectionActions
@@ -97,6 +98,3 @@ This code creates a `PopupDialogBox` displaying the selected animal's informatio
   <img src="https://github.com/user-attachments/assets/f8c994e2-8532-4578-9c0e-37b7a10de642" alt="GameScreenshot" width="500" />
   <p><em>Figure 2: Dialog Box visual in main game</em></p>
 </div>
-
-
-
