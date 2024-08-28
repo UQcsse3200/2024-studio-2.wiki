@@ -17,7 +17,7 @@ which then calls the method to spawn the boss, with a flag to check whether it h
       // Create entity
       Entity kangarooBoss = NPCFactory.createKangaBossEntity(player);
       // Create in the world
-      spawnEntityAt(kangarooBoss, KANGAROO_BOSS_SPAWN, true, true);
+      spawnEntityOnMap(kangarooBoss);
       // Set flag to true after Kanga Boss is spawned
       kangarooBossSpawned = true;
     }
@@ -148,7 +148,7 @@ which calls this method which will determine whether to go into a cutscene first
 
     if ((currentTask instanceof WanderTask && ((WanderTask) currentTask).isBoss() ||
             (currentTask instanceof ChaseTask  && ((ChaseTask) currentTask).isBoss()))) {
-      ((ChaseTask) currentTask).stop();
+      currentTask.stop();
       game.addBossCutsceneScreen(enemy);
     } else {
       game.addCombatScreen(enemy);
