@@ -13,6 +13,10 @@ Enemy chicken NPC stats are defined in an NPC.json file which are loaded into th
 
 ## Chicken NPC Implementation ## 
 The chicken enemy NPC is spawned through the EnemyFactory class, which is responsible for creating non-playable character (NPC) entities.
+Create new chicken enemy NPC:
+```java
+Entity chicken = createBaseEnemy(playerEntity, EnemyType.CHICKEN);
+```
 
 Creation of chicken enemy NPC, along with texture and animation: 
 ```java
