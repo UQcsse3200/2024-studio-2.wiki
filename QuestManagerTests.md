@@ -1,4 +1,4 @@
-This details the tests run for the creation of questmanager. It tests various features ...  
+This plan outlines the tests conducted to ensure the correct functionality of the QuestManager, including adding, retrieving, progressing, completing, and failing quests. 
 
 # Testing Plan #
 ## Test ##
