@@ -27,6 +27,7 @@
 * Expected Result: The progress bar should be filled 1% after 1/FPS seconds.
 * Actual Result: [after testing].
 * Status: [Pass/Fail]
+* Other Method: Unit Testing.
 
 ### Test Case 3: The increase of progress bar's value by updating based on the resource loading progress.
 * Objective: Verify that the progress bar's value is added 0.01f after first update().
@@ -36,6 +37,7 @@
 * Steps:
 * 1. Click the start button.
 * 2. Observe the progress bar.
-* Expected Result: The progress bar should be filled gradully.
+* Expected Result: The progress bar should be filled gradually.
 * Actual Result: [after testing].
 * Status: [Pass/Fail]
+* Other Method: Unit Testing.
