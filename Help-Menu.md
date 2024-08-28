@@ -114,7 +114,7 @@ Each slide class is a self-contained unit with all the code necessary to display
 Adding a new slide is straightforward. Simply create a new class following the existing pattern. This modular approach keeps the codebase organized and reduces the risk of introducing bugs when expanding the system.
 
 
-# #Testing: 
+# Testing: 
 ### Test Cases
 
 
