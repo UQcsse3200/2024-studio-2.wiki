@@ -55,6 +55,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
 * Mini-Games
     * [ScoringAndMedals](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeMiniGame-Scoring-and-Medals)
+    * Snake Game
         * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
         * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
         * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
@@ -66,5 +67,6 @@ You can use the navigation bar on the right to find the page you're looking for.
         * [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
         * [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
         * [Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)- This includes the Apple renderer, grid renderer, SnakeGame renderer and the Snake renderer.
+    * Testing Plan
 * [Enemy NPC's](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC's)
 * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
