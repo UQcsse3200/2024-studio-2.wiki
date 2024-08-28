@@ -18,6 +18,6 @@ The [game camera](https://github.com/UQcsse3200/2024-studio-2/wiki/Player-Camera
 
 
 ## UML Diagram
-<img width="647" alt="image" src="https://github.com/user-attachments/assets/73296d68-132e-48bb-81e9-15dbab47bab5">
+![AnimalUML](https://github.com/user-attachments/assets/44084031-a565-404f-9f74-a6dd21e88fa5)
 
 This UML diagram provides an overview of the `AnimalSelectionScreen`, `AnimalSelectionActions`, and `AnimalSelectionDisplay` classes, detailing their attributes, methods, and relationships. For more information, click the class' link above. 
