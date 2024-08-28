@@ -4,7 +4,6 @@
 
 ### Test Case 1: Display Help Dialog
 Objective: Verify that clicking the help button displays the help dialog correctly.
-
 Test Case ID: TC-1
 
 Description: When the help button is clicked, the help dialog should appear centered on the screen.
