@@ -196,6 +196,8 @@ Testing ensures that the functionalities being developed work as expected, which
 
 The approaches for testing are by using JUnit tests and also by inspection, which is done casually to manually review and debug the code. 
 
+Video testing: https://youtu.be/akkeKDtyjGQ
+
 # UML Diagram
 <img width="1102" alt="image" src="https://github.com/user-attachments/assets/475e2ff7-5a88-4e99-8070-990e96afec95">
 
