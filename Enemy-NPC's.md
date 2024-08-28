@@ -20,10 +20,6 @@ Details about each sub-feature functionality can be found below:
  * [Initiating Combat with Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Combat-Initiation)
 
 ## Enemy NPC Implementation ##
-Example implementation of Base Enemy to create a new enemy NPC of Monkey type: 
-```java
-Entity monkey = createBaseEnemy(playerEntity, EnemyType.MONKEY);
-```
 Types of enemies: 
 ```java 
 private enum EnemyType {
@@ -31,6 +27,10 @@ private enum EnemyType {
     CHICKEN,
     MONKEY;
   }
+```
+Example implementation of Base Enemy to create a new enemy NPC of Monkey type: 
+```java
+Entity monkey = createBaseEnemy(playerEntity, EnemyType.MONKEY);
 ```
 Create Base Enemy Function:
 ``` java 
