@@ -3,7 +3,6 @@ The quest system in the game is designed to provide the players with engaging qu
 * **Tasks:** the list of actions that must be undertaken to progress in a quest.
 * **AbstractQuest:** abstract class with variables and methods to supply information about quests, including a list of tasks that can be undertaken in no particular order that upon completion of all tasks will unlock an achievement and mark the quest as complete.
 * **QuestBasic:** a basic quest class that implements AbstractQuest, using all provided methods. 
-* **QuestHidden:** a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
 * **QuestManager:** the controller class that keeps track of quest progression, completion, dialogue and hints, in relation to NPCs, the quest menu and listening for global events (for task names). This will be updated in later sprints to apply rewards upon quest completion.
 * **DialogueKeys:** are map NPCs and quest progression (number of tasks completed) to dialogue arrays (designed to assist players in the progression of quest (through introductory/explanatory messages including quest task hints).
 * **QuestDisplay:** the UI for the quest menu accessed through the pause menu (pressing 'esc' mid-game) or through the quest screen (pressing 'q' mid-game).
@@ -340,7 +339,7 @@ Note: the green unlock symbol means public, the orange key means protected and t
 
 * `getQuestName`: Gets the name of the quest
 * `getQuestDescription`: Gets the description of the quest
-* `isCompleted': Checks if the quest has been completed
+* `isCompleted`: Checks if the quest has been completed
 * `complete`: Completes the quest
 
 ### AchievementDisplay: Display that contains all of the UI elements of the achievements page
