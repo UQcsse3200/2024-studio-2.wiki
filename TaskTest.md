@@ -1,4 +1,4 @@
-This details the tests run for the creation of tasks. It tests various features ...  
+This plan outlines the tests designed to verify the proper creation and functionality of tasks within the game. The tests cover key features related to task attributes, event handling, and state management.
 
 # Testing Plan #
 ## Creation Tests ##
