@@ -1,0 +1,86 @@
+## Overview
+
+The SnakeMiniGame is one of the mini-games featured within the main game. In this mini-game, players will control a snake character to collect apples (snake's food) and grow longer while avoiding collisions (self/ boundary). The goal is to achieve the highest score possible.
+
+### MiniGameSnakeScreen
+
+![Screenshot 2024-08-28 at 11 03 14 PM](https://github.com/user-attachments/assets/e48a34ca-7dd8-4878-ad71-4c5a8a113d14)
+
+## Game Mechanics
+
+### Controls
+
+- **Arrow Keys**: Navigate the snake in four directions (Up, Down, Left, Right)
+- **W, A, S, D**: Alternative keys for directional movement
+
+### Scoring
+
+- Each apple consumed adds one point to the score.
+- The current score is displayed on the game screen.
+
+In this example, the snake character consumed 5 apples, resulting in a score of 5
+
+<img width="191" alt="Screenshot 2024-08-28 at 11 28 25 PM" src="https://github.com/user-attachments/assets/b7de04d2-1cab-4e4a-a175-067eeb33e406">
+
+## Game Elements
+
+### Snake
+
+The `Snake` class in the snake mini-game is the central component which defines the structure and the behaviour of the snake. 
+This `Snake` class handles the movement, growth, and directional control of the snake on the grid while interacting with the other game components, such as the apple.
+
+- The snake is composed of segments, with the head being the leading part and the body following.
+- As the snake consumes apples, it grows by adding new segments.
+
+Snake before consuming any apples 
+
+<img width="120" alt="Screenshot 2024-08-28 at 11 38 41 PM" src="https://github.com/user-attachments/assets/6ce9c92c-63bd-4a13-bb2b-cc28a5d449b9">
+
+Snake after consuming some apples 
+
+<img width="131" alt="Screenshot 2024-08-28 at 11 38 31 PM" src="https://github.com/user-attachments/assets/70c79c2e-ceb7-4242-a6bb-fafc7acd9fe2">
+
+### Apples
+
+The snake mini-game has an `Apple` class which represents the food item that the snake consumes to increase it's size and grow longer. 
+This `Apple` class plays a crucial role in handling the spawning of the apple on the game grid, ensuring it appears in a random, unoccupied cell each time. The player's goal in this mini-game is to guide the snake character to this apple to score points and increase the snake's length.
+
+The `Apple` class is responsible for:
+- Generating the apple at a random location on the game grid
+- Making sure it does overlap with the snake's current position
+- Checking if the snake's head is in the same position as the apple (this will trigger the snake to consume the apple)
+
+### Grid
+
+The `Grid` class in the Snake mini-game represents the game board where the snake moves and the apples spawn. The grid is composed of individual cells, each of which can either be occupied or unoccupied. This class provides the functionality to manage and interact with the grid, such as checking occupancy and setting cell states.
+The `Grid` class is responsible for creating and managing a two-dimensional grid. It tracks the occupancy status of each cell, ensuring that the game's logic (snake movement and apple spawning).
+
+### Grid Cell
+
+The `GridCell` class is an important component of the Snake mini-game, representing a single cell within the game's grid. Each `GridCell` has a fixed position on the grid and can be either occupied or unoccupied, which is essential for managing the game's logic, such as detecting collisions and determining valid spawn locations for the snake or apples.
+
+### Snake Grid
+The `SnakeGrid` class is a designed specifically for the Snake mini-game. This extends the general `Grid` class and provides additional functionality such as checking for collisions and having grid positions for rendering.
+
+## Visuals
+
+The `SnakeScreen` class in the Snake mini-game manages the transitions between various game states, such as restarting the game or exiting to the menu. The `SnakeScreen` ensures that the Snake mini-game is presented to the player, providing them a smooth and engaging gameplay experience. Look at the images for references:
+
+![Screenshot 2024-08-28 at 11 02 56 PM](https://github.com/user-attachments/assets/9194a8d1-973f-4b92-9279-74c73112bfe3)
+
+![Screenshot 2024-08-28 at 11 03 33 PM](https://github.com/user-attachments/assets/add70b48-c481-40ad-8f37-2d3798b40b76)
+
+### Current Game Screenshot
+
+![Screenshot 2024-08-28 at 11 03 27 PM](https://github.com/user-attachments/assets/5c852d8d-714c-447b-8551-d2a1b0ed3778)
+
+### Wireframe
+
+!!!
+
+## Game Flow
+
+1. **Initialisation**: The game starts with a snake and a single apple randomly placed on the grid.
+2. **Gameplay**: The snake moves in the direction specified by the player’s controls.
+3. **Apple Collision**: When the snake’s head collides with an apple, the apple disappears, and a new apple appears randomly.
+4. **Boundary and Self-Collision**: If the snake collides with the screen boundaries or itself, the game ends.
