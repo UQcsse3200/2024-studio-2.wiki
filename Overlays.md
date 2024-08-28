@@ -1,7 +1,128 @@
 # Introduction
-Overlays act as effective entity containers while pausing (disabling) all existing entities. Overlay instances are unique and managed by their respective screens. This works as disabled entities are not updated by the game engine. All components also work this way except for the inputComponents as they are not actually components. Overlays work by holding a list of entitiys and conditionally enabling them or disabling them based on the status of the overlay. The Screen handles overlay management and will dictate which overlay is to be displayed.
+Overlays act as effective entity containers while pausing (disabling) all existing entities. Overlay instances are unique and managed by their respective screens. This works as disabled entities are not updated by the game engine. All components also work this way except for the inputComponents as they are not actually components. Overlays work by holding a list of entitiys and conditionally enabling them or disabling them based on the status of the overlay. The Screen handles overlay management and will dictate which overlay is to be displayed. The game screen when initialised listens for globalEventService triggers to add and remove overlays however this design and the overlay class will be evaluated for deprecated in Sprint 2.
 
 ## Usage
-Pause overlay and Quest overlay pause the main game and sit on top.
+Pause overlay and Quest overlay pause the main game and sit on top. Wakeing and resting uses the following methods
+
+
+These are the eventService methods that alter all entities regardless of overlays,
+/**
+   * Pause (disable) all entities so update in the gameplay loop doesn't occur for
+   * the event and its components.
+   */
+  public void restWholeScreen() {
+    for (Entity entity : entities) {
+      entity.setEnabled(false);
+    }
+  }
+
+  /**
+   * Play (enable) all entities so update in the gameplay loop occurs for
+   * the event and its components.
+   */
+  public void wakeWholeScreen() {
+    for (Entity entity : entities) {
+      entity.setEnabled(true);
+    }
+  }
+
+Overlays contain the following methods and property:
+
+/**
+     * Puts the overlay into a resting state by disabling all entities.
+     */
+    public void rest() {
+        for (Entity entity : this.entities) {
+            entity.setEnabled(false);
+        }
+    }
+
+    /**
+     * Wakes the overlay by enabling all entities.
+     */
+    public void wake() {
+        for (Entity entity : this.entities) {
+            entity.setEnabled(true);
+        }
+    }
+private final List<Entity> entities = new ArrayList<>();
+
+The game screen manages the overlays with the following methods:
+/**
+   * Adds an overlay to the screen.
+   * @param overlayType The type of overlay to add.
+   */
+  public void addOverlay(OverlayType overlayType){
+    logger.debug("Attempting to Add {} Overlay", overlayType);
+    if (activeOverlayTypes.get(overlayType)){
+      return;
+    }
+      if (enabledOverlays.isEmpty()) {
+          this.rest();
+      }
+      else {
+        enabledOverlays.getFirst().rest();
+      }
+    switch (overlayType) {
+      case QUEST_OVERLAY:
+        enabledOverlays.addFirst(new QuestOverlay());
+        break;
+      case PAUSE_OVERLAY:
+        enabledOverlays.addFirst(new PauseOverlay());
+        break;
+      default:
+        logger.warn("Unknown Overlay type: {}", overlayType);
+        break;
+    }
+    logger.info("Added {} Overlay", overlayType);
+    activeOverlayTypes.put(overlayType,true);
+  }
+
+  /**
+   * Removes the topmost overlay from the screen.
+   */
+
+  public void removeOverlay(){
+    logger.info("Removing top Overlay");
+
+    if (enabledOverlays.isEmpty()){
+        this.wake();
+        return;
+    }
+    Overlay currentFirst = enabledOverlays.getFirst();
+    activeOverlayTypes.put(currentFirst.overlayType,false);
+    currentFirst.remove();
+    enabledOverlays.removeFirst();
+
+    if (enabledOverlays.isEmpty()){
+        this.wake();
+
+    } else {
+      enabledOverlays.getFirst().wake();
+    }
+  }
+
+  /**
+   * Puts the screen into a resting state, pausing music and resting all entities.
+   */
+  public void rest() {
+    logger.info("Screen is resting");
+    resting = true;
+    gameArea.pauseMusic();
+    ServiceLocator.getEntityService().restWholeScreen();
+  }
+
+  /**
+   * Wakes the screen from a resting state.
+   */
+  public void wake() {
+    logger.info("Screen is Awake");
+    resting = false;
+    ServiceLocator.getEventService().getGlobalEventHandler().trigger("resetVelocity");
+    gameArea.playMusic();
+    ServiceLocator.getEntityService().wakeWholeScreen();
+  }
+
+
 ![image](https://github.com/user-attachments/assets/3d3ad4d4-d8fd-49ba-ad50-d77803042b48)
 ![image](https://github.com/user-attachments/assets/226eeb01-d546-4f4a-b12d-b21c188c3895)
