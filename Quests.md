@@ -154,8 +154,7 @@ The testing plan is as follow:
 
 [TaskTest](https://github.com/UQcsse3200/2024-studio-2/wiki/TaskTest)
 
-[QuestManagerTest ](https://github.com/UQcsse3200/2024-studio-2/wiki/TaskTest)
-
+[QuestManagerTest](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestManagerTests)
 
 # UML Diagram:
 
