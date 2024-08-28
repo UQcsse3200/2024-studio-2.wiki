@@ -1,4 +1,4 @@
-# **Overview/Description** 
+## # # **Overview/Description** 
 The Help Window in the Main Menu UI component is a feature designed to assist players by providing them with detailed instructions and information about the game. It offers a series of slides that cover various aspects of gameplay, ensuring that players can navigate and understand the game more effectively. Here’s a breakdown of its features:
 
 ### Features:
@@ -114,7 +114,8 @@ Each slide class is a self-contained unit with all the code necessary to display
 Adding a new slide is straightforward. Simply create a new class following the existing pattern. This modular approach keeps the codebase organized and reduces the risk of introducing bugs when expanding the system.
 
 
-#Testing: Test Cases
+# #Testing: 
+### Test Cases
 
 
 [Test cases for help button](https://docs.google.com/document/d/1zKTJR_36BbYpZTFKCB6Bzxd-a5D8j0nJXW1Kh7QtAOk/edit#heading=h.6k8l3nycxn98)
