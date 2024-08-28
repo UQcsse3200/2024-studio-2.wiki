@@ -59,6 +59,29 @@ To update the stat call
     entity.getEvents().trigger("Tracking", "add",  1);
 ```
 
+# Complete Methods for Stats
+
+**package:** `com.csse3200.game.components`
+
+- `int getHealth()`: returns health of Entity.
+- `void setHealth(int health)`: sets the health of Entity.
+- `void addHealth(int health)`: adds health to Entity.
+- `int getDefense()`: returns defense of Entity.
+- `void setDefense(int defense)`: sets the defense of Entity.
+- `void addDefense(int defense)`: adds Defense to Entity.
+- `int getSpeed()`: gets the speed of Entity.
+- `void setSpeed(int speed)`: sets the speed of Entity.
+- `void addSpeed(int speed)`: adds speed to Entity.
+- `int getExperience()`: gets the experience of Entity.
+- `void setExperience(int experience)`: sets the experience of entity.
+- `void addExperience(int experience)`: adds experience to Entity.
+- `int getStrength()`: gets the strength of Entity.
+- `void setStrength(int attack)`: sets the strength of Entity.
+- `void addStrength(int strength)`: adds strength to Entity.
+
+Note: none of these values can go below 0, or the old value is used.
+
+
 # Testing Plan
 ## Unit Testing
 Unit Tests are complete for all Stat functionality with good coverage. Currently unit testing is not completed for the StatManager as additional research on the use of Mock and jUnit is required.
