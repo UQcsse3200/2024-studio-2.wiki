@@ -1,7 +1,7 @@
 The following components are being tested as part of the enemy creation and combat feature:
 ## Chicken Animation Controller: ##
 ### Methods ### 
-- [View Chicken Animation Controller Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Chicken-Animation-Controller-Tests)
+[View Chicken Animation Controller Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Chicken-Animation-Controller-Tests)
 
 ```create()```: Initialises the component and sets up event listeners
 
