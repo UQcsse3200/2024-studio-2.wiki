@@ -53,6 +53,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Test cases](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu): For help menu
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
 * Snake Mini-Game
+  * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
   * [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
   * [Snake Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
   * [Snake Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
