@@ -52,6 +52,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Main Menu](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu)
   * [Settings](Settings): The Settings Screen.
   * [Help](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu): The help menu
+  * [Exit confirmation](https://github.com/UQcsse3200/2024-studio-2/wiki/Exit-Confirmation)
   * [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
 * Mini-Games
