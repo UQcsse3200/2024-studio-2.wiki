@@ -44,6 +44,8 @@ Snake after consuming some apples
 
 <img width="131" alt="Screenshot 2024-08-28 at 11 38 31 PM" src="https://github.com/user-attachments/assets/70c79c2e-ceb7-4242-a6bb-fafc7acd9fe2">
 
+Refer to the Score and Medals Wiki for a more detailed explanation of how it works. Here's the link: https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals
+
 ### Apple Component
 
 The snake mini-game has an `Apple` class which represents the food item that the snake consumes to increase it's size and grow longer. 
@@ -80,6 +82,27 @@ The `EndSnakeScreen` class in the game handles the end-of-game state for the Sna
 ### Current Game Screenshot
 
 ![Screenshot 2024-08-28 at 11 03 27 PM](https://github.com/user-attachments/assets/5c852d8d-714c-447b-8551-d2a1b0ed3778)
+
+### End Screen Color Changes Based on Medal
+The color of the end screen changes depending on the medal earned based on the final score:
+
+- Fail: If the score is less than 5, the end screen colour will be green, indicating a fail.
+
+![Screenshot 2024-08-29 at 1 01 36 AM](https://github.com/user-attachments/assets/f4a3bc43-f995-4a36-9448-49df871da3b9)
+
+- Bronze: For scores of 5 or greater but less than 15, the end screen will turn bronze.
+
+![Screenshot 2024-08-29 at 1 01 59 AM](https://github.com/user-attachments/assets/cdfeddab-5cbe-493c-8385-ab71298869ad)
+
+- Silver: If the score is 15 or greater but less than 30, the end screen will be silver.
+
+![Screenshot 2024-08-29 at 1 01 14 AM](https://github.com/user-attachments/assets/694e9044-2e43-43ac-b65c-eace70313bd9)
+
+- Gold: For scores of 30 or above, the end screen colour will be gold.
+
+![Screenshot 2024-08-29 at 1 04 38 AM](https://github.com/user-attachments/assets/c2e72677-6089-47b0-8a24-6d5e14bf4d9a)
+
+This colour-coding helps players visually identify their performance level at the end of the game.
 
 ## Game Flow
 
