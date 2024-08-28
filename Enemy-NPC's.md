@@ -77,7 +77,7 @@ private static Entity createBaseEnemy(Entity target, EnemyType type) {
   * Animations and textures have loaded
   * Combat is initiated as expected
 
-* JUnit Tests to cover entity behaviour and even triggers (see [Enemy NPC Test Cases](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Test-Cases))
+* JUnit Tests to cover entity behaviour and event triggers (see [Enemy NPC Test Cases](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Test-Cases))
 
 ## UML Diagram ##
 <img width="1056" alt="image" src="https://github.com/user-attachments/assets/5c353cf1-dd14-4c55-9bd5-0f6f5b31d824">
