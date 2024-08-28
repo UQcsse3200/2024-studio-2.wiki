@@ -129,7 +129,138 @@ Then calls the said methods
     heartImage.setScale(1.0f); // Reset to normal scale
   }
 ```
+### Triggering combat
+In `PlayerActions` class, add a listener to listen to the trigger to start combat
+```java
+entity.getEvents().addListener("startCombat", this::startCombat);
+```
+which calls this method which will determine whether to go into a cutscene first before the actual combat if that enemy is a boss
+```java
+  public void startCombat(Entity enemy){
+    AITaskComponent aiTaskComponent = enemy.getComponent(AITaskComponent.class);
+    PriorityTask currentTask = aiTaskComponent.getCurrentTask();
+
+    if ((currentTask instanceof WanderTask && ((WanderTask) currentTask).isBoss() ||
+            (currentTask instanceof ChaseTask  && ((ChaseTask) currentTask).isBoss()))) {
+      ((ChaseTask) currentTask).stop();
+      game.addBossCutsceneScreen(enemy);
+    } else {
+      game.addCombatScreen(enemy);
+    }
+  }
+```
+if `addBossCutsceneScreen(enemy)` is called, the screen will go transitioned into the screen from `BossCutsceneScreen` class, which after 3 seconds will transition into to the combat screen.
+```java
+public class BossCutsceneScreen extends ScreenAdapter {
+    private static final float CUTSCENE_DURATION = 3.0f; // Cutscene lasts for 3 seconds
+    private float timeElapsed = 0;
+    private boolean transition;
+    ...
+
+    public void render(float delta) {
+        if (!isPaused) {
+            physicsEngine.update();
+            ServiceLocator.getEntityService().update();
+            renderer.render();
+
+            timeElapsed += delta;
+            if (timeElapsed >= CUTSCENE_DURATION && !transition) {
+                transition = true;
+                logger.info("Cutscene finished, transitioning to combat screen");
+                // dispose();
+                game.setScreen(new CombatScreen(game, oldScreen, oldScreenServices, enemy));
+            }
+        }
+    }
+
+    private void createUI() {
+        logger.debug("Creating cutscene UI");
+        Stage stage = ServiceLocator.getRenderService().getStage();
+
+        // Create black bars
+        Texture topBarTexture = new Texture("images/black_bar.png");
+        Texture bottomBarTexture = new Texture("images/black_bar.png");
+        Texture enemyImageTexture = new Texture("images/final_boss_kangaroo_idle.png");
+
+        Image topBar = new Image(topBarTexture);
+        Image bottomBar = new Image(bottomBarTexture);
+
+        topBar.setSize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight() / 6f);
+        bottomBar.setSize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight() / 6f);
+
+        topBar.setPosition(0, Gdx.graphics.getHeight() - topBar.getHeight());
+        bottomBar.setPosition(0, 0);
+
+        BitmapFont defaultFont = new BitmapFont();
+        defaultFont.getData().setScale(2.0f);
+
+        // Create label style with the font
+        Label.LabelStyle labelStyle = new Label.LabelStyle();
+        labelStyle.font = defaultFont;
+        labelStyle.fontColor = Color.BLACK;
+
+        Label enemyNameLabel = new Label("Kanga", labelStyle);
+        enemyNameLabel.setAlignment(Align.center);
+
+        Image enemyImage = new Image(enemyImageTexture);
+
+        // Animate enemy name label (flash effect)
+        enemyNameLabel.addAction(
+                Actions.sequence(
+                        Actions.alpha(0f),
+                        Actions.repeat(5,
+                                Actions.sequence(
+                                        Actions.fadeIn(0.2f),
+                                        Actions.fadeOut(0.2f)
+                                )
+                        ),
+                        Actions.fadeIn(0.2f) // Finally, keep it visible
+                )
+        );
+
+        // Centered positions
+        float centerX = (Gdx.graphics.getWidth() - 500) / 2f;
+        float centerY = (Gdx.graphics.getHeight() - 500) / 2f;
+
+        // Initial positions for sliding animations
+        enemyImage.setPosition(0, centerY); // Start from off-screen left
+        enemyNameLabel.setPosition(Gdx.graphics.getWidth(), centerY - 80); // Start from off-screen right
+
+        // Animate enemy image (slide-in effect)
+        enemyImage.addAction(
+                Actions.sequence(
+                        Actions.moveTo(centerX, centerY, 2f, Interpolation.pow5Out)
+                )
+        );
+
+        // Animate enemy name label (slide-in effect)
+        enemyNameLabel.addAction(
+                Actions.sequence(
+                        Actions.moveTo(centerX + 250, centerY - 80, 2f, Interpolation.pow5Out)
+                )
+        );
+
+        // Table layout for positioning
+        Table table = new Table();
+        table.setFillParent(true);
+        table.center();
+        table.add(enemyImage).width(500).height(500);
+        table.row();
+        table.add(enemyNameLabel);
+
+        // Add actors to stage
+        stage.addActor(topBar);
+        stage.addActor(bottomBar);
+        stage.addActor(table);
+    }
+    ...
+}
+```
 
 # Testing Plan
+The tests done will ensure that:
+- the boss spawn correctly
+- audio/visual effects start and stop at the right time
+- the transition into combat works correctly, for both base NPC and Boss NPC enemies
 
 # UML Diagram
