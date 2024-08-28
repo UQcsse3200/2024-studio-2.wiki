@@ -50,5 +50,5 @@ The dispose() method ensures that all resources such as texture atlases and UI e
 <img width="893" alt="UML" src="https://github.com/user-attachments/assets/48ab4f4f-c3ef-4803-91e0-daf0622a0676">
 
 ### Testing
-The method testCreate(boolean addActorsTester, Entity entity) is used to test the creation process and ensure that all actors are correctly added to the stage.
+Test Plan: [[Main Character Statistics Test Plan]]
 
