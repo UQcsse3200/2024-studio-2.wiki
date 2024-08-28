@@ -6,7 +6,7 @@ Pause overlay and Quest overlay pause the main game and sit on top. Wakeing and 
 
 
 These are the eventService methods that alter all entities regardless of overlays,
-/**
+```/**
    * Pause (disable) all entities so update in the gameplay loop doesn't occur for
    * the event and its components.
    */
@@ -15,7 +15,8 @@ These are the eventService methods that alter all entities regardless of overlay
       entity.setEnabled(false);
     }
   }
-
+```
+```
   /**
    * Play (enable) all entities so update in the gameplay loop occurs for
    * the event and its components.
@@ -25,9 +26,9 @@ These are the eventService methods that alter all entities regardless of overlay
       entity.setEnabled(true);
     }
   }
-
+```
 Overlays contain the following methods and property:
-
+```
 /**
      * Puts the overlay into a resting state by disabling all entities.
      */
@@ -36,7 +37,8 @@ Overlays contain the following methods and property:
             entity.setEnabled(false);
         }
     }
-
+```
+```
     /**
      * Wakes the overlay by enabling all entities.
      */
@@ -46,8 +48,9 @@ Overlays contain the following methods and property:
         }
     }
 private final List<Entity> entities = new ArrayList<>();
-
+```
 The game screen manages the overlays with the following methods:
+```
 /**
    * Adds an overlay to the screen.
    * @param overlayType The type of overlay to add.
@@ -77,7 +80,8 @@ The game screen manages the overlays with the following methods:
     logger.info("Added {} Overlay", overlayType);
     activeOverlayTypes.put(overlayType,true);
   }
-
+```
+```
   /**
    * Removes the topmost overlay from the screen.
    */
@@ -101,7 +105,8 @@ The game screen manages the overlays with the following methods:
       enabledOverlays.getFirst().wake();
     }
   }
-
+```
+```
   /**
    * Puts the screen into a resting state, pausing music and resting all entities.
    */
@@ -111,7 +116,8 @@ The game screen manages the overlays with the following methods:
     gameArea.pauseMusic();
     ServiceLocator.getEntityService().restWholeScreen();
   }
-
+```
+```
   /**
    * Wakes the screen from a resting state.
    */
@@ -122,7 +128,7 @@ The game screen manages the overlays with the following methods:
     gameArea.playMusic();
     ServiceLocator.getEntityService().wakeWholeScreen();
   }
-
+```
 
 ![image](https://github.com/user-attachments/assets/3d3ad4d4-d8fd-49ba-ad50-d77803042b48)
 ![image](https://github.com/user-attachments/assets/226eeb01-d546-4f4a-b12d-b21c188c3895)
