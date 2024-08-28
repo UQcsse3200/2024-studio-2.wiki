@@ -277,6 +277,41 @@ This package contains all the classes for quests in the game.
 * `showQuestCompletedPopup()` Displays the label popup and draws it.
 * `draw(SpriteBatch batch)` Draws the popup message and creates label.
 
+
+### QuestHidden: a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
+
+**Attributes:**
+
+* `questName` The name of the quest.
+* `questDescription` A description of the quest.
+* `completed` True if the quest is completed. 
+
+**Methods:**
+
+* `getQuestName`: Gets the name of the quest
+* `getQuestDescription`: Gets the description of the quest
+* `isCompleted`: Checks if the quest has been completed
+* `complete`: Completes the quest
+
+### AchievementDisplay: Display that contains all of the UI elements of the achievements page
+
+**Attributes:**
+* `logger` Logs processes for debugging purposes
+* `game` The game
+* `rootTable` The libgdx table that contains every UI element on the achievements page
+
+**Methods:**
+* `create` Create the page and populate it with UI elements
+* `addActors` add UI elements to the page
+* `makeAchievementsTable` Create and populate the UI element containing every achievement
+* `makeMenuBtns` Create the menu buttons, mainly the exit button
+* `exitMenu` Go back to the main menu
+* `dispose` dispose of the page
+These diagrams help to visualise the design and interactions between the quest management, tasks and UI elements in the game.
+
+
+
+
 ## Package: com.csse3200.game.Overlays;
 
 This UML diagram represents an overview of the Overlays classes in the game, detailing their structure and interactions within the project.
@@ -326,38 +361,6 @@ Note: the green unlock symbol means public, the orange key means protected and t
 * `rest():` Handles the rest state of the overlay. Logs the transition to the rest state and calls the superclass method.
 * `wake():` Handles the wake state of the overlay. Logs the transition to the wake state and calls the superclass method.
 * `createUI():` Creates and sets up the UI components for the quest overlay. 
-
-### QuestHidden: a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
-
-**Attributes:**
-
-* `questName` The name of the quest.
-* `questDescription` A description of the quest.
-* `completed` True if the quest is completed. 
-
-**Methods:**
-
-* `getQuestName`: Gets the name of the quest
-* `getQuestDescription`: Gets the description of the quest
-* `isCompleted`: Checks if the quest has been completed
-* `complete`: Completes the quest
-
-### AchievementDisplay: Display that contains all of the UI elements of the achievements page
-
-**Attributes:**
-* `logger` Logs processes for debugging purposes
-* `game` The game
-* `rootTable` The libgdx table that contains every UI element on the achievements page
-
-**Methods:**
-* `create` Create the page and populate it with UI elements
-* `addActors` add UI elements to the page
-* `makeAchievementsTable` Create and populate the UI element containing every achievement
-* `makeMenuBtns` Create the menu buttons, mainly the exit button
-* `exitMenu` Go back to the main menu
-* `dispose` dispose of the page
-These diagrams help to visualise the design and interactions between the quest management, tasks and UI elements in the game.
-
 
 
 
