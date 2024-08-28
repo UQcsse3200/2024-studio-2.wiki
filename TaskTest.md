@@ -1,7 +1,10 @@
-This details the tests run for the creation of quest basics. It tests various features ...  
+This details the tests run for the creation of tasks. It tests various features ...  
 
 # Testing Plan #
 ## Creation Tests ##
-- `basicQuestSetup()` Tests if it sets up the quest with all its attributes
-- `basicQuestFalseCompletion()` Tests the state of a quest that progresses but is not completed, verifying attributes like name, description etc.
-- `basicQuestFailure()`Tests the state of a quest that fails, verifying attributes like name, description etc.
+- `getTaskName()` Verifies that the task name is correctly returned as "steps".
+- `getDescription() ` Checks that the task description is accurately returned as "Take your first steps".
+- `getHint()` Verifies that the correct hint is returned for the task.
+- `handleEvents() ` Tests event handling by verifying task completion status and trigger count before and after an event.
+- `getRequiredTriggers()` Checks that the task requires the correct number of triggers to complete.
+- `failure()` Tests the task's failure state, ensuring it correctly transitions from not failed to failed.
