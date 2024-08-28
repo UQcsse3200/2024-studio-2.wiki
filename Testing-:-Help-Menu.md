@@ -3,15 +3,17 @@
 ## Test Cases: 
 
 ### Test Case 1: Display Help Dialog
-> Objective: Verify that clicking the help button displays the help dialog correctly.
->  Test Case ID: TC-1
+*  Objective: Verify that clicking the help button displays the help dialog correctly.
+*  Test Case ID: TC-1
 
->  Description: When the help button is clicked, the help dialog should appear centered on the screen.
-> Preconditions: The application is running.
->  Steps: Click the help button.
-> Expected Result: The help dialog appears centered on the screen with the correct size and title ("Help").
->  Actual Result: after testing
-> Status: [Pass/Fail]
+*   Description: When the help button is clicked, the help dialog should appear centered on the screen.
+*  Preconditions: The application is running.
+*   Steps: Click the help button.
+*  Expected Result: The help dialog appears centered on the screen with the correct size and title ("Help").
+*   Actual Result: after testing
+* Status: [Pass/Fail]
+***
+
 ### Test Case 2: Initial Slide Visibility
 Objective: Verify that only the first slide is visible when the help dialog is first displayed.
 Test Case ID: TC-2
