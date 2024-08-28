@@ -13,6 +13,11 @@ Enemy frog NPC stats are defined in an NPC.json file which are loaded into the g
 ## Frog Enemy NPC Implementation ## 
 Like the other enemy NPCs, the frog enemy NPC is spawned through the EnemyFactory class, which is responsible for creating non-playable character (NPC) entities. 
 
+Create new frog enemy NPC:
+```java
+Entity frog = createBaseEnemy(playerEntity, EnemyType.FROG);
+```
+
 Creation of frog enemy NPC, along with texture and animation: 
 ```java
  public static Entity createFrog(Entity target) {
