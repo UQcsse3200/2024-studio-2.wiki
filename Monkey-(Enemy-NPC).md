@@ -24,6 +24,9 @@ public static Entity createMonkey(Entity target) {
             new AnimationRenderComponent(
                     ServiceLocator.getResourceService().getAsset("images/monkey.atlas", TextureAtlas.class));
     animator.addAnimation("run_down", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("run_up", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("run_left", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("run_right", 0.1f, Animation.PlayMode.LOOP);
     //implement other monkey enemy NPC movement animation
 
     monkey
