@@ -10,7 +10,7 @@ The quest system in the game is designed to provide the players with engaging qu
 * **QuestPopup:** the UI that prints 'Quest Completed' to the game screen when a quest has been completed.
 * **QuestOverlay:** Represents an overlay that displays quest-related information.
 * **QuestHidden:** a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
-* **AchievementDisplay** Display that contains all of the UI elements of the achievements page
+* **AchievementDisplay:** Display that contains all of the UI elements of the achievements page
 
 # Quest list (at the end of sprint 1)
 The quests at the end of sprint 1 are mainly designed to test desired functionality, such as events triggering quest progression, completion and summoning the final boss. Throughout the project, these quests will be developed in accordance with the design document found at: [Quest Design Principles](https://docs.google.com/document/d/1wU8tCjtxcwhCAz9ChNnB_ZTt52dNG77u0xnt-aH6nrA/edit#heading=h.kep2koeo5cvc). The 3 quests that are playable in the game at the end of the first sprint are:
@@ -33,6 +33,18 @@ Each quest consists of:
 **Completion Criteria:** Conditions that must be met for the quest to be considered complete i.e. tasks and triggers.
 
 # Example usage:
+
+## Achievements
+Making an achievement:
+QuestHidden achievement = new QuestHidden("Test Achievement", "Achievement Description);
+
+Adding an achievement to the achievements page:
+In AchievementsDisplay, makeAchievementsTable()
+
+Label achievementName = new Label("Test Achievement", skin);
+Label achievementDescription = new Label("Lorem ipsum", skin);
+table.add(achievementName);
+
 ## Tasks
 Tasks are initialized like: `Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
 
