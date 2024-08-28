@@ -60,15 +60,28 @@ private static Entity createBaseEnemy(Entity target, EnemyType type) {
 ```
 
 ## Testing Plan ##
-We plan to test the following sub-feature functionalities visually and using JUnit tests:
- * Enemy Creation
-    * All enemy NPCs are created properly with corresponding stats and show up in game 
-    * Animations are loaded correctly
- * Enemy Spawn
-    * Enemy NPCs rise from the ground based on player vicinity 
- * Player Detection
-    * Enemy NPCs correctly detect and react to player
- * Combat Initiation
-    * Enemy NPCs initiate combat depending on player vicinity and correctly triggers the combat functionality
+### Sub-Feature Functionalities to be Tested & Validated ###
+* Enemy Creation
+* Enemies show up in the game
+* Animations are loaded correctly
+* Enemy Spawn
+* Enemy NPCs rise from the ground based on player vicinity
+* Player Detection
+* Enemy NPCs correctly detect and react to the player.
+* Combat Initiation
+* Enemy NPCs initiate combat depending on player vicinity.
+
+### Testing Methods ###
+* Visual Testing through running the game to ensure that: 
+  * Enemy NPCs have spawned correctly
+  * Animations and textures have loaded
+  * Combat is initiated as expected
+
+* JUnit Tests to cover the following scenarios
+  * Enemy creation with correct stats
+  * Enemy spawn based on player vicinity
+  * Combat initiation and functionality
+By following this testing plan, we aim to ensure that the enemy creation and combat feature is thoroughly tested and validated, providing a high-quality gaming experience.
+
 ## UML Diagram ##
 <img width="1056" alt="image" src="https://github.com/user-attachments/assets/5c353cf1-dd14-4c55-9bd5-0f6f5b31d824">
