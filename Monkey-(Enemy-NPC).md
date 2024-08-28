@@ -13,7 +13,7 @@ Enemy Monkey NPC stats are defined in an NPC.json file which are loaded into the
 ## Monkey Enemy NPC Implementation ##
 The monkey enemy NPC is spawned through the EnemyFactory class, which is responsible for creating non-playable character (NPC) entities.
 
-Example creation of a monkey enemy NPC, along with texture and animation:
+Creation of monkey enemy NPC, along with texture and animation:
 ```java
 
 public static Entity createMonkey(Entity target) {
