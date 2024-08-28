@@ -36,3 +36,10 @@ In this example, HealingPotion is a concrete implementation that applies a heali
 * **Customization:** Easily extendable to create various potion types by implementing the abstract method applyEffect()
 * **Modular Design:** Designed to integrate seamlessly with the game's item system, providing a flexible way to manage item effects and usage.
 
+
+# Images
+**Health Potion**
+![image](https://github.com/user-attachments/assets/0c31e6f8-d4a0-4703-a6df-94b21819666b)
+rendered by @PHONGNGUYEN1
+
+
