@@ -83,6 +83,7 @@ The following components are being tested as part of the enemy creation and comb
 ## Touch Attack Component ##
 ### Methods ###
 [View Touch Attack Component Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/TouchAttackComponent-Tests)
+
 ```TouchAttackComponent()```: Constructor for the TouchAttackComponent
 
 ```create()```: Creates the component and sets up event listeners
