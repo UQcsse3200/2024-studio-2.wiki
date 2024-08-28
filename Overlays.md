@@ -6,7 +6,8 @@ Pause overlay and Quest overlay pause the main game and sit on top. Wakeing and 
 
 
 These are the eventService methods that alter all entities regardless of overlays,
-```/**
+```
+/**
    * Pause (disable) all entities so update in the gameplay loop doesn't occur for
    * the event and its components.
    */
