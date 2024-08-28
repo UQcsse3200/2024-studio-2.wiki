@@ -6,6 +6,10 @@ Attack on Animals is a game that allows players to select from three distinct ch
 - [Alligator](Alligator)
 - [Bird](Bird)
 
+## Camera
+
+The game [camera](camera) is designed to follow the movement of the player character, ensuring that they are always in the center of the screen during game play. This helps the player focus on the character promoting greater immersion in the game. 
+
 ## Methods for Stats
 
 **package:** `com.csse3200.game.components`
