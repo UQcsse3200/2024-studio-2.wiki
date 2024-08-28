@@ -6,7 +6,7 @@ The transition from regular game to boss functionality covers the event from tri
 In class `ForestGameArea`, add a listener to detect the event triggering the spawn of Kanga Boss
 ```java
     // Add listener for event which will trigger the spawn of Kanga Boss
-    ServiceLocator.getEventService().globalEventHandler.addListener("spawnKangaBoss", this::spawnKangarooBoss);
+    player.getEvents().addListener("spawnKangaBoss", this::spawnKangarooBoss);
     // Initialize the flag when creating the area
     kangarooBossSpawned = false;
 ```
