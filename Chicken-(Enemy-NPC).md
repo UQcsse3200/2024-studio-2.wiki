@@ -5,6 +5,7 @@ The Chicken NPC is a swift enemy NPC that inhabits the Land Kingdom. With a spee
 ![image](https://github.com/user-attachments/assets/72450852-e097-4d31-832b-d9f426fee1cd)
 
 ## Enemy Stats ##
+Enemy chicken NPC stats are defined in an NPC.json file which are loaded into the game using the FileLoader class.
 * Health: 10
 * Base Attack: 1
 * Base Defense: 1
@@ -12,11 +13,8 @@ The Chicken NPC is a swift enemy NPC that inhabits the Land Kingdom. With a spee
 
 ## Chicken NPC Implementation ## 
 The chicken enemy NPC is spawned through the EnemyFactory class, which is responsible for creating non-playable character (NPC) entities.
-Chicken Class Creation: 
-```java 
-public ChickenConfig chicken = new ChickenConfig();
-```
-Example implementation of chicken enemy NPC: 
+
+Example creation of a chicken enemy NPC, along with texture and animation: 
 ```java
 public static Entity createChicken(Entity target) {
     Entity chicken = createBaseEnemy(target, EnemyType.CHICKEN);
@@ -33,6 +31,9 @@ public static Entity createChicken(Entity target) {
             .addComponent(animator)
             .addComponent(new CombatStatsComponent(config.health, config.baseAttack))
             .addComponent(new ChickenAnimationController());
+
+    chicken.getComponent(AnimationRenderComponent.class).scaleEntity();
+    chicken.getComponent(PhysicsMovementComponent.class).changeMaxSpeed(new Vector2(config.speed, config.speed));
 
     return chicken;
   }```
