@@ -29,8 +29,8 @@ Attack on Animals is a game that allows players to select from three distinct ch
 Note: none of these values can go below 0, or the old value is used.
 
 ### Classes
-- [[AnimalSelectionScreen](AnimalSelectionScreen)](https://github.com/UQcsse3200/2024-studio-2/wiki/Animal-Selection-Screen)
-- [[AnimalSelectionActions](AnimalSelectionActions)](https://github.com/UQcsse3200/2024-studio-2/wiki/AnimalSelectionActions)
+- [AnimalSelectionScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Animal-Selection-Screen)
+- [AnimalSelectionActions](https://github.com/UQcsse3200/2024-studio-2/wiki/AnimalSelectionActions)
 - [AnimalSelectionDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/Animal-Selection-Display)
 
 
