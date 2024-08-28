@@ -3,4 +3,5 @@ This details the tests run for the creation of QuestHidden. It tests all the met
 # Testing Plan #
 ## Creation Tests ##
 
-- `checks()` Initialises a questHidden, adds a achievement, and checks the description and name of the quest
+- `checkGetters()` Initialises a questHidden, adds a achievement, and checks the description and name of the quest
+- `checkCompleted()` Checks the initial status of the questHidden and after it has been completed
