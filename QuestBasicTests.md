@@ -1,4 +1,4 @@
-This details the tests run for the creation of quest basics. It tests various features ...  
+This plan outlines the tests conducted to verify the creation and behavior of basic quests in the game. Each test aims to ensure that the quest system works as expected, handling various scenarios related to quest setup, progression, and failure.
 
 # Testing Plan #
 ## Creation Tests ##
