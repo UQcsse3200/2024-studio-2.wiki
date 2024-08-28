@@ -142,6 +142,7 @@ The testing plan is as follow:
 This UML diagram represents an overview of the Quests system in the game, detailing their structure and interactions within the project. 
 > <img width="699" alt="uml" src="https://github.com/user-attachments/assets/06fb5a33-3add-46e4-8deb-8b97288d0853">
 
+Note: the green unlock symbol means public, the orange key means protected and the red lock means private.
 
 
 ## Class Descriptions:
