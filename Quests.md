@@ -148,6 +148,12 @@ The testing plan is as follow:
 **Interactions:** Check that NPC interactions and dialogue boxes function as expected.
 
 
+**Wiki links:**
+
+[QuestBasicTests](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestBasicTests)
+
+
+
 # UML Diagram:
 
 
