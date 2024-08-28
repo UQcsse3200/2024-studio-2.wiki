@@ -2,6 +2,6 @@ This plan outlines the tests conducted to verify the creation and behavior of ba
 
 # Testing Plan #
 ## Creation Tests ##
-- `basicQuestSetup()` Tests if it sets up the quest with all its attributes
-- `basicQuestFalseCompletion()` Tests the state of a quest that progresses but is not completed, verifying attributes like name, description etc.
-- `basicQuestFailure()`Tests the state of a quest that fails, verifying attributes like name, description etc.
+- `basicQuestSetup()` Tests if constructor sets up the quest with all its attributes as expected.
+- `basicQuestFalseCompletion()` Tests the state of a quest that progresses but is not completed, verifying attributes like name, description etc and quest tasks have been fully completed.
+- `basicQuestFailure()` Tests the state of a quest that fails, that the quest becomes inactive, cannot be progressed, and is earmarked as having failed.
