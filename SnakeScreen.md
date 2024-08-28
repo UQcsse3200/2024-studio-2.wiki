@@ -63,7 +63,7 @@ SnakeScreen(GdxGame game)
   - Handles player input for restarting or exiting the game.
 
 - **clearBackground():**
-  - Clears the screen with a specific background color.
+  - Clears the screen with a specific background colour.
 
 - **updateGame(float delta):**
   - Updates the game state, including moving the snake and checking for game-over 
