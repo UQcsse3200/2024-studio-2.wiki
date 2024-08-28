@@ -34,6 +34,12 @@ This line is commented out since if a user is on the edge of the button, the hov
 
 These Logger messages have been added to track key user interactions, such as button clicks, menu openings, and navigation between slides or settings. These logs will be invaluable during testing to ensure that all features of the Main Menu are functioning correctly and provide clear feedback during debugging.
 
+# Flowchart
+The following flowchart outlines the expected output on the logger terminal (as shown in nodes coloured GREEN). The flowchart displays expected usage and possible choices for testing along with expected output and functionality. 
+
+![flowchart-fun (1)](https://github.com/user-attachments/assets/f209b509-1464-4d38-9d6a-2395cdc194b1)
+
+
 ## Testing and Quality Assurance
 Due to time constraints, testing for the Help Menu functionality has not been completed in Sprint 1. However, the following procedures will be followed in subsequent sprints to ensure the feature's reliability:
 
