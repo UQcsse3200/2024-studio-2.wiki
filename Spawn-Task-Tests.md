@@ -1,5 +1,6 @@
 ## Test Cases ##
 ```shouldTriggerSpawnEvent()```: Verifies that the SpawnTask triggers the "spawnChicken" event when started
+Expected Result: The "spawnChicken" event is triggered
 
 ```java
 @Test
