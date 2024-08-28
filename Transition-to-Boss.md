@@ -195,5 +195,6 @@ The testing done will determine and ensure that the functions work as expected:
 - the transition into combat works correctly, for both base NPC and Boss NPC enemies
 
 # UML Diagram
-<img width="737" alt="image" src="https://github.com/user-attachments/assets/1d54eb09-02cb-493b-917d-430bebc2a2f7">
+<img width="1102" alt="image" src="https://github.com/user-attachments/assets/475e2ff7-5a88-4e99-8070-990e96afec95">
+
 
