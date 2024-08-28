@@ -31,7 +31,7 @@ Note: none of these values can go below 0, or the old value is used.
 ### Classes
 - [AnimalSelectionScreen](AnimalSelectionScreen)
 - [AnimalSelectionActions](AnimalSelectionActions)
-- [AnimalSelectionDisplay](AnimalSelectionDisplay)
+- [AnimalSelectionDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/Animal-Selection-Display)
 
 ## UML Diagram
 <img width="647" alt="image" src="https://github.com/user-attachments/assets/73296d68-132e-48bb-81e9-15dbab47bab5">
