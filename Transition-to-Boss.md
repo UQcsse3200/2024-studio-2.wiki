@@ -1,5 +1,5 @@
 # Overview
-The transition from regular game to boss functionality covers the event from triggering the spawn of the Final Boss (Kanga), the visual/audio effects during the boss chases, up to the point where both characters hitboxes collide thus triggering the cutscene going into combat with the boss.
+The transition from regular game to boss functionality covers the event from triggering the spawn of the Final Boss (Kanga), the visual/audio effects during the boss chases, up to the point where both the player and enemy hitboxes collide triggering the boss cutscene which then go into combat with the boss.
 
 # Implementation
 ## Triggering the spawn
@@ -189,10 +189,10 @@ public class BossCutsceneScreen extends ScreenAdapter {
 ![image](https://github.com/user-attachments/assets/af8cde7c-9d14-4183-add8-50fe8256c60c)
 
 # Testing Plan
-The testing done will determine and ensure that the functions work as expected:
-- the boss spawn correctly
-- audio/visual effects start and stop at the right time
-- the transition into combat works correctly, for both base NPC and Boss NPC enemies
+Testing will ensure that the functionalities being developed work as expected, which roughly includes:
+- Triggering the boss spawn correctly
+- Starting/Stopping audio/visual effects at the right time
+- Transitioning into cutscene and combat works correctly
 
 # UML Diagram
 <img width="1102" alt="image" src="https://github.com/user-attachments/assets/475e2ff7-5a88-4e99-8070-990e96afec95">
