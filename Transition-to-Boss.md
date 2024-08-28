@@ -3,7 +3,7 @@ The transition from regular game to boss functionality covers the event from tri
 
 # Implementation
 ## Triggering the spawn
-Listener to detect the event triggering the spawn of Kanga Boss
+In class `ForestGameArea`, add a listener to detect the event triggering the spawn of Kanga Boss
 ```java
     // Add listener for event which will trigger the spawn of Kanga Boss
     ServiceLocator.getEventService().globalEventHandler.addListener("spawnKangaBoss", this::spawnKangarooBoss);
@@ -266,7 +266,7 @@ public class BossCutsceneScreen extends ScreenAdapter {
 ![image](https://github.com/user-attachments/assets/af8cde7c-9d14-4183-add8-50fe8256c60c)
 
 # Testing Plan
-The tests done will ensure that:
+The testing done will determine and ensure that the functions work as expected:
 - the boss spawn correctly
 - audio/visual effects start and stop at the right time
 - the transition into combat works correctly, for both base NPC and Boss NPC enemies
