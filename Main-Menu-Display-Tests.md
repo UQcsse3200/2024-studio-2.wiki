@@ -7,8 +7,8 @@ Upon clicking the Help button located on the main menu screen, a Help window is 
 ## Key Components
 **1. Help Button:**
 
-    * Location: Main Menu Screen
-    * Function: Opens the Help window.
+  *    Location: Main Menu Screen
+*      Function: Opens the Help window.
 
  ** 2. Help Window:**
 
