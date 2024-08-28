@@ -10,7 +10,7 @@ Upon clicking the Help button located on the main menu screen, a Help window is 
 * Location: Main Menu Screen
 * Function: Opens the Help window
 
- ** 2. Help Window:**
+** ** 2. Help Window:****
 
 * Initial Display: Shows the first slide of the Help content.
 * Navigation Controls:
