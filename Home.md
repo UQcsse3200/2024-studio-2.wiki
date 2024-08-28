@@ -50,7 +50,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 * [Settings](Settings): The Settings Screen.
 * [Help](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu): The help menu
-* [Test cases for help button](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu)
+* [Test cases] For help menu(https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu)
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
 * Snake Mini-Game
   * [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
