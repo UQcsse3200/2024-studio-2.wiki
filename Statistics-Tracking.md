@@ -1,13 +1,13 @@
 # Introduction
 The game has a Statistics Tracking System, which works off of the [events](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System) system.
 
-The system is made up of the StatManager and Stat classes. The StatManager is a Component which is currently added to the Player entity. The StatManager allows adding of multiple Stat. 
+The system is made up of the `StatManager` and `Stat` classes. The `StatManager` is a Component which is currently added to the Player entity. The `StatManager` allows adding of multiple Stat. 
 
 Each stat has a statName that is used as the string for events listeners and a description that is used to display the stat information to the player. A stat currently holds one value, with a second optional max value and provides a handler to update the value on an event being triggered.
 
 
 # Usage
-Stat currently has two constructors, usage depends on if there is a max value for the stat
+`Stat` currently has two constructors, usage depends on if there is a max value for the stat
 ```java
     
     //This will display as ("{}: {}", description, current) in the stat display screen
@@ -36,13 +36,13 @@ Stats can be instantiated by:
     // This can be done in the PlayerConfig class if needed
 ```
 
-And added to the statManager component in the player factory
+And added to the `statManager` component in the player factory
 ```java
   
     player.getComponent(StatManager.class).addStat(stat);
 
 ```
-statManager will place stat in a hashmap and register its listener with the global event service
+`statManager` will place stat in a hashmap and register its listener with the global event service
 ```java
     public void addStat(Stat stat) {
         stats.put(stat.getStatName(), stat);
@@ -50,7 +50,7 @@ statManager will place stat in a hashmap and register its listener with the glob
     }
 ```
 
-To update the stat call
+To update the `stat` call
 ```java
     // Arguments are (String statName, String operation, int value)
     // currently "set", "add" amd "subtract" are valid operator strings
@@ -61,14 +61,14 @@ To update the stat call
 
 # Event Handling
 ## Event Service Integration
-The StatManager integrates with the EventService by registering event listeners for each stat using its statName. When an event with the matching name is triggered, updateStat is invoked, modifying the corresponding stat based on the provided operation.
+The `StatManager` integrates with the EventService by registering event listeners for each stat using its statName. When an event with the matching name is triggered, updateStat is invoked, modifying the corresponding stat based on the provided operation.
 
 ```java
 eventService.globalEventHandler.addListener(stat.getStatName(), this::updateStat);
 ```
 
 ## Logging
-StatManager uses logging to provide information when updating stats. This is for debugging and tracking operations during gameplay:
+`StatManager` uses logging to provide information when updating stats. This is for debugging and tracking operations during gameplay:
 ```java
 logger.info("Updating {} with {} to {}", stat.getStatName(), operation, value);
 ```
@@ -102,9 +102,9 @@ Note: none of these values can go below 0, or the old value is used.
 
 # Testing Plan
 ## Unit Testing
-Unit Tests are complete for all Stat functionality with good coverage. Currently unit testing is not completed for the StatManager as additional research on the use of Mock and jUnit is required.
+Unit Tests are complete for all `Stat` functionality with good coverage. Currently unit testing is not completed for the `StatManager` as additional research on the use of Mock and jUnit is required.
 ## Integration Testing
-Integration testing will ensure that all stats are accurately tracked and can be displayed appropriately. This will involve entities passing stat updates through the event handler and confirming that accurate results are obtained.
+Integration testing will ensure that all stats are accurately tracked and can be displayed appropriately. This will involve entities passing `stat` updates through the event handler and confirming that accurate results are obtained.
 ## Play Testing
 Play testing will focus on the player experience and ensuring that the statistics tracking positively adds to the users sense of accomplishment and progression through the game.
 
