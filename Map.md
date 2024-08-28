@@ -25,3 +25,6 @@ This UML class diagram presents four main classes along with their attributes, m
 To change the orientation, you need to:
 - Change the `TerrainOrientation` in the constructor of `TerrainFactory`. This will likely be somewhere in the `GameArea`.
 - Update `TerrainFactory.createTerrain()` to use the tile textures you've created for your orientation. In the example game, one terrain of each type is given. Orthogonal tile textures should be square, isometric tile textures should be a 'diamond' shape, and hexagonal tiles should be... hexagonal.  
+
+# Test plan
+The test plan for map is detailed in [Map Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Testing)
