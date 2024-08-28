@@ -35,15 +35,15 @@ Each quest consists of:
 # Example usage:
 
 ## Achievements
-Making an achievement:
-QuestHidden achievement = new QuestHidden("Test Achievement", "Achievement Description);
+**Making an achievement:**
+`QuestHidden achievement = new QuestHidden("Test Achievement", "Achievement Description);`
 
-Adding an achievement to the achievements page:
+**Adding an achievement to the achievements page:**
 In AchievementsDisplay, makeAchievementsTable()
 
-Label achievementName = new Label("Test Achievement", skin);
-Label achievementDescription = new Label("Lorem ipsum", skin);
-table.add(achievementName);
+`Label achievementName = new Label("Test Achievement", skin);`
+`Label achievementDescription = new Label("Lorem ipsum", skin);`
+`table.add(achievementName);`
 
 ## Tasks
 Tasks are initialized like: `Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
