@@ -7,6 +7,8 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 - `TerrainTile`: Represents a single tile in the terrain. This can be modified to add features like walking speed, particle effects, and sound effects.
 
 ## UML Diagram
+![image](https://github.com/user-attachments/assets/de153c87-da49-488f-b0ab-e1a01c10debf)
+
 
 ## Orientations
 ### Orthogonal
