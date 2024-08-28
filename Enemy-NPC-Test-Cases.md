@@ -18,6 +18,7 @@ The following components are being tested as part of the enemy creation and comb
 ## Frog Animation Controller: ## 
 ### Methods ###
 [View Frog Animation Controller Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Frog-Animation-Controller-Tests)
+
 ```create()```: Initialises the component and sets up event listeners
 
 ```animateWanderLeft()```: Plays the "float" animation and flips the sprite to face left
@@ -31,6 +32,7 @@ The following components are being tested as part of the enemy creation and comb
 ## Monkey Animation Controller: ## 
 ### Methods ###
 [View Monkey Animation Controller Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Monkey-Animation-Controller-Tests)
+
 ```create()```: Initialises the component and sets up event listeners
 
 ```animateRunDown()```: Plays the "run_down" animation, likely used when the character is running downwards
@@ -51,6 +53,7 @@ The following components are being tested as part of the enemy creation and comb
 ## Spawn Task ## 
 ### Method ###
 [View Spawn Task Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Spawn-Task-Tests)
+
 ```SpawnTask(Vector2 spawnPosition, float spawnDuration)```: Constructor for the SpawnTask class, initialises the task with the spawn position and duration
 
 ```getSpawnPosition()```: Returns the position where the entity will be spawned
