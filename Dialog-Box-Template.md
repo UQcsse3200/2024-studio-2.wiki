@@ -26,6 +26,13 @@ The `PopupDialogBox` class is designed to create a flexible popup dialog box wit
   - `proceedToNext()`: Advances to the next title and content in the sequence, hiding the dialog when the sequence is complete.
   - `display(Stage stage)`: Displays the dialog on the specified stage.
 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/56a65af3-be12-4901-97cc-3062506d9630" alt="UMLS1" width="500" />
+  <p><em>Figure 1: UML Diagram for Animal Selection Classes</em></p>
+</div>
+
+
 #### Example Usage
 
 The `PopupDialogBox` can be utilized in different scenarios where additional information needs to be displayed about a specific object or entity. Below is an example of how to use this class to create a popup dialog box when an animal is selected.
