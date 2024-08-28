@@ -120,7 +120,7 @@ public void draw(SpriteBatch batch) {
 ```
 
 Set a color for a background:
-``` 
+``` Java
 Pixmap pixmap = new Pixmap(1, 1, Pixmap.Format.RGBA8888);
 pixmap.setColor(Color.WHITE); // Set color to white
 pixmap.fill();
