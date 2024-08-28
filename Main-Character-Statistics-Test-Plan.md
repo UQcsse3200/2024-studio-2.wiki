@@ -10,3 +10,9 @@ The overall goal of this test is to ensure that the create() method correctly se
 
 * Event Listener Verification: It verifies whether the appropriate event listeners (updateHealth, updateExperience, and updateHunger) have been registered with the entity. For each event, a success or failure message is printed based on the listener's presence.
 
+# Visual (Video) Testing
+
+* Initialisation Check: The test begins by checking if the player statistics bars appear on the screen 
+
+* Event Listener Verification: Verify event listener functions correctly by checking that the health, experience and hunger bars are all able to decrease. This was completed using health values only as there is no methods specified on how hunger and experience are incremented or decremented.
+
