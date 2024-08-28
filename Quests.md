@@ -156,6 +156,9 @@ The testing plan is as follow:
 
 [QuestManagerTest](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestManagerTests)
 
+
+* The display and overlay were visually tested in the form of YouTube videos.
+
 # UML Diagram:
 
 
