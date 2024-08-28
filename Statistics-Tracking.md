@@ -60,7 +60,7 @@ To update the stat call
 ```
 
 # Testing
-Unit Tests are complete for all Stat functionality and in progress for StatManager.
+Unit Tests are complete for all Stat functionality with good coverage. Integration testing will ensure that all stats are accurately tracked and can be displayed in an appropriate way. Once this is fully functional play-testing will be conducted to gauge player response and ensure the stat tracking is positively adding to the game experience.
 
 # Expanding the System
 The player will be able to pull up an overlay to see their stats. On completion of a boss battle, final stats will be shown.
@@ -68,4 +68,4 @@ The player will be able to pull up an overlay to see their stats. On completion 
 As a component this system can be added to any entity, once Player stat tracking is fully implemented we can look to track other entities as required.
 
 # UML
-TBC
+<img width="872" alt="Screenshot 2024-08-28 at 8 56 20 PM" src="https://github.com/user-attachments/assets/ada208e6-18bb-4259-abef-ca3b4475a53c">
