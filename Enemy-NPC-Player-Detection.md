@@ -1,1 +1,2 @@
-Text
+## Overview ##
+The Proximity Component is a game component that enables entities to spawn enemies when the player enters a certain proximity range. Enemies are initially disabled and only become enabled when the player is within the specified range, triggering a spawn animation.
