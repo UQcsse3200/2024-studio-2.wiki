@@ -39,6 +39,7 @@ In this example, HealingPotion is a concrete implementation that applies a heali
 
 # Images
 **Health Potion**
+
 ![image](https://github.com/user-attachments/assets/0c31e6f8-d4a0-4703-a6df-94b21819666b)
 rendered by @PHONGNGUYEN1
 
