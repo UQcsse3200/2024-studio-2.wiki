@@ -52,17 +52,19 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Help](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu): The help menu
 * [Test cases](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu): For help menu
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
-* Snake Mini-Game
-  * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
-  * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
-  * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
-  * [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
-  * [Snake Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
-  * [Snake Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
-  * [Snake Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
-  * [Direction Enum](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
-  * [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
-  * [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
-  * [Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)- This includes the Apple renderer, grid renderer, SnakeGame renderer and the Snake renderer.
+* Mini-Games
+  * Scoring and Medals
+  * Snake Mini-Game
+    * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
+    * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
+    * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
+    * [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
+    * [Snake Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
+    * [Snake Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
+    * [Snake Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
+    * [Direction Enum](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
+    * [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
+    * [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
+    * [Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)- This includes the Apple renderer, grid renderer, SnakeGame renderer and the Snake renderer.
 * [Enemy NPC's](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC's)
 * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
