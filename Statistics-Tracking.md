@@ -104,7 +104,7 @@ Note: none of these values can go below 0, or the old value is used.
 ## Unit Testing
 Unit Tests are complete for all `Stat` functionality with good coverage. Currently unit testing is not completed for the `StatManager` as additional research on the use of Mock and jUnit is required.
 ## Integration Testing
-Integration testing will ensure that all stats are accurately tracked and can be displayed appropriately. This will involve entities passing `stat` updates through the event handler and confirming that accurate results are obtained.
+Integration testing will ensure that all stats are accurately tracked and can be displayed appropriately. This will involve entities passing stat updates through the event handler and confirming that accurate results are obtained.
 ## Play Testing
 Play testing will focus on the player experience and ensuring that the statistics tracking positively adds to the users sense of accomplishment and progression through the game.
 
