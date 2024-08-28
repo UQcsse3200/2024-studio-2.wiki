@@ -2,45 +2,37 @@
 
 ### Overview
 
-The rendering components in the Snake mini-game handle the visual representation of various game elements, including the grid, apples, and the snake itself. These components utilise the `SpriteBatch` from LibGDX to draw textures onto the screen. 
+In the Snake mini-game, rendering is a crucial aspect, as it ensures that various game elements, such as the grid, apple, and snake, are visually represented on the screen. The game uses multiple renderer classes, each responsible for drawing specific components. These components utilise the `SpriteBatch` from LibGDX to draw textures onto the screen. 
 
 ### 1. `AppleRenderer`
-- Renders the apple on the grid.
 
-**Package**: `com.csse3200.game.components.minigame.snake.rendering`
+Purpose: The Apple Renderer is responsible for drawing the apple on the game grid. It positions the apple on the grid based on its coordinates and ensures that the apple is rendered using the specified texture.
 
-**Constructor**:
-```java
-public AppleRenderer(Apple apple, SnakeGrid grid, Texture appleTexture, SpriteBatch spriteBatch)
-```
+Rendered Element: The apple, which is a target for the snake to consume, is placed on the grid and displayed using an apple texture.
+
+![Screenshot 2024-08-29 at 1 56 43 AM](https://github.com/user-attachments/assets/9e38eb1b-5076-4519-8667-d603997b20f1)
 
 **Methods**:
 - **`renderApple()`**: renders the apple on the grid.
 
 ### 2. `GridRenderer`
-- Renders the grid background.
 
-**Package**: `com.csse3200.game.components.minigame.snake.rendering`
+Purpose: The Grid Renderer is tasked with rendering the grid background for the game. This grid serves as the playing field where the snake moves and the apple appears. The grid cells are drawn using a grass texture, giving the game a natural look.
 
-**Constructor**:
-```java
-public GridRenderer(SnakeGrid grid, Texture grassTexture, SpriteBatch spriteBatch)
-```
+Rendered Element: The game grid, which is made up of individual cells, is displayed using a grass texture to create a visual background for the game.
+
+<img width="721" alt="Screenshot 2024-08-29 at 2 00 25 AM" src="https://github.com/user-attachments/assets/8ac49a99-ad33-4b2c-a2ed-91123e0a0a13">
 
 **Methods**:
 - **`renderGrid()`**: Renders the grid background.
 
 ### 3. `SnakeRenderer`
-- Renders the snake and its segments.
 
-**Package**: `com.csse3200.game.components.minigame.snake.rendering`
+Purpose: The Snake Renderer is responsible for drawing the snake and its segments on the grid. It renders the snake's head, as well as its body segments, with appropriate textures and rotations based on the snake's direction and movement.
 
-**Constructor**:
-```java
-public SnakeRenderer(Snake snake, SnakeGrid grid, Texture snakeTexture,
-                     Texture snakeBodyHorizontalTexture, Texture snakeBodyVerticalTexture,
-                     Texture snakeBodyBentTexture, SpriteBatch spriteBatch)
-```
+Rendered Element: The snake, including its head and body segments, is drawn on the grid. The renderer uses different textures for the head and body segments, adjusting for orientation and bends in the snake's body.
+
+<img width="621" alt="Screenshot 2024-08-29 at 1 58 24 AM" src="https://github.com/user-attachments/assets/b2ba94c1-05ce-4f8a-9604-0c9170be388c">
 
 **Methods**:
 - **`renderSnake()`**: Draws the snake’s head and body segments.
@@ -55,14 +47,12 @@ public SnakeRenderer(Snake snake, SnakeGrid grid, Texture snakeTexture,
 - **`getBentRotation(Direction prevDirection, Direction currentDirection)`**: Calculates rotation angle for bent body segments.
 
 ### 4. `SnakeGameRenderer`
-- Manages rendering of all game elements and the score.
 
-**Package**: `com.csse3200.game.components.minigame.snake.rendering`
+Purpose: The Snake Game Renderer is the overarching renderer that combines all individual renderers (Apple Renderer, Grid Renderer, Snake Renderer) to render the entire game. It ensures that the grid, apple, snake, and additional elements like the scoreboard are displayed in a cohesive manner.
 
-**Constructor**:
-```java
-public SnakeGameRenderer(SnakeGame game)
-```
+Rendered Element: The entire game screen, including the grid, snake, apple, and scoreboard, is drawn together to create the full game experience.
+
+![Screenshot 2024-08-29 at 1 56 54 AM](https://github.com/user-attachments/assets/93fabb61-062c-4d37-b37b-74ada491d22b)
 
 **Methods**:
 - **`render(int score)`**: Renders the entire snake game including grid, apple, snake, and scoreboard.
