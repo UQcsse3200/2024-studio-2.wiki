@@ -7,7 +7,7 @@ The quest system in the game is designed to provide the players with engaging qu
 * **DialogueKeys:** are map NPCs and quest progression (number of tasks completed) to dialogue arrays (designed to assist players in the progression of quest (through introductory/explanatory messages including quest task hints).
 * **QuestDisplay:** the UI for the quest menu accessed through the pause menu (pressing 'esc' mid-game) or through the quest screen (pressing 'q' mid-game).
 * **QuestPopup:** the UI that prints 'Quest Completed' to the game screen when a quest has been completed.
-* **QuestOverlay:** Represents an overlay that displays quest-related information.
+* **QuestOverlay:** Represents an overlay that displays quest-related information. (Further detailed information can be found here -> [Overlays](https://github.com/UQcsse3200/2024-studio-2/wiki/Overlays)
 * **QuestHidden:** a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
 * **AchievementDisplay:** Display that contains all of the UI elements of the achievements page
 
