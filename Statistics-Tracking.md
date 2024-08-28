@@ -59,8 +59,13 @@ To update the stat call
     entity.getEvents().trigger("Tracking", "add",  1);
 ```
 
-# Testing
-Unit Tests are complete for all Stat functionality with good coverage. Integration testing will ensure that all stats are accurately tracked and can be displayed in an appropriate way. Once this is fully functional play-testing will be conducted to gauge player response and ensure the stat tracking is positively adding to the game experience.
+# Testing Plan
+## Unit Testing
+Unit Tests are complete for all Stat functionality with good coverage. Currently unit testing is not completed for the StatManager as additional research on the use of Mock and jUnit is required.
+## Integration Testing
+Integration testing will ensure that all stats are accurately tracked and can be displayed appropriately. This will involve entities passing stat updates through the event handler and confirming that accurate results are obtained.
+## Play Testing
+Play testing will focus on the player experience and ensuring that the statistics tracking positively adds to the users sense of accomplishment and progression through the game.
 
 # Expanding the System
 The player will be able to pull up an overlay to see their stats. On completion of a boss battle, final stats will be shown.
