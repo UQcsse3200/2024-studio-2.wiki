@@ -73,7 +73,10 @@ The following components are being tested as part of the enemy creation and comb
 ## ProximityComponent ##
 ### Methods ###
 [View ProximityComponent Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/ProximityComponent-Tests)
+
 ```ProximityComponent()```: Constructor for the ProximityComponent
+
 ```update()```: Updates the component's state based on the entity's position relative to the target
+
 ```setupSpawnAnimation(Entity entity)```: Sets up the spawn animation for the given entity.
 
