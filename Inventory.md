@@ -29,3 +29,5 @@ The `InventoryManager` class handles functionality for sorting an inventory by n
 **Package:** `com.csse3200.game.inventory`
 
 The `Inventory` class implements `InventoryInterface`, providing the core functionality for managing items within the player's inventory.
+
+The test plan for inventory is detailed in [Item and Inventory Test Plan](Item-and-Inventory-Test-Plan)
