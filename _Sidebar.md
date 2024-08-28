@@ -12,6 +12,7 @@
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
+  * [Event Service](eventService)
   * [Statistics](Statistics-Tracking)
 </details>
 
