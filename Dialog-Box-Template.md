@@ -93,3 +93,10 @@ private void showAnimalDialog(int animalIndex, String animalImagePath) {
 
 This code creates a `PopupDialogBox` displaying the selected animal's information, and the dialog box is shown on the screen using the `DialogHelper`. The `showAnimalDialog` method is called when the player clicks on an animal image or button, providing an intuitive user experience.
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f8c994e2-8532-4578-9c0e-37b7a10de642" alt="GameScreenshot" width="500" />
+  <p><em>Figure 2: Dialog Box visual in main game</em></p>
+</div>
+
+
+
