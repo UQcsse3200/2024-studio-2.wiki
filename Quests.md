@@ -143,6 +143,8 @@ This UML diagram represents an overview of the Quests system in the game, detail
 > <img width="699" alt="uml" src="https://github.com/user-attachments/assets/06fb5a33-3add-46e4-8deb-8b97288d0853">
 
 Note: the green unlock symbol means public, the orange key means protected and the red lock means private.
+> the little hats on the (f) means final variable and, 
+> the star on the (f) means static variable
 
 
 ## Class Descriptions:
@@ -265,7 +267,9 @@ This UML diagram represents an overview of the Overlays classes in the game, det
 
 > <img width="991" alt="uml2" src="https://github.com/user-attachments/assets/6acfa1c5-60b5-4494-9d0e-8c96c72bed55">
 
-
+Note: the green unlock symbol means public, the orange key means protected and the red lock means private.
+> the little hats on the (f) means final variable and, 
+> the star on the (f) means static variable
 
 ### QuestDisplay: Represents quests menu display and logic for managing and displaying quests onto screen. 
 
