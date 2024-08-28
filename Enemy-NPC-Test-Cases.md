@@ -17,9 +17,13 @@ The following components are being tested as part of the enemy creation and comb
 ## Frog Animation Controller: ## 
 ### Methods ###
 ```create()```: Initialises the component and sets up event listeners
+
 ```animateWanderLeft()```: Plays the "float" animation and flips the sprite to face left
+
 ```animateWanderRight()```: Plays the "float" animation and flips the sprite to face right
+
 ```animateChaseLeft()```: Plays the "angry_float" animation and flips the sprite to face left
+
 ```animateChaseRight()```: Plays the "angry_float" animation and flips the sprite to face right
 
 ## Monkey Animation Controller: ## 
