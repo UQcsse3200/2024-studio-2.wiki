@@ -19,7 +19,7 @@ public void update() {
   }
 ```
 
-An example showing how the game camera follows to player is shown below.
+An example showing how the game camera follows the player is shown below.
 
 ![Player cam](https://github.com/user-attachments/assets/5d1b3d43-f9b6-4a32-be9f-27281a45275e)
 
