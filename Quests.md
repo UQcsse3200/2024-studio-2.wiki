@@ -41,9 +41,9 @@ Each quest consists of:
 **Adding an achievement to the achievements page:**
 In AchievementsDisplay, makeAchievementsTable()
 
-`Label achievementName = new Label("Test Achievement", skin);`
-`Label achievementDescription = new Label("Lorem ipsum", skin);`
-`table.add(achievementName);`
+`Label achievementName = new Label("Test Achievement", skin);
+Label achievementDescription = new Label("Lorem ipsum", skin);
+table.add(achievementName);`
 
 ## Tasks
 Tasks are initialized like: `Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
@@ -105,7 +105,6 @@ To initialise a basic quest with the values of your choice:
 `}`
 
 `questManager.updateQuestDisplay();`
-
 
 
 ## QuestDisplay
@@ -177,6 +176,10 @@ Note: the green unlock symbol means public, the orange key means protected and t
 `* com.csse3200.game.components.QuestDisplay`
 
 `* com.csse3200.game.components.QuestOverlay `
+
+`* com.csse3200.game.components.QuestHidden`
+
+`* com.csse3200.game.components.AchievementDisplay`
 
 
 ## Package: com.csse3200.game.components.quests;
@@ -325,7 +328,35 @@ Note: the green unlock symbol means public, the orange key means protected and t
 * `wake():` Handles the wake state of the overlay. Logs the transition to the wake state and calls the superclass method.
 * `createUI():` Creates and sets up the UI components for the quest overlay. 
 
+### QuestHidden: a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
 
+**Attributes:**
+
+* `questName` The name of the quest.
+* `questDescription` A description of the quest.
+* `completed` True if the quest is completed. 
+
+**Methods:**
+
+* `getQuestName`: Gets the name of the quest
+* `getQuestDescription`: Gets the description of the quest
+* `isCompleted': Checks if the quest has been completed
+* `complete`: Completes the quest
+
+### AchievementDisplay: Display that contains all of the UI elements of the achievements page
+
+**Attributes:**
+* `logger` Logs processes for debugging purposes
+* `game` The game
+* `rootTable` The libgdx table that contains every UI element on the achievements page
+
+**Methods:**
+* `create` Create the page and populate it with UI elements
+* `addActors` add UI elements to the page
+* `makeAchievementsTable` Create and populate the UI element containing every achievement
+* `makeMenuBtns` Create the menu buttons, mainly the exit button
+* `exitMenu` Go back to the main menu
+* `dispose` dispose of the page
 These diagrams help to visualise the design and interactions between the quest management, tasks and UI elements in the game.
 
 
