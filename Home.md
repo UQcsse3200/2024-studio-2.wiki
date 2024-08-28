@@ -49,9 +49,10 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Map Tiles](Map-Tiles)
   * [Map Testing](Map-Testing)
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
-* [Settings](Settings): The Settings Screen.
-* [Help](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu): The help menu
-* [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
+* [Main Menu](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu)
+  * [Settings](Settings): The Settings Screen.
+  * [Help](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu): The help menu
+  * [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
 * Mini-Games
     * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeMiniGame-Scoring-and-Medals)
