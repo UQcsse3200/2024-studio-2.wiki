@@ -3,9 +3,10 @@
 The enemy NPC feature will introduce dynamic and challenging opponents and diverse animal types that increase in stat difficulty as the player progresses through levels. Enemies will spawn and then initiate battles when within a certain radius, and each animal type will have unique abilities and potentially super effective moves. Defeated enemies will drop items, and players will face a new set of enemies in each elemental kingdom, ensuring a fresh and exciting experience.
  
 ## Enemy NPC Documentation ## 
-A list of enemy NPCs implemented in the game, as well as their respective stats, attacks and other details can be found below.
+A list of enemy NPCs implemented in the game, as well as their respective stats, specific implementations and other details can be found below.
  * [Chicken (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Chicken-(Enemy-NPC))
  * [Frog (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Frog-(Enemy-NPC))
+ * [Monkey (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Monkey-(Enemy-NPC))
 
 ## Feature Components ##
 ### NPC Design ###
