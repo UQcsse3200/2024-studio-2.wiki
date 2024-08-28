@@ -33,6 +33,7 @@ PlayerStatsDisplay statsDisplay = new PlayerStatsDisplay();
 statsDisplay.create();
 Event Handling
 ```
+
 The class listens for the following events:
 
 updateHealth: Triggers updatePlayerHealthUI(int health) to update the health bar and label.
@@ -43,6 +44,10 @@ LibGDX: The class heavily relies on LibGDX libraries for rendering, animations, 
 ServiceLocator: Used to retrieve the rendering service and stage.
 Disposing Resources
 The dispose() method ensures that all resources such as texture atlases and UI elements are properly disposed of to prevent memory leaks.
+
+## UML
+
+<img width="893" alt="UML" src="https://github.com/user-attachments/assets/48ab4f4f-c3ef-4803-91e0-daf0622a0676">
 
 Testing
 The method testCreate(boolean addActorsTester, Entity entity) is used to test the creation process and ensure that all actors are correctly added to the stage.
