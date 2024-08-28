@@ -30,14 +30,14 @@
 * Other Method: Unit Testing.
 
 ### Test Case 3: The increase of progress bar's value by updating based on the resource loading progress.
-* Objective: Verify that the progress bar's value is added 0.01f after first update().
+* Objective: Verify that the progress bar's value is updated to reflect the same progress of loading resource after first update().
 * Test Case ID: TC-3
 * Description: Only the progress bar is filled x%.
-* Preconditions: The progress value is updated as the same progress of loading resource in the update() function.
+* Preconditions: The progress value is updated to match the same progress of loading resource in the update() function.
 * Steps:
 * 1. Click the start button.
 * 2. Observe the progress bar.
-* Expected Result: The progress bar should be filled gradually.
+* Expected Result: The progress bar should be filled gradually in proportion to the resource loading progress. 
 * Actual Result: [after testing].
 * Status: [Pass/Fail]
 * Other Method: Unit Testing.
