@@ -113,6 +113,10 @@ public class Slides {
 Each slide class is a self-contained unit with all the code necessary to display its content. This encapsulation ensures that changes to one slide do not inadvertently affect others.
 Adding a new slide is straightforward. Simply create a new class following the existing pattern. This modular approach keeps the codebase organized and reduces the risk of introducing bugs when expanding the system.
 
+
+#Testing: Test Cases
+
+
 [Test cases for help button](https://docs.google.com/document/d/1zKTJR_36BbYpZTFKCB6Bzxd-a5D8j0nJXW1Kh7QtAOk/edit#heading=h.6k8l3nycxn98)
 
 
