@@ -20,9 +20,43 @@ Details about each sub-feature functionality can be found below:
  * [Initiating Combat with Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Combat-Initiation)
 
 ## Enemy NPC Implementation ##
-Configurations:
+Example implementation of Base Enemy: 
+```java
+Entity monkey = createBaseEnemy(playerEntity, EnemyType.MONKEY);
+```
+Types of enemies: 
+```java 
+private enum EnemyType {
+    FROG,
+    CHICKEN,
+    MONKEY;
+  }
+```
+Create Base Enemy Function:
 ``` java 
+private static Entity createBaseEnemy(Entity target, EnemyType type) {
+    AITaskComponent aiComponent = new AITaskComponent();
 
+    if (type == EnemyType.MONKEY) {
+      aiComponent.addTask(new SpecialWanderTask(new Vector2(2f, 2f), 2f));
+      aiComponent.addTask(new RunTask(target, 10, 3f));
+    } else {
+      aiComponent.addTask(new WanderTask(new Vector2(2f, 2f), 2f));
+      aiComponent.addTask(new ChaseTask(target, 10, 3f, 4f));
+    }
+
+    Entity npc =
+        new Entity()
+            .addComponent(new PhysicsComponent())
+            .addComponent(new PhysicsMovementComponent())
+            .addComponent(new ColliderComponent())
+            .addComponent(new HitboxComponent().setLayer(PhysicsLayer.NPC))
+            .addComponent(new TouchAttackComponent(PhysicsLayer.PLAYER))
+            .addComponent(aiComponent);
+
+    PhysicsUtils.setScaledCollider(npc, 0.9f, 0.4f);
+    return npc;
+  }
 ```
 
 ## Testing Plan ##
