@@ -180,7 +180,7 @@ The testing plan is as follow:
 **Interactions:** Check that NPC interactions and dialogue boxes function as expected.
 
 
-**Wiki links:**
+## Wiki links:
 
 [QuestBasicTests](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestBasicTests)
 
@@ -190,8 +190,7 @@ The testing plan is as follow:
 
 [QuestHiddenTest](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestHiddenTest)
 
-
-* The display and overlay were visually tested in the form of YouTube videos.
+The display and overlay were visually tested in the form of YouTube videos (p.s. if you are a tutor, please see team 5's sprint 1 achievement form)
 
 # UML Diagram:
 
