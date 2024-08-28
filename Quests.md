@@ -40,102 +40,134 @@ First, initialize a Task list with some tasks: `List<Task> tasks = List.of(steps
 
 ## DialogueKey
 To set up dialogue string arrays, e.g.: 
-* `String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", "Here let me help with your quest...","Press Spacebar!"};`
-* `String[] test2StepTextProg2 = new String[]{"Yippeee!", "You completed your Quest!"};`
+```
+String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", 
+                              "Here let me help with your quest...","Press Spacebar!"};
+```
+
+```
+String[] test2StepTextProg2 = new String[]{"Yippeee!", "You completed your Quest!"};
+```
 
 To map up NPC character dialogue for test tasks to the dialogue string arrays:
-`Map<DialogueKey, String[]> test2TaskQuestDialogue = Map.of(
-                new DialogueKey("Cow", 1), test2StepTextProg1,
-                new DialogueKey("Cow", 2), test2StepTextProg2
-        );`
+```
+Map<DialogueKey, String[]> test2TaskQuestDialogue = Map.of(
+     new DialogueKey("Cow", 1), test2StepTextProg1,
+     new DialogueKey("Cow", 2), test2StepTextProg2
+);
+```
 
 ## QuestBasic (extents AbstractQuest)
 To initialise a basic quest with the values of your choice:
 
-`QuestBasic finalQuest = new QuestBasic("Final Boss", "Complete quest 1 and 2 to summon the boss", tasks3, false,false,null,null);`
+```
+QuestBasic finalQuest = new QuestBasic("Final Boss", "Complete quest 1 and 2 to summon the boss", tasks3, false,false,null,null);
+```
 
 
 ## QuestManager (extends Component) 
 
 **Initialise quests:**
 
-`List<QuestBasic> allQuests = List.of(firstStepsQuest, taskQuest, finalBossQuest);`
+```
+List<QuestBasic> allQuests = List.of(firstStepsQuest, taskQuest, finalBossQuest);
 
-`QuestManager questManager = new QuestManager(allQuests);`
+QuestManager questManager = new QuestManager(allQuests);
+```
 
 **How to create a single task quest:**
+```
+List<Task> tasks = List.of(stepsTask);
 
-`List<Task> tasks = List.of(stepsTask);`
+QuestBasic firstStepsQuest = new QuestBasic("First Steps","Take your first steps in this world!", tasks, false,false,null,null);
 
-`QuestBasic firstStepsQuest = new QuestBasic("First Steps","Take your first steps in this world!", tasks, false,false,null,null);`
-
-`addQuest(firstStepsQuest);`
+addQuest(firstStepsQuest);
+```
 
 **How to create a 2 step task:**
 
-`String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", "Here let me help with your quest...","Press Spacebar!"};`
+```
+String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", "Here let me help with your quest...","Press Spacebar!"};
+```
 
 **Managing dialogue:**
 
-`DialogueKey dialogueKey = new DialogueKey("Cow", 1);`
+```
+DialogueKey dialogueKey = new DialogueKey("Cow", 1);
 
-`String[] npcDialogue = questManager.getDialogue(dialogueKey);`
+String[] npcDialogue = questManager.getDialogue(dialogueKey);
 
-`displayDialogue(npcDialogue);`
-
+displayDialogue(npcDialogue);
+```
 
 **Completing and updating quests:**
 
-`if (questManager.isQuestComplete("Final Boss")) {`
+```
+if (questManager.isQuestComplete("Final Boss")) {
 
-    `questManager.triggerFinalBoss();`
+    questManager.triggerFinalBoss();
 
-`}`
+}
+```
 
-`questManager.updateQuestDisplay();`
+```
+questManager.updateQuestDisplay();
+```
 
 
 ## QuestDisplay
 
 **How to create a new instance of QuestDisplay:**
 
-`QuestDisplay questDisplay = new QuestDisplay();`
+```
+QuestDisplay questDisplay = new QuestDisplay();
+```
 
 
 **How to initialise and create the display:**
 
-`questDisplay.create();`
+```
+questDisplay.create();
+```
 
 
 ## QuestPopup
 
 **How to create an instance of QuestPopup:**
 
-`QuestPopup questPopup = new QuestPopup();`
+```
+QuestPopup questPopup = new QuestPopup();
+```
 
 **Initialise the popup UI component:**
 
-`questPopup.create();`
+```
+questPopup.create();
+```
 
 **How to update and draw:**
 
-`questPopup.update();`
+```
+questPopup.update();
 
-`questPopup.draw(new SpriteBatch());`
+questPopup.draw(new SpriteBatch());
+```
 
 
 ## Achievements
 **Making an achievement:**
-`QuestHidden achievement = new QuestHidden("Test Achievement", "Achievement Description);`
+```
+QuestHidden achievement = new QuestHidden("Test Achievement", "Achievement Description);
+```
 
 **Adding an achievement to the achievements page:**
 In AchievementsDisplay, makeAchievementsTable()
 
-`Label achievementName = new Label("Test Achievement", skin);
+```
+Label achievementName = new Label("Test Achievement", skin);
 Label achievementDescription = new Label("Lorem ipsum", skin);
-table.add(achievementName);`
-
-
+table.add(achievementName);
+```
 # Testing plan:
 The testing plan is as follow:
 
