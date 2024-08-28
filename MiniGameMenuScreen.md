@@ -1,6 +1,5 @@
 ## Overview
 
-
 The `MiniGameMenuScreen` class presents the user with a menu of mini-games. It allows the user to select among various mini-games—Snake, Flappy Bird, and Underwater Maze—and navigate back to the main menu. This class utilises LibGDX's Scene2D module to manage UI elements and handle user input.
 
 ## Class Definition
