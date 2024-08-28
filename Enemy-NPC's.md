@@ -61,15 +61,15 @@ private static Entity createBaseEnemy(Entity target, EnemyType type) {
 
 ## Testing Plan ##
 ### Sub-Feature Functionalities to be Tested & Validated ###
-* Enemy Creation
-* Enemies show up in the game
-* Animations are loaded correctly
-* Enemy Spawn
-* Enemy NPCs rise from the ground based on player vicinity
-* Player Detection
-* Enemy NPCs correctly detect and react to the player.
-* Combat Initiation
-* Enemy NPCs initiate combat depending on player vicinity.
+- Enemy creation
+- Enemies show up in the game
+- Animations are loaded correctly
+- Enemies spawn correctly
+- Enemy NPCs rise from the ground based on player vicinity
+- Player Detection
+- Enemy NPCs correctly detect and react to the player
+- Combat Initiation
+- Enemy NPCs initiate combat depending on player vicinity.
 
 ### Testing Methods ###
 * Visual Testing through running the game to ensure that: 
