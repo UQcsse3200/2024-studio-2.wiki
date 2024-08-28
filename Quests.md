@@ -3,18 +3,20 @@ The quest system in the game is designed to provide the players with engaging qu
 * **Tasks:** the list of actions that must be undertaken to progress in a quest.
 * **AbstractQuest:** abstract class with variables and methods to supply information about quests, including a list of tasks that can be undertaken in no particular order that upon completion of all tasks will unlock an achievement and mark the quest as complete.
 * **QuestBasic:** a basic quest class that implements AbstractQuest, using all provided methods. 
+* **QuestHidden:** a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
 * **QuestManager:** the controller class that keeps track of quest progression, completion, dialogue and hints, in relation to NPCs, the quest menu and listening for global events (for task names). This will be updated in later sprints to apply rewards upon quest completion.
 * **DialogueKeys:** are map NPCs and quest progression (number of tasks completed) to dialogue arrays (designed to assist players in the progression of quest (through introductory/explanatory messages including quest task hints).
 * **QuestDisplay:** the UI for the quest menu accessed through the pause menu (pressing 'esc' mid-game) or through the quest screen (pressing 'q' mid-game).
 * **QuestPopup:** the UI that prints 'Quest Completed' to the game screen when a quest has been completed.
 * **QuestOverlay:** Represents an overlay that displays quest-related information.
+* **QuestHidden:** a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
+* **AchievementDisplay** Display that contains all of the UI elements of the achievements page
 
 # Quest list (at the end of sprint 1)
 The quests at the end of sprint 1 are mainly designed to test desired functionality, such as events triggering quest progression, completion and summoning the final boss. Throughout the project, these quests will be developed in accordance with the design document found at: [Quest Design Principles](https://docs.google.com/document/d/1wU8tCjtxcwhCAz9ChNnB_ZTt52dNG77u0xnt-aH6nrA/edit#heading=h.kep2koeo5cvc). The 3 quests that are playable in the game at the end of the first sprint are:
 1. **First steps:** a quest designed to get the player used to the movement functionality of the game by listening for whether or not the player has started moving (taken 5 steps). 
 2. **2 Task quest:** a quest designed to get the player used to the movement and attack functionality of the game by listening for whether or not the player has started moving, entered the attack field of any entity and started attacking the said entity. 
 3. **Final Boss:** a quest designed to introduce the player to the final boss, "kangaboss" and to summon him to the map. 
-
 
 
 # Quest Structure:
