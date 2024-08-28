@@ -30,22 +30,37 @@ The following components are being tested as part of the enemy creation and comb
 ### Methods ###
 ```create()```: Initialises the component and sets up event listeners
 
-```animateRunDown()```: Plays the "run_down" animation, likely used when the character is running downwards.
+```animateRunDown()```: Plays the "run_down" animation, likely used when the character is running downwards
 
+```animateRunUp()```: Plays the "run_up" animation, likely used when the character is running upwards
 
-```animateRunUp()```: Plays the "run_up" animation, likely used when the character is running upwards.
+```animateRunLeft()```: Plays the "run_left" animation, likely used when the character is running to the left
 
-```animateRunLeft()```: Plays the "run_left" animation, likely used when the character is running to the left.
+```animateRunRight()```: Plays the "run_right" animation, likely used when the character is running to the right
 
-```animateRunRight()```: Plays the "run_right" animation, likely used when the character is running to the right.
+```animateRunLeftDown()```: Plays the "run_left_down" animation, likely used when the character is running diagonally down to the left
 
-```animateRunLeftDown()```: Plays the "run_left_down" animation, likely used when the character is running diagonally down to the left.
+```animateRunRightDown()```: Plays the "run_right_down" animation, likely used when the character is running diagonally down to the right
 
-```animateRunRightDown()```: Plays the "run_right_down" animation, likely used when the character is running diagonally down to the right.
+```animateRunLeftUp()```: Plays the "run_left_up" animation, likely used when the character is running diagonally up to the left
 
-```animateRunLeftUp()```: Plays the "run_left_up" animation, likely used when the character is running diagonally up to the left.
+```animateRunRightUp()```: Plays the "run_right_up" animation, likely used when the character is running diagonally up to the right
+## Spawn Task ## 
+### Method ###
+```SpawnTask(Vector2 spawnPosition, float spawnDuration)```: Constructor for the SpawnTask class, initialises the task with the spawn position and duration
+```getSpawnPosition()```: Returns the position where the entity will be spawned
 
-```animateRunRightUp()```: Plays the "run_right_up" animation, likely used when the character is running diagonally up to the right.
+```getSpawnDuration()```: Returns the duration of the spawn task
+
+```getElapsedTime()```: Returns the elapsed time since the spawn task started
+
+```getPriority()```: Returns the priority of this task, with higher values indicating higher priority
+
+```start()```: Starts the spawn task, positioning the entity at the spawn location and triggering the "spawnChicken" event
+
+```completeTask()```: Completes the spawn task, stopping it and cleaning up if necessary
+
+```stop()```: Stops the spawn task, cleaning up if necessary. Inherits from DefaultTask. 
 
 
 
