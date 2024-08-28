@@ -4,7 +4,7 @@ Each game will have it's own scoring system. This could include number of apples
 At this stage, specific rewards from the minigame are yet to be determined but may come in the form of statistics, health boost or items.
 
 ## Medals
-Just like sports, there are 3 medals that can be earned from a Mini-Game, Gold, Silver and Bronze. 
+Just like sports, there are 3 medals that can be earned from a Mini-Game; Gold, Silver and Bronze. 
 When you play any Mini-Game, to "win" you should:
 - At least pass each game (get a bronze silver or gold medal)
 - Do as well as possible to get the maximum reward.
