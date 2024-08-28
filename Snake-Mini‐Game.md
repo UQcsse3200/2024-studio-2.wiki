@@ -84,3 +84,6 @@ The `SnakeScreen` class in the Snake mini-game manages the transitions between v
 2. **Gameplay**: The snake moves in the direction specified by the player’s controls.
 3. **Apple Collision**: When the snake’s head collides with an apple, the apple disappears, and a new apple appears randomly.
 4. **Boundary and Self-Collision**: If the snake collides with the screen boundaries or itself, the game ends.
+
+### Sequence Diagram
+<img width="844" alt="Screenshot 2024-08-27 at 12 02 11 PM" src="https://github.com/user-attachments/assets/12dcf5bb-df60-4485-aec3-e0c107eaceea">
