@@ -125,4 +125,8 @@ The MainGameScreen class depends on various components, services, and libraries:
 * Entities: For managing game entities and their components.
 * ForestGameArea and TerrainFactory: For creating the game environment.
 
+### UML
+<img width="888" alt="Screenshot 2024-08-29 at 9 01 42 AM" src="https://github.com/user-attachments/assets/f129f848-113c-4677-bd43-de00c500b2c9">
+
+
 
