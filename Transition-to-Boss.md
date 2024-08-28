@@ -2,7 +2,7 @@
 The transition from regular game to boss functionality covers the event from triggering the spawn of the Final Boss (Kanga), the visual/audio effects during the boss chases, up to the point where both characters hitboxes collide thus triggering the cutscene going into combat with the boss.
 
 # Implementation
-### Triggering the spawn
+## Triggering the spawn
 Listener to detect the event triggering the spawn of Kanga Boss
 ```java
     // Add listener for event which will trigger the spawn of Kanga Boss
@@ -23,8 +23,11 @@ which then calls the method to spawn the boss, with a flag to check whether it h
     }
   }
 ```
+### After completing the required quest, the Kanga Boss will spawn
+![image](https://github.com/user-attachments/assets/a2287590-645e-47d8-a458-2fd44e5096dd)
 
-### Boss Chase
+
+## Boss Chase
 Adding an attribute to specify if NPC entity in class `ChaseTask` and `WanderTask` (used in `AITaskComponent` when creating an NPC)
 ```java
 private final boolean isBoss;
@@ -129,7 +132,10 @@ Then calls the said methods
     heartImage.setScale(1.0f); // Reset to normal scale
   }
 ```
-### Triggering combat
+### The visual effects include the screen corners dimming and health bar beating.
+![image](https://github.com/user-attachments/assets/dd3b3bc0-ee54-40ae-beb9-e8076e4d4cfe)
+
+## Triggering combat
 In `PlayerActions` class, add a listener to listen to the trigger to start combat
 ```java
 entity.getEvents().addListener("startCombat", this::startCombat);
@@ -256,6 +262,8 @@ public class BossCutsceneScreen extends ScreenAdapter {
     ...
 }
 ```
+### The cutscene shows an animation of the Boss NPC sprite, with its name sliding from the sides of the screen.
+![image](https://github.com/user-attachments/assets/af8cde7c-9d14-4183-add8-50fe8256c60c)
 
 # Testing Plan
 The tests done will ensure that:
