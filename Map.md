@@ -8,7 +8,7 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 
 ## UML Diagram
 ![image](https://github.com/user-attachments/assets/de153c87-da49-488f-b0ab-e1a01c10debf)
-This UML class diagram presents four main classes along with their attributes, methods, and relationships: ForestGameArea, GameArea, TerrainLoaderComponent, Component, and TerrainFactory. The UML class diagram provides a detailed description of the collaboration between ForestGameArea and TerrainFactory, showcasing how TerrainLoaderComponent is used to load terrain chunks, thereby illustrating a hierarchical system for creating and managing game areas.
+This UML class diagram presents four main classes along with their attributes, methods, and relationships: `ForestGameArea`, `GameArea`, `TerrainLoaderComponent`, `Component`, and `TerrainFactory`. The UML class diagram provides a detailed description of the collaboration between `ForestGameArea` and `TerrainFactory`, showcasing how `TerrainLoaderComponent` is used to load terrain chunks, thereby illustrating a hierarchical system for creating and managing game areas.
 
 
 ## Orientations
