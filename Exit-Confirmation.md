@@ -33,3 +33,5 @@ The dialog is positioned center on the screen relative to the width and height.
 
 - **Dialog Display**:
 The dialog box opens up when the exit button on start screen is clicked.
+# Visual
+![image](https://github.com/user-attachments/assets/ca61f78b-df7c-4421-a35d-864abc31c02a)
