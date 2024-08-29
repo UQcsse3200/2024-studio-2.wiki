@@ -1,3 +1,4 @@
+```java
 @ExtendWith(GameExtension.class)
 class ProximityComponentTest {
 
@@ -88,4 +89,4 @@ class ProximityComponentTest {
     // Verify that the "walk" animation starts after the "spawn" animation ends
     verify(animationRenderComponent).startAnimation("walk");
   }
-}
+}```
