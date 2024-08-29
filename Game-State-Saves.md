@@ -7,7 +7,7 @@ The game will make use of saving and loading for various features, including set
 * [**GameState**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/GameState.java) - Contains all non run-shared save file data structs as members.
 * [**Achievements**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/Achievements.java) - Contains all run-shared save file data structs as members.
 * [**SaveHandler**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/SaveHandler.java) - Handles saving and loading of GameState as JSON files.
-
+* [**SaveHandler**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/data/Quests.java) - Serializes quest data to and from JSON.
 # Usage
 
 Add your data struct as a static field in GameState/Achie
