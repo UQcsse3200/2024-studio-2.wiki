@@ -62,16 +62,17 @@ You can use the navigation bar on the right to find the page you're looking for.
     * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
     * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
     * [Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)- This includes the Apple, grid, Snake and SnakeGame renderer.
-        * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
-        * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
-        * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
-        * [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
-        * [Snake Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
-        * [Snake Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
-        * [Snake Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
-        * [Direction Enum](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
-        * [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
-        * [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
+        * Key classes
+        * _[SnakeScreen]_(https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
+        * _[MiniGameMenuScreen]_(https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
+        * _[EndSnakeScreen]_(https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
+        * _[Apple Component]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
+        * _[Snake Component]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
+        * _[Snake Game]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
+        * _[Snake Grid]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
+        * _[Direction Enum]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
+        * _[Grid]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
+        * _[Grid-cell]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
 
     * Testing Plan
 * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
