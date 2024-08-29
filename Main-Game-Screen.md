@@ -128,7 +128,7 @@ The MainGameScreen class depends on various components, services, and libraries:
 ### UML
 <img width="888" alt="Screenshot 2024-08-29 at 9 01 42 AM" src="https://github.com/user-attachments/assets/f129f848-113c-4677-bd43-de00c500b2c9">
 
-### Simple ideal Storyboard
+### Example of Simple Storyboards
 
 [3200 storyboards.pdf](https://github.com/user-attachments/files/16791791/3200.storyboards.pdf)
 
