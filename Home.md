@@ -23,6 +23,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Inventory](Inventory)
   * [Items](Items)
   * [Effects](Effects)
+  * [Test Plan](Item-and-Inventory-Test-Plan)
 * [Service Locator](Service-Locator)
 * [Event Service](Eventservice)
 * [Overlays](Overlays)
