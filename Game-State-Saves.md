@@ -48,19 +48,21 @@ If data that you add is non-primitive (eg. ArrayList), you may need to manually 
 # QA Testing
 **1. Functionality Testing:**
 
-To test the functionality and UI of the inventory and items we have a planned procedure to test the game feature implemented:
-* Run game
-* Walk towards items until (expected value is to have a pop-up screen informing player can pick up the item by pressing "P" once player is in pick up range of the item)
-* Click on "E" to open the inventory window and click on a few slots (slots will have a click effect but will not do anything)
+To test the functionality of saves, we have a step by step process described below:
+* Input default quest data (manually or automated depending on application)
+* Complete tasks as displayed on the quest menu
+* Ensure that tasks proceed properly based on their associated events
 
 **2. Usability Testing:**
 
-* Check that the Inventory display is clear with each item slot being separated properly.
-* Test that items are displayed clearly on screen and the pop-up when moving close to the item provides a helpful message.
+* Check that the quest overlay accurately reflects the tasks required for completion
+* For development, ensure that serialization remains clear for all save data.
 
 **3. Performance Testing:**
 
-* Ensure the inventory is toggled without lag, and that items can be rendered and picked up without lag.
+* Ensure that saving and loading JSON files with large amounts of data does not lag the game.
+
+These processes will be expanded upon as saves are integrated into more features.
 
 # UML Diagram
 
