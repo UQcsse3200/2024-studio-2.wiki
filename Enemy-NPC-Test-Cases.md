@@ -49,7 +49,7 @@ The following components are being tested as part of the enemy creation and comb
 ```animateRunLeftUp()```: Plays the "run_left_up" animation, likely used when the character is running diagonally up to the left
 
 ```animateRunRightUp()```: Plays the "run_right_up" animation, likely used when the character is running diagonally up to the right
-## Spawn Task ## 
+# Spawn Task #
 ### Method ###
 [View Spawn Task Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Spawn-Task-Tests)
 
