@@ -84,7 +84,7 @@ The following components are being tested as part of the enemy creation and comb
 
 # ProximityComponent #
 ### Methods ###
-[View ProximityComponent Tests](https://github.com/UQcsse3200/2024-studio-2/commit/8b50840557142d7b525652fd006742f4c8c2a406)
+[View ProximityComponent Tests](source/core/src/test/com/csse3200/game/components/ProximityComponentTest.java)
 
 ```ProximityComponent()```: Constructor for the ProximityComponent
 
