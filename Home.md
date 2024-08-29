@@ -64,15 +64,15 @@ You can use the navigation bar on the right to find the page you're looking for.
     * [Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)- This includes the Apple, grid, Snake and SnakeGame renderer.
         * Key classes
         * [_SnakeScreen_](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
-        * _[MiniGameMenuScreen]_(https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
-        * _[EndSnakeScreen]_(https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
-        * _[Apple Component]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
-        * _[Snake Component]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
-        * _[Snake Game]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
-        * _[Snake Grid]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
-        * _[Direction Enum]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
-        * _[Grid]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
-        * _[Grid-cell]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
+        * [_MiniGameMenuScreen_](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
+        * [_EndSnakeScreen_](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
+        * [_Apple Component_](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
+        * [_Snake Component_](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
+        * [_Snake Game_](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
+        * [_Snake Grid_](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
+        * [_Direction Enum_](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
+        * [_Grid_](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
+        * [_Grid-cell_](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
 
     * Testing Plan
 * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
