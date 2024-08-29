@@ -9,7 +9,9 @@ The speed component of Enemy NPC's is altered in the declaration of the enemy in
 * On entity spawn: In enemyFactory, when entity is spawned, methods are called to update the entity instance speed.
 
 # Example Usage of update speed:
+```java
 public class EnemyFactory {
   public static Entity createChicken(Entity target) {
     BaseEntityConfig config = NPCConfigs.chicken;
     chicken.getComponent(PhysicsMovementComponent.class).changeMaxSpeed(new Vector2(config.speed, config.speed));
+```
