@@ -32,5 +32,4 @@ To clear saves:
 ``` Java
   SaveHandler.delete(GameState.class, "saves");
 ```
-
-![save](https://github.com/user-attachments/assets/26fd7ae8-c848-497d-81e3-23712686201c)
+![save](https://github.com/user-attachments/assets/1d1c74a1-a662-4e9a-bf53-d682c7c92a76)
