@@ -69,7 +69,7 @@ The following components are being tested as part of the enemy creation and comb
 
 ```stop()```: Stops the spawn task, cleaning up if necessary. Inherits from DefaultTask. 
 
-## ProximityComponent ##
+# ProximityComponent #
 ### Methods ###
 [View ProximityComponent Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/ProximityComponent-Tests)
 
@@ -79,7 +79,7 @@ The following components are being tested as part of the enemy creation and comb
 
 ```setupSpawnAnimation(Entity entity)```: Sets up the spawn animation for the given entity.
 
-## Touch Attack Component ##
+# Touch Attack Component ##\
 ### Methods ###
 [View Touch Attack Component Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/TouchAttackComponent-Tests)
 
