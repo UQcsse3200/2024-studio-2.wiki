@@ -37,13 +37,7 @@ To clear saves:
 If data that you add is non-primitive (eg. ArrayList), you may need to manually serialize the class by implementing JSON.Serialize. Please see [here](https://libgdx.com/wiki/utils/reading-and-writing-json) for more information.
 
 # Unit Testing
-- The base `AbstractItem` class is extensively unit tested for each method.
-- The base `Inventory` class (and hence `InventoryInterface`) is also extensively unit tested per method.
-- The `ConsumableItem` class is extensively unit tested for each method.
-- The `AbstractFood` and it's concrete subclasses are tested method-wise.
-- The `AbstractPotion` and it's concrete subclasses are tested method-wise.
-- The `ItemFactory` and `ItemProximityTask` are tested. In particular, we check that an item triggers the creation a chat overlay when a player is positioned close to it, and does not when far away.
-
+TBC
 
 # QA Testing
 **1. Functionality Testing:**
