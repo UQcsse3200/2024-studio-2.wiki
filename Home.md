@@ -63,7 +63,7 @@ You can use the navigation bar on the right to find the page you're looking for.
     * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
     * [Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)- This includes the Apple, grid, Snake and SnakeGame renderer.
         * Key classes
-        * _[SnakeScreen]_(https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
+        * [_SnakeScreen_](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
         * _[MiniGameMenuScreen]_(https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
         * _[EndSnakeScreen]_(https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
         * _[Apple Component]_(https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
