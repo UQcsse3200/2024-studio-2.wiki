@@ -33,3 +33,7 @@ The combat screen is the screen that will be loaded when players are required to
 
 _Rough Wireframe Design for Combat Screen_
 ![image](https://github.com/user-attachments/assets/9bafbdbd-3c2b-4988-90e1-d4fda5a888d3)
+
+## Video Testing
+* [Loading Combat Screen from Main Screen](https://imgur.com/i1GCkSz)
+* [Combat Screen Activation at Enemy Contact](https://imgur.com/HLjX46k)
