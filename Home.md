@@ -59,8 +59,9 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Test cases: Help button](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu):
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
 * Mini-Games
-    * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
     * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
+    * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
+    * [Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)- This includes the Apple, grid, Snake and SnakeGame renderer.
         * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
         * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
         * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
@@ -71,7 +72,7 @@ You can use the navigation bar on the right to find the page you're looking for.
         * [Direction Enum](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
         * [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
         * [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
-        * [Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)- This includes the Apple renderer, grid renderer, SnakeGame renderer and the Snake renderer.
+
     * Testing Plan
 * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
 * [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss)
