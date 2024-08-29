@@ -89,4 +89,16 @@ The following components are being tested as part of the enemy creation and comb
 
 ```onCollisionStart```: Handles the "collisionStart" event
 
+## Enemy Factory Tests ##
+### Methods ###
+[View Enemy factory Tests](https://github.com/UQcsse3200/2024-studio-2/commit/ae13c93a92c1889dc0a95e6270f54ff29ba317c9)
+
+```CreateMonkey()```: Creates monkey entity
+
+```createchicken()```: Creates chicken entity
+
+```createFrog```: Creates Frog entity
+
+```createBaseEnemy```: Creates Base Enemy
+
 
