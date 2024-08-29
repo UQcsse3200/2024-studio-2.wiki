@@ -10,7 +10,8 @@ The game will make use of saving and loading for various features, including set
 
 # Usage
 
-Add your data struct as a static field in GameState/Achievements and instantiate it:
+Add your data struct as a static field in GameState/Achie
+vements and instantiate it:
 ``` Java
 public class GameState {
     public static EnvironmentVariables env = new EnvironmentVariables();
@@ -32,4 +33,5 @@ To clear saves:
 ``` Java
   SaveHandler.delete(GameState.class, "saves");
 ```
-> <img width="699" alt="uml" src="https://github.com/user-attachments/assets/6c742e47-7319-48fd-b5f4-03f5b80798ec">
+
+> <img width="699" alt="uml" src="https://github.com/user-attachments/assets/b538fc1c-beb9-445f-8f2c-f8c8f2b89ea3">
