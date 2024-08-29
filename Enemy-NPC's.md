@@ -73,9 +73,10 @@ private static Entity createBaseEnemy(Entity target, EnemyType type) {
 
 ### Testing Methods ###
 * Visual Testing through running the game to ensure that: 
-  * Enemy NPCs have spawned correctly
-  * Animations and textures have loaded
-  * Combat is initiated as expected
+  * Enemy NPCs have spawned in the correct locations.
+  * Animations and textures have loaded for the monkey, chicken and frog.
+  * Combat is initiated when a player collides with an enemy.
+  * Run task makes the owner (monkey) run from player.
 
 * JUnit Tests to cover entity behaviour and event triggers (see [Enemy NPC Test Cases](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Test-Cases))
 
