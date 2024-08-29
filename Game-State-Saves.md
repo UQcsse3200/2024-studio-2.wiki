@@ -36,4 +36,32 @@ To clear saves:
 
 If data that you add is non-primitive (eg. ArrayList), you may need to manually serialize the class by implementing JSON.Serialize. Please see [here](https://libgdx.com/wiki/utils/reading-and-writing-json) for more information.
 
+# Unit Testing
+- The base `AbstractItem` class is extensively unit tested for each method.
+- The base `Inventory` class (and hence `InventoryInterface`) is also extensively unit tested per method.
+- The `ConsumableItem` class is extensively unit tested for each method.
+- The `AbstractFood` and it's concrete subclasses are tested method-wise.
+- The `AbstractPotion` and it's concrete subclasses are tested method-wise.
+- The `ItemFactory` and `ItemProximityTask` are tested. In particular, we check that an item triggers the creation a chat overlay when a player is positioned close to it, and does not when far away.
+
+
+# QA Testing
+**1. Functionality Testing:**
+
+To test the functionality and UI of the inventory and items we have a planned procedure to test the game feature implemented:
+* Run game
+* Walk towards items until (expected value is to have a pop-up screen informing player can pick up the item by pressing "P" once player is in pick up range of the item)
+* Click on "E" to open the inventory window and click on a few slots (slots will have a click effect but will not do anything)
+
+**2. Usability Testing:**
+
+* Check that the Inventory display is clear with each item slot being separated properly.
+* Test that items are displayed clearly on screen and the pop-up when moving close to the item provides a helpful message.
+
+**3. Performance Testing:**
+
+* Ensure the inventory is toggled without lag, and that items can be rendered and picked up without lag.
+
+# UML Diagram
+
 > <img width="699" alt="uml" src="https://github.com/user-attachments/assets/b538fc1c-beb9-445f-8f2c-f8c8f2b89ea3">
