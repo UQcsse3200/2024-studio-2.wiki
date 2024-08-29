@@ -34,4 +34,6 @@ To clear saves:
   SaveHandler.delete(GameState.class, "saves");
 ```
 
+If data that you add is non-primitive (eg. ArrayList), you may need to manually serialize the class by implementing JSON.Serialize. Please see [here](https://libgdx.com/wiki/utils/reading-and-writing-json) for more information.
+
 > <img width="699" alt="uml" src="https://github.com/user-attachments/assets/b538fc1c-beb9-445f-8f2c-f8c8f2b89ea3">
