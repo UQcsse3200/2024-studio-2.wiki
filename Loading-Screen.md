@@ -12,6 +12,21 @@ public LoadingDisplay() {
     progressBar.setValue(0);
 }
 ```
+Then creating label and positioning the progress bar:
+``` Java
+private void addActors() {
+    table = new Table();
+    table.setFillParent(true);
+
+    loadingLabel = new Label("Loading...", skin);
+
+    table.add(loadingLabel).expandX().padTop(50);
+    table.row();
+    table.add(progressBar).width(300).padTop(20);
+
+    stage.addActor(table);
+}
+```
 # Testing 
 ### Test Cases
 
