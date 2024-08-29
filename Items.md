@@ -4,9 +4,8 @@ All items are subclasses of the **[Abstract Item](Abstract-Item)** class - read 
 
 Another important concept to understand when using items and implementing new items is the **[ItemUsageContext](Item-Usage-Context)** class (essentially a wrapper around all possible inputs required to use an item). Please read through that page before attempting to use/add any new concrete items.
 
-Other **abstract** subclasses of [Abstract Item](Abstract-Item) include:
-- [Consumable Items](Consumable-Item)
-- 
+Other **abstract** subclasses of [Abstract Item](Abstract-Item) include [Consumable Items](Consumable-Item)
+
 
 **Concrete** subclasses (actual in-game items) include:
 - TBC etc....
