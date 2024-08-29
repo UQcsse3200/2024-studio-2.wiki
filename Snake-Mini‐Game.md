@@ -44,7 +44,7 @@ Snake after consuming some apples
 
 <img width="131" alt="Screenshot 2024-08-28 at 11 38 31 PM" src="https://github.com/user-attachments/assets/70c79c2e-ceb7-4242-a6bb-fafc7acd9fe2">
 
-Refer to the Score and Medals Wiki for a more detailed explanation of how it works. Here's the link: https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals
+Refer to the Score and Medals Wiki for a more detailed explanation of how it works. Here's the link: [View Medals and Scoring Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
 
 ### Apple Component
 
@@ -69,7 +69,7 @@ The `GridCell` class is an important component of the Snake mini-game, represent
 
 The `SnakeGrid` class is a designed specifically for the Snake mini-game. This extends the general `Grid` class and provides additional functionality such as checking for collisions and having grid positions for rendering.
 
-Refer to the Renderers Wiki for a more detailed explanation of how each of the apple, snake, grid and SnakeGame renderers works. Here's the link: https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components
+Refer to the Renderers Wiki for a more detailed explanation of how each of the apple, snake, grid and SnakeGame renderers works. Here's the link: [View Renderers Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)
 
 ## Visuals
 
@@ -118,3 +118,6 @@ This colour-coding helps players visually identify their performance level at th
 
 ### UML Diagram
 <img width="620" alt="Screenshot 2024-08-29 at 10 57 45 AM" src="https://github.com/user-attachments/assets/0e5e5159-0152-4e5c-9575-10a56eda1c4f">
+
+### Testing Plans
+For a comprehensive overview of the testing approach, including details on the classes that have been tested as well as those that remain to be tested, please refer to the [Testing Plan Wiki]()
