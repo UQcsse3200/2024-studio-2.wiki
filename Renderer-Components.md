@@ -2,7 +2,7 @@
 
 ### Overview
 
-In the Snake mini-game, rendering is a crucial aspect, as it ensures that various game elements, such as the grid, apple, and snake, are visually represented on the screen. The game uses multiple renderer classes, each responsible for drawing specific components. These components utilise the `SpriteBatch` from LibGDX to draw textures onto the screen. 
+In the Snake mini-game, rendering is a crucial aspect, as it ensures that various game elements, such as the apple, grid, and snake, are visually represented on the screen. The game uses multiple renderer classes, each responsible for drawing specific components. These components utilise the `SpriteBatch` from LibGDX to draw textures onto the screen. 
 
 ### 1. `AppleRenderer`
 
@@ -60,5 +60,5 @@ Rendered Element: The entire game screen, including the grid, snake, apple, and 
 - **`unloadAssets()`**: Unloads the assets used in the game to free resources.
 - **`dispose()`**: Disposes of resources used by the renderer, including textures and the SpriteBatch.
 
-## UML Diagram for Rendering
+## UML Diagram for Apple, grid, snake and SnakeGame Rendering
 <img width="758" alt="Screenshot 2024-08-29 at 10 56 54 AM" src="https://github.com/user-attachments/assets/260aaa43-1a0e-4dd0-a95c-723a575c97a5">
