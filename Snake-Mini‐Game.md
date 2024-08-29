@@ -113,3 +113,6 @@ This colour-coding helps players visually identify their performance level at th
 
 ### Sequence Diagram
 <img width="844" alt="Screenshot 2024-08-27 at 12 02 11 PM" src="https://github.com/user-attachments/assets/12dcf5bb-df60-4485-aec3-e0c107eaceea">
+
+### UML Diagram
+<img width="620" alt="Screenshot 2024-08-29 at 10 57 45 AM" src="https://github.com/user-attachments/assets/0e5e5159-0152-4e5c-9575-10a56eda1c4f">
