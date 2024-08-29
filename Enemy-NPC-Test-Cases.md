@@ -1,7 +1,8 @@
 The following components are being tested as part of the enemy creation and combat feature:
+# Enemy NPC Factory Tests #
+[View Enemy Factory Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Factory-Test)
 ## Chicken Animation Controller: ##
 ### Methods ### 
-[View Chicken Animation Controller Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Chicken-Animation-Controller-Tests)
 
 ```create()```: Initialises the component and sets up event listeners
 
@@ -15,9 +16,8 @@ The following components are being tested as part of the enemy creation and comb
 
 ```animateWanderRight()```: Plays the "walk" animation and flips the sprite to face right
 
-## Frog Animation Controller: ## 
+## Frog Animation Tests: ## 
 ### Methods ###
-[View Frog Animation Controller Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Frog-Animation-Controller-Tests)
 
 ```create()```: Initialises the component and sets up event listeners
 
@@ -29,9 +29,8 @@ The following components are being tested as part of the enemy creation and comb
 
 ```animateChaseRight()```: Plays the "angry_float" animation and flips the sprite to face right
 
-## Monkey Animation Controller: ## 
+## Monkey Animation Tests: ## 
 ### Methods ###
-[View Monkey Animation Controller Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Monkey-Animation-Controller-Tests)
 
 ```create()```: Initialises the component and sets up event listeners
 
