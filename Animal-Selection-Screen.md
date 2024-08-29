@@ -73,6 +73,7 @@ AnimalSelectionScreen selectionScreen = new AnimalSelectionScreen(game);
 game.setScreen(selectionScreen);
 ```
 
+![Animal Selection Screen](https://github.com/user-attachments/assets/ca35c13f-2980-4109-a94b-00a06bb7b80e)
 
 
 
