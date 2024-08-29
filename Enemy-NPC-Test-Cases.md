@@ -1,6 +1,6 @@
 The following components are being tested as part of the enemy creation and combat feature:
 # Enemy NPC Factory Tests #
-[View Enemy Factory Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Factory-Test)
+[View Enemy Factory Tests](https://github.com/UQcsse3200/2024-studio-2/commit/ae13c93a92c1889dc0a95e6270f54ff29ba317c9)
 ## Chicken Animation Controller: ##
 ### Methods ### 
 
@@ -88,17 +88,3 @@ The following components are being tested as part of the enemy creation and comb
 ```create()```: Creates the component and sets up event listeners
 
 ```onCollisionStart```: Handles the "collisionStart" event
-
-## Enemy Factory Tests ##
-### Methods ###
-[View Enemy factory Tests](https://github.com/UQcsse3200/2024-studio-2/commit/ae13c93a92c1889dc0a95e6270f54ff29ba317c9)
-
-```CreateMonkey()```: Creates monkey entity
-
-```createchicken()```: Creates chicken entity
-
-```createFrog```: Creates Frog entity
-
-```createBaseEnemy```: Creates Base Enemy
-
-
