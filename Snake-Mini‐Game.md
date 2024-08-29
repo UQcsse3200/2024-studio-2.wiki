@@ -69,6 +69,8 @@ The `GridCell` class is an important component of the Snake mini-game, represent
 
 The `SnakeGrid` class is a designed specifically for the Snake mini-game. This extends the general `Grid` class and provides additional functionality such as checking for collisions and having grid positions for rendering.
 
+Refer to the Renderers Wiki for a more detailed explanation of how each of the apple, snake, grid and SnakeGame renderers works. Here's the link: https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components
+
 ## Visuals
 
 The `SnakeScreen` class in the Snake mini-game manages the transitions between various game states, such as restarting the game or exiting to the menu. The `SnakeScreen` ensures that the Snake mini-game is presented to the player, providing them a smooth and engaging gameplay experience. Look at the images for references:
