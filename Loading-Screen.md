@@ -1,4 +1,4 @@
-## **Overview/Description** 
+### **Overview/Description** 
 The Loading Display is a critical user interface element during the transition between game screen, particularly when loading game resources or levels. It provides players with a visual indication of the game's progress.
 
 ### Features:
