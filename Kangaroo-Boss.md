@@ -142,4 +142,5 @@ To ensure that Kanga operates as expected, the following aspects are tested:
 * **Combat Transition:** Confirming that the game transitions smoothly from exploration or chase to combat when engaging with Kanga.
 
 # UML
+<img width="701" alt="image" src="https://github.com/user-attachments/assets/b3c7b49b-c09a-42a9-856e-d7a0b4626fb9">
 
