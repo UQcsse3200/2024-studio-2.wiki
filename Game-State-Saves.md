@@ -37,7 +37,8 @@ To clear saves:
 If data that you add is non-primitive (eg. ArrayList), you may need to manually serialize the class by implementing JSON.Serialize. Please see [here](https://libgdx.com/wiki/utils/reading-and-writing-json) for more information.
 
 # Unit Testing
-TBC
+- SaveHandlerTest covers read, write and deletion and ensures all of these methods work as intended.
+- Unit testing for the Quests struct serialization as well as additional save/load testing is performed in QuestManagerTest.
 
 # QA Testing
 **1. Functionality Testing:**
