@@ -8,6 +8,6 @@ Progress Bar: A progress bar visually presents the loading resource status. It g
 ### Test Cases
 
 
-[Test cases for help button](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing:-Loading-Display)
+[Test cases for loading display](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing:-Loading-Display)
 
 
