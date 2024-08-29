@@ -5,13 +5,13 @@ The Loading Display is a critical user interface element during the transition b
 Progress Bar: A progress bar visually presents the loading resource status. It gradually fills up as resources of next screen are loaded, giving player a clear indication of how much time remains before the game is ready.
 # Implementation:
 We firstly initialize the Progress Bar with start value and min value at 0, maximum value at 1 with step size = 0.01f
-'''Java
+``` Java
 public LoadingDisplay() {
     progress = 0;
     progressBar = new ProgressBar(0, 1, 0.01f, false, skin);
     progressBar.setValue(0);
 }
-'''
+```
 # Testing 
 ### Test Cases
 
