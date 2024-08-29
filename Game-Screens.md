@@ -11,6 +11,8 @@ Within the base game, there are 3 screens: Main Menu Screen, Main Game Screen, a
 
 Screens can also be split into different Game Areas which can be used to create different levels and areas. Read more [here](./Game-Areas)!
 
+Upon winning or losing the game the user is switched to a game over screen. This is an adaptation of the Main Menu screen which allows the user to exit, giving the game a win condition. The Game Over screen is split into game win or game lose depending on the outcome of combat.
+
 # Usage
 
 ## Add a new screen 
