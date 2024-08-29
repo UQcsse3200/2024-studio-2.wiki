@@ -22,7 +22,7 @@ To save all fields in GameState:
 ``` Java
   SaveHandler.save(GameState.class, "saves");
 ```
-Save files are currently saved to "<projectlocaldir>/assets/", consistent with the libgdx local file default.
+Save files are currently saved to "<projectlocaldir>/assets/", consistent with the libgdx local file default. Check the javadocs of GameState to see exactly where you should save your data files to.
 
 To load all fields in GameState:
 ``` Java
