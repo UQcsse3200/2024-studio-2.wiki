@@ -13,7 +13,7 @@ Screens can also be split into different Game Areas which can be used to create 
 
 Upon winning or losing the game the user is switched to a game over screen. This is an adaptation of the Main Menu screen which allows the user to exit, giving the game a win condition. The Game Over screen is split into game win or game lose depending on the outcome of combat.
 
-<p align="center">
+<p display="flex" align="center" justify-content="center">
 <img src="https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/GameOverWin.png" width="500">
 <img src="https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/GameOverLose.png" width="500">
 </p>
