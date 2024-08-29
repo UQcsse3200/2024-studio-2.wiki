@@ -62,5 +62,5 @@ These processes will be expanded upon as saves are integrated into more features
 # UML Diagram
 
  <img width="699" alt="uml" src="https://github.com/user-attachments/assets/b538fc1c-beb9-445f-8f2c-f8c8f2b89ea3">
->Note: the green unlock symbol means public, the orange key means protected and the red lock means private.
->the little hats on the (f) means final variable and, the star on the (f) means static variable
+> Note: the green unlock symbol means public, the orange key means protected and the red lock means private.
+> the little hats on the (f) means final variable and, the star on the (f) means static variable
