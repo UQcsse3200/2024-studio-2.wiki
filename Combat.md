@@ -5,7 +5,8 @@ The combat functionality of the game will handle fight or combat sequences betwe
 This section covers how a combat screen is triggered and resolved. This example will use The interaction between `Player` and default game `Entity` `Ghost` and will reference from the simplified UML class diagram below:
 
 
-![image](https://github.com/user-attachments/assets/6305557b-1758-4303-bc98-d51c04765620)
+![UML_Animals](https://github.com/user-attachments/assets/fa51bda4-c34c-448a-b287-cc72b1c43b5d)
+
 
 The sequence of events is as followed:
 * The [event system](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System) is used to trigger an event `"startCombat"` that signals the start of moving over to the Combat Screen. The trigger `"startCombat"` is attached to the `TouchAttackComponent` that the `Ghost` has as a component by default
