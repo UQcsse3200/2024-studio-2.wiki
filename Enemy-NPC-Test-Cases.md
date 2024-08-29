@@ -51,7 +51,7 @@ The following components are being tested as part of the enemy creation and comb
 ```animateRunRightUp()```: Plays the "run_right_up" animation, likely used when the character is running diagonally up to the right
 # Spawn Task #
 ### Method ###
-[View Spawn Task Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Spawn-Task-Tests)
+[View Spawn Task Tests](https://github.com/UQcsse3200/2024-studio-2/commit/a099b5126306ee7e824eb8df84633a415128201c)
 
 ```SpawnTask(Vector2 spawnPosition, float spawnDuration)```: Constructor for the SpawnTask class, initialises the task with the spawn position and duration
 
