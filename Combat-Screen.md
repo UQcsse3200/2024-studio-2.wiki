@@ -1,4 +1,12 @@
-The combat functionality of the game will handle fight or combat sequences between players and enemies. 
+# Overview
+Upon collision with an enemy, a new instance of `CombatScreen` is created in the `GdxGame` class, with the `player` and `enemy` (as instances of the `Entity` class) involved in the collision being passed in.
+
+An instance of `CombatScreen` is created with the following components:
+* `CombatArea` (extends `GameArea`)
+* `CombatActions` (extends `Component`): contains listeners and corresponding functions to handle combat related events. At the moment, this is just used to exit the combat screen back to the main game screen.
+* `CombatExitDisplay` (extends `UIComponent`): contains buttons set up as triggers to exit the combat screen.
+* `CombatEnvironmentDisplay` (extends `UIComponent`): intialises the background image of the combat screen.
+* `CombatStatsDisplay` (extends `UIComponent`): _temporary_ non-interactive display of the player and enemy's stats. Will hopefully later be developed to contain the UI of the combat stats.
 
 ## Entering Combat Sequence of Events
 
