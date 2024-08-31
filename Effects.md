@@ -37,3 +37,10 @@ public class HealEffect implements AbstractEffect {
 * **Modularity: ** The AbstractEffect interface promotes modular design, allowing effects to be easily created, reused, and combined.
 * **Extendibility:** New effects can be created by implementing the AbstractEffect interface, offering great flexibility in defining item behaviors.
 * **Documentation: ** The getDescription() method ensures that each effect can provide useful information for both developers and players.
+
+**Subclasses**
+The following subclasses that inherit from Effects are:
+- [Healing Effects](Healing-Effects)
+- [Feeding Effects](Feeding-Effects)
+- [Defence Effects](Defence-Effects)
+- [Attack Effects](Attack-Effects)
