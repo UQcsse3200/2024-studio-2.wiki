@@ -38,7 +38,7 @@ public class HealEffect implements AbstractEffect {
 * **Extendibility:** New effects can be created by implementing the AbstractEffect interface, offering great flexibility in defining item behaviors.
 * **Documentation: ** The getDescription() method ensures that each effect can provide useful information for both developers and players.
 
-# **Subclasses**
+## **Subclasses**
 The following subclasses that inherit from Effects are:
 - [Healing Effects](Healing-Effects)
 - [Feeding Effects](Feeding-Effects)
