@@ -57,7 +57,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Exit confirmation](https://github.com/UQcsse3200/2024-studio-2/wiki/Exit-Confirmation)
   * [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
   * [Test cases: Help button](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu):
-* [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
+* [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
 * Mini-Games
     * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
     * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
