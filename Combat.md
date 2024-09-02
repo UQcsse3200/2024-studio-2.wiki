@@ -27,7 +27,7 @@ In the event that an item is used, the player moves first.
 
 ## Fight 
 The player and it's opponents can perform one of four battle actions:
-1. **Attack**: an action to reduce the opponent's health. Attacks may be immediate (current turn) or delayed (future turn). The damage dealt depends on the user's _strength stat_.
+1. **Attack**: an action to reduce the opponent's health. The damage dealt depends on the user's _strength stat_.
 2. **Block**: an action to reduce the damage taken by an opponent's attack. The percentage of damage mitigated depends on the user's _defense stat_.
 3. **Dodge**: an action to reduce the damage taken by an opponent's attack and increase the strength of the user's attack the next turn. The probability of success depends on both the user's _speed stat_ and the strength of the attack. If the move fails then the user takes more damage.
 4. **Special**: an action that is unique to each animal or boss and considered their "best" move. Uses of a special move in battle may be limited and/or require certain conditions to be met. Examples include: status effects, temporary increase to user's stats, a combo move, etc.
