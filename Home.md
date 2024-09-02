@@ -58,6 +58,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
   * [Test cases: Help button](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu):
 * Combat
+  * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
   * [Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
   * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
 * Mini-Games
