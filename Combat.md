@@ -42,7 +42,7 @@ Items which are used in battle are permanently consumed.
 # Victory
 If a player successfully defeats an enemy or boss, then they receive xp which is commensurate with the strength of their enemy (see Experience System). Enemies may also drop an item that is added to the player's inventory. In the case of defeating a kingdom's boss, the player progresses to the next kingdom.
 
-The defeated enemy despawns from the game world.
+The defeated enemy is converted to a friendly NPC.
 
 # Defeat
 If a player is defeated in battle, then there should be some sort of penalty (expand on this).
