@@ -21,9 +21,9 @@ On initiating combat, a new screen appears showing sprites for the player and th
 1. **Fight**: attack or defend against the enemy
 3. **Item**: use an item to either buff the player's stats or heal their health
 
-The player and its opponent can only choose one turn (or action) at a time (turn-based combat). If a fight action is chosen, then the individual with the higher speed stat moves first. In the event that an item is used, the user moves first. 
+The player and its opponent can only choose one turn (or action) at a time (turn-based combat). If a fight action is chosen, then the individual with the higher speed stat moves first. Enemies and bosses can only choose fight actions.
 
-Enemies and bosses can only choose fight actions.
+In the event that an item is used, the player moves first. 
 
 ## Fight 
 The player and it's opponents can perform one of four battle actions:
