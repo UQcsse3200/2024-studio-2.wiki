@@ -40,7 +40,7 @@ A single item can be used during each turn of battle. This can be an item which 
 Items which are used in battle are permanently consumed.
 
 # Victory
-If a player successfully defeats an enemy or boss, then they receive xp which is commensurate with the strength of their enemy. Enemies may also drop an item that is added to the player's inventory. In the case of defeating a kingdom's boss, the player progresses to the next kingdom.
+If a player successfully defeats an enemy or boss, then they receive xp which is commensurate with the strength of their enemy (see Experience System). Enemies may also drop an item that is added to the player's inventory. In the case of defeating a kingdom's boss, the player progresses to the next kingdom.
 
 The defeated enemy despawns from the game world.
 
