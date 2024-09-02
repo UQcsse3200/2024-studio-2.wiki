@@ -37,7 +37,7 @@ See the Combat System for more details.
 ### Restraints on Battle Actions
 Every animal (whether player, enemy or boss) has between 2-4 moves. At least one of these moves is an attack move. It is possible for an animal to have multiple of a move type, such as attack.
 
-Special moves should be seen as "rare" and something that only high-level enemies have. The player character does not start with a special move, but instead unlocks it by leveling to a high-enough level. Only bosses are capable of having more than one special move.
+Special moves should be seen as "rare" and something that only high-level enemies have. The player character does not start with a special move, but instead unlocks it by leveling up to a high-enough level. Only bosses are capable of having more than one special move.
 
 ## Item
 A single item can be used during each turn of battle. This can be an item which heals the player's health (like a potion) or it may be an item which temporarily raises one or more of the player's stats (such as their strength).
