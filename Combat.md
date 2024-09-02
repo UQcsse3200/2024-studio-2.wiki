@@ -33,7 +33,7 @@ The player and it's opponents can perform one of four battle actions:
 See the Combat System for further details.
 
 ## Item
-A single item can be used during each turn of battle. This can be an item which heals the player's health (like a potion) or it may be an item which temporarily raises one or more of the player's stats (like their strength).
+A single item can be used during each turn of battle. This can be an item which heals the player's health (like a potion) or it may be an item which temporarily raises one or more of the player's stats (such as their strength).
 
 Items which are used in battle are permanently consumed.
 
