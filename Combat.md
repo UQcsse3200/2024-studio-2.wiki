@@ -3,7 +3,7 @@ In each kingdom, the player has to engage in combat with enemy NPCs and (mini-)b
 The victor of a battle will be decided by whoever makes their opponent run out of health points (HP) first.
 
 # Statistics
-All animals (whether player, enemy or boss) have statistics which are indicative of their overall strength and their affinity to certain strategies.
+All animals (whether player, enemy or boss) have statistics which are indicative of their overall strength and their affinity to certain strategies. For enemy's statistics, there will be a slight randomness for each statistic of 10%.
 
 * **Health**: an animal endures more hits.
 * **Strength**: an animal deals more damage with each attack.
