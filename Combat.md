@@ -11,7 +11,7 @@ All animals (whether player, enemy or boss) have statistics which are indicative
 * **Speed**: an animal attacks faster and is more likely to parry attacks.
 
 # Initiating Combat
-Enemies always "agro" on the player and try to attack them when they are in line of sight. Some enemies can only attack by getting close to the player (melee) while others can hit the player at distance using ranged attacks. If a player does not wish to engage in combat, they can "de-agro" the enemy by escaping the enemies line of sight. When the player or an enemy lands an attack on one another in the main game, combat begins.
+Enemies always "agro" on the player and try to attack them when they are in line of sight. Some enemies can only attack by getting close to the player (melee) while others can hit the player at distance (ranged attacks). If a player does not wish to engage in combat, they can "de-agro" the enemy by escaping the enemies line of sight. When the player or an enemy lands an attack on one another in the main game, combat begins.
 
 The conditions for initiating combat with a boss are different (expand on this).
 
