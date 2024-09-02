@@ -35,7 +35,7 @@ The player and it's opponents can perform one of four battle actions:
 See the Combat System for more details.
 
 ### Restrictions on Battle Actions
-Every animal (whether player, enemy or boss) has between 2-4 moves. At least one of these moves is an attack move. It is possible for an animal to have multiple of a move type, such as attack.
+Every animal (whether player, enemy or boss) has a battle attack action and between 2-4 moves.
 
 Special moves should be seen as "rare" and something that only high-level enemies have. The player character does not start with a special move, but instead unlocks it by leveling up to a high-enough level. Only bosses are capable of having more than one special move.
 
