@@ -15,7 +15,7 @@ Enemies always "agro" on the player and try to attack them when they are in line
 The conditions for initiating combat with a boss are different (expand on this).
 
 # Combat
-On initiating combat, a new screen appears showing sprites for the player and their foe appear on the left and right, respectively (see Combat Screen). There are three buttons at the bottom of the screen corresponding to one of three actions a player can make:
+On initiating combat, a new screen appears showing sprites for the player and their foe on the bottom and top of the screen, respectively (see [Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)). There are three buttons at the bottom of the screen corresponding to one of three actions a player can make:
 
 1. **Fight**: attack or defend against the enemy
 2. **Flee**: run away, effectively ending the battle
