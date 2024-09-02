@@ -32,7 +32,7 @@ The player and it's opponents can perform one of four battle actions:
 3. **Dodge**: an action to reduce the damage taken by an opponent's attack and increase the strength of the user's attack the next turn. The probability of success depends on both the user's _speed stat_ and the strength of the attack. If the move fails then the user takes more damage.
 4. **Special**: an action that is unique to each animal or boss and considered their "best" move. Uses of a special move in battle may be limited and/or require certain conditions to be met. Examples include: status effects, temporary increase to user's stats, a combo move, etc.
 
-See the Combat System for further details.
+See the Combat System for more details.
 
 ## Item
 A single item can be used during each turn of battle. This can be an item which heals the player's health (like a potion) or it may be an item which temporarily raises one or more of the player's stats (such as their strength).
