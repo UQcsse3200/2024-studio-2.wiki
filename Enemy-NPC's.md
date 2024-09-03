@@ -21,10 +21,11 @@ Details about each sub-feature functionality can be found below:
 
 ### Statistics
 As mentioned earlier, each enemy has slightly different statistics, and as the game progresses, the general strength of enemies will increase. Enemies have four base statistics:  
- * baseAttack
- * baseDefense
- * health
- * speed
+
+* **Health**: an animal endures more hits.
+* **Strength**: an animal deals more damage with each attack.
+* **Defense**: an animal has a higher success rate when blocking an attack.
+* **Speed**: an animal attacks faster and is more likely to parry attacks.
 
 To see how these will function in battle, refer to the [Combat Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat). 
 
