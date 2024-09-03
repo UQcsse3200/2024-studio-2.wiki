@@ -25,6 +25,7 @@ As mentioned earlier, each enemy has slightly different statistics, and as the g
  * baseDefense
  * health
  * speed
+
 To see how these will function in battle, refer to the [Combat Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat). 
 
 ## Enemy NPC Implementation ##
