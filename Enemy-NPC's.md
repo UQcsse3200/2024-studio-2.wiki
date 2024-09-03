@@ -22,10 +22,10 @@ Details about each sub-feature functionality can be found below:
 ### Statistics
 As mentioned earlier, each enemy has slightly different statistics, and as the game progresses, the general strength of enemies will increase. Enemies have four base statistics:  
 
-* **Health**: an animal endures more hits.
-* **baseAttack**: an animal deals more damage with each attack.
-* **baseDefense**: an animal has a higher success rate when blocking an attack.
-* **Speed**: an animal attacks faster and is more likely to parry attacks.
+* **Health**: an enemy endures more hits.
+* **baseAttack**: an enemy deals more damage with each attack.
+* **baseDefense**: an enemy has a higher success rate when blocking an attack.
+* **Speed**: an enemy attacks faster and is more likely to parry attacks.
 
 On each enemy spawn, these statistics (except for speed) will be altered by around 10%. So for example, if an enemies baseAttack is 50 then the actual in game value will be between 45 and 55. Note that these values will always be a round integer. These statistics will be inherited into battle with the user.
 
