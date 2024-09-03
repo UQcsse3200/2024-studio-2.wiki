@@ -97,7 +97,7 @@ logger.info("stat not found in stats");
 - `void setStrength(int attack)`: sets the strength of Entity.
 - `void addStrength(int strength)`: adds strength to Entity.
 
-Note: none of these values can go below 0, or the old value is used.
+Note: none of these values can go below 0, and health, hunger and experience all have an upper bounds
 
 
 # Testing Plan
