@@ -32,12 +32,12 @@ $$\begin{equation}
 
 where:
 - $m_1$ is a damage multiplier for user's active buffs or debuffs (1.0 by default)
-- $m_2$ is a damage multiplier for user's fatigue $f$
+- $m_2$ is a damage multiplier for user's fatigue
 - $m_3$ is a defense multiplier for opponent's move (0.35 for guard, 0.25 for counter, 0.2 otherwise)
 - $A$ is the user's strength stat
 - $D$ is the opponent's defense stat
 
-The damage reduction due to fatigue is modelled by the equation:
+The damage reduction due to user fatigue $f$ is modelled by the equation:
 
 $$\begin{equation}
  m_2 =
@@ -96,7 +96,7 @@ p = \min\left(\frac{S + 10N}{D^{0.5}(1+0.3f)},~1\right)
 where:
 - $N$ is the number of times the opponent has used guard consecutively
 - $D$ is the opponent's defense stat
-- $f$ is the user's fatigue stat
+- $f$ is the user's fatigue
 
 ### 6.3 Opponent uses Counter
 If the opponent also uses counter, then the two possible outcomes are:
@@ -111,7 +111,7 @@ sf = \frac{0.1S}{1+f}
 
 where:
 - $S$ is the user's speed stat
-- $f$ is the user's fatigue stat
+- $f$ is the user's fatigue
 
 ### 6.4 Opponent uses Item or Special
 If the opponent uses an item or special move then the user's counter has no effect.
