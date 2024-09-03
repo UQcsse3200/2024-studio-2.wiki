@@ -52,10 +52,10 @@ Every time an attack is used, the user's fatigue increases by 20 points.
 ## 5. Guard
 Guarding is a defensive move which considerably reduces the damage taken from an attack.
 
-The user's fatigue decreases by 25 points each time it guards.
+The user's fatigue decreases by 15 points each time it guards.
 
 ## 6. Counter
-Counter is an offensive move which slightly reduces the damage taken from an attack. This move may have a secondary effect which can either prove beneficial or detrimental to the user depending on the outcome of the roll. Regardless of the outcome, the user's fatigue increases by 15 points each time it uses counter. 
+Counter is an offensive move which slightly reduces the damage taken from an attack. This move may have a secondary effect which can either prove beneficial or detrimental to the user depending on the outcome of the roll. Regardless of the outcome, the user's fatigue increases by 20 points each time it uses counter. 
 
 The secondary effect depends on the type of move made by the opponent but in general there is a probability $p$ associated with a good outcome.
 
@@ -84,8 +84,8 @@ where:
 
 ### 6.2 Opponent uses Guard
 If the opponent uses guard, then the two possible outcomes are:
-* **Good outcome:** the opponent cannot use guard next turn
-* **Bad outcome:** the user cannot use guard next turn
+* **Good outcome:** the opponent cannot use guard for two turns
+* **Bad outcome:** the user cannot use guard for one turn
 
 The probability $p$ of a good outcome is calculated as:
 
