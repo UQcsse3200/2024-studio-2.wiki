@@ -133,4 +133,4 @@ During battle, an item is always applied first before processing a battle action
 
 The remaining battle actions (attack, guard, counter) are generally considered to have equal priority.
 
-An exception is when both parties choose to attack. In this case, the user with the highest $sf$ value attacks first (see [Section 6.3](#63-opponent-uses-counter)).
+An exception is when both parties choose to attack. Then, the user with the highest $sf$ value attacks first (see [Section 6.3](#63-opponent-uses-counter)).
