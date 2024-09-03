@@ -19,6 +19,9 @@ Details about each sub-feature functionality can be found below:
  * [Enemy NPC Player Detection](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Player-Detection)
  * [Initiating Combat with Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Combat-Initiation)
 
+### Statistics
+As mentioned earlier, each enemy has slightly different statistics, and as the game progresses, the general strength of enemies will increase. Enemies have four base statistics:  baseAttack, baseDefense, health and speed. To see how these will function in battle, refer to the [Combat Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat). 
+
 ## Enemy NPC Implementation ##
 Types of enemies: 
 ```java 
