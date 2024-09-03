@@ -28,6 +28,7 @@ As mentioned earlier, each enemy has slightly different statistics, and as the g
 * **Speed**: an animal attacks faster and is more likely to parry attacks.
 
 On each enemy spawn, these statistics (except for speed) will be altered by around 10%. So for example, if an enemies baseAttack is 50 then the actual in game value will be between 45 and 55. Note that these values will always be a round integer. These statistics will be inherited into battle with the user.
+
 To see how these will function in battle, refer to the [Combat Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat). 
 
 ## Enemy NPC Implementation ##
