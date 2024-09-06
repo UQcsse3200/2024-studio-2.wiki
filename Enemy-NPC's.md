@@ -35,6 +35,11 @@ As mentioned earlier the general strength of enemies is increased as the game pr
 
 To see how these statistics will function in battle, refer to the [Combat Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat). 
 
+### Effort Values (EVs) *Not Implemented Yet*
+Similar to Pokemon, the user player can train their statistics by defeating enemies of a certain type. Each enemy has an associated statistic, that when defeated, has a chance to increment the user's equivalent statistic. 
+
+For example, if a chicken's associated EV statistic is speed, and an EV increment is triggered, the user's speed will be incremented (likely by just 1). An enemy's associated EV statistic will likely reflect what they are disproportionately good at, so a chicken would be speed because it has a high speed relative to its total base stats. Within each location, there will be five different enemies to accommodate for the 5 different stats that can be boosted via EVs.
+
 ## Enemy NPC Implementation ##
 Types of enemies: 
 ```java 
