@@ -12,10 +12,10 @@ Chicken
 * Speed: 3
 
 Frog
-* Total Base Stats: 20
+* Total Base Stats: 20.5
 * Health: 4
 * Attack: 15
-* Defense: 0.5
+* Defense: 1
 * Speed: 0.5
 
 Monkey
