@@ -33,7 +33,7 @@ Generally, these statistics will be reflected in the type of enemy animal. For e
 
 As mentioned earlier the general strength of enemies is increased as the game progresses, but within each kingdom (forest, aquatic and aerial) there is also a gradient in animal strength. There will be 4-5 enemy types in each kingdom and there will be varying overall strength between them. In the forest, for example, the chicken is the weakest overall animal, then the monkey, frog and the bear is the strongest. Note that 'strength' here is defined as the sum of all the enemy base stats.
 
-To see how these statistics will function in battle, refer to the [Combat Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat). \nTo see the specific statistic for each enemy NPC, refer to the [Enemy NPC Statistics Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Statistics)
+To see how these statistics will function in battle, refer to the [Combat Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat). < br / >To see the specific statistic for each enemy NPC, refer to the [Enemy NPC Statistics Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Statistics)
 
 ### Effort Values (EVs) *Not Implemented Yet*
 Similar to Pokemon, the user player can train their statistics by defeating enemies of a certain type. Each enemy has an associated statistic, that when defeated, has a chance to increment the user's equivalent statistic. 
