@@ -1,13 +1,14 @@
 ## Terminology
-* **User** refers to the animal that is using the move (may refer to the player, enemy or boss)
+* **User** refers to the animal that is using the move (may refer to the player or enemy)
 * **Opponent** refers to the animal that the move is being used against (may refer to the player, enemy or boss)
+* **Enemy**: refers to both standard enemies and bosses unless if the two are differentiated in context
 * $At$ refers to the strength stat
 * $Df$ refers to the defense stat
 * $Sp$ refers to the speed stat
 * $St$ refers to the stamina stat
 
 ## 1. Overview
-The combat system is turn-based and follows a 1v1, single-turn system where the player faces off against an opposing enemy or boss. Each turn, an animal chooses between performing a move or using an item. Items are only usable by player animals; however, moves can be used by any animal. 
+The combat system is turn-based and follows a 1v1, single-turn system where the player faces off against an opposing enemy. Each turn, an animal chooses between performing a move or using an item. Items are only usable by player animals; however, moves can be used by any animal. 
 
 There are three main moves used in battle: attack, guard and sleep. These moves work the same for every animal, but their efficacy and probability of success are dependent on the user's stats and the stats of their opponent.
 
@@ -58,16 +59,15 @@ If the opponent chooses to sleep and the user chooses to attack in the same turn
 The formula for determining the damage of an attack is as follows:
 
 $$\begin{equation}
- damage = \lfloor m_1m_2m_3m_4 \cdot (A/D)\rfloor
+ damage = \lfloor m_1m_2m_3m_4 \cdot (At/Df)\rfloor
 \end{equation}$$
 
-where:
 - $m_1$ is a damage multiplier for user's active buffs or debuffs
 - $m_2$ is a damage multiplier for user's stamina
 - $m_3$ is a damage multiplier for opponent's guarding
 - $m_4$ is a damage multiplier for multi-hit attacks
-- $A$ is the user's strength stat
-- $D$ is the opponent's defense stat
+- $At$ is the user's strength stat
+- $Df$ is the opponent's defense stat
 
 ### 4.1 Damage Multiplier for Buffs/Debuffs
 
@@ -113,19 +113,55 @@ $$m_4 =
 
 This multiplier is applied to all hits performed in the attack.
 
-Enemies and bosses do not receive a damage bonus if they land all hits.
+Enemies do not receive a damage bonus if they land all hits.
 
 ## 5. Guard
 Guard is a defensive move that reduces the amount of damage received from an attacking opponent by 50%.
 
+If the player uses guard on the same turn that an enemy tries to apply a negative status to them, then it is completely negated.
+
 ## 6. Sleep
+Sleep is a single-turn move which restores 25% of a user's stamina and 10% of their health. It is the only way for an animal to restore stamina during battle. 
+
+The downside to sleeping is that it makes the user more vulnerable. If an opponent uses attack on the same turn then it becomes a multi-hit attack. Depending on the opponent's level, 1-4 hits can be landed on the user. Each hit is equivalent to performing 1 attack move, with the damage calculated using the formula outlined in Section 4 above.
+
+Different conditions are used for determining how many hits land for a player or enemy attacker.
+
+* **Player**: the number of hits is determined by how many quick-time events are timed correctly
+* **Enemy**: the number of hits is determined by how many successful rolls they perform
+
+### 6.1 Enemy Attacks Sleeping Player
+For enemies, the number of hits is determined by how many successful RNG rolls they perform.
+
+The success $s$ for each roll is calculated as:
+
+$$s = \exp{\left(\frac{Sp}{250}\right)} - 0.5$$
+
+Then, each roll is simulated using the Bernoulli distribution:
+
+$$roll \tilde{} \text{Bernoulli}(s)$$
+
+For example, if an enemy can perform up to 4 hits but rolls {0,1,1,0} then they only hit the player twice.
+
+### 6.2 Player Attacks Sleeping Enemy
+For the player, the number of hits is determined by how many quick-time events they react to correctly. The player is first prompted that a series of quick-time events are about to begin.
+
+A quick-time event is characterised by an event in which the player needs to press the correct key within a given window of time. If the player presses the wrong key, or presses the right key too fast or too slow, then the player fails that event. See [The Legend of Dragoon](https://legendofdragoon.fandom.com/wiki/Additions) for an example of how quick-time events work.
+
+Each event appears successively one after the other, indicating to the player graphically what key needs to be pressed as well as the corresponding window of time for success. After all quick-time events are finished, damage is dealt to the enemy/boss based on how many quick-time events are passed. If the player lands all of their hits, then they deal additional damage to the enemy (see Section 4.4).
+
+For each animal kingdom, the types of quick-time events varies:
+
+* **Forest Kingdom**: single key, single time window
+* **Ocean Kingdom**: single key, multiple time windows
+* **Sky Kingdom**: multiple keys, multiple time windows
 
 ## 7. Items
 An item can be used by the player instead of performing a battle action on a given turn. The item is permanently consumed and the effect immediately applied before the opponent's move is processed.
 
 Only players are capable of using items.
 
-## 8. Specials
+## 8. Special
 A special move has rules which work differently to standard battle actions.
 
 THIS SECTION IS A W.I.P.
