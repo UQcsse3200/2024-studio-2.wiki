@@ -43,7 +43,7 @@ Attack and guard drain a user's stamina in battle. If an animal drains too much 
 Using an item or a special move in battle does not use stamina.
 
 ### 3.4 Moves that Replenish Stamina
-Sleeping regains 25% of the user's stamina.
+Sleep regains 25% of the user's stamina.
 
 ## 4. Attack
 ### 4.1 Overview
