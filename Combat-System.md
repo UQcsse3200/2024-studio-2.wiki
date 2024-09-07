@@ -118,17 +118,17 @@ Enemies do not receive a damage bonus if they land all hits.
 ## 5. Guard
 Guard is a defensive move that reduces the amount of damage received from an attacking opponent by 50%.
 
-If the player uses guard on the same turn that an enemy tries to apply a negative status to them, then it is completely negated.
+If the player uses guard on the same turn that an enemy uses a negative special move, it is blocked (see Section 7).
 
 ## 6. Sleep
 Sleep is a single-turn move which restores 25% of a user's stamina and 10% of their health. It is the only way for an animal to restore stamina during battle. 
 
-The downside to sleeping is that it makes the user more vulnerable. If an opponent uses attack on the same turn then it becomes a multi-hit attack. Depending on the opponent's level, 1-4 hits can be landed on the user. Each hit is equivalent to performing 1 attack move, with the damage calculated using the formula outlined in Section 4 above.
+The downside to sleeping is that it makes the user more vulnerable to attacks. If an opponent attacks the sleeping user, they can hit them multiple times. The number of times depends on the opponent's level and has a range of 1-4 hits. Each hit is equivalent to performing 1 attack move, with the damage calculated using the formula outlined in Section 4 above.
 
-Different conditions are used for determining how many hits land for a player or enemy attacker.
+Even if an opponent may hit the sleeping user multiple times, not all the hits will necessarily land. The number of successful hits will depend on the following conditions.
 
-* **Player**: the number of hits is determined by how many quick-time events are timed correctly
 * **Enemy**: the number of hits is determined by how many successful rolls they perform
+* **Player**: the number of hits is determined by how many quick-time events are timed correctly
 
 ### 6.1 Enemy Attacks Sleeping Player
 For enemies, the number of hits is determined by how many successful RNG rolls they perform.
@@ -137,16 +137,14 @@ The success $s$ for each roll is calculated as:
 
 $$s = \exp{\left(\frac{Sp}{250}\right)} - 0.5$$
 
-Then, each roll is simulated using the Bernoulli distribution:
+Each roll is simulated using the Bernoulli distribution:
 
 $$roll \tilde{} \text{Bernoulli}(s)$$
 
-For example, if an enemy can perform up to 4 hits but rolls {0,1,1,0} then they only hit the player twice.
+For example, if an enemy can perform 4 hits and rolls {0,1,1,0} then they hit the player two times.
 
 ### 6.2 Player Attacks Sleeping Enemy
-For the player, the number of hits is determined by how many quick-time events they react to correctly. The player is first prompted that a series of quick-time events are about to begin.
-
-A quick-time event is characterised by an event in which the player needs to press the correct key within a given window of time. If the player presses the wrong key, or presses the right key too fast or too slow, then the player fails that event.
+For the player, the number of hits is determined by how many quick-time events they react to correctly. A quick-time event is characterised by an event in which the player needs to press the correct key within a given window of time. If the player presses the wrong key, or presses the right key too fast or too slow, then the player fails that event.
 
 Quick-time events will look and act similar to Additions in the JRPG "The Legend of Dragoon".
 
@@ -154,25 +152,37 @@ Quick-time events will look and act similar to Additions in the JRPG "The Legend
 
 _An example quick-time event from "The Legend of Dragoon"_
 
-Each event appears successively one after the other, indicating to the player graphically what key needs to be pressed as well as the corresponding window of time for success. After all quick-time events are finished, damage is dealt to the enemy/boss based on how many quick-time events are passed. If the player lands all of their hits, then they deal additional damage to the enemy (see Section 4.4).
+Each event appears successively one after the other, indicating to the player graphically what key needs to be pressed as well as the corresponding window of time for success. After all quick-time events are finished, damage is dealt to the enemy based on the number of quick-time events which are passed. If the player lands all of their hits, then they deal additional damage to the enemy (see Section 4.4).
 
-For each animal kingdom, the types of quick-time events varies:
+The type of quick-time events is different for each kingdom.
 
-* **Forest Kingdom**: single key, single time window
-* **Ocean Kingdom**: single key, multiple time windows
-* **Sky Kingdom**: multiple keys, multiple time windows
+* **Forest Kingdom**: single key, single time frame
+* **Ocean Kingdom**: single key, multiple time frames
+* **Sky Kingdom**: multiple keys, multiple time frames
 
-## 7. Items
-An item can be used by the player instead of performing a battle action on a given turn. The item is permanently consumed and the effect immediately applied before the opponent's move is processed.
+## 7. Special
+A special move may be used by an enemy in place of the other three combat actions. The effect of a special move is different for each enemy, but in general specials belong to one of three categories:
 
-Only players are capable of using items.
+1. **Status ailment**: the enemy applies a negative status effect to the player
+2. **Buffs**: the enemy buffs one or more of it’s stats
+3. **Confusion**: the enemy confuses the player causing them to sometimes use a random move
 
-## 8. Special
-A special move has rules which work differently to standard battle actions.
+An enemy can only use a special move if they have completed a move combo on the previous turn. A move combo is a series of three moves which an enemy must perform consecutively before they can activate their special. The move combo will be different for each enemy, but it will always be the same for an enemy type. For example, a chicken enemy has to perform the move combo “attack, guard, guard” before it is capable of performing its special. 
 
-THIS SECTION IS A W.I.P.
+If an enemy completes their move combo, then the counter resets after the fourth move (regardless of if they use their counter or another move. If an enemy performs another move part way through their move combo, then the counter resets.
 
-## 9. Priority of Moves
+The player can block negative special moves (status ailments and confusion) by using guard on the same turn. As such, by learning the unique move combos for each enemy, a player can predict when an enemy might be gearing up to use a special move and therefore plan accordingly.
+
+## 8. Items
+Items may be used by the player during combat in place of a combat action. Only one item can be used each turn. The types of items that can be used in combat are:
+
+* **HP Potions**: restores a fraction of the player’s total health
+* **Status Potions**: buff one or more of the player’s stats for the rest of the battle
+* **Remedies**: cures the player from a bad status effect
+
+Items that are used in battle are immediately consumed and removed from the player’s inventory.
+
+## 9. Priorit
 During battle, an item is always applied first before processing a battle action. Following an item, special moves have the next highest priority.
 
 The remaining battle actions (attack, guard, counter) are generally considered to have equal priority.
