@@ -1,12 +1,3 @@
-## Terminology
-* **User** refers to the animal that is using the move (may refer to the player or enemy)
-* **Opponent** refers to the animal that the move is being used against (may refer to the player, enemy or boss)
-* **Enemy**: refers to both standard enemies and bosses unless if the two are differentiated in context
-* $At$ refers to the strength stat
-* $Df$ refers to the defense stat
-* $Sp$ refers to the speed stat
-* $St$ refers to the stamina stat
-
 ## 1. Overview
 The combat system is turn-based and follows a 1v1, single-turn system where the player faces off against an opposing enemy. Each turn, an animal chooses between performing a move or using an item. Items are only usable by player animals; however, moves can be used by any animal. 
 
@@ -15,6 +6,15 @@ There are three main moves used in battle: attack, guard and sleep. These moves 
 There is a fourth move that is used in combat by high-level enemies and bosses: special moves. These are moves which either inflict the opponent with a negative status, or buff the user.
 
 Bosses can have multiple special moves.
+
+### 1.1 Terminology
+* **User** refers to the animal that is using the move (may refer to the player or enemy)
+* **Opponent** refers to the animal that the move is being used against (may refer to the player, enemy or boss)
+* **Enemy**: used interchangeably to refer to both standard enemies and bosses
+* $At$ refers to the strength stat
+* $Df$ refers to the defense stat
+* $Sp$ refers to the speed stat
+* $St$ refers to the stamina stat
 
 ## 2. Statistics
 Animals have five statistics that perform different roles in battle:
@@ -148,11 +148,11 @@ For the player, the number of hits is determined by how many quick-time events t
 
 A quick-time event is characterised by an event in which the player needs to press the correct key within a given window of time. If the player presses the wrong key, or presses the right key too fast or too slow, then the player fails that event.
 
-Quick-time events will look and function similar to Additions in the JRPG "The Legend of Dragoon".
+Quick-time events will look and act similar to Additions in the JRPG "The Legend of Dragoon".
 
 ![Legend-of-Dragoon-Addition.gif](https://github.com/user-attachments/assets/a1fb31eb-bf9c-410b-a8c9-e19604d28c81)
 
-_An example quick-time event from The Legend of Dragoon_
+_An example quick-time event from "The Legend of Dragoon"_
 
 Each event appears successively one after the other, indicating to the player graphically what key needs to be pressed as well as the corresponding window of time for success. After all quick-time events are finished, damage is dealt to the enemy/boss based on how many quick-time events are passed. If the player lands all of their hits, then they deal additional damage to the enemy (see Section 4.4).
 
