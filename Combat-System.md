@@ -179,12 +179,14 @@ Items that are used in battle are immediately consumed and removed from the play
 ### 9.1 Priority Chart
 The priorities for player and enemy moves is indicated in the table below.
 
-|**Enemy** / **Player** |**Attack** |  **Guard** | **Sleep** | **Special** |
+| **Enemy** **Player** | **Attack** |  **Guard** | **Sleep** | **Special** |
 |:------------------------|:----------|:-----------|:----------|:------------|
 | **Attack** | Animal with the highest speed stat attacks first. Stamina decreases for both. | Enemy guards first, and player's attack damage is reduced by 50%. Stamina decreases for both. | Enemy falls asleep, raising it's stamina & health. Player performs multi-hit attack. Player stamina decreases. | Enemy's special is activated. Player performs attack. Player stamina decreases. |
 | **Guard** | Player guards first, and enemy’s attack damage is reduced by 50%. Stamina decreases for both. | Both animals guard but nothing happens. Stamina decreases for both. | Both animals guard but nothing happens. Stamina decreases for both. | Enemy’s special is activated. Negative specials are blocked by guard. Player stamina decreases. |
 | **Sleep** | Player falls asleep, raising stamina & health. Enemy performs multi-hit attack. Enemy stamina decreases. | Player falls asleep, raising stamina & health. Enemy stamina decreases. | Both animals fall asleep, raising stamina & health. | Player falls asleep, raising stamina & health. Enemy’s special is activated. |
 | **Item**  |  Player uses an item and its effects are applied. Enemy attacks player. Enemy stamina decreases. | Player uses an item and its effects are applied. Enemy stamina decreases. | Player uses an item and its effects are applied. Enemy falls asleep, raising stamina & health. | Player uses an item and its effects are applied. Enemy’s special is activated. |
+
+_The priority of moves for player and enemy_
 
 ### 9.2 Additional Priority Rules
 The effect of any status ailments which afflict the player are applied at the end of each round.
