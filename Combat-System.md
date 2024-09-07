@@ -146,7 +146,13 @@ For example, if an enemy can perform up to 4 hits but rolls {0,1,1,0} then they 
 ### 6.2 Player Attacks Sleeping Enemy
 For the player, the number of hits is determined by how many quick-time events they react to correctly. The player is first prompted that a series of quick-time events are about to begin.
 
-A quick-time event is characterised by an event in which the player needs to press the correct key within a given window of time. If the player presses the wrong key, or presses the right key too fast or too slow, then the player fails that event. See [The Legend of Dragoon](https://legendofdragoon.fandom.com/wiki/Additions) for an example of how quick-time events work.
+A quick-time event is characterised by an event in which the player needs to press the correct key within a given window of time. If the player presses the wrong key, or presses the right key too fast or too slow, then the player fails that event.
+
+Quick-time events will look and function similar to Additions in the JRPG "The Legend of Dragoon".
+
+![Legend-of-Dragoon-Addition.gif](https://github.com/user-attachments/assets/a1fb31eb-bf9c-410b-a8c9-e19604d28c81)
+
+_An example quick-time event from The Legend of Dragoon_
 
 Each event appears successively one after the other, indicating to the player graphically what key needs to be pressed as well as the corresponding window of time for success. After all quick-time events are finished, damage is dealt to the enemy/boss based on how many quick-time events are passed. If the player lands all of their hits, then they deal additional damage to the enemy (see Section 4.4).
 
