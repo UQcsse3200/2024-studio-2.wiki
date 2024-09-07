@@ -176,7 +176,7 @@ Items may be used by the player during combat in place of a combat move. Only on
 Items that are used in battle are immediately consumed and removed from the player’s inventory.
 
 ## 9. Priority
-### 9.1 Priority Chart
+### 9.1 Overview
 The priorities for player and enemy moves is indicated in the table below.
 
 | **Enemy** **Player** | **Attack** |  **Guard** | **Sleep** | **Special** |
