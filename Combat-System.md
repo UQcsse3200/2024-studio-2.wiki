@@ -1,122 +1,124 @@
+## Terminology
+* **User** refers to the animal that is using the move (may refer to the player, enemy or boss)
+* **Opponent** refers to the animal that the move is being used against (may refer to the player, enemy or boss)
+* $At$ refers to the strength stat
+* $Df$ refers to the defense stat
+* $Sp$ refers to the speed stat
+* $St$ refers to the stamina stat
+
 ## 1. Overview
+The combat system is turn-based and follows a 1v1, single-turn system where the player faces off against an opposing enemy or boss. Each turn, an animal chooses between performing a move or using an item. Items are only usable by player animals; however, moves can be used by any animal. 
 
-The combat system is turn-based and follows a 1v1, single-turn system where the player faces off against an opposing enemy or boss. Each turn, an animal chooses between performing a battle action or using an item. Items are only usable by player animals; however, battle actions can be used by any animal. 
+There are three main moves used in battle: attack, guard and sleep. These moves work the same for every animal, but their efficacy and probability of success are dependent on the user's stats and the stats of their opponent.
 
-There are three main battle actions used in battle: attack, guard and counter. These moves work the same for every animal, but their efficacy and probability of success are dependent on the user's stats and the stats of their opponent.
+There is a fourth move that is used in combat by high-level enemies and bosses: special moves. These are moves which either inflict the opponent with a negative status, or buff the user.
 
-There is a fourth battle action that may be used in combat: special moves. These are moves which are unique to each animal and are considered to be their signature move. In general, these moves may work similar to any of the three generic battle actions or they may have a different effect entirely (e.g., a status effect). Special moves are not common and only high-level enemies, or a player animal when they reach a certain level threshold, are able to learn them. 
-
-Although player animals and enemies are only capable of learning a single special move, bosses may have multiple specials.
+Bosses can have multiple special moves.
 
 ## 2. Statistics
-The user and it's opponent have four statistics each of which has an important role in battle:
+Animals have five statistics that perform different roles in battle:
 
-* **Health**: the vitality of the animal and an indication of how close they are to defeat
-* **Strength**: the martial prowess of the animal and an indication of their attack power
-* **Defense**: the endurance of the animal and an indication of their resistance to attacks
-* **Speed**: the swiftness of the animal and an indication of how quickly they can perform attacks and counter moves
+* **Health**: the vitality of the animal, indicating how close they are to defeat
+* **Strength**: the martial prowess of the animal, indicating their attack power
+* **Defense**: the hardiness of the animal, indicating their resistance to attacks
+* **Speed**: the swiftness of the animal, indicating how quickly they perform attacks
+* **Stamina**: the endurance of the animal, indicating their fatigue in battle
 
-## 3. Fatigue
-Fatigue is an additional parameter used in battle which is separate from an animal's stats. It starts at 0 when the battle begins and can increase or decrease depending on what moves or items the animals uses. The maximum fatigue value is 100.
+## 3. Stamina
+Stamina in battle is represented using a bar from 0 to 100. 
 
-An animal with lower fatigue can land more powerful attacks and is more likely to land a successful counter. In comparison, an animal with high fatigue will generally land weaker attacks and be more susceptible to counters.
+This is not to be confused with the _stamina stat_, which instead is used to determine how much certain moves drain this bar (see Section 3.1).
+
+At the beginning of battle, both animal's stamina bars are full (start at 100).
+
+### 3.1 Moves that Drain Stamina
+Attack and guard drain a user's stamina in battle each turn that they are used.
+
+If an animal drains too much stamina, then attack moves become weaker.
+
+* **Attack**: for each attack turn the amount of stamina used is $10 - \lfloor0.05 \cdot St\rfloor$. 
+
+   * Performing a multi-hit attack does not drain additional stamina.
+
+* **Guard**: for each guard turn the amount of stamina used is $5 - \lfloor0.05 \cdot St\rfloor$.
+
+### 3.2 Moves that Don't Use Stamina
+Using an item or a special move in battle does not use stamina.
+
+### 3.3 Moves that Replenish Stamina
+Sleeping regains 25% of the user's stamina.
 
 ## 4. Attack
-An attack battle move is the only way for a user to damage it's opponent outside of specials. Attack moves generally always land; however, the damage will depend on a combination of the strength of the user, any buffs or debuffs applied to them, and what move is used by the opponent. If an attack lands successfully, the health of the opponent is reduced by an amount equal to the calculated damage.
+Attack is used to deal damage and lower the HP of the opponent. 
+
+Attacks will generally only hit the opponent once per turn. 
+
+If the opponent chooses to sleep and the user chooses to attack in the same turn, then the user can hit the opponent multiple times in one turn. The conditions for achieving multiple hits are different depending on if the user is the player or an enemy/boss.
 
 The formula for determining the damage of an attack is as follows:
 
 $$\begin{equation}
- damage = \frac{m_1m_2}{m_3} \cdot (A/D)
+ damage = \lfloor m_1m_2m_3m_4 \cdot (A/D)\rfloor
 \end{equation}$$
 
 where:
-- $m_1$ is a damage multiplier for user's active buffs or debuffs (1.0 by default)
-- $m_2$ is a damage multiplier for user's fatigue
-- $m_3$ is a defense multiplier for opponent's move (0.35 for guard, 0.25 for counter, 0.2 otherwise)
+- $m_1$ is a damage multiplier for user's active buffs or debuffs
+- $m_2$ is a damage multiplier for user's stamina
+- $m_3$ is a damage multiplier for opponent's guarding
+- $m_4$ is a damage multiplier for multi-hit attacks
 - $A$ is the user's strength stat
 - $D$ is the opponent's defense stat
 
-The damage reduction due to user fatigue $f$ is modelled by the equation:
+### 4.1 Damage Multiplier for Buffs/Debuffs
 
-$$\begin{equation}
- m_2 =
+This is the multiplier which represents temporary or permanent buffs or debuffs to a user's damage in battle. 
+
+These are caused by using an item or being affected by a special move.
+
+$$\begin{align}
+       &m_1 = 1, \text{by default}\\
+       &m_1 > 1, \text{if a buff is applied}\\
+       &m_1 < 1, \text{if a debuff is applied}
+   \end{align}$$
+
+### 4.2 Damage Multiplier for Stamina
+
+The damage multiplier associated with user stamina is always less than or equal to 1. 
+
+The value for $m_2$ is less than 1 only when the user's stamina drops below 50.
+
+$$m_2 =
    \begin{cases}
-       1, & 0 \leq f \leq 50 \\
-       2 - \exp{\left(\frac{f-50}{90}\right)}, & 50 < f \leq 100 
-    \end{cases}
-\end{equation}$$
+       1, & 50 \leq St \leq 100 \\
+       \exp{\left(\frac{St}{50}-1\right)}, & 0 \leq St < 50 
+    \end{cases}$$
 
-Every time an attack is used, the user's fatigue increases by 20 points.
+### 4.3 Damage Multiplier for Opponent's Guarding
+If the opponent chooses to guard, then the damage they receive is reduced by 50%.
+
+$$m_3 = 
+   \begin{cases}
+       0.5, &\text{if the opponent guards}\\
+       1, &\text{otherwise}
+   \end{cases}$$
+
+### 4.4 Damage Multiplier for Multi-Hit Attacks
+If the player perfectly lands all hits in a multi-hit attack, they receive a damage bonus proportional to the number of hits $N$ in the attack.
+
+$$m_4 = 
+   \begin{cases}
+       1 + 0.25N, &\text{all hits land perfectly}\\
+       1, &\text{otherwise}
+   \end{cases}$$
+
+This multiplier is applied to all hits performed in the attack.
+
+Enemies and bosses do not receive a damage bonus if they land all hits.
 
 ## 5. Guard
-Guarding is a defensive move which considerably reduces the damage taken from an attack.
+Guard is a defensive move that reduces the amount of damage received from an attacking opponent by 50%.
 
-The user's fatigue decreases by 15 points each time it guards.
-
-## 6. Counter
-Counter is an offensive move which slightly reduces the damage taken from an attack. This move may have a secondary effect which can either prove beneficial or detrimental to the user depending on the outcome of the roll. Regardless of the outcome, the user's fatigue increases by 20 points each time it uses counter. 
-
-The secondary effect depends on the type of move made by the opponent but in general there is a probability $p$ associated with a good outcome.
-
-Based on this value, the roll result (either 1 or 0) is then simulated using the Bernoulli distribution:
-
-$$\begin{equation}
-roll~\tilde{}~\text{Bernoulli}(p)
-\end{equation}$$
-
-### 6.1 Opponent uses Attack
-If the opponent uses attack, then the two possible outcomes are:
-* **Good outcome:** the user receives 30% of the damage and reflects the rest back at it's opponent
-* **Bad outcome:** the user receives 120% of the damage
-
-The probability $p$ of a good outcome is calculated as:
-
-$$\begin{equation}
-p = \exp{\left(-\frac{d^2(8+0.96f_2)}{S^2(10+0.4f_1)}\right)}
-\end{equation}$$
-
-where:
-- $d$ is the damage of the opponent's move
-- $S$ is the user's speed stat
-- $f_1$ is the opponent's fatigue
-- $f_2$ is the user's fatigue
-
-### 6.2 Opponent uses Guard
-If the opponent uses guard, then the two possible outcomes are:
-* **Good outcome:** the opponent cannot use guard for two turns
-* **Bad outcome:** the user cannot use guard for one turn
-
-The probability $p$ of a good outcome is calculated as:
-
-$$\begin{equation}
-p = \min\left(\frac{S + 10N}{D^{0.5}(1+0.3f)},~1\right)
-\end{equation}$$
-
-where:
-- $N$ is the number of times the opponent has used guard consecutively
-- $D$ is the opponent's defense stat
-- $f$ is the user's fatigue
-
-### 6.3 Opponent uses Counter
-If the opponent also uses counter, then the two possible outcomes are:
-* **Good outcome:** the user receives a 20% buff to damage next turn 
-* **Bad outcome:** the opponent receives a 20% buff to damage next turn
-
-In this case, the user with the highest calculated value for $sf$ receives the good outcome:
-
-$$\begin{equation}
-sf = \frac{0.1S}{1+f}
-\end{equation}$$
-
-where:
-- $S$ is the user's speed stat
-- $f$ is the user's fatigue
-
-### 6.4 Opponent uses Item or Special
-If the opponent uses an item or special move then the user's counter has no effect.
-
-The user's fatigue does not change for that turn.
+## 6. Sleep
 
 ## 7. Items
 An item can be used by the player instead of performing a battle action on a given turn. The item is permanently consumed and the effect immediately applied before the opponent's move is processed.
