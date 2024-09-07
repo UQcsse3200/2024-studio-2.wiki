@@ -11,15 +11,7 @@ THIS SECTION IS A W.I.P.
 
 ## 3. Health in Battle
 
-The HP of an animal at the start of battle is calculated using their health stat as follows:
-
-$$\begin{equation}
-HP = 4 \times \text{Health}
-\end{equation}$$
-
-where Health is their health stat.
-
-If an animal uses an item or special move to heal their health, then it cannot be healed above the starting amount.
+The HP of an animal at the start of battle is equal to their health stat. If an animal uses an item or special move to heal their health, then it cannot be healed above the starting amount.
 
 ## 4. Combat
 * See [Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen) for more details on the combat layout.
