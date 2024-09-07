@@ -176,6 +176,7 @@ Items may be used by the player during combat in place of a combat move. Only on
 Items that are used in battle are immediately consumed and removed from the player’s inventory.
 
 ## 9. Priority
+### 9.1 Priority Chart
 The priorities for player and enemy moves is indicated in the table below.
 
 |**Enemy** / **Player** |**Attack** |  **Guard** | **Sleep** | **Special** |
@@ -185,7 +186,7 @@ The priorities for player and enemy moves is indicated in the table below.
 | **Sleep** | Player falls asleep, raising stamina & health. Enemy performs multi-hit attack. Enemy stamina decreases. | Player falls asleep, raising stamina & health. Enemy stamina decreases. | Both animals fall asleep, raising stamina & health. | Player falls asleep, raising stamina & health. Enemy’s special is activated. |
 | **Item**  |  Player uses an item and its effects are applied. Enemy attacks player. Enemy stamina decreases. | Player uses an item and its effects are applied. Enemy stamina decreases. | Player uses an item and its effects are applied. Enemy falls asleep, raising stamina & health. | Player uses an item and its effects are applied. Enemy’s special is activated. |
 
-### 9.1 Additional Priority Rules
+### 9.2 Additional Priority Rules
 The effect of any status ailments which afflict the player are applied at the end of each round.
 
 The effect of confusion is applied at the start of the round after the player has selected their move.
