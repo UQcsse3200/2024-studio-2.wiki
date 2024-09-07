@@ -26,7 +26,7 @@ Animals have five statistics that perform different roles in battle:
 ### 3.1 Overview
 Stamina in battle is represented using a bar from 0 to 100. 
 
-This is not to be confused with the _stamina stat_, which is used to determine how much certain moves drain the stamina bar (see [Section 3.2](#3.2-moves-that-use-stamina)).
+This is not to be confused with the _stamina stat_, which is used to determine how much certain moves drain the stamina bar (see [Section 3.2](#32-moves-that-use-stamina)).
 
 At the beginning of battle, both animal's stamina bars are full (start at 100).
 
@@ -95,7 +95,7 @@ $$m_3 =
        1, &\text{otherwise}
    \end{cases}$$
 
-### 4.5 Damage Multiplier for Multi Hit Attacks
+### 4.5 Damage Multiplier for Multi-Hit Attacks
 If the player perfectly lands all hits in a multi-hit attack, they receive a damage bonus proportional to the number of hits $N$ in the attack.
 
 $$m_4 = 
@@ -115,7 +115,7 @@ If the player uses guard on the same turn that an enemy uses a negative special 
 ### 6.1 Overview
 Sleep is a single-turn move which restores 25% of a user's stamina and 10% of their health. It is the only way for an animal to restore stamina during battle. 
 
-The downside to sleeping is that it makes the user more vulnerable to attacks. If an opponent attacks the sleeping user, they can hit them multiple times. The number of times depends on the opponent's level and ranges from 1-4 hits. Each hit is equivalent to performing 1 attack move and follows the same damage formula outlined in [Section 4](#4.1-overview) above.
+The downside to sleeping is that it makes the user more vulnerable to attacks. If an opponent attacks the sleeping user, they can hit them multiple times. The number of times depends on the opponent's level and ranges from 1-4 hits. Each hit is equivalent to performing 1 attack move and follows the same damage formula outlined in [Section 4](#41-overview) above.
 
 Even if an opponent can hit the sleeping user multiple times, not all the hits will necessarily land. The number of successful hits will depend on the following conditions.
 
@@ -144,7 +144,7 @@ Quick-time events in "Animal Attack" will look and act similar to Additions in "
 
 _An example quick-time event from "The Legend of Dragoon"_
 
-Each event appears successively one after the other, indicating to the player graphically what key needs to be pressed along with the corresponding time frame for success. After all quick-time events are finished, damage is dealt to the enemy based on the number of quick-time events which are passed. If the player lands all of their hits, then they deal additional damage to the enemy (see [Section 4.5](#4.5-damage-multiplier-for-multi-hit-attacks)).
+Each event appears successively one after the other, indicating to the player graphically what key needs to be pressed along with the corresponding time frame for success. After all quick-time events are finished, damage is dealt to the enemy based on the number of quick-time events which are passed. If the player lands all of their hits, then they deal additional damage to the enemy (see [Section 4.5](#45-damage-multiplier-for-multi-hit-attacks)).
 
 The type of quick-time event is different for each kingdom.
 
