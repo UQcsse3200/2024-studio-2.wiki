@@ -52,15 +52,18 @@ Attack is used to deal damage and lower the HP of the opponent. Attacks will gen
 The formula for determining the damage of an attack is as follows:
 
 $$\begin{equation}
- damage = \lfloor m_1m_2m_3m_4 \cdot (2At/Df + 0.05At)\rfloor
+ damage = \left\lfloor m_1m_2m_3m_4 \cdot \left(\frac{(Lvl + 2) \cdot At/Df}{2} + 2\right)\right\rfloor
 \end{equation}$$
 
 - $m_1$ is a damage multiplier for user's active buffs or debuffs
 - $m_2$ is a damage multiplier for user's stamina
 - $m_3$ is a damage multiplier for opponent's guarding
 - $m_4$ is a damage multiplier for multi-hit attacks
+- $Lvl$ is the level of the user
 - $At$ is the user's strength stat
 - $Df$ is the opponent's defense stat
+
+Based on the Pokémon damage calculation ([source](https://m.bulbapedia.bulbagarden.net/wiki/Damage)).
 
 ### 4.2 Damage Multiplier for Buffs/Debuffs
 
