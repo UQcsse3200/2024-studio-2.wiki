@@ -26,7 +26,7 @@ Animals have five statistics that perform different roles in battle:
 ### 3.1 Overview
 Stamina in battle is represented using a bar from 0 to 100. 
 
-This is not to be confused with the _stamina stat_, which is used to determine how much certain moves drain the stamina bar (see [Section 3.2](#3.2-moves-that-drain-stamina)).
+This is not to be confused with the _stamina stat_, which is used to determine how much certain moves drain the stamina bar (see [Section 3.2](#3.2-moves-that-use-stamina)).
 
 At the beginning of battle, both animal's stamina bars are full (start at 100).
 
@@ -95,7 +95,7 @@ $$m_3 =
        1, &\text{otherwise}
    \end{cases}$$
 
-### 4.5 Damage Multiplier for Multi-Hit Attacks
+### 4.5 Damage Multiplier for Multi Hit Attacks
 If the player perfectly lands all hits in a multi-hit attack, they receive a damage bonus proportional to the number of hits $N$ in the attack.
 
 $$m_4 = 
