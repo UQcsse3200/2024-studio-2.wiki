@@ -2,22 +2,14 @@
 In each kingdom, the player has to engage in combat with enemy NPCs and (mini-)bosses in order to progress in the game. Combat with enemies should provide some kind of reward to players, whether that be gaining experience points (xp), collecting items, and/or progressing to the next animal kingdom.
 The victor of a battle will be decided by whoever makes their opponent run out of health points (HP) first.
 
-## 2. Statistics
-All animals (whether player, enemy or boss) have statistics which are indicative of their overall strength and their affinity to certain strategies. For more info on the enemy's statistics, refer to the [Enemy NPC's Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC's).
-
-* **Health**: an animal endures more hits.
-* **Strength**: an animal deals more damage with each attack.
-* **Defense**: an animal has a higher success rate when blocking an attack.
-* **Speed**: an animal attacks faster and is more likely to parry attacks.
-
-## 3. Initiating Combat
+## 2. Initiating Combat
 Enemies always "agro" on the player and try to attack them when they are in line of sight. Some enemies can only attack by getting close to the player (melee) while others can hit the player at distance (ranged attacks). If a player does not wish to engage in combat, they can "de-agro" the enemy by escaping the enemies line of sight. When the player or an enemy lands an attack on one another in the main game, combat begins.
 
 The conditions for initiating combat with a boss are different.
 
 THIS SECTION IS A W.I.P.
 
-## 4. Health in Battle
+## 3. Health in Battle
 
 The HP of an animal at the start of battle is calculated using their health stat as follows:
 
@@ -29,41 +21,16 @@ where Health is their health stat.
 
 If an animal uses an item or special move to heal their health, then it cannot be healed above the starting amount.
 
-## 5. Combat
-On initiating combat, a new screen appears showing sprites for the player and their foe on the bottom and top of the screen, respectively (see [Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)). There are buttons on the left-hand side of the screen corresponding to one of two actions a player can make:
+## 4. Combat
+* See [Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen) for more details on the combat layout.
+* See [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System) for more details on how combat is performed between the player and enemy.
 
-1. **Fight**: attack or defend against the enemy
-3. **Item**: use an item to either buff the player's stats or heal their health
-
-The player and its opponent can only choose one turn (or action) at a time (turn-based combat). If a fight action is chosen, then the individual with the higher speed stat moves first. Enemies and bosses can only choose fight actions.
-
-In the event that an item is used, the player moves first. 
-
-## 6. Fight 
-The player and it's opponents can perform one of four battle actions:
-1. **Attack**: an action to reduce the opponent's health.
-2. **Guard**: an action to reduce the damage taken by the opponent's attack.
-3. **Counter**: an action to counter the opponents move.
-4. **Special**: an action that is unique to each animal and considered their "best" move. Uses of a special move in battle may be limited and/or require certain conditions to be met. Examples include: status effects, temporary increase to user's stats, etc.
-
-See [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System) for more details.
-
-### 6.1 Restrictions on Battle Actions
-Every animal (whether player, enemy or boss) has a battle attack action and between 2-4 moves.
-
-Special moves should be seen as "rare" and something that only high-level enemies have. The player character does not start with a special move, but instead unlocks it by leveling up to a high-enough level. Only bosses are capable of having more than one special move.
-
-## 7. Item
-A single item can be used during each turn of battle. This can be an item which heals the player's health (like a potion) or it may be an item which temporarily raises one or more of the player's stats (such as their strength).
-
-Items which are used in battle are permanently consumed.
-
-## 8. Victory
+## 5. Victory
 If a player successfully defeats an enemy or boss, then they receive xp which is commensurate with the strength of their enemy (see Experience System). Enemies may also drop an item that is added to the player's inventory. In the case of defeating a kingdom's boss, the player progresses to the next kingdom.
 
 The defeated enemy is converted to a friendly NPC.
 
-## 9. Defeat
+## 6. Defeat
 If a player is defeated in battle, then there should be some sort of penalty.
 
 THIS SECTION IS A W.I.P.
