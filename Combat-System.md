@@ -52,7 +52,7 @@ Attack is used to deal damage and lower the HP of the opponent. Attacks will gen
 The formula for determining the damage of an attack is as follows:
 
 $$\begin{equation}
- damage = \lfloor m_1m_2m_3m_4 \cdot (At/Df)\rfloor
+ damage = \lfloor m_1m_2m_3m_4 \cdot (2At/Df + 0.05At)\rfloor
 \end{equation}$$
 
 - $m_1$ is a damage multiplier for user's active buffs or debuffs
