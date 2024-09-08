@@ -7,7 +7,7 @@ Classes for the combat moves are implemented in the package
 package com.csse3200.game.components.combat.move;
 ```
 
-`CombatMoveComponent` - a component added to player/enemy entity which contains their combat moves: `AttackMove`, `GuardMove`, `SleepMove`, and `SpecialMove` (optional)
+`CombatMoveComponent` - a component added to player/enemy entity which contains a list of their combat moves: `AttackMove`, `GuardMove`, `SleepMove`, and `SpecialMove` (optional), with methods to execute the given move action.
 ```java
 public class CombatMoveComponent extends Component {
     private final List<CombatMove> moveSet;
@@ -52,6 +52,29 @@ public static Entity createPlayer(GdxGame game) {
         moveSet.add(new SpecialMove("Kick", 25));
 
         player.addComponent(new CombatMoveComponent(moveSet));
+}
+```
+
+An abstract class `CombatMove` which `AttackMove`, `GuardMove`, `SleepMove`, `SpecialMove` inherited.
+```java
+public abstract class CombatMove {
+    protected String moveName;
+    protected int staminaCost;
+
+    public CombatMove(String moveName, int staminaCost) {
+        this.moveName = moveName;
+        this.staminaCost = staminaCost;
+    }
+
+    public abstract void execute(CombatStatsComponent attacker, CombatStatsComponent target);
+
+    public String getMoveName() {
+        return moveName;
+    }
+
+    public int getStaminaCost() {
+        return staminaCost;
+    }
 }
 ```
 
