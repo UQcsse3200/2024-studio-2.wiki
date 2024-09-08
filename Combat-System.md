@@ -1,8 +1,8 @@
 ## 1. Introduction
 ### 1.1 Overview
-The combat system is turn-based and follows a 1v1, single-turn system where the player faces off against an opposing enemy. There are three main moves used in battle: attack, guard and sleep. These moves work the same for every animal, but their efficacy and probability of success are dependent on the user's stats and the stats of their opponent. The player can also choose to use an item instead of performing a move for their turn.
+The combat system is turn-based and follows a 1v1, single-turn system where the player faces off against an opposing enemy. There are three main moves used in battle: attack, guard and sleep. These moves work the same for every animal, but their efficacy depend on the user's stats and the stats of their opponent. The player can also choose to use an item instead of performing a move for their turn.
 
-There is a fourth move that is used in combat by high-level enemies and bosses: special moves. These are moves which either inflict the opponent with a negative status, or buff the user. Bosses can have multiple special moves.
+There is a fourth move that is used in combat by high-level enemies and bosses: special moves. These are moves which either inflict the player with a negative effect, or buff an enemy/boss. Bosses can have multiple special moves.
 
 ### 1.2 Terminology
 * **Enemy**: used interchangeably to refer to both standard enemies and bosses
@@ -24,30 +24,28 @@ Animals have five statistics that perform different roles in battle:
 
 ## 3. Stamina
 ### 3.1 Overview
-Stamina in battle is represented using a bar from 0 to 100. 
-
-This is not to be confused with the _stamina stat_, which is used to determine how much certain moves drain the stamina bar (see [Section 3.2](#32-moves-that-use-stamina)).
+Stamina in battle is represented using a bar from 0 to 100 (not to be confused with the _stamina stat_, which is used to determine how much certain moves drain the stamina bar). 
 
 At the beginning of battle, both animal's stamina bars are full (start at 100).
 
 ### 3.2 Moves that Use Stamina
 Attack and guard drain a user's stamina in battle. If an animal drains too much stamina, then attack moves become weaker.
 
-* **Attack**: for each attack turn the amount of stamina used is $10 - \lfloor0.05 \cdot St\rfloor$. 
+* **Attack**: for each attack turn the amount of stamina used is $10 - \lfloor0.05St\rfloor$. 
 
    * Performing a multi-hit attack does not drain additional stamina.
 
-* **Guard**: for each guard turn the amount of stamina used is $5 - \lfloor0.05 \cdot St\rfloor$.
+* **Guard**: for each guard turn the amount of stamina used is $5 - \lfloor0.05St\rfloor$.
 
 ### 3.3 Moves that Don't Use Stamina
-Using an item or a special move in battle does not use stamina.
+Using an item or a special move in battle does not drain stamina.
 
 ### 3.4 Moves that Replenish Stamina
 Sleep regains 25% of the user's stamina.
 
 ## 4. Attack
 ### 4.1 Overview
-Attack is used to deal damage and lower the HP of the opponent. Attacks will generally only hit the opponent once per turn. If the opponent chooses to sleep and the user chooses to attack in the same turn, then the user can hit the opponent multiple times in one turn. The conditions for achieving multiple hits are different depending on if the user is the player or an enemy.
+Attack is used to deal damage and lower the HP of the opponent. Attacks will generally only hit the opponent once per turn. If the opponent is asleep and the user chooses to attack on the same turn, then the user can hit the opponent multiple times. The conditions for achieving multiple hits are different depending on if the user is the player or an enemy (see [Section 6.1](#61-overview)).
 
 The formula for determining the damage of an attack is as follows:
 
@@ -57,7 +55,7 @@ $$\begin{equation}
 
 - $m_1$ is a damage multiplier for user's active buffs or debuffs
 - $m_2$ is a damage multiplier for user's stamina
-- $m_3$ is a damage multiplier for opponent's guarding
+- $m_3$ is a damage multiplier for opponent's guard
 - $m_4$ is a damage multiplier for multi-hit attacks
 - $Lvl$ is the level of the user
 - $At$ is the user's strength stat
@@ -85,11 +83,13 @@ The value for $m_2$ is less than 1 only when the user's stamina drops below 50.
 
 $$m_2 =
    \begin{cases}
-       1, & 50 \leq St \leq 100 \\
-       \exp{\left(\frac{St}{50}-1\right)}, & 0 \leq St < 50 
+       \exp{\left(\frac{St’}{50}-1\right)}, & St’ < 50\\
+       1, & St’ \geq 50
     \end{cases}$$
 
-### 4.4 Damage Multiplier for Opponent's Guarding
+- $St’$ is the level of the user’s stamina bar (0-100)
+
+### 4.4 Damage Multiplier for Opponent's Guard
 If the opponent chooses to guard, then the damage they receive is reduced by 50%.
 
 $$m_3 = 
@@ -99,7 +99,7 @@ $$m_3 =
    \end{cases}$$
 
 ### 4.5 Damage Multiplier for Multi-Hit Attacks
-If the player perfectly lands all hits in a multi-hit attack, they receive a damage bonus proportional to the number of hits $N$ in the attack.
+If the player lands all hits in a multi-hit attack, they receive a damage bonus proportional to the number of hits $N$ in the attack.
 
 $$m_4 = 
    \begin{cases}
@@ -128,7 +128,7 @@ Even if an opponent can hit the sleeping user multiple times, not all the hits w
 ### 6.2 Enemy Attacks Sleeping Player
 For enemies, the number of hits is determined by how many successful RNG rolls they perform.
 
-The success $s$ for each roll is calculated as:
+The probability of success $s$ for each roll is calculated as:
 
 $$s = \exp{\left(\frac{Sp}{250}\right)} - 0.5$$
 
@@ -139,7 +139,7 @@ $$roll \tilde{} \text{Bernoulli}(s)$$
 For example, if an enemy can perform 4 hits but rolls {0,1,1,0} then they hit the player two times.
 
 ### 6.3 Player Attacks Sleeping Enemy
-For the player, the number of hits is determined by how many quick-time events they react to correctly. A quick-time event is characterised by an event in which the player needs to press the correct key within a given window of time. If the player presses the wrong key, or presses the right key too fast or too slow, then the player fails that event.
+For the player, the number of hits is determined by how many quick-time events they react to correctly. A quick-time event is characterised as an event in which the player needs to press the correct key within a given window of time. If the player presses the wrong key, or presses the right key too fast or too slow, then the player fails that event.
 
 Quick-time events in "Animal Attack" will look and act similar to Additions in "The Legend of Dragoon".
 
@@ -147,7 +147,7 @@ Quick-time events in "Animal Attack" will look and act similar to Additions in "
 
 _An example quick-time event from "The Legend of Dragoon"_
 
-Each event appears successively one after the other, indicating to the player graphically what key needs to be pressed along with the corresponding time frame for success. After all quick-time events are finished, damage is dealt to the enemy based on the number of quick-time events which are passed. If the player lands all of their hits, then they deal additional damage to the enemy (see [Section 4.5](#45-damage-multiplier-for-multi-hit-attacks)).
+Each event appears successively one after the other, indicating to the player graphically what key needs to be pressed along with the corresponding time frame for success. After all quick-time events are finished, damage is dealt to the enemy based on the number of events which are passed. If the player lands all of their hits, then they deal additional damage to the enemy (see [Section 4.5](#45-damage-multiplier-for-multi-hit-attacks)).
 
 The type of quick-time event is different for each kingdom.
 
@@ -156,7 +156,7 @@ The type of quick-time event is different for each kingdom.
 * **Sky Kingdom**: multiple keys, multiple time frames
 
 ## 7. Special
-A special move may be used by an enemy in place of the other three combat moves. The effect of a special move is different for each enemy, but in general specials belong to one of three categories:
+A special move may be used by an enemy in place of the other three combat moves. The effect of a special move is different for each enemy, but in general they belong to one of four categories:
 
 1. **Status ailment**: the enemy applies a negative status effect to the player
 2. **Buffs**: the enemy buffs one or more of it’s stats
@@ -184,14 +184,16 @@ The priorities for player and enemy moves is indicated in the table below.
 
 | **Enemy** **Player** | **Attack** |  **Guard** | **Sleep** | **Special** |
 |:------------------------|:----------|:-----------|:----------|:------------|
-| **Attack** | Animal with the highest speed stat attacks first. Stamina decreases for both. | Enemy guards first, and player's attack damage is reduced by 50%. Stamina decreases for both. | Enemy falls asleep, raising it's stamina & health. Player performs multi-hit attack. Player stamina decreases. | Enemy's special is activated. Player performs attack. Player stamina decreases. |
-| **Guard** | Player guards first, and enemy’s attack damage is reduced by 50%. Stamina decreases for both. | Both animals guard but nothing happens. Stamina decreases for both. | Both animals guard but nothing happens. Stamina decreases for both. | Enemy’s special is activated. Negative specials are blocked by guard. Player stamina decreases. |
-| **Sleep** | Player falls asleep, raising stamina & health. Enemy performs multi-hit attack. Enemy stamina decreases. | Player falls asleep, raising stamina & health. Enemy stamina decreases. | Both animals fall asleep, raising stamina & health. | Player falls asleep, raising stamina & health. Enemy’s special is activated. |
-| **Item**  |  Player uses an item and its effects are applied. Enemy attacks player. Enemy stamina decreases. | Player uses an item and its effects are applied. Enemy stamina decreases. | Player uses an item and its effects are applied. Enemy falls asleep, raising stamina & health. | Player uses an item and its effects are applied. Enemy’s special is activated. |
+| **Attack** | Animal with the highest speed stat attacks first. Stamina decreases for both. | Enemy guards first, and player's attack damage is reduced by 50%. Stamina decreases for both. | Enemy falls asleep, raising its stamina & health. Player performs multi-hit attack. Player stamina decreases. | Enemy's special is activated. Player performs attack. Player stamina decreases. |
+| **Guard** | Player guards first, and enemy’s attack damage is reduced by 50%. Stamina decreases for both. | Both animals guard but nothing happens. Stamina decreases for both. | Enemy falls asleep, raising its stamina & health. Player stamina decreases. | Enemy’s special is activated. Negative specials are blocked by guard. Player stamina decreases. |
+| **Sleep** | Player falls asleep, raising its stamina & health. Enemy performs multi-hit attack. Enemy stamina decreases. | Player falls asleep, raising its stamina & health. Enemy stamina decreases. | Both animals fall asleep, raising their stamina & health. | Enemy’s special is activated. Player falls asleep, raising stamina & health. |
+| **Item**  | Player uses an item and its effects are applied. Enemy attacks player. Enemy stamina decreases. | Player uses an item and its effects are applied. Enemy stamina decreases. | Player uses an item and its effects are applied. Enemy falls asleep, raising its stamina & health. | Player uses an item and its effects are applied. Enemy’s special is activated. |
 
 _The priority of moves for enemy (top row) and player (left column)_
 
 ### 9.2 Additional Priority Rules
-The effect of any status ailments which afflict the player are applied at the end of each round.
+* The effect of any status ailments that afflict the player are applied at the end of each round. 
+    * When first applied, status ailments begin to affect the player from the end of the same round.
 
-The effect of confusion is applied at the start of the round after the player has selected their move.
+* The effect of confusion is applied at the start of the round after the player has selected their move. 
+    * When first applied, confusion begins to affect the player from the start of the next round.
