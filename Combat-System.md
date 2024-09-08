@@ -63,7 +63,7 @@ $$\begin{equation}
 - $At$ is the user's strength stat
 - $Df$ is the opponent's defense stat
 
-Based on the Pokémon damage calculation ([source](https://m.bulbapedia.bulbagarden.net/wiki/Damage)).
+Based on the Pokémon Gen 1 damage calculation ([source](https://m.bulbapedia.bulbagarden.net/wiki/Damage)).
 
 ### 4.2 Damage Multiplier for Buffs/Debuffs
 
@@ -123,7 +123,7 @@ The downside to sleeping is that it makes the user more vulnerable to attacks. I
 Even if an opponent can hit the sleeping user multiple times, not all the hits will necessarily land. The number of successful hits will depend on the following conditions.
 
 * **Enemy**: the number of hits is determined by how many successful rolls they perform
-* **Player**: the number of hits is determined by how many quick-time events are timed correctly
+* **Player**: the number of hits is determined by how many quick-time events they pass
 
 ### 6.2 Enemy Attacks Sleeping Player
 For enemies, the number of hits is determined by how many successful RNG rolls they perform.
