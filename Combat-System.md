@@ -79,7 +79,7 @@ $$\begin{align}
 
 The damage multiplier associated with user stamina is always less than or equal to 1. 
 
-The value for $m_2$ is less than 1 only when the user's stamina drops below 50.
+The value for $m_2$ is less than 1 only when the user's stamina bar drops below 50.
 
 $$m_2 =
    \begin{cases}
