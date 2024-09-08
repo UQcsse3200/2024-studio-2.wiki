@@ -6,7 +6,7 @@ The `AnimalSelectionActionsTest` is designed to ensure that the Animal Selection
 
 ## Scope
 
-This test plan covers the following aspects of the `AnimalSelectionActions`:
+This test plan covers the following aspects of the `AnimalSelectionActions`.
 
 ### 1. Animal Rendering
 - Ensure that the correct animal is rendered based on user selection.
