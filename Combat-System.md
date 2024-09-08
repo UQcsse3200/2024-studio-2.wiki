@@ -12,6 +12,7 @@ There is a fourth move that is used in combat by high-level enemies and bosses: 
 * $Df$ refers to the defense stat
 * $Sp$ refers to the speed stat
 * $St$ refers to the stamina stat
+* $Sb$ refers to the stamina bar
 
 ## 2. Statistics
 Animals have five statistics that perform different roles in battle:
@@ -24,9 +25,9 @@ Animals have five statistics that perform different roles in battle:
 
 ## 3. Stamina
 ### 3.1 Overview
-Stamina in battle is represented using a bar from 0 to 100 (not to be confused with the _stamina stat_, which is used to determine how much certain moves drain the stamina bar). 
+Stamina in battle $Sb$ is represented using a bar, where $0 \leq Sb \leq 100$ (not to be confused with the _stamina stat_ $St$).
 
-At the beginning of battle, both animal's stamina bars are full (start at 100).
+At the beginning of battle, both animal's stamina bars are full ($Sb$ starts at 100).
 
 ### 3.2 Moves that Use Stamina
 Attack and guard drain a user's stamina in battle. If an animal drains too much stamina, then attack moves become weaker.
@@ -57,7 +58,7 @@ $$\begin{equation}
 - $m_2$ is a damage multiplier for user's stamina
 - $m_3$ is a damage multiplier for opponent's guard
 - $m_4$ is a damage multiplier for multi-hit attacks
-- $Lvl$ is the level of the user
+- $Lvl$ is the user's level
 - $At$ is the user's strength stat
 - $Df$ is the opponent's defense stat
 
@@ -79,15 +80,13 @@ $$\begin{align}
 
 The damage multiplier associated with user stamina is always less than or equal to 1. 
 
-The value for $m_2$ is less than 1 only when the user's stamina bar drops below 50.
+The value for $m_2$ is less than 1 only when the user's stamina bar $Sb$ drops below 50.
 
 $$m_2 =
    \begin{cases}
-       \exp{\left(\frac{St’}{50}-1\right)}, & St’ < 50\\
-       1, & St’ \geq 50
+       \exp{\left(\frac{Sb}{50}-1\right)}, & Sb < 50\\
+       1, & Sb \geq 50
     \end{cases}$$
-
-- $St’$ is the level of the user’s stamina bar (0-100)
 
 ### 4.4 Damage Multiplier for Opponent's Guard
 If the opponent chooses to guard, then the damage they receive is reduced by 50%.
@@ -158,7 +157,7 @@ The type of quick-time event is different for each kingdom.
 ## 7. Special
 A special move may be used by an enemy in place of the other three combat moves. The effect of a special move is different for each enemy, but in general they belong to one of four categories:
 
-1. **Status ailment**: the enemy applies a negative status effect to the player
+1. **Status ailments**: the enemy applies a negative status effect to the player
 2. **Buffs**: the enemy buffs one or more of it’s stats
 3. **Debuffs**: the enemy debuffs one or more of the player's stats
 4. **Confusion**: the enemy confuses the player causing them to sometimes use a random move 
