@@ -22,7 +22,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * Inventory and Items
   * [UML](Inventory-and-Items-UML) (Note - this contains the UML describing the interaction between all the below objects).
   * [Inventory](Inventory)
-  * [Inventory Hotbar] (Inventory Hotbar)
+  * [Inventory Hotbar](Inventory Hotbar)
   * [Items](Items)
   * [Effects](Effects)
   * [Test Plan](Item-and-Inventory-Test-Plan)
