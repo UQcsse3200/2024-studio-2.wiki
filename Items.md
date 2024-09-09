@@ -6,10 +6,8 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 - **ConsumedException**: Throws an error if the item has no `quantity` left to use the item.
 - **ItemUsageContext**: This class is used to keep track of the items usage activity through the game
 
-
-Another important concept to understand when using items and implementing new items is the **[ItemUsageContext](Item-Usage-Context)** class (essentially a wrapper around all possible inputs required to use an item). Please read through that page before attempting to use/add any new concrete items.
-
-Other **abstract** subclasses of [Abstract Item](Abstract-Item) include [Consumable Items](Consumable-Item)
+#Example Usage
+##AbstractItems
 
 ## Testing Plan 
 The test plan is as follows:
