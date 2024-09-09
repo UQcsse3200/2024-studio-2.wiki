@@ -2,29 +2,32 @@ This details the tests run for the creation of a [cow](https://github.com/UQcsse
 
 # Testing Plan #
 
-1. **`TestFishCreation`**: Verifies that the `fish` object is not null, ensuring it was created successfully.
+Certainly! Here's the documentation for the cow tests with method names and summaries:
 
-2. **`TestFishName`**: Checks if the fish entity has the correct name "Fish" as specified in the configuration.
+## Testing Plan for Cow Entity
 
-3. **`TestFishIsEntity`**: Confirms that the fish object is of type `Entity`, verifying its inheritance or implementation.
+1. **`TestCowCreation`**: Verifies that the `cow` object is not null, ensuring it was created successfully.
 
-4. **`TestFishHasPhysicsComponent`**: Ensures the fish entity has a `PhysicsComponent`, which is necessary for physical interactions.
+2. **`TestCowName`**: Checks if the cow entity has the correct name "Cow" as specified in the configuration.
 
-5. **`TestFishHasPhysicsMovementComponent`**: Validates that the fish entity includes a `PhysicsMovementComponent`, which handles its movement physics.
+3. **`TestCowIsEntity`**: Confirms that the cow object is of type `Entity`, verifying its inheritance or implementation.
 
-6. **`TestFishHasColliderComponent`**: Verifies that the fish entity has a `ColliderComponent` for collision detection.
+4. **`TestCowHasPhysicsComponent`**: Ensures the cow entity has a `PhysicsComponent`, which is necessary for physical interactions.
 
-7. **`TestFishHasConfigComponent`**: Checks if the fish entity has a `ConfigComponent` to manage its configuration settings.
+5. **`TestCowHasPhysicsMovementComponent`**: Validates that the cow entity includes a `PhysicsMovementComponent`, which handles its movement physics.
 
-8. **`TestFishHasCorrectSoundPath`**: Ensures the sound path for the fish is correctly set to "sounds/FishBubble.wav" in the configuration.
+6. **`TestCowHasColliderComponent`**: Verifies that the cow entity has a `ColliderComponent` for collision detection.
 
-9. **`TestFishHasCorrectBaseHint`**: Confirms that the base hint for the fish is set correctly, matching "Welcome to Animal Kingdom!" and "I am Finny the Fish."
+7. **`TestCowHasConfigComponent`**: Checks if the cow entity has a `ConfigComponent` to manage its configuration settings.
 
-10. **`TestFishIsFriendly`**: Ensures the fish entity has a `FriendlyNPCAnimationController`, indicating that it is a non-aggressive NPC.
+8. **`TestCowHasCorrectSoundPath`**: Ensures the sound path for the cow is correctly set to "sounds/mooing-cow.wav" in the configuration.
+
+9. **`TestCowHasCorrectBaseHint`**: Confirms that the base hint for the cow is set correctly, matching "Welcome to Animal Kingdom!" and "I am Charlie the Cow."
+
+10. **`TestCowIsFriendly`**: Ensures the cow entity has a `FriendlyNPCAnimationController`, indicating that it is a non-aggressive NPC.
 
 ## Movement Tests ##
-1. **`TestFishHasAnimation`**: Validates that the fish entity has an idle animation named "float", ensuring visual representation.
-2. **`TestFishSetPosition`**: Verifies that the fish entity is placed correctly at the specified position (0,0) and can be moved to that location.
+1. **`TestCowHasAnimation`**: Validates that the cow entity has an idle animation named "float", ensuring visual representation.
+2. **`TestCowSetPosition`**: Verifies that the cow entity is placed correctly at the specified position (0,0) and can be moved to that location.
 
-## Visual Testing ##
-![Visual Fish Inspection](https://github.com/user-attachments/assets/ddc96489-9ab4-4302-a191-bd3c01e9aafc)
+
