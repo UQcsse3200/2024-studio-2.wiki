@@ -19,7 +19,8 @@ basic tiles as follow:
 
 4.Further design and modification of the map. Designed the intersection of the map, the following are the good renderings (3x3)
 
-![water around grass 1](https://github.com/user-attachments/assets/5f9ec435-4215-4719-aecd-4bcd5f5027a2)
+![water around grass 1](https://github.com/user-attachments/assets/c1767c60-2d64-4e21-b7c4-bb165303eb97)
+
 
 
 
