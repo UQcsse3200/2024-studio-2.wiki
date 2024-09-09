@@ -12,9 +12,9 @@ A non-playable character (NPC) of an eagle. The eagle comes from the sky kingdom
 ## Key Components ## 
 
 ### Message Box ### 
-This entity has an event listener for when it is paused by a character's proximity. On initial pause the FNPC triggers initiateDialogue which creates a dialogue box from the ChatEntityService and initiates that animals sound bite. 
+This entity has an event listener for when it is paused by a character's proximity. On initial pause the FNPC triggers initiateDialogue which creates a dialogue box from the DialogueBoxService and initiates that animals sound bite. 
 
-### Drawing Eagle###
+### Drawing Eagle ###
 Details on Eagle animation <br>
 ![Cow copy](https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/eagle.png)
 
