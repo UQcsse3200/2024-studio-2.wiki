@@ -10,10 +10,12 @@ basic tiles as follow:
 
 
 **2. dynamic water tile:**
+
 ![dynamic water for wiki page](https://github.com/user-attachments/assets/6c9dbba5-0cd9-455c-bcd9-2226d7a05504)
 
 
 **3. sand tile:**
+
 ![sand tile](https://github.com/user-attachments/assets/1bfc7b21-5947-4deb-ac71-2e760c44a977)
 
 
