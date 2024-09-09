@@ -121,6 +121,15 @@ Refer to the following for specific testing methods:
 - [Snake Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing)
 - [Eagle Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Eagle-Testing)
 - [Fish Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Fish-Testing)
+
+There were some additional non specific entity tests as seen below:
+1. **Initiate Dialogue with Sound**:
+   - **Verifies**: Dialogue initiation updates text and plays sounds.
+   - **Checks**: Text update and sound playback with volume and looping settings.
+
+2. **End Dialogue**:
+   - **Verifies**: Ending dialogue hides the current overlay.
+
 ## UML Diagram ## 
 ![Configs_UML_v2](https://github.com/user-attachments/assets/85850392-5104-458b-965e-817341dc64d6)
 
