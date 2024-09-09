@@ -1,6 +1,10 @@
 ## Items
 
-All items are subclasses of the **[Abstract Item](Abstract-Item)** class - read details there for the main underlying functionality of items. Items will represent in-game items that a player can hold in their inventory or around the map.
+THE items are subclasses of the **[Abstract Item](Abstract-Item)** class which manages the items properties and provides players special effects to improve their game performance i.e. improve their stats and restore their health and hunger when convenient for them. Items will represent in-game items a player can hold in their inventory or around the map. Here is an overview of the of how the Items is structures:
+- **Abstract Items**: The abstract class with variables and methods to supply information about the items. This includes the item's `name`, `itemCode`, `limit` and `quantity`. These fields will beused to differentiate each item and categorise them in the [Inventory](Invenotry)
+- **TimedUsedItem**
+- **ItemProximityTask**
+- 
 
 Another important concept to understand when using items and implementing new items is the **[ItemUsageContext](Item-Usage-Context)** class (essentially a wrapper around all possible inputs required to use an item). Please read through that page before attempting to use/add any new concrete items.
 
