@@ -1,9 +1,12 @@
 ## Items
 All existing items are subclasses of the **[Abstract Item](Abstract-Item)** class which manages the item's properties and provides players special effects to improve their game performance i.e. improve their stats and restore their health and hunger when convenient. Items will represent in-game items a player can hold in their inventory or around the map. Here is an overview of how the Items are structured:
 - **AbstractItems**: The abstract class with variables and methods to supply information about the items. This includes the item's `name`, `itemCode`, `limit` and `quantity`. These fields will be used to differentiate each item and categorise them in the [Inventory](Inventory)
-- **TimedUsedItem**: Overides methods from the **AbstractItems** to implement temporary effects towards player's stats. This class introduces a field `effectAmount` - the amount to be applied towards their designated player stat.
+- **ConsumableItem**: A class that overrides **AbstrcatItems** to implement the generic functionality of the function `useItems`, This class is for expendable items and are used to improve players' stat performance.
+- **TimedUsedItem**: Overides methods from the **ConsumableClass** to implement temporary effects towards player's stats. This class introduces a field `effectAmount` - the amount to be applied towards their designated player stat.
 - **ItemProximityTask** - This is the list of actions the player must take to pick up an item on the map. It detects when a player is in proximity to the item
-- **
+- **ConsumedException**: Throws an error if the item has no `quantity` left to use the item.
+- **ItemUsageContext**: This class is used to keep track of the items usage activity through the game
+
 
 Another important concept to understand when using items and implementing new items is the **[ItemUsageContext](Item-Usage-Context)** class (essentially a wrapper around all possible inputs required to use an item). Please read through that page before attempting to use/add any new concrete items.
 
