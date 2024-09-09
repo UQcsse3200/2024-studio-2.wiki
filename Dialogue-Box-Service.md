@@ -2,6 +2,8 @@
 
 The `DialogueBoxService` class manages the lifecycle and content of dialogue boxes in the game. IT SHOULD BE THE ONLY THING THAT CREATES A DIALOGUE BOX. It handles the creation, updating, and disposal of dialogue overlays, ensuring that they display the correct hint text to the player.
 
+Avoid removing or deleting this service as it causes lag between game screens as it loads its assets in the background. Hence the implementation as a service as multiple things will be using the dialogue box at all points of the game. It requires a valid stage that is not null to initialise properly without lag on the first interaction. 
+
 ### Constructors
 
 - **`DialogueBoxService(Stage stage)`**: Initializes a new `DialogueBoxService` with the given `Stage`. Creates a new `DialogueBox` overlay and sets the `hints` array to `null`.
