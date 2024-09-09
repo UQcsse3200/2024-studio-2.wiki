@@ -6,7 +6,7 @@ Pause overlay and Quest overlay pause the main game and sit on top. Wakeing and 
 
 
 These are the eventService methods that alter all entities regardless of overlays,
-```
+```java
 /**
    * Pause (disable) all entities so update in the gameplay loop doesn't occur for
    * the event and its components.
@@ -17,7 +17,7 @@ These are the eventService methods that alter all entities regardless of overlay
     }
   }
 ```
-```
+```java
   /**
    * Play (enable) all entities so update in the gameplay loop occurs for
    * the event and its components.
@@ -29,7 +29,7 @@ These are the eventService methods that alter all entities regardless of overlay
   }
 ```
 Overlays contain the following methods and property:
-```
+```java
 /**
      * Puts the overlay into a resting state by disabling all entities.
      */
@@ -39,7 +39,7 @@ Overlays contain the following methods and property:
         }
     }
 ```
-```
+```java
     /**
      * Wakes the overlay by enabling all entities.
      */
@@ -51,7 +51,7 @@ Overlays contain the following methods and property:
 private final List<Entity> entities = new ArrayList<>();
 ```
 The game screen manages the overlays with the following methods:
-```
+```java
 /**
    * Adds an overlay to the screen.
    * @param overlayType The type of overlay to add.
@@ -82,7 +82,7 @@ The game screen manages the overlays with the following methods:
     activeOverlayTypes.put(overlayType,true);
   }
 ```
-```
+```java
   /**
    * Removes the topmost overlay from the screen.
    */
@@ -107,7 +107,7 @@ The game screen manages the overlays with the following methods:
     }
   }
 ```
-```
+```java
   /**
    * Puts the screen into a resting state, pausing music and resting all entities.
    */
@@ -118,7 +118,7 @@ The game screen manages the overlays with the following methods:
     ServiceLocator.getEntityService().restWholeScreen();
   }
 ```
-```
+```java
   /**
    * Wakes the screen from a resting state.
    */
