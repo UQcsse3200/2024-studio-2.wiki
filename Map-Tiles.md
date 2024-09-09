@@ -16,8 +16,11 @@ basic tiles as follow:
 
 ![sand tile](https://github.com/user-attachments/assets/5bbe3055-6278-4e59-afa4-6ec36905ab20)
 
-4.the whole map's view:
-![whole grass tile](https://github.com/user-attachments/assets/2e90d0d6-9f89-45a8-8b49-eed4586af537)
+4.Further design and modification of the map. Designed the intersection of the map, the following are the good renderings (3x3)
+![aee771e521900be863b6be13c3f2bbf](https://github.com/user-attachments/assets/acd3f96a-2f4a-42f2-982b-05d01aa23ace)
+
+
+
 
 
 
