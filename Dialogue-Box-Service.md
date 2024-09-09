@@ -33,3 +33,6 @@ dialogueBoxService.updateText(new String[]{"Hello, player!", "Welcome to the gam
 ```
 
 This example creates a new `DialogueBoxService`, updates the dialogue box with new text, and displays it to the player.
+
+### Testing 
+[Dialogue Box Service & Dialogue Box Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box-Service-Testing)
