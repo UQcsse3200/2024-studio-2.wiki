@@ -11,9 +11,12 @@ Another important concept to understand when using items and implementing new it
 
 Other **abstract** subclasses of [Abstract Item](Abstract-Item) include [Consumable Items](Consumable-Item)
 
+## Testing Plan 
+The test plan is as follows:
+**Creation**: Ensures the items have been created with the correct fields
+**Interaction**: Ensures the items can be picked up on the map and interact with the Inventory Display. They can also interact with the player stats to apply their effects to their stat.
 
 **Concrete** subclasses (actual in-game items) include various Food classes and the healing potion class.
-
 **Food** classes include:
 - [Apple](Apple)
 - [Carrot](Carrot)
