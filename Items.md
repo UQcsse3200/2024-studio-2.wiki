@@ -13,8 +13,8 @@ Other **abstract** subclasses of [Abstract Item](Abstract-Item) include [Consuma
 
 ## Testing Plan 
 The test plan is as follows:
-**Creation**: Ensures the items have been created with the correct fields
-**Interaction**: Ensures the items can be picked up on the map and interact with the Inventory Display. They can also interact with the player stats to apply their effects to their stat.
+1. **Creation**: Ensures the items have been created with the correct fields
+2. **Interaction**: Ensures the items can be picked up on the map and interact with the Inventory Display. They can also interact with the player stats to apply their effects to their stat.
 
 **Concrete** subclasses (actual in-game items) include various Food classes and the healing potion class.
 **Food** classes include:
