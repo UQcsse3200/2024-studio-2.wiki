@@ -6,9 +6,16 @@ basic tiles as follow:
 
 **1. grass tile:**
 
+![grass tile](https://github.com/user-attachments/assets/d1228d8f-d3f1-4567-868a-19257bc11b9f)
+
+
 **2. dynamic water tile:**
+![dynamic water for wiki page](https://github.com/user-attachments/assets/6c9dbba5-0cd9-455c-bcd9-2226d7a05504)
+
 
 **3. sand tile:**
+![sand tile](https://github.com/user-attachments/assets/1bfc7b21-5947-4deb-ac71-2e760c44a977)
+
 
 
 
@@ -33,9 +40,9 @@ _* grass around sand:_
 _* sand around grass:_
 
 ![sand around grass 1](https://github.com/user-attachments/assets/8218d739-33ab-491f-bcfb-6917c2118049)
-![sand around grass 2](https://github.com/user-attachments/assets/ae032d54-af44-40d5-9
+![sand around grass 2](https://github.com/user-attachments/assets/ae032d54-af44-40d5-9315-a3164660a419)
 ![grass with sand corner](https://github.com/user-attachments/assets/200824ab-7cb4-4d7e-a38c-f4e245aa382b)
-315-a3164660a419)
+
 
 
 _* sand around water:_
