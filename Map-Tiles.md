@@ -13,8 +13,8 @@ basic tiles as follow:
 ![water](https://github.com/user-attachments/assets/b7da640f-0056-48e5-9af8-3fcc48e191d3)
 
 3.sand tile:
+![full sand tile](https://github.com/user-attachments/assets/cc68b36b-a324-41d4-80d9-bf367d2163bc)
 
-![sand tile](https://github.com/user-attachments/assets/5bbe3055-6278-4e59-afa4-6ec36905ab20)
 
 4.Further design and modification of the map. Designed the intersection of the map, the following are the good renderings (3x3)
 ![aee771e521900be863b6be13c3f2bbf](https://github.com/user-attachments/assets/acd3f96a-2f4a-42f2-982b-05d01aa23ace)
