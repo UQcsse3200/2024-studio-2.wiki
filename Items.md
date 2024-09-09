@@ -1,4 +1,3 @@
-## Items
 All existing items are subclasses of the **[Abstract Item](Abstract-Item)** class which manages the item's properties and provides players special effects to improve their game performance i.e. improve their stats and restore their health and hunger when convenient. Items will represent in-game items a player can hold in their inventory or around the map. Here is an overview of how the Items are structured:
 - **AbstractItems**: The abstract class with variables and methods to supply information about the items. This includes the item's `name`, `itemCode`, `limit` and `quantity`. These fields will be used to differentiate each item and categorise them in the [Inventory](Inventory)
 - **ConsumableItem**: A class that overrides **AbstrcatItems** to implement the generic functionality of the function `useItems`, This class is for expendable items and are used to improve players' stat performance.
@@ -20,6 +19,13 @@ Other **abstract** subclasses of [Abstract Item](Abstract-Item) include [Consuma
 - [Carrot](Carrot)
 - [Meat](Meat)
 - [Candy](Candy)
+- [Chicken Leg](Chicken_Leg)
+
+**Potions** classes include:
+- [Health Potion](Health_Potion)
+- Defense Potion
+- Attack Potion
+- Speed Potion
 
 ## Player interaction
 The expected interaction between the player and items is that when a user comes in a certain range (2.0f) of the item the functionality `@pickUpItem` can be activated which is also displayed as a pop-up dialogue to inform the user can pick up the certain item in range using key command "P". This is all handled in `ItemProximityTask` and `ItemFactory`
