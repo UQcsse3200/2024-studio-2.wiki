@@ -31,6 +31,11 @@ Each quest consists of:
 
 **Completion Criteria:** Conditions that must be met for the quest to be considered complete i.e. tasks and triggers.
 
+# Sequence diagrams
+## Quest progression - T.B.A.
+## Player input 
+![Sequence diagram](https://www.planttext.com/api/plantuml/png/pLF1Ri8m3BtdAomkm85zG3Kc9CQqQOU1-8BGcYeYJJB7hTI_dnEWKZUXSTXXFQJrYz-By-ok8clYjh5AnPDnG3wYqYLxWc1rZmHA-S0G26CqheRfRWgWBdkB9tZ7_k0rLTkClBdGyjetmJjqN5mrCXjZ8gjpuai-exzNeO0HxPl8um8sdMJlaJfJOW4rSWRYR5wCjbGENhMhh9Gbl95G0Kochf5cayyM8q_ci012Lo55s2NaeqCIXXBiXp7R_sUCY5p9wTu2FPkOYA1ku6B9W6KVXoXPEGHg-FgzKCFOhBsrMBBnRj-MfTpvsDeaUF3UedPdAytnPYuibzAR5k7lEd-Fkm_3FAJ2e1mg0zRn974JB39MUL02-VhIpZmzvo6HHScpahVyPLy0)
+
 # Example usage:
 
 ## Tasks
