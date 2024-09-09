@@ -6,7 +6,7 @@ PhysicsService physics = ServiceLocator.getPhysicsService();
 ```
 
 Accessible services are:
-* **Dialgoue Box Service**: is responsible for managing the display of textual hints or messages on the screen in the form of chat overlays. A chat overlay is a user interface element that presents messages to the player, such as hints or quest-related information.
+* **Dialgoue Box Service** (https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box-Service): is responsible for managing the display of textual hints or messages on the screen in the form of chat overlays. A chat overlay is a user interface element that presents messages to the player, such as hints or quest-related information.
 * **Entity Service**: Keeps track of all entities that exist in the game, updating them each frame. This has to be global so that each new entity can register itself.
 * **Physics Service**: Keeps track of physics-enabled entities, updating them according to the physics simulation each frame. 
 * **Render Service**: Keeps track of rendered entities, drawing them each frame.
