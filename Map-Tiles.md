@@ -13,6 +13,7 @@ basic tiles as follow:
 ![water](https://github.com/user-attachments/assets/b7da640f-0056-48e5-9af8-3fcc48e191d3)
 
 3.sand tile:
+
 ![full sand tile](https://github.com/user-attachments/assets/cc68b36b-a324-41d4-80d9-bf367d2163bc)
 
 
