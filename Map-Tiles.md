@@ -4,17 +4,15 @@ In the game, the world is built from tiles that form different regions, like the
 
 basic tiles as follow:
 
-1.grass tile:
+1. grass tile:
+
+2. dynamic water tile:
+
+3. sand tile:
 
 
 
-2.dynamic water tile:
-
-3.sand tile:
-
-
-
-4.Further design and modification of the map to make the map more natural. Here shows the patchwork of renderings. Each picture is 9 (3x3) tiles combined together. Different scale map sizes are designed too.The display below is a different drawing of tiles one-third and two-thirds
+4. Further design and modification of the map to make the map more natural. Here shows the patchwork of renderings. Each picture is 9 (3x3) tiles combined together. Different scale map sizes are designed too.The display below is a different drawing of tiles one-third and two-thirds
 
 * grass around water:
 
@@ -26,26 +24,31 @@ basic tiles as follow:
 * grass around sand:
 
 ![grass around sand 1](https://github.com/user-attachments/assets/3cb17ce3-7e90-498d-8978-d6850cfd8f57)
+![grass around sand 2](https://github.com/user-attachments/assets/ac1008d7-2965-49b1-8c13-97d08ddd7f24)
 
 
 * sand around grass:
 
 ![sand around grass 1](https://github.com/user-attachments/assets/8218d739-33ab-491f-bcfb-6917c2118049)
+![sand around grass 2](https://github.com/user-attachments/assets/ae032d54-af44-40d5-9315-a3164660a419)
 
 
 * sand around water:
 
-![sand around water](https://github.com/user-attachments/assets/76d44877-cdd5-4b03-af5e-4c0b90c09522)
+![sand around water 1](https://github.com/user-attachments/assets/c6b38e87-9877-4cad-9ad2-eb6e1cef05b4)
+![sand around water 2](https://github.com/user-attachments/assets/30348cfb-5020-4c90-8cb2-2797e8b77ef0)
 
 
 * water around grass:
 
 ![water around grass 1](https://github.com/user-attachments/assets/c1767c60-2d64-4e21-b7c4-bb165303eb97)
+![water around grass 2](https://github.com/user-attachments/assets/0403a0b3-61be-4fe4-8d8b-f21fd43bb804)
 
 
 * water around sand:
 
 ![water around sand 1](https://github.com/user-attachments/assets/fbe8b7be-b82a-4aad-8e5f-f2b02df14507)
+![water around sand 2](https://github.com/user-attachments/assets/f1277a8e-0a07-430d-a5ae-9f45ae3ea6d6)
 
 
 
