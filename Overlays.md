@@ -3,20 +3,16 @@ Overlays act as effective entity containers while pausing (disabling) all existi
 
 **overlay package:** `com.csse3200.game.overlays`
 
-# Overlays-MainGameScreen sequence diagram
+## Overlays-MainGameScreen sequence diagram
 ![Sequence diagram](https://www.planttext.com/api/plantuml/png/hPH1Ri8m44NtFiKimu8BH5L55wYhgfMerFKqcGGBPumyJghSldQSKA2bH2qBa70cxt_RJwp4e_DjOvIIdMPmLaWfO-qUi2p1TkGCzke9DJzYGvl24J7SBU4bB9DxABosB7aSVawpsVXE3kF2Qx-dHGwTrQL2uq5Nq5X74rl0Rv6X2GbGXmYG8UCySda_yN9m93uRaR0SVWeKhNF4Fc5xpVKXG8qlHiQQlVRzXbod2qgajwqrOqgs2BYK3xAdGbUwK6I4OcdBffzJytJbjEqFutzfn2MaEwgi0pG6A48qIIWvzZh1VkNa8EJNZE-6ogp2iBL5nCtQHgt5anEeTHT6njC55C1WGKU0eLRBvNJyO-lmN7EQ699ISKTD0CptAyrFYftfT339ClW0jzNtUvflNje34_hjGBlkumVkwAAF4N5qAZEaZBX_IPdoVYz_Vht7UxXkwQoADxBKk_OMaauINjRqIDBuMOMlyCVu2G00)
 
 # Other overlays
 ## PauseOverlay
-### Sequence diagram
-### Screenshot of PauseDisplay
 ![image](https://github.com/user-attachments/assets/3d3ad4d4-d8fd-49ba-ad50-d77803042b48)
 ## QuestOverlay
-### Sequence diagram
-### Screenshot of QuestDisplay
 ![image](https://github.com/user-attachments/assets/226eeb01-d546-4f4a-b12d-b21c188c3895)
 # Usage
-Pause overlay and Quest overlay pause the main game and sit on top. Wakeing and resting uses the following methods
+Pause overlay and Quest overlay pause the main game and sit on top. Waking and resting uses the following methods
 
 These are the eventService methods that alter all entities regardless of overlays,
 ```java
