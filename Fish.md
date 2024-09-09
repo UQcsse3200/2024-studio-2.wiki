@@ -21,4 +21,4 @@ The atlas divides the above png into 4 sections and plays it on repeat.
 
 
 ### Testing Plan ###
-[Cow Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Cow-Testing)
+[Fish Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Fish-Testing)
