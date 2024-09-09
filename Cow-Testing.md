@@ -2,8 +2,6 @@ This details the tests run for the creation of a [cow](https://github.com/UQcsse
 
 # Testing Plan #
 
-Certainly! Here's the documentation for the cow tests with method names and summaries:
-
 ## Testing Plan for Cow Entity
 
 1. **`TestCowCreation`**: Verifies that the `cow` object is not null, ensuring it was created successfully.
