@@ -9,6 +9,7 @@ Details specific to the NPCs, including their respective quests and progression 
  * [Turtle (NPC)](Turtle (NPC))
  * [Snake (NPC)](Snake (NPC))
  * [Eagle (NPC)](Eagle (NPC))
+ * [Fish (NPC)](Fish (NPC))
 
 ## Key Components ## 
 
