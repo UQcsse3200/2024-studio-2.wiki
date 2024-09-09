@@ -4,51 +4,59 @@ In the game, the world is built from tiles that form different regions, like the
 
 basic tiles as follow:
 
-1. grass tile:
+**1. grass tile:**
 
-2. dynamic water tile:
+**2. dynamic water tile:**
 
-3. sand tile:
+**3. sand tile:**
 
 
 
-4. Further design and modification of the map to make the map more natural. Here shows the patchwork of renderings. Each picture is 9 (3x3) tiles combined together. Different scale map sizes are designed too.The display below is a different drawing of tiles one-third and two-thirds
+**4. Further design and modification of the map to make the map more natural:**
+  Here is the combined display of the map. The display is composed of 3x3 tiles, with a total of six combinations. Each combination has three different configurations: one-third, two-thirds, and corner positions.
 
-* grass around water:
+_* grass around water:_
 
 ![grass around water 1](https://github.com/user-attachments/assets/c1481c23-cd97-448a-a10c-5df97168f5f6)
 ![grass around water 2](https://github.com/user-attachments/assets/d1bdc935-40c9-4a04-8e22-0e27b9a05b12)
+![water with grass corner](https://github.com/user-attachments/assets/6bd36c39-7b36-4b56-87dd-1380ff4d4860)
 
 
 
-* grass around sand:
+_* grass around sand:_
 
 ![grass around sand 1](https://github.com/user-attachments/assets/3cb17ce3-7e90-498d-8978-d6850cfd8f57)
 ![grass around sand 2](https://github.com/user-attachments/assets/ac1008d7-2965-49b1-8c13-97d08ddd7f24)
+![water with grass corner](https://github.com/user-attachments/assets/74b218ec-b062-4250-85e0-65f47b95e1cf)
 
 
-* sand around grass:
+_* sand around grass:_
 
 ![sand around grass 1](https://github.com/user-attachments/assets/8218d739-33ab-491f-bcfb-6917c2118049)
-![sand around grass 2](https://github.com/user-attachments/assets/ae032d54-af44-40d5-9315-a3164660a419)
+![sand around grass 2](https://github.com/user-attachments/assets/ae032d54-af44-40d5-9
+![grass with sand corner](https://github.com/user-attachments/assets/200824ab-7cb4-4d7e-a38c-f4e245aa382b)
+315-a3164660a419)
 
 
-* sand around water:
+_* sand around water:_
 
 ![sand around water 1](https://github.com/user-attachments/assets/c6b38e87-9877-4cad-9ad2-eb6e1cef05b4)
 ![sand around water 2](https://github.com/user-attachments/assets/30348cfb-5020-4c90-8cb2-2797e8b77ef0)
+![water with sand corner](https://github.com/user-attachments/assets/75bc5be1-f7ac-4971-b490-9ccaf3cb661e)
 
 
-* water around grass:
+_* water around grass:_
 
 ![water around grass 1](https://github.com/user-attachments/assets/c1767c60-2d64-4e21-b7c4-bb165303eb97)
 ![water around grass 2](https://github.com/user-attachments/assets/0403a0b3-61be-4fe4-8d8b-f21fd43bb804)
+![grass with water corner](https://github.com/user-attachments/assets/7e5912da-7e03-4c1a-81e9-b7c57173f17b)
 
 
-* water around sand:
+_* water around sand:_
 
 ![water around sand 1](https://github.com/user-attachments/assets/fbe8b7be-b82a-4aad-8e5f-f2b02df14507)
 ![water around sand 2](https://github.com/user-attachments/assets/f1277a8e-0a07-430d-a5ae-9f45ae3ea6d6)
+![sand with water corner](https://github.com/user-attachments/assets/ebd877d3-efee-4b88-a444-18472a2f0950)
 
 
 
