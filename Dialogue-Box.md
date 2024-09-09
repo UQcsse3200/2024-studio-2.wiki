@@ -34,8 +34,5 @@ There are two states for a dialogue box button. The default state (left) and sta
 The following is the default art style for a message box.
 ![blue-bar copy](https://github.com/user-attachments/assets/e447d146-731f-4a81-9f70-74baa947a46b)
 
-## Testing
-* **Creation:** Ensure the ChatOverlay is created properly with correct label texts, components and positioning.
-* **Navigation:** Verify that the forward and backward buttons cycle through the messages as expected.
-* **Integration:** Ensure the ChatOverlay integrates correctly with other classes like PauseTask.
-* **Memory Cleanup:** Confirm that the dispose method correctly cleans up all resources to prevent memory leaks.
+### Testing 
+[Dialogue Box Service & Dialogue Box Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box-Service-Testing)
