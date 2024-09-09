@@ -34,5 +34,6 @@ The expected interaction between the player and items is that when a user comes 
 
 
 ## UML Diagram
+This diagram represents the overview of the Items and their action in the game and their interaction with the display and player stats
 ![image](https://github.com/user-attachments/assets/2aae8086-ba47-4666-b1ba-ac56e9548a66)
 
