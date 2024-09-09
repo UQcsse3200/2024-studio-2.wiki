@@ -14,6 +14,7 @@ Other **abstract** subclasses of [Abstract Item](Abstract-Item) include [Consuma
 
 
 **Concrete** subclasses (actual in-game items) include various Food classes and the healing potion class.
+
 **Food** classes include:
 - [Apple](Apple)
 - [Carrot](Carrot)
