@@ -10,6 +10,7 @@ Details specific to the NPCs, including their respective quests and progression 
  * [Snake (NPC)](Snake (NPC))
  * [Eagle (NPC)](Eagle (NPC))
  * [Fish (NPC)](Fish (NPC))
+ * [Magpie (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Magpie)
 
 ## Key Components ## 
 
@@ -118,6 +119,7 @@ Refer to the following for specific testing methods:
 - [Snake Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing)
 - [Eagle Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Eagle-Testing)
 - [Fish Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Fish-Testing)
+- [Magpie Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Magpie-Testing)
 
 There were some additional non specific entity tests as seen below:
 1. **Initiate Dialogue with Sound**:
