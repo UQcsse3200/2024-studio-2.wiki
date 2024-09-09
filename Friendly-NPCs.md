@@ -1,6 +1,6 @@
 # Overview #
 
-The game features a range of Friendly Non-Playable Characters (NPCs) designed to enhance the immersive experience for the player and contribute to the game's dynamic environment. The game currently includes the following NPCs: Cow, Lion, Turtle, Snake, and Eagle. Some NPCs may interact directly with the player giving helpful hints and may provide quests to the player. They do not possess a bounce box, but play a crucial role in the gameplay, avoiding other entities and moving around in a natural manner.
+The game features a range of Friendly Non-Playable Characters (NPCs) designed to enhance the immersive experience for the player and contribute to the game's dynamic environment. The game currently includes the following NPCs: Cow, Lion, Turtle, Snake, Eagle, and Fish. Some NPCs may interact directly with the player giving helpful hints and may provide quests to the player. They do not possess a bounce box, but play a crucial role in the gameplay, avoiding other entities and moving around in a natural manner.
  
 ## Extra Documentation ## 
 Details specific to the NPCs, including their respective quests and progression tasks, as well the interactive dialogue box can be found below.
@@ -17,9 +17,6 @@ Details specific to the NPCs, including their respective quests and progression 
 Each NPC is controlled by a simple AI system responsible for managing its movement and avoidance behaviours. The AI ensures that NPCs navigate the game world realistically, avoiding obstacles and other entities while engaging in their designated routines.
 
 Details on the AI can be found here: [NPC AI Details](https://github.com/UQcsse3200/2024-studio-2/wiki/AI)
-
-Interactive Dialogue Box For Aiding Quest Progression
-Each NPC has an entity-specific message that appears in a message box, with buttons to accommodate switching between the displayed messages. This feature is crucial for the main functionality of the NPCs: providing hints and progression quests.
 
 Details on the Dialogue Box can be found here: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
 Details on how the Entities access the Dialogue box can be found here: [Service Locator (EntityChatService)](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
