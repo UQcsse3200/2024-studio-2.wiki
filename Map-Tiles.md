@@ -14,30 +14,39 @@ basic tiles as follow:
 
 
 
-4.Further design and modification of the map to make the map more natural. Here shows the patchwork of renderings. Each picture is 9 (3x3) tiles combined together. Different scale map sizes are designed too.
+4.Further design and modification of the map to make the map more natural. Here shows the patchwork of renderings. Each picture is 9 (3x3) tiles combined together. Different scale map sizes are designed too.The display below is a different drawing of tiles one-third and two-thirds
 
-grass around water:
+* grass around water:
 
 ![grass around water 1](https://github.com/user-attachments/assets/c1481c23-cd97-448a-a10c-5df97168f5f6)
+![grass around water 2](https://github.com/user-attachments/assets/d1bdc935-40c9-4a04-8e22-0e27b9a05b12)
 
-grass around sand:
+
+
+* grass around sand:
 
 ![grass around sand 1](https://github.com/user-attachments/assets/3cb17ce3-7e90-498d-8978-d6850cfd8f57)
 
-sand around grass:
+
+* sand around grass:
 
 ![sand around grass 1](https://github.com/user-attachments/assets/8218d739-33ab-491f-bcfb-6917c2118049)
 
-sand around water:
+
+* sand around water:
 
 ![sand around water](https://github.com/user-attachments/assets/76d44877-cdd5-4b03-af5e-4c0b90c09522)
 
-water around grass:
+
+* water around grass:
+
 ![water around grass 1](https://github.com/user-attachments/assets/c1767c60-2d64-4e21-b7c4-bb165303eb97)
 
-water around sand:
+
+* water around sand:
 
 ![water around sand 1](https://github.com/user-attachments/assets/fbe8b7be-b82a-4aad-8e5f-f2b02df14507)
+
 
 
 
