@@ -10,8 +10,7 @@ The game will make use of saving and loading for various features, including set
 * [**Quests Struct**](../blob/main/source/core/src/main/com/csse3200/game/gamestate/data/Quests.java) - Serializes quest data to and from JSON.
 # Usage
 
-Add your data struct as a static field in GameState/Achie
-vements and instantiate it:
+Add your data struct as a static field in GameState/Achievements and instantiate it:
 ``` Java
 public class GameState {
     public static EnvironmentVariables env = new EnvironmentVariables();
