@@ -1,4 +1,4 @@
-## # # **Overview/Description** 
+ # **Overview/Description**
 The Help Window in the Main Menu UI component is a feature designed to assist players by providing them with detailed instructions and information about the game. It offers a series of slides that cover various aspects of gameplay, ensuring that players can navigate and understand the game more effectively. Here’s a breakdown of its features:
 
 ### Features:
