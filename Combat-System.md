@@ -133,7 +133,7 @@ $$s = \exp{\left(\frac{Sp}{250}\right)} - 0.5$$
 
 Each roll is simulated using the Bernoulli distribution:
 
-$$roll \tilde{} \text{Bernoulli}(s)$$
+$$roll \sim \text{Bernoulli}(s)$$
 
 For example, if an enemy can perform 4 hits but rolls {0,1,1,0} then they hit the player two times.
 
