@@ -64,6 +64,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
   * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
 * Mini-Games
+    * [Mini-Game Menu Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGame-Menu-Screen)
     * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
     * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
     * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
