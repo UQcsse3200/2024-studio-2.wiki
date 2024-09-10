@@ -49,11 +49,11 @@ ChatOverlay currentOverlay = new ChatOverlay(hintText);
 ## Drawing Dialogue Boxes
 ### Buttons  
 There are two states for a dialogue box button. The default state (left) and state when the player hovers their mouse over the button (right). 
-![blue-button](https://github.com/user-attachments/assets/9c0e4598-32f4-4c37-9105-919a0436e461)
-![blue-b-hover](https://github.com/user-attachments/assets/451d246c-bf4d-45c1-8fa4-89babb4cc03e)
+![blue-button](https://raw.githubusercontent.com/UQcsse3200/2024-studio-2/dialogue-options-main/source/core/assets/images/blue-button.png)
+![blue-b-hover](https://raw.githubusercontent.com/UQcsse3200/2024-studio-2/dialogue-options-main/source/core/assets/images/blue-b-hover.png)
 
 The following is the default art style for a message box.
-![blue-bar copy](https://github.com/user-attachments/assets/e447d146-731f-4a81-9f70-74baa947a46b)
+![blue-bar](https://raw.githubusercontent.com/UQcsse3200/2024-studio-2/dialogue-options-main/source/core/assets/images/blue-bar.png)
 
 ### Testing 
 [Dialogue Box Service & Dialogue Box Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box-Service-Testing)
