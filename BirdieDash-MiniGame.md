@@ -119,4 +119,10 @@ Wireframe for the BirdieDash Game Screen
 
 ### UML Diagram
 
+UML Diagram for the main Classes (Bird, Coin, Pipe and Spike)
+
 <img width="934" alt="Screenshot 2024-09-10 at 5 17 55 PM" src="https://github.com/user-attachments/assets/db28337d-5396-4bbd-bd09-36a2b5469d06">
+
+UML Diagram for Rendering (Background, Bird, Coin, Pipe and Spike)
+
+<img width="1476" alt="Screenshot 2024-09-10 at 9 00 25 PM" src="https://github.com/user-attachments/assets/8e8d453d-7189-4742-87ef-db3355892424">
