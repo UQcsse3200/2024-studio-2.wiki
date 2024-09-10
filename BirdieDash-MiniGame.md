@@ -29,14 +29,16 @@ In this example, the bird collected 3 coins and passed through 4 sets of pipes, 
 
 ## Game Elements
 
-### Bird Character
+### Bird Character (** NOTE: The Bird Image will be updated)
 
 The `Bird` class represents the player's character, which is controlled to fly through the game. The `Bird` class handles the bird's flapping and gravity effects, as well as its collision with game elements.
 
 - The bird's position and velocity are controlled based on player input and gravity.
 - The bird can collect coins and must avoid spikes and pipes.
 
-[Bird Image]
+### Bird
+
+<img width="59" alt="Screenshot 2024-09-10 at 6 14 52 PM" src="https://github.com/user-attachments/assets/cb6beefb-c5e2-4d5f-96bb-46e316ebe703">
 
 ### Pipes
 
@@ -82,8 +84,6 @@ The `GameGrid` class provides the background and management of the game area whe
 
 The `BirdieDashScreen` class manages the game's various states, including starting the game, updating the game, and displaying the end-of-game screen.
 
-![Game Screen]
-
 ### End Screen
 
 The `EndBirdieDashScreen` class displays the player's final score, awards medals based on performance, and offers options to restart or return to the mini-game menu.
@@ -99,8 +99,8 @@ The `EndBirdieDashScreen` class displays the player's final score, awards medals
 
 ### Sequence Diagram
 
-![Sequence Diagram]
+<img width="1086" alt="Screenshot 2024-09-10 at 6 13 44 PM" src="https://github.com/user-attachments/assets/029a12dd-69c8-4557-b959-5434bc004ea0">
 
 ### UML Diagram
 
-![UML Diagram]
+<img width="934" alt="Screenshot 2024-09-10 at 5 17 55 PM" src="https://github.com/user-attachments/assets/db28337d-5396-4bbd-bd09-36a2b5469d06">
