@@ -82,6 +82,6 @@ You can use the navigation bar on the right to find the page you're looking for.
         * [_Grid_](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
         * [_Grid-cell_](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
 
-* [Final Boss]
+* Final Boss
     * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
     * [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss)
