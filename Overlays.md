@@ -143,3 +143,5 @@ The game screen manages the overlays with the following methods:
 ```
 
 # UML Diagram
+<img width="541" alt="Screenshot 2024-09-10 at 2 56 11 pm" src="https://github.com/user-attachments/assets/0150158e-0670-435a-85dc-e3dd1ff012d5">
+
