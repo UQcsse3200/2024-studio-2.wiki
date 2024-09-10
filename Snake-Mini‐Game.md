@@ -2,12 +2,6 @@
 
 The Snake Mini-Game is one of the mini-games featured within the main game. In this mini-game, players will control a snake character to collect apples (snake's food) and grow longer while avoiding collisions (self/ boundary). The goal is to achieve the highest score possible.
 
-### Mini-Game Menu Screen
-
-The `MiniGameMenuScreen` class presents the user with a menu of mini-games. It allows the user to select among various mini-games—Snake, Flappy Bird, and Underwater Maze—and navigate back to the main menu. This class utilises LibGDX's Scene2D module to manage UI elements and handle user input.
-
-![Screenshot 2024-08-28 at 11 03 14 PM](https://github.com/user-attachments/assets/e48a34ca-7dd8-4878-ad71-4c5a8a113d14)
-
 ## Game Mechanics
 
 ### Controls
