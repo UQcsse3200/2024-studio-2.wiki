@@ -1,4 +1,4 @@
-A non-playable character (NPC) representing a fish. The fish originates from the water kingdom and may provide useful hints on storyline progression or serve as a quest giver to the player. Fish will roam freely swim the map and will pause when the player is nearby.
+A non-playable character (NPC) representing a fish. The fish originates from the water kingdom and may provide useful hints on storyline progression or serve as a quest giver to the player. Fish will roam freely and swim around the map, pausing when the player is nearby.
 
 # Base NPC Attributes
  - Health: 30
@@ -12,7 +12,7 @@ A non-playable character (NPC) representing a fish. The fish originates from the
 ## Key Components ## 
 
 ### Message Box ### 
-This entity has an event listener for when it is paused by a character's proximity. On initial pause, the FNPC triggers initiateDialogue which shows a dialogue box from the DialogueChatService and initiates that animals sound bite. 
+This entity has an event listener that activates when it pauses near the player, triggering the `initiateDialogue` function. This function displays a dialogue box using the `DialogueChatService` and plays the NPC's designated sound bite. This interaction mechanism ensures that the NPC can communicate hints or quest information in an engaging manner.
 
 ### Drawing Fish ###
 Details on Fish animation <br> 
