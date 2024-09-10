@@ -8,3 +8,4 @@ On the game win screen, `convertToFriendly(enemy, plater, enemies)` is called. T
 Triggered upon game win in combat.
 
 ## Testing Plan
+[](https://github.com/UQcsse3200/2024-studio-2/wiki/EntityConverter-Test-Plan)
