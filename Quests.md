@@ -299,7 +299,12 @@ This package contains all the classes for quests in the game.
 * `relevantQuests` Map of relevant quests. As of Sprint 1 the String[] should contain only one quest as only one is accessed.
 
 **Methods:**
-* `testQuests()` Sets up the tasks for the quests and dialogues.
+* `landKingdomSetup()` Setups land kingdom quests for item collection. 
+* `Task[] createTasks()` Sets up the tasks for quests. 
+* `createQuestDialogues()` Sets up the dialogue for quests and NPC integration.
+* `addQuests(Task[] tasks, Map<DialogueKey, String[]> guideQuestDialogues)` Adds quests to the games quest list. 
+* `testQuests()` Creates the tasks for the quests and dialogues.
+* `setupPotionsTask()` Sets up the potion task for inventory. 
 * `subscribeToQuestEvents(QuestBasic quest)` Subscribes to event notifications for tasks quest.
 * `addQuest(QuestBasic quest)` Adds a new quest to the manager.
 * `getAllQuests()` Gets a list of all quests in QuestManager.
@@ -309,7 +314,6 @@ This package contains all the classes for quests in the game.
 * `canProgressQuest(QuestBasic quest, String taskName)` Determines if a quest can be progressed based on its current state and the provided task name.
 * `completeTask(QuestBasic quest)` Completes the task of the updates the quest progression.
 * `handleQuestCompletion(QuestBasic quest)` Handle quest completion.
-* `getDialogue(String npcName)` Returns all the dialogue for all quests for the given npc. In sprint 2 will return a struct containing all dialogue for (String questName : npcRelevantQuests). Need to have null checks for npcName being in npcRelevantQuests
 
 
 ### QuestPopup (extended Component) :  popup UI that displays a popup message when a quest is completed.
