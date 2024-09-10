@@ -1,24 +1,27 @@
 # Testing Plan #
 
-1. **`TestFishCreation`**: Verifies that the `fish` object is not null, ensuring it was created successfully.
+1. **`testFishInitialisation`** Checks the initialisation of the NPC by verifying its creation, name, type, and the presence of necessary components. This includes:
 
-2. **`TestFishName`**: Checks if the fish entity has the correct name "Fish" as specified in the configuration.
+* Verifying that the `fish` object is not null, ensuring it was created successfully.
 
-3. **`TestFishIsEntity`**: Confirms that the fish object is of type `Entity`, verifying its inheritance or implementation.
+* Checking if the fish entity has the correct name "Fish" as specified in the configuration.
 
-4. **`TestFishHasPhysicsComponent`**: Ensures the fish entity has a `PhysicsComponent`, which is necessary for physical interactions.
+* Confirming that the fish object is of type `Entity`, verifying its inheritance or implementation.
 
-5. **`TestFishHasPhysicsMovementComponent`**: Validates that the fish entity includes a `PhysicsMovementComponent`, which handles its movement physics.
+* Ensuring the fish entity has a `PhysicsComponent`, which is necessary for physical interactions.
 
-6. **`TestFishHasColliderComponent`**: Verifies that the fish entity has a `ColliderComponent` for collision detection.
+* Validating that the fish entity includes a `PhysicsMovementComponent`, which handles its movement physics.
 
-7. **`TestFishHasConfigComponent`**: Checks if the fish entity has a `ConfigComponent` to manage its configuration settings.
+* Verifying that the fish entity has a `ColliderComponent` for collision detection.
 
-8. **`TestFishHasCorrectSoundPath`**: Ensures the sound path for the fish is correctly set to "sounds/FishBubble.wav" in the configuration.
+* Checking if the fish entity has a `ConfigComponent` to manage its configuration settings.
 
-9. **`TestFishHasCorrectBaseHint`**: Confirms that the base hint for the fish is set correctly, matching "Welcome to Animal Kingdom!" and "I am Finny the Fish."
+## Sound, BaseHint and NPC type Tests 
+1. **`TestFishHasCorrectSoundPath`**: Ensures the sound path for the fish is correctly set to "sounds/FishBubble.wav" in the configuration.
 
-10. **`TestFishIsFriendly`**: Ensures the fish entity has a `FriendlyNPCAnimationController`, indicating that it is a non-aggressive NPC.
+2. **`TestFishHasCorrectBaseHint`**: Confirms that the base hint for the fish is set correctly, matching "Welcome to Animal Kingdom!" and "I am Finny the Fish."
+
+3. **`TestFishIsFriendly`**: Ensures the fish entity has a `FriendlyNPCAnimationController`, indicating that it is a non-aggressive NPC.
 
 ## Movement Tests ##
 1. **`TestFishHasAnimation`**: Validates that the fish entity has an idle animation named "float", ensuring visual representation.
