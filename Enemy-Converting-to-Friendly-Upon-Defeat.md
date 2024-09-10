@@ -1,11 +1,8 @@
 ## Overview ##
-
-
-## Properties ##
+Upon defeat of the enemy NPC, the enemy will become a "friendly" version of itself. This new friendly NPC will now be able to be used in combat and aid the player.
 
 ## Methods Called ##
-
+On the game win screen, `convertToFriendly(enemy, plater, enemies)` is called. This removes the enemy AI and replaces it with a friendly AI and updates attributes accordingly.
 
 ## Event Triggers ##
-
-## Example Usage of: 
+Triggered upon game win in combat.
