@@ -15,8 +15,9 @@ A non-playable character (NPC) representing a fish. The fish originates from the
 This entity has an event listener that activates when it pauses near the player, triggering the `initiateDialogue` function. This function displays a dialogue box using the `DialogueChatService` and plays the NPC's designated sound bite. This interaction mechanism ensures that the NPC can communicate hints or quest information in an engaging manner.
 
 ### Drawing Fish ###
-Details on Fish animation <br> 
+**Details on Fish animation** <br> 
 ![Fish](https://github.com/user-attachments/assets/badde011-89a6-4d35-a05d-8d93adbb73e3)
+
 The atlas divides the above png into 4 sections and plays it on repeat. 
 
 
