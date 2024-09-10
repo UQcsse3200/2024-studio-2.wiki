@@ -8,19 +8,40 @@ The `DialogueBox` class is used to create a chat overlay in the game, allowing f
 - **Background Image:** A customizable image used as the background for the chat overlay. It is centered and scaled according to the specified dimensions.
 - **Label:** A `Label` widget used to display the current hint or message. It is positioned dynamically based on the background image.
 - **Forward and Backward Buttons:** Navigation buttons that allow the player to cycle through the available hints. These buttons are styled using custom images and are positioned relative to the label and background.
+- **Option Buttons:** Navigation buttons that allow the player to choose the hint they wish to view. These buttons are styled using custom images and are positioned relative to the label and background.
+- **Play Button:** Button that allows player to launch the minigame in certain situations. These buttons are styled using custom images and are positioned relative to the label and background.
 
 **Package:** `com.csse3200.game.ui`
 ### Methods
-- `void createBackgroundImage(String backgroundPath, float desiredHeight)`
-- `void createButtons(float labelX, float labelY, float newWidth)`
+- `void dialogueBoxInitialisation(boolean hide)`
+- `Image createBackgroundImage()`
+- `Label createLabel()`
+- `void updateLabelPosition()`
+- `TextButton createForwardButton()`
+- `TextButton createBackwardButton()`
+- `TextButton createPlayButton()`
+- `TextButton createOptionButton(int index)`
+- `TextButton.TextButtonStyle createButtonStyle()`
+- `void addButtonListeners()`
+- `String[][] getHints()`
+- `int getCurrentHint()`
+- `int getCurrentHintLine()`
+- `Label getLabel()`
 - `void handleForwardButtonClick()`
 - `void handleBackwardButtonClick()`
+- `void handleOptionButtonClick(int index)`
+- `String minigameCheck(String text)`
+- `String optionsCheck(String text)`
+- `void hideDialogueBox()`
+- `void showDialogueBox(String[][] hints)`
 - `void dispose()`
+- `TextButton getForwardButton()`
+- `TextButton getBackwardButton()`
 
 ## Example Usage:
-The ChatEntityService directly utilises the ChatOverlay class as multiple entities are sharing the class and will need to be required over multiple screens and places. A ChatOverlay is created with the specific hint you want to show broken up into parts stored as a String[].
+The ChatEntityService directly utilises the ChatOverlay class as multiple entities are sharing the class and will need to be required over multiple screens and places. A ChatOverlay is created with the specific hint you want to show broken up into parts stored as a String[][].
 
-In the ChatEntityService a String[] hint text is parsed through on its creation and to utilise the ChatOverlay all that is required is" 
+In the ChatEntityService a String[][] hint text is parsed through on its creation and to utilise the ChatOverlay all that is required is" 
 ```java
 ChatOverlay currentOverlay = new ChatOverlay(hintText);
 ```
