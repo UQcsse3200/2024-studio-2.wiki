@@ -1,4 +1,5 @@
 # Testing Plan #
+This details the tests run for the creation of a [magpie](https://github.com/UQcsse3200/2024-studio-2/wiki/Magpie) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` and have the name magpie in them.
 
 1. **`testMagpieInitialisation`** Checks the initialisation of the NPC by verifying its creation, name, type, and the presence of necessary components. This includes:
 
