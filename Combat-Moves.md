@@ -1,14 +1,15 @@
 # Overview
-The code implementations of the [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System) three main moves used in battle: attack, guard and sleep. And an additional fourth move that is used by high-level enemies/bosses and the player: special move.
+The code implementations of the [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System) four main moves used in battle: Attack, Guard, Sleep, and Special. These moves are used by both players and enemies during battle, with Special being reserved for higher-level enemies and bosses. 
 
-# Implementation
-## `CombatMoveComponent`
-Classes for the combat moves are implemented in the package
+# Key Components
+Classes for the combat moves are implemented in the package below, and are called in `CombatManager`
 ```java
 package com.csse3200.game.components.combat.move;
 ```
 
-`CombatMoveComponent` - a component added to player/enemy entity which contains a list of their combat moves: `AttackMove`, `GuardMove`, `SleepMove`, and `SpecialMove` (optional), with methods to execute the given move action.
+## `CombatMoveComponent`
+A core component attached to entities like players or enemies, which contains a list of available combat moves, such as `AttackMove`, `GuardMove`, `SleepMove`, and `SpecialMove` (optional). This component manages executing these moves during a combat turn.
+
 ```java
 public class CombatMoveComponent extends Component {
     private final List<CombatMove> moveSet;
@@ -93,8 +94,9 @@ public static Entity createPlayer(GdxGame game) {
 }
 ```
 
-## `CombatMove`
-An abstract class `CombatMove` which `AttackMove`, `GuardMove`, `SleepMove`, `SpecialMove` inherited.
+## `CombatMove` (Abstract Class)
+CombatMove is the base class for all combat moves. It defines the general properties of a combat move, like its name and stamina cost, and contains abstract methods that child classes implement to define the specific behavior of each move.
+
 ```java
 public abstract class CombatMove {
     protected String moveName;
@@ -121,7 +123,12 @@ public abstract class CombatMove {
 }
 ```
 
+# Move Implementations
+Each combat move extends `CombatMove` and implements the specific logic.
+
 ## `AttackMove`
+`AttackMove` is a basic attack move that deals damage based on the attacker’s and target’s stats. It also accounts for whether the target is guarded and how many hits land (multihit).
+
 ```java
 public class AttackMove extends CombatMove {
     private static final Logger logger = LoggerFactory.getLogger(AttackMove.class);
@@ -269,6 +276,8 @@ public class AttackMove extends CombatMove {
 ```
 
 ## `GuardMove`
+`GuardMove` reduces incoming damage, but also consumes stamina.
+
 ```java
 package com.csse3200.game.components.combat.move;
 
@@ -312,6 +321,8 @@ public class GuardMove extends CombatMove {
 ```
 
 ## `SleepMove`
+`SleepMove` allows the entity to restore a percentage of their health and stamina during combat, acting as a healing move.
+
 ```java
 package com.csse3200.game.components.combat.move;
 
@@ -357,7 +368,11 @@ public class SleepMove extends CombatMove {
 }
 ```
 
-## `SpecialMove`
+## `SpecialMove` (Abstract class)
+`SpecialMove` is a unique move, typically used by bosses or the player. Each special move has unique effects, such as applying buffs to the attacker or debuffs to the target.
+
+An example use of `SpecialMove` can be seen [here](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move) by Kanga Boss.
+
 ```java
 package com.csse3200.game.components.combat.move;
 
