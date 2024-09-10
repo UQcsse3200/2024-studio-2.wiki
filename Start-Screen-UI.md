@@ -10,13 +10,19 @@ Image Dimensions: 124 x 90
 
 <img width="795" alt="Screenshot 2024-08-28 at 10 47 15 AM" src="https://github.com/user-attachments/assets/3521d8fc-eaa8-4d2a-925f-e8567444edcf">
 
-### Final Design
-This is the final design for the splash screen. This design utilised a wider area and continued with similar UI design, this allowed other features to be implemented aesthetically.
+### Design One
+This is a progressed design for the splash screen. This design utilised a wider area and continued with similar UI design, this allowed other features to be implemented aesthetically.
 
 Image Dimensions: 960 × 540
 
 ![BackgroundSplash](https://github.com/user-attachments/assets/66b661f7-1400-4589-a995-3fb9c3a09ef4)
 
+### Design Two
+This is an updated design with a more static clouds look.
+
+Image Dimensions: 960 × 540
+
+![Untitled](https://github.com/user-attachments/assets/edb9d1c8-2e5d-47a4-abf7-b1ded720d305)
 
 ### Other Implementation
 A additional design was added to files where the title has been removed, this allows other sections of game to use the same UI to keep consistency across all areas.
@@ -24,6 +30,12 @@ A additional design was added to files where the title has been removed, this al
 Image Dimensions: 960 × 540
 
 ![BackgroundSplashBasic](https://github.com/user-attachments/assets/aa701fb1-a818-4508-9441-f524d4f298e9)
+
+This is the updated back splash for design 2.
+
+Image Dimensions: 960 × 540
+
+![Untitled 3](https://github.com/user-attachments/assets/c5798186-c9fc-4e11-8961-9072ccd45a36)
 
 ### Colour Palate
 Sky Blue - #4394CC
