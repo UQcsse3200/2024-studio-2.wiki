@@ -141,3 +141,5 @@ The game screen manages the overlays with the following methods:
     ServiceLocator.getEntityService().wakeWholeScreen();
   }
 ```
+
+# UML Diagram
