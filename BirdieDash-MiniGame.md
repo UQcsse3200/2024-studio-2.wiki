@@ -47,8 +47,6 @@ The `Pipes` class manages the obstacles the bird must navigate through. Pipes ar
 - Each pipe pair consists of an upper and lower pipe with a gap for the bird to pass through.
 - Pipes are positioned randomly within a certain range to increase difficulty.
 
-Pipes in-game
-
 <img width="363" alt="Screenshot 2024-09-10 at 4 43 46 PM" src="https://github.com/user-attachments/assets/bcb04cfb-5b07-4f7d-bac9-ea3f6f881754">
 
 <img width="371" alt="Screenshot 2024-09-10 at 4 43 53 PM" src="https://github.com/user-attachments/assets/58b6fba3-8a9b-455f-816e-3c18420d78bf">
@@ -60,8 +58,6 @@ The `Spikes` class represents additional obstacles that appear randomly and pose
 - Spikes are placed at the side of the screen, increasing the difficulty of the game.
 - Colliding with a spike results in an immediate game over.
 
-Spike
-
 <img width="162" alt="Screenshot 2024-09-10 at 4 45 23 PM" src="https://github.com/user-attachments/assets/7eaf90f0-8e16-48cd-bcf0-6744ed44d08b">
 
 ### Coins
@@ -71,10 +67,7 @@ The `Coins` class represents collectible items that increase the player's score.
 - Coins appear randomly within the game and are positioned to reward skilled play.
 - Collecting coins adds points to the player's score.
 
-Coin
-
 <img width="126" alt="Screenshot 2024-09-10 at 4 42 17 PM" src="https://github.com/user-attachments/assets/a7ec4914-bdbd-4981-87ef-842671eb2d13">
-
 
 ### Game Grid
 
