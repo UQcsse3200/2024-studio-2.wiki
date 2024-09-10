@@ -16,22 +16,60 @@ public class CombatMoveComponent extends Component {
         this.moveSet = moveSet;
     }
 
-    // Execute the move based on given action
+    // Method overloading
+    public void executeMove(CombatManager.Action action) {
+        CombatMove move = getMoveAction(action);
+        if (move != null) {
+            move.execute(entity.getComponent(CombatStatsComponent.class));
+        }
+    }
     public void executeMove(CombatManager.Action action, CombatStatsComponent target) {
         CombatMove move = getMoveAction(action);
         if (move != null) {
-            move.execute(entity.getComponent(CombatStatsComponent.class), target); // entity is the attacker
+            move.execute(entity.getComponent(CombatStatsComponent.class), target);
+        }
+    }
+    public void executeMove(CombatManager.Action action, CombatStatsComponent target, boolean targetIsGuarded) {
+        CombatMove move = getMoveAction(action);
+        if (move != null) {
+            move.execute(entity.getComponent(CombatStatsComponent.class), target, targetIsGuarded);
+        }
+    }
+    public void executeMove(CombatManager.Action action, CombatStatsComponent target, boolean targetIsGuarded, int numHitsLanded) {
+        CombatMove move = getMoveAction(action);
+        if (move != null) {
+            move.execute(entity.getComponent(CombatStatsComponent.class), target, targetIsGuarded, numHitsLanded);
         }
     }
 
     private CombatMove getMoveAction(CombatManager.Action action) {
-        return switch (action) {
-            case ATTACK -> moveSet.get(0);
-            case GUARD -> moveSet.get(1);
-            case SLEEP -> moveSet.get(2);
-            case SPECIAL -> moveSet.get(3);
-            default -> null;
-        };
+        for (CombatMove move : moveSet) {
+            switch (action) {
+                case ATTACK:
+                    if (move instanceof AttackMove) {
+                        return move;
+                    }
+                    break;
+                case GUARD:
+                    if (move instanceof GuardMove) {
+                        return move;
+                    }
+                    break;
+                case SLEEP:
+                    if (move instanceof SleepMove) {
+                        return move;
+                    }
+                    break;
+                case SPECIAL:
+                    if (move instanceof SpecialMove) {
+                        return move;
+                    }
+                    break;
+                default:
+                    return null;
+            }
+        }
+        return null;
     }
 
     public List<CombatMove> getMoveSet() {
@@ -49,7 +87,6 @@ public static Entity createPlayer(GdxGame game) {
         moveSet.add(new AttackMove("Punch", 10));
         moveSet.add(new GuardMove("Guard", 5));
         moveSet.add(new SleepMove("Sleep", 0));
-        moveSet.add(new SpecialMove("Kick", 25));
 
         player.addComponent(new CombatMoveComponent(moveSet));
 }
@@ -66,7 +103,11 @@ public abstract class CombatMove {
         this.staminaCost = staminaCost;
     }
 
-    public abstract void execute(CombatStatsComponent attacker, CombatStatsComponent target);
+    // Method overloading
+    public abstract void execute(CombatStatsComponent attacker);
+    public abstract void execute(CombatStatsComponent attackerStats, CombatStatsComponent targetStats);
+    public abstract void execute(CombatStatsComponent attackerStats, CombatStatsComponent targetStats, boolean targetIsGuarded);
+    public abstract void execute(CombatStatsComponent attackerStats, CombatStatsComponent targetStats, boolean targetIsGuarded, int numHitsLanded);
 
     public String getMoveName() {
         return moveName;
