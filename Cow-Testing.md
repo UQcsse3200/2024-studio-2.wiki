@@ -32,3 +32,5 @@ This details the tests run for the creation of a [cow](https://github.com/UQcsse
 2. **`TestCowSetPosition`**: Verifies that the cow entity is placed correctly at the specified position (0,0) and can be moved to that location.
 
 ## Visual Testing ##
+![cow test](https://github.com/user-attachments/assets/4c030b73-3ab3-401e-b482-2288afcb34e4)
+
