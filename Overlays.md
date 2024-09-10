@@ -194,7 +194,43 @@ Note: the green unlock symbol means public, the orange key means protected and t
 * `wake():` Handles the wake state of the overlay. Logs the transition to the wake state and calls the superclass method.
 * `createUI():` Creates and sets up the UI components for the quest overlay. 
 
+### PauseDisplay: Represents the pause menu that pauses the screen.
 
-The UML diagrams showcase the connections throughout the packages and overlay quests. 
-This UML diagram encompasses all the dependencies and connection of the overlays class.
+**Attributes:**
+
+* `logger:` Logger for debugging pause display.
+* `stage:` The Stage object used to display UI components.
+* `rootTable:` The root table that holds and arranges the UI components.
+* `screen:` The screen instance.
+* `game:` The GdxGame instance to manage game screens.
+
+**Methods:**
+
+* `PauseDisplay(PausableScreen screen, GdxGame game):` Constructor for initializing the PauseDisplay. 
+* `create():` Creates pausable screen. 
+* `addActors():` Sets up the UI components such as labels and buttons in the root table.
+* `makeMenuBtns():` Creates and configures the buttons for the pause menu.
+* `exitOverlay():` Removes the pause overlay from the screen.
+* `openQuests():`  Opens the quest overlay.
+* `draw(SpriteBatch batch):` Draws the UI components.
+* `update():` Updates the stage.
+* `dispose():` Clears the root table and disposes.
+
+
+### PauseOverlay: Represents an overlay that is displayed when the game is paused.
+
+**Attributes:**
+
+* `logger:` Logger for debugging pause display.
+* `stage:` The Stage object used to display UI components.
+* `game:` The GdxGame instance to manage game screens.
+
+**Methods:**
+
+* `rest():` Handles the rest state of the overlay. Logs the transition to the rest state and calls the superclass method.
+* `wake():` Handles the wake state of the overlay. Logs the transition to the wake state and calls the superclass method.
+* `createUI():` Creates and sets up the UI components for the pause overlay. 
+
+
+This UML diagram encompasses all the dependencies and connections of the overlays class.
 
