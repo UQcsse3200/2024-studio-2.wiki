@@ -88,7 +88,7 @@ The `BirdieDashScreen` class manages the game's various states, including starti
 
 The `EndBirdieDashScreen` class displays the player's final score, awards medals based on performance, and offers options to restart or return to the mini-game menu.
 
-![End Screen]
+[End Screen]
 
 ## Game Flow
 
