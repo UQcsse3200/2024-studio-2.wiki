@@ -120,4 +120,60 @@ Adding a new slide is straightforward. Simply create a new class following the e
 
 [Test cases for help button](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu)
 
+# Movement Slide 
+The Movement Slide class extends Table and provides a UI slide for movement instructions in the help menu. 
+It includes:
+* Title Label: Displays "Movement Instructions."
+* Content Label: Provides instructions to move the dog using WASD keys.
+* DogActor: A custom actor representing a dog, which responds to WASD key inputs and moves within the slide's boundaries.
+## Constructor
+
+Initializes the labels and sets up the dog actor with a texture.
+
+```
+public MovementSlide(Skin skin) {
+    Label titleLabel = new Label("Movement Instructions", skin, "title");
+    Label contentLabel = new Label("Move the dog with WASD keys!!", skin);
+
+    add(titleLabel).padTop(20f).expandX().center().row();
+    add(contentLabel).padTop(20f).expandX().center().row();
+
+    dogActor = new DogActor(new Texture(Gdx.files.internal("images/dog2.png")));
+    addActor(dogActor);  
+}
+```
+## DogActor Class
+
+**Attributes:**
+* Texture: Represents the dog's image.
+* Drawable: Used for rendering the dog actor.
+* Position: Managed by dogX and dogY.
+
+**Constructor:** Initializes the texture and drawable, and sets the actor’s size.
+
+```
+public class DogActor extends Actor {
+    private Texture texture;
+    private Drawable drawable;
+    private float dogX, dogY;
+
+    public DogActor(Texture texture) {
+        this.texture = texture;
+        this.drawable = new TextureRegionDrawable(new TextureRegion(texture));
+        setSize(texture.getWidth(), texture.getHeight());
+ }
+}
+```
+## act(float delta) Method: 
+Updates the dog’s position based on user input.
+
+```
+@Override
+public void act(float delta) {
+    super.act(delta);
+   handleInput(delta);
+setPosition(dogX, dogY);
+}
+```
+## draw(Batch batch, float parentAlpha) Method: 
 
