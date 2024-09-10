@@ -7,9 +7,18 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 - `TerrainTile`: Represents a single tile in the terrain. This can be modified to add features like walking speed, particle effects, and sound effects.
 
 ## UML Diagram
-![image](https://github.com/user-attachments/assets/de153c87-da49-488f-b0ab-e1a01c10debf)
+![UML](https://github.com/user-attachments/assets/f1f55358-2bc5-45d8-8293-5f8638a63e23)
+
 This UML class diagram presents four main classes along with their attributes, methods, and relationships: `ForestGameArea`, `GameArea`, `TerrainLoaderComponent`, `Component`, and `TerrainFactory`. The UML class diagram provides a detailed description of the collaboration between `ForestGameArea` and `TerrainFactory`, showcasing how `TerrainLoaderComponent` is used to load terrain chunks, thereby illustrating a hierarchical system for creating and managing game areas.
 
+##Sequence Diagram
+![Sequence Diagram](https://github.com/user-attachments/assets/11333092-89c9-4df1-bc92-192343f9945c)
+
+Summary：
+ForestGameArea: Manages the game environment, entities, and music.
+TerrainLoaderComponent: Handles terrain loading and updates.
+TerrainFactory: Creates terrain and renderer.
+TerrainChunk: Represents terrain chunks, managing tiles and grids.
 
 ## Orientations
 ### Orthogonal
