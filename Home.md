@@ -86,6 +86,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Mini-Game Menu Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGame-Menu-Screen)
   * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
   * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
+  * [BirdieDash Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-%E2%80%90-BirdieDash-Mini-Game)
   * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
   * [Mini-game Renderer](https://github.com/UQcsse3200/2024-studio-2/wiki/MinigameRenderer)
     * [Snake Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components) - This includes the Apple, grid, Snake and SnakeGame renderer.
