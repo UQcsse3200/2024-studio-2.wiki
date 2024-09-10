@@ -2,12 +2,6 @@
 
 The BirdieDash Mini-Game is an exciting addition to the main game, inspired by the popular Flappy Bird game. In this mini-game, players control a bird character as it flies through a series of pipes while avoiding obstacles such as the pipes and the spike. The goal is to navigate through the pipes, collect coins, and achieve the highest score possible.
 
-### Mini-Game Menu Screen
-
-The `MiniGameMenuScreen` class provides players with a menu to select among various mini-games, including BirdieDash. Players can choose to play BirdieDash or navigate back to the main menu. This screen utilises LibGDX's Scene2D module for managing UI elements and handling user input.
-
-![Mini-Game Menu Screen](https://github.com/user-attachments/assets/e48a34ca-7dd8-4878-ad71-4c5a8a113d14)
-
 ## Game Mechanics
 
 ### Controls
