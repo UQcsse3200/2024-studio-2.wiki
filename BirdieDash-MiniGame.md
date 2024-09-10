@@ -23,9 +23,7 @@ The `BirdieDash` mini-game features simple yet challenging controls:
 
 The score is displayed prominently on the game screen and updates in real-time as the player progresses, collecting the coins.
 
-In this example, the bird collected 3 coins and passed through 4 sets of pipes, resulting in a score of ().
-
-[Score Example]
+<img width="196" alt="Screenshot 2024-09-10 at 8 28 38 PM" src="https://github.com/user-attachments/assets/d3466618-98e1-482a-af09-92540c67d23f">
 
 ## Game Elements
 
