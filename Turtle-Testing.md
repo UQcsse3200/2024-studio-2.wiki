@@ -1,19 +1,32 @@
-This details the tests run for the creation of a [turtle](https://github.com/UQcsse3200/2024-studio-2/wiki/Turtle) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` from lines 498 to 629.
-
 # Testing Plan #
-## Creation Tests ##
-- `TestTurtleCreation()`: Tests the creation of a turtle and ensures that the turtle is not null.
-- `TestTurtleName()`: Tests the turtle is properly identified as a turtle.
-- `TestTurtleIsEntity()`: Tests that the turtle is an entity.
-- `TestTurtleHasPhysicsComponent()`: Tests the turtle has a physics component to interact with the world.
-- `TestTurtleHasPhysicsMovementComponent()`: Tests the chow has a physics movement component to interact with the world.
-- `TestTurtleHasColliderComponent()`: Tests the turtle has a hitbox and collides with other entities and objects.
-- `TestTurtleHasConfigComponent()`: Tests the turtle has a config component to ensure correct stats.
-- `TestTurtleHasCorrectHP()`: Tests the turtle has the correct HP (30HP).
-- `TestTurtleHasCorrectBaseAttack()`: Tests the turtle has the correct base attack stat (Default for all friendly NPC's should be 0).
-- `TestTurtleHasCorrectSoundPath()`: Tests that the turtle has the correct sound path which will indicate the NPC's dialogue use.
-- `TestTurtleHasCorrectBaseHint()`: Tests that the turtle's base hint is correct.
+This details the tests run for the creation of a [turtle](https://github.com/UQcsse3200/2024-studio-2/wiki/Turtle) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` and have the name turtle in them.
+
+1. **`testTurtleInitialisation`** Checks the initialisation of the NPC by verifying its creation, name, type, and the presence of necessary components. This includes:
+
+* Verifying that the `turtle` object is not null, ensuring it was created successfully.
+
+* Checking if the turtle entity has the correct name "Turtle" as specified in the configuration.
+
+* Confirming that the turtle object is of type `Entity`, verifying its inheritance or implementation.
+
+* Ensuring the turtle entity has a `PhysicsComponent`, which is necessary for physical interactions.
+
+* Validating that the turtle entity includes a `PhysicsMovementComponent`, which handles its movement physics.
+
+* Verifying that the turtle entity has a `ColliderComponent` for collision detection.
+
+* Checking if the turtle entity has a `ConfigComponent` to manage its configuration settings.
+
+## Sound, BaseHint and NPC type Tests 
+1. **`TestTurtleHasCorrectSoundPath`**: Ensures the sound path for the turtle is correctly set to "sounds/turtle-hiss.wav" in the configuration.
+
+2. **`TestTurtleHasCorrectBaseHint`**: Confirms that the base hint for the turtle is set correctly, matching "Welcome to Animal Kingdom!" and "I am Tilly the Turtle."
+
+3. **`TestTurtleIsFriendly`**: Ensures the turtle entity has a `FriendlyNPCAnimationController`, indicating that it is a non-aggressive NPC.
 
 ## Movement Tests ##
-- `TestTurtleHasAnimation()`: Tests the has a working idle animation.
-- `TestTurtleSetPosition()`: Tests the turtle is spawned in the correct location.
+1. **`TestTurtleHasAnimation`**: Validates that the turtle entity has an idle animation named "float", ensuring visual representation.
+2. **`TestTurtleSetPosition`**: Verifies that the turtle entity is placed correctly at the specified position (0,0) and can be moved to that location.
+
+## Visual Testing ##
+![turtle test](https://github.com/user-attachments/assets/e43c1790-750e-410e-bb36-2fe1d2672f34)
