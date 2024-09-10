@@ -97,6 +97,9 @@ The `EndBirdieDashScreen` class displays the player's final score, awards medals
 3. **Obstacle Collision**: Colliding with pipes or spikes ends the game.
 4. **Coin Collection**: Collecting coins increases the score and adds to the overall gameplay experience.
 
+### Wireframe
+<img width="409" alt="Screenshot 2024-09-10 at 6 20 43 PM" src="https://github.com/user-attachments/assets/4b46f783-499a-4a87-8dcc-9aa28cf9d42a">
+
 ### Sequence Diagram
 
 <img width="1086" alt="Screenshot 2024-09-10 at 6 13 44 PM" src="https://github.com/user-attachments/assets/029a12dd-69c8-4557-b959-5434bc004ea0">
