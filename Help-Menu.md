@@ -176,4 +176,47 @@ setPosition(dogX, dogY);
 }
 ```
 ## draw(Batch batch, float parentAlpha) Method: 
+Renders the dog actor
+
+```@Override
+public void draw(Batch batch, float parentAlpha) {
+    drawable.draw(batch, getX(), getY(), getWidth(), getHeight());
+}
+```
+## handleInput(float delta) Method:
+Handles input for movement and checks boundaries to keep the dog within the visible area.
+
+```private void handleInput(float delta) {
+    // Initialize position if it's the first time act is called
+    if (dogX == 0 && dogY == 0) {
+        dogX = getX();
+        dogY = getY();
+    }
+
+    // Handle WASD input
+    if (Gdx.input.isKeyPressed(Input.Keys.W)) {
+        dogY += speed * delta;
+    }
+    if (Gdx.input.isKeyPressed(Input.Keys.S)) {
+        dogY -= speed * delta;
+    }
+    if (Gdx.input.isKeyPressed(Input.Keys.A)) {
+        dogX -= speed * delta;
+    }
+    if (Gdx.input.isKeyPressed(Input.Keys.D)) {
+        dogX += speed * delta;
+    }
+
+    // Boundary check to keep the dog inside the help menu (MovementSlide)
+    dogX = Math.max(0, Math.min(dogX, getParent().getWidth() - getWidth()));
+    dogY = Math.max(0, Math.min(dogY, getParent().getHeight() - getHeight()));
+}
+```
+### Movement Control:
+
+**WASD Keys:** Control the dog's movement up, down, left, and right respectively.
+Speed: The dog's movement speed is controlled by the speed variable.
+
+**Boundary Check:**
+Ensures the dog remains within the help menu's viewable area by clamping its position.
 
