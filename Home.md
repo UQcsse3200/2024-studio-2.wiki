@@ -87,3 +87,4 @@ You can use the navigation bar on the right to find the page you're looking for.
     * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
     * [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss)
     * [Kangaroo Boss Animation](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Animation)
+    * [Kangaroo Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move)
