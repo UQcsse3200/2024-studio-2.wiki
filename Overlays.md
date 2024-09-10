@@ -171,6 +171,7 @@ Note: the green unlock symbol means public, the orange key means protected and t
 * `addQuestsCompletedLabel(Table table)`Creates and adds a label to the table that shows the number of completed quests.
 * `addQuestComponents(Table table, AbstractQuest quest)` Adds quest components to display. 
 * `determineQuestColor(AbstractQuest quest)` Returns the color representing the quests' status.
+* `refreshTheUI()`Refreshes the UI so quest display components display properly without collision.
 * `addQuestInfo(Table table, AbstractQuest quest)` Adds quest description and hint labels
 * `updateQuestsCompletedLabel(Table table, List<QuestBasic> questList)` Updates and displays the number of quests completed.
 * `makeMenuBtns()` Creates and returns a table containing menu buttons
