@@ -41,8 +41,9 @@ Welcome to the 2024-studio-2 wiki!
 
 * [UI](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/UI): Rendering UI elements on the game screen.
 
-* [Main Game Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Game-Screen)
-* [Main Character Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Character-Statistics)
+  * [Main Game Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Game-Screen)
+  * [Main Character Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Character-Statistics)
+
 * [Animations](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Animations): Adding animations to entities.
 
 * [Audio](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Audio-System): Playing audio.
@@ -55,22 +56,25 @@ Welcome to the 2024-studio-2 wiki!
 
 * Game Screens and Areas
 
-* [Game Screens](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Game-Screens)
-* [Preserving Screens](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Preserving-Screens)
-* [Game Area](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Game-Areas)
+  * [Game Screens](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Game-Screens)
+  * [Preserving Screens](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Preserving-Screens)
+  * [Game Area](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Game-Areas)
+
 * [Map](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Map)
 
-* [Map Tiles](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Map-Tiles)
-* [Map Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Map-Testing)
+  * [Map Tiles](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Map-Tiles)
+  * [Map Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Map-Testing)
+
 * [Concurrency & Threading](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 
 * [Main Menu](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu)
 
-* [Settings](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Settings): The Settings Screen.
-* [Help](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu): The help menu
-* [Exit confirmation](https://github.com/UQcsse3200/2024-studio-2/wiki/Exit-Confirmation)
-* [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
-* [Test cases: Help button](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu):
+  * [Settings](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Settings): The Settings Screen.
+  * [Help](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu): The help menu
+  * [Exit confirmation](https://github.com/UQcsse3200/2024-studio-2/wiki/Exit-Confirmation)
+  * [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
+  * [Test cases: Help button](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu):
+
 * Combat
 
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
