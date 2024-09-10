@@ -143,7 +143,58 @@ The game screen manages the overlays with the following methods:
 ```
 
 # UML Diagram
+
+This UML diagram represents an overview of the Overlays classes in the game, detailing their structure and interactions within the project.
+
 <img width="541" alt="Screenshot 2024-09-10 at 2 56 11 pm" src="https://github.com/user-attachments/assets/0150158e-0670-435a-85dc-e3dd1ff012d5">
 
+
+
+Note: the green unlock symbol means public, the orange key means protected and the red lock means private.
+> the little hats on the (f) means final variable and, 
+> the star on the (f) means static variable
+
+### QuestDisplay: Represents quests menu display and logic for managing and displaying quests onto screen. 
+
+ **Attributes:**
+
+* `logger:` Logger for debugging quests.
+* `background:` Background table for UI elements.
+* `rootTable:` Root table for UI elements. 
+
+**Methods:**
+
+* `questComparator()`: Comparator to sort quests.
+* `QuestDisplay()`Displays the quests.
+* `create()`Creates the display.
+* `makeSliders()`Creates and updates a table with slider.
+* `addQuestsCompletedLabel(Table table)`Creates and adds a label to the table that shows the number of completed quests.
+* `addQuestComponents(Table table, AbstractQuest quest)` Adds quest components to display. 
+* `determineQuestColor(AbstractQuest quest)` Returns the color representing the quests' status.
+* `addQuestInfo(Table table, AbstractQuest quest)` Adds quest description and hint labels
+* `updateQuestsCompletedLabel(Table table, List<QuestBasic> questList)` Updates and displays the number of quests completed.
+* `makeMenuBtns()` Creates and returns a table containing menu buttons
+* `addActors()` Adds actors to the stage for displaying the quest UI components.
+* `update()` Updates the quest UI based on time.
+* `dispose()` Disposes of assets used by the quest display.
+
+
+### QuestOverlay: Represents an overlay that displays quest-related information.
+
+**Attributes:**
+
+* `logger:` Logger for debugging quests.
+* `stage:` The Stage object used to display UI components.
+* `ui:` Entity holding the quest display components and input decorator.
+
+**Methods:**
+
+* `QuestOverlay()`: Constructor for initializing the QuestOverlay. It sets up the UI and logs the initialization.
+* `rest():` Handles the rest state of the overlay. Logs the transition to the rest state and calls the superclass method.
+* `wake():` Handles the wake state of the overlay. Logs the transition to the wake state and calls the superclass method.
+* `createUI():` Creates and sets up the UI components for the quest overlay. 
+
+
+The UML diagrams showcase the connections throughout the packages and overlay quests. 
 This UML diagram encompasses all the dependencies and connection of the overlays class.
 
