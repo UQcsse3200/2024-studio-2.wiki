@@ -4,10 +4,6 @@ The BirdieDash Mini-Game is an exciting addition to the main game, inspired by t
 
 ### Mini-Game Menu Screen
 
-Wireframe for the Mini-Game Menu Screen
-
-<img width="809" alt="Screenshot 2024-09-10 at 6 23 28 PM" src="https://github.com/user-attachments/assets/c5c77e25-6012-4930-8370-9ffdf73ba53b">
-
 The `MiniGameMenuScreen` class provides players with a menu to select among various mini-games, including BirdieDash. Players can choose to play BirdieDash or navigate back to the main menu. This screen utilises LibGDX's Scene2D module for managing UI elements and handling user input.
 
 ![Mini-Game Menu Screen](https://github.com/user-attachments/assets/e48a34ca-7dd8-4878-ad71-4c5a8a113d14)
@@ -102,6 +98,13 @@ The `EndBirdieDashScreen` class displays the player's final score, awards medals
 4. **Coin Collection**: Collecting coins increases the score and adds to the overall gameplay experience.
 
 ### Wireframe
+
+Wireframe for the Mini-Game Menu Screen
+
+<img width="809" alt="Screenshot 2024-09-10 at 6 23 28 PM" src="https://github.com/user-attachments/assets/c5c77e25-6012-4930-8370-9ffdf73ba53b">
+
+Wireframe for the BirdieDash Game Screen
+
 <img width="409" alt="Screenshot 2024-09-10 at 6 20 43 PM" src="https://github.com/user-attachments/assets/4b46f783-499a-4a87-8dcc-9aa28cf9d42a">
 
 ### Sequence Diagram
