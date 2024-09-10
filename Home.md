@@ -75,35 +75,35 @@ Welcome to the 2024-studio-2 wiki!
   * [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
   * [Test cases: Help button](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu):
 
-* Combat
 
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
-* [Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
-* [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
-* [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
+  * [Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
+  * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
+  * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
+
 * Mini-Games
 
-* [Mini-Game Menu Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGame-Menu-Screen)
-* [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
-* [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
-* [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
-* [Mini-game Renderer](https://github.com/UQcsse3200/2024-studio-2/wiki/MinigameRenderer)
-* [Snake Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components) - This includes the Apple, grid, Snake and SnakeGame renderer.
-* [Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plans)
-* Key classes
-* [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
-* [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
-* [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
-* [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
-* [Snake Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
-* [Snake Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
-* [Snake Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
-* [Direction Enum](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
-* [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
-* [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
-* Final Boss
+  * [Mini-Game Menu Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGame-Menu-Screen)
+  * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
+  * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
+  * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
+  * [Mini-game Renderer](https://github.com/UQcsse3200/2024-studio-2/wiki/MinigameRenderer)
+    * [Snake Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components) - This includes the Apple, grid, Snake and SnakeGame renderer.
+  * [Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plans)
+  * Key classes
+    * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
+    * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
+    * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
+    * [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
+    * [Snake Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
+    * [Snake Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
+    * [Snake Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
+    * [Direction Enum](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
+    * [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
+    * [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
 
-* [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
-* [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss)
-* [Kangaroo Boss Animation](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Animation)
-* [Kangaroo Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move)
+* Final Boss
+  * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
+  * [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss)
+  * [Kangaroo Boss Animation](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Animation)
+  * [Kangaroo Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move)
