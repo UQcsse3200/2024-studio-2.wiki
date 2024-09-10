@@ -6,3 +6,5 @@ On the game win screen, `convertToFriendly(enemy, plater, enemies)` is called. T
 
 ## Event Triggers ##
 Triggered upon game win in combat.
+
+## Testing Plan
