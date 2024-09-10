@@ -28,3 +28,4 @@
 2. **`TestLionSetPosition`**: Verifies that the lion entity is placed correctly at the specified position (0,0) and can be moved to that location.
 
 ## Visual Testing ##
+![lion test](https://github.com/user-attachments/assets/54db7766-c340-46a5-a230-5a92796ecc7a)
