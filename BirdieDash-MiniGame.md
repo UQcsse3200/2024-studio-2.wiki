@@ -79,7 +79,28 @@ The `BirdieDashScreen` class manages the game's various states, including starti
 
 The `EndBirdieDashScreen` class displays the player's final score, awards medals based on performance, and offers options to restart or return to the mini-game menu.
 
-[End Screen]
+![Screenshot 2024-09-10 at 8 26 11 PM](https://github.com/user-attachments/assets/084aec4d-a796-4572-a331-e4e08f9bfa12)
+
+### End Screen Color Changes Based on Medal
+The colour of the end screen changes depending on the medal earned based on the final score:
+
+- Fail: If the score is less than 2, the end screen colour will be green, indicating a fail.
+
+![Screenshot 2024-09-10 at 8 22 21 PM](https://github.com/user-attachments/assets/839fcb74-9e6b-439d-94bb-0e21accc3ccc)
+
+- Bronze: For scores of 2 or greater but less than 4, the end screen will turn bronze.
+
+![Screenshot 2024-09-10 at 8 22 08 PM](https://github.com/user-attachments/assets/bddb7775-892c-4295-8ea5-f6666ff8669b)
+
+- Silver: If the score is 4 or greater but less than 6, the end screen will be silver.
+
+![Screenshot 2024-09-10 at 8 23 03 PM](https://github.com/user-attachments/assets/7584334b-fc55-48ef-a817-0351aa2ac817)
+
+- Gold: For scores of 6 or above, the end screen colour will be gold.
+
+![Screenshot 2024-09-10 at 8 24 18 PM](https://github.com/user-attachments/assets/7d8fe698-b549-4b59-b5fc-b9fc7b66eed2)
+
+This colour-coding helps players visually identify their performance level at the end of the game.
 
 ## Game Flow
 
