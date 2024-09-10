@@ -116,6 +116,14 @@ This colour-coding helps players visually identify their performance level at th
 ### Sequence Diagram
 <img width="844" alt="Screenshot 2024-08-27 at 12 02 11 PM" src="https://github.com/user-attachments/assets/12dcf5bb-df60-4485-aec3-e0c107eaceea">
 
+### Wireframes 
+
+<img width="809" alt="Screenshot 2024-09-10 at 6 23 28 PM" src="https://github.com/user-attachments/assets/db47cd8a-ee06-4a61-9c31-7abed3f64a4f">
+
+<img width="824" alt="Screenshot 2024-09-10 at 6 23 17 PM" src="https://github.com/user-attachments/assets/f6ba87ec-6ee4-456f-9403-ded1b54b1a93">
+
+<img width="807" alt="Screenshot 2024-09-10 at 6 23 38 PM" src="https://github.com/user-attachments/assets/aa954863-900a-433b-925a-d65eb7bf41cd">
+
 ### UML Diagram
 <img width="620" alt="Screenshot 2024-08-29 at 10 57 45 AM" src="https://github.com/user-attachments/assets/0e5e5159-0152-4e5c-9575-10a56eda1c4f">
 
