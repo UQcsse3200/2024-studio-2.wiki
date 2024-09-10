@@ -32,20 +32,24 @@ This class contains unit tests for the `DialogueBoxService` class, which manages
      - The forward button cycles through the hints in the correct order.
      - The backward button cycles through the hints in reverse order.
 
-4. **`shouldRemoveEntityChat`**: Validates that the dialogue box can be properly disposed of.
+4. **`testOptionButtonPresses`**: Tests the functionality of the option buttons in the dialogue box.
+   - **Checks**:
+     - Tests if the clicking on the options changes the dialogue box's text into the appropriate ones.
+
+5. **`shouldRemoveEntityChat`**: Validates that the dialogue box can be properly disposed of.
    - **Checks**:
      - The dialogue box is removed when `disposeCurrentOverlay()` is called.
      - The `currentOverlay` becomes `null`.
 
-5. **`illegalDispose`**: Tests the behavior of disposing the dialogue box when it has already been disposed.
+6. **`illegalDispose`**: Tests the behavior of disposing the dialogue box when it has already been disposed.
    - **Checks**:
      - Ensures that calling `disposeCurrentOverlay()` on an already disposed dialogue box does not cause errors and results in `null` `currentOverlay`.
 
-6. **`shouldUpdateEntityChat`**: Confirms that updating the dialogue box with new text works correctly.
+7. **`shouldUpdateEntityChat`**: Confirms that updating the dialogue box with new text works correctly.
    - **Checks**:
      - The dialogue box displays the updated text.
      - The hints array reflects the updated text correctly.
 
-7. **`buttonsExist`**: Checks that the forward and backward buttons exist and are properly initialised.
+8. **`buttonsExist`**: Checks that the forward and backward buttons exist and are properly initialised.
    - **Checks**:
      - The forward and backward buttons are not `null` when the dialogue box is updated with new text.
