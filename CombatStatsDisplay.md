@@ -11,7 +11,7 @@ The CombatStatsDisplay extends UIComponent, and is added as a component to a UI 
 
 ## Key Components
 ### Animation of Statistics Bars
-Each of the statistics bars of the players and enemies are initialised and handled within this UI Component. More details on this can be found here: [Animation of Stats Bars](https://github.com/UQcsse3200/2024-studio-2/wiki/Animation_of_Stats_Bars)
+Each of the statistics bars of the players and enemies are initialised and handled within this UI Component. More details on this can be found here: [Animation of Stats Bars](https://github.com/UQcsse3200/2024-studio-2/wiki/Animation-of-Stats-Bars)
 
 ### Reflects Current Status of Player
 The statistics bars present in the CombatScreen will reflect any changes from the initial starting statistics of the players experienced while roaming the main game screen. 
