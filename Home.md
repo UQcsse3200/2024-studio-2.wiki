@@ -87,7 +87,7 @@ Welcome to the 2024-studio-2 wiki!
     * [CombatActions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
   * Combat Logic:
     * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
-    * [CombatManager)(https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
+    * [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
     * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
 
 * ## Mini-Games
