@@ -27,13 +27,3 @@ To test the functionality and UI of the inventory and items we have a planned pr
 * Ensure the inventory is toggled without lag, and that items can be rendered and picked up without lag.
 
 
-# Class Descriptions
-`* package com.csse3200.game.inventory.items.food`
-`* package com.csse3200.game.inventory.items.food`
-`* package com.csse3200.game.inventory.items`
-`* package com.csse3200.game.inventory.items`
-`* package com.csse3200.game.inventory.items`
-`* package com.csse3200.game.inventory.items`
-
-
-
