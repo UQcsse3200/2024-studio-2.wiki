@@ -1,4 +1,7 @@
-The CombatStatsDisplay extends UIComponent, and is added as a component to a UI entity that is registered into the entity service. The main purpose of this UIComponent is to display the stats bars of the players (health, hunger and experience) and enemy (health bar), as well as handling the functionality to update these stats bars based on CombatActions completed by the enemy and player. 
+# Overview
+The CombatStatsDisplay extends UIComponent, and is added as a component to a UI entity that is registered into the entity service. The main purpose of this UIComponent is to display the stats bars of the players (health, hunger and experience) and enemy (health bar), as well as handling the functionality to update these stats bars based on CombatActions completed by the enemy and player. These stats bars can be seen below:
+
+![Capture](https://github.com/user-attachments/assets/49b6bbfe-123c-450d-aa06-23dcd13afa68)
 
 ## Usage
 The CombatStatsDisplay is instantiated and called within the createUI() method in CombatScreen.java:
