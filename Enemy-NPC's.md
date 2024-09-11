@@ -7,6 +7,7 @@ A list of enemy NPCs implemented in the game, as well as their respective stats,
  * [Chicken (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Chicken-(Enemy-NPC))
  * [Frog (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Frog-(Enemy-NPC))
  * [Monkey (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Monkey-(Enemy-NPC))
+ * [Bear (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Bear-(Enemy-NPC))
 
 ## Feature Components ##
 ### NPC Design ###
