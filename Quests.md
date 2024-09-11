@@ -10,6 +10,7 @@ The quest system in the game is designed to provide the players with engaging qu
 * **QuestOverlay:** Represents an overlay that displays quest-related information. (Further detailed information can be found here -> [Overlays](https://github.com/UQcsse3200/2024-studio-2/wiki/Overlays)
 * **QuestHidden:** a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
 * **AchievementDisplay:** Display that contains all of the UI elements of the achievements page
+* **AchievementPopup:** UI element on the screen that displays whenever an achievement is completed
 
 # Quest list (at the end of sprint 1)
 The quests at the end of sprint 1 are mainly designed to test desired functionality, such as events triggering quest progression, completion and summoning the final boss. Throughout the project, these quests will be developed in accordance with the design document found at: [Quest Design Principles](https://docs.google.com/document/d/1wU8tCjtxcwhCAz9ChNnB_ZTt52dNG77u0xnt-aH6nrA/edit#heading=h.kep2koeo5cvc). The 3 quests that are playable in the game at the end of the first sprint are:
