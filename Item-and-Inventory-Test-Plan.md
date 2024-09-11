@@ -16,6 +16,7 @@ To test the functionality and UI of the inventory and items we have a planned pr
 * Run game
 * Walk towards items until (expected value is to have a pop-up screen informing player can pick up the item by pressing "P" once player is in pick up range of the item)
 * Click on "E" to open the inventory window and click on a few slots (slots will have a click effect but will not do anything)
+* Hover mouse over any item in the inventory (expected value is to have a pop-up screen with information on the items description and the items quantity)
 
 **2. Usability Testing:**
 
