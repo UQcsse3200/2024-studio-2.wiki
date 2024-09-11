@@ -3,10 +3,7 @@ A non-playable character (NPC) of a turtle. The turtle comes from the water king
 # Base NPC Attributes
  - Health: 20
  - Base Attack: 0
- - baseHint: ["Welcome to Animal Kingdom!","I am Tilly the Turtle.","/cWhich tip do you wanna hear about?/s01What do potions do???/s02How to beat the final boss/s03Nothing. Bye"],
-      ["Potions heals you by (n) HP!","I hope this helped."],
-      ["Final boss?? That Kangaroo??","idk"],
-      ["Good luck!"]
+ - baseHint: ["Welcome to Animal Kingdom!", "I am Tilly the Turtle."]
  - animalName: "Turtle"
  - soundPath: "sounds/turtle-hiss.wav"
  - spritePath: "images/turtle.atlas"
