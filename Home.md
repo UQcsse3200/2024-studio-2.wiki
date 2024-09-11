@@ -114,4 +114,5 @@ Welcome to the 2024-studio-2 wiki!
 * Screens
   * Loading 
     * [Loading Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Loading-Display)
+    * [LoadingScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Loading-Screen)
 
