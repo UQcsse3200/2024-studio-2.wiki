@@ -5,14 +5,15 @@ A non-playable character (NPC) of a turtle. The turtle comes from the water king
  - Base Attack: 0
  - baseHint: {"Welcome to Animal Kingdom!", "I am Tilly the Turtle."}
  - animalName: "Turtle"
- - soundPath: {"sounds/turtle-hiss.mp3"}
+ - soundPath: {"sounds/turtle-hiss.wav"}
  - spritePath: "images/turtle.atlas"
  - AnimationSpeed: 0.5f
 
 ## Key Components ## 
 
 ### Message Box ### 
-This entity has an event listener for when it is paused by a character's proximity. On initial pause the FNPC triggers initiateDialogue which creates a dialogue box from the DialogueBoxService and initiates that animals sound bite. 
+This entity has an event listener that activates when it pauses near the player, triggering the `initiateDialogue` function. This function displays a dialogue box using the `DialogueChatService` and plays the NPC's designated sound bite. This interaction mechanism ensures that the NPC can communicate hints or quest information in an engaging manner.
+
 
 ### Drawing Turtle ###
 Details on Turtle animation <br>
