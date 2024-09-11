@@ -2,73 +2,73 @@ Welcome to the 2024-studio-2 wiki!
 * Entities, Components
 
   * [Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
-  * [Entity Component System (ECS)](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Entity-Component-System-(ECS))
-  * [Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Entities)
+  * [Entity Component System (ECS)](https://github.com/UQcsse3200/2024-studio-2/wiki/Entity-Component-System-(ECS))
+  * [Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Entities)
   * [Friendly NPCs](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs)
   * [Enemy NPC's](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC's)
-  * [Components](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Components)
-  * [Configuring Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Configuring-Entities)
-  * [Events](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Event-System)
-  * [Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Statistics-Tracking)
+  * [Components](https://github.com/UQcsse3200/2024-studio-2/wiki/Components)
+  * [Configuring Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Configuring-Entities)
+  * [Events](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System)
+  * [Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Statistics-Tracking)
   * [Quests](https://github.com/UQcsse3200/2024-studio-2/wiki/Quests)
   * [Pop Up Dialog Box Template](https://github.com/UQcsse3200/2024-studio-2/wiki/Implementing-a-Flexible-Popup-Dialog-System-for-Enhanced-User-Interaction)
 * Inventory and Items
 
-  * [UML](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Inventory-and-Items-UML) (Note - this contains the UML describing the interaction between all the below objects).
+  * [UML](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-and-Items-UML) (Note - this contains the UML describing the interaction between all the below objects).
   * [Inventory](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory)
   * [Items](https://github.com/UQcsse3200/2024-studio-2/wiki/Items)
-  * [Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Item-and-Inventory-Test-Plan)
+  * [Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Item-and-Inventory-Test-Plan)
 
-* [Service Locator](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Service-Locator)
+* [Service Locator](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
 
-* [Event Service](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Eventservice)
+* [Event Service](https://github.com/UQcsse3200/2024-studio-2/wiki/Eventservice)
 
-* [Overlays](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Overlays)
+* [Overlays](https://github.com/UQcsse3200/2024-studio-2/wiki/Overlays)
 
-* [Loading Resources](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Loading-Resources): Batch loading game resources through the Resource Service.
+* [Loading Resources](https://github.com/UQcsse3200/2024-studio-2/wiki/Loading-Resources): Batch loading game resources through the Resource Service.
 
-* [Logging](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Logging):
+* [Logging](https://github.com/UQcsse3200/2024-studio-2/wiki/Logging):
 
-* [Unit Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Unit-Testing)
+* [Unit Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Unit-Testing)
 
-* [Debug Terminal](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Debug-Terminal)
+* [Debug Terminal](https://github.com/UQcsse3200/2024-studio-2/wiki/Debug-Terminal)
 
 * Input Handling
 
-  * [Input Handling Overview](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Input-Handling-Overview)
-  * [Using the Input System](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Using-the-Input-System)
+  * [Input Handling Overview](https://github.com/UQcsse3200/2024-studio-2/wiki/Input-Handling-Overview)
+  * [Using the Input System](https://github.com/UQcsse3200/2024-studio-2/wiki/Using-the-Input-System)
 
-* [UI](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/UI): Rendering UI elements on the game screen.
+* [UI](https://github.com/UQcsse3200/2024-studio-2/wiki/UI): Rendering UI elements on the game screen.
 
   * [Main Game Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Game-Screen)
   * [Main Character Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Character-Statistics)
 
-* [Animations](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Animations): Adding animations to entities.
+* [Animations](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations): Adding animations to entities.
 
-* [Audio](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Audio-System): Playing audio.
+* [Audio](https://github.com/UQcsse3200/2024-studio-2/wiki/Audio-System): Playing audio.
 
-* [AI](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/AI): Adding AI to entities.
+* [AI](https://github.com/UQcsse3200/2024-studio-2/wiki/AI): Adding AI to entities.
 
-* [Physics](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Physics): The physics Engine.
+* [Physics](https://github.com/UQcsse3200/2024-studio-2/wiki/Physics): The physics Engine.
 
 * [Game State Saves](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-State-Saves): The save handler for the state of the game between sessions.
 
 * Game Screens and Areas
 
-  * [Game Screens](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Game-Screens)
-  * [Preserving Screens](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Preserving-Screens)
-  * [Game Area](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Game-Areas)
+  * [Game Screens](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-Screens)
+  * [Preserving Screens](https://github.com/UQcsse3200/2024-studio-2/wiki/Preserving-Screens)
+  * [Game Area](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-Areas)
 
-* [Map](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Map)
+* [Map](https://github.com/UQcsse3200/2024-studio-2/wiki/Map)
 
-  * [Map Tiles](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Map-Tiles)
-  * [Map Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Map-Testing)
+  * [Map Tiles](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tiles)
+  * [Map Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Testing)
 
-* [Concurrency & Threading](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Concurrency-&-Threading): General-purpose multi-threading through the Job System.
+* [Concurrency & Threading](https://github.com/UQcsse3200/2024-studio-2/wiki/Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 
 * [Main Menu](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu)
 
-  * [Settings](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Settings): The Settings Screen.
+  * [Settings](https://github.com/UQcsse3200/2024-studio-2/wiki/Settings): The Settings Screen.
   * [Help](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu): The help menu
   * [Exit confirmation](https://github.com/UQcsse3200/2024-studio-2/wiki/Exit-Confirmation)
   * [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
