@@ -210,7 +210,9 @@ The testing plan is as follow:
 
 [QuestHiddenTest](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestHiddenTest)
 
-The display and overlay were visually tested in the form of YouTube videos (p.s. if you are a tutor, please see team 5's sprint 1 achievement form)
+[InventoryTest(quests) ](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-Tests-(quests))
+
+The display, overlays and achievements were visually tested in the form of YouTube videos (p.s. if you are a tutor, please see team 5's sprint 1 achievement form)
 
 # UML Diagram:
 
