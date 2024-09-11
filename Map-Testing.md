@@ -6,6 +6,13 @@ This page provides an outline for testing the different tile types and map funct
 Unit testing for each file and function created. The following tests include:
 - Testing player positions and Map responses
 - Map Chunks 
+  - Initialization  
+<img width="704" alt="Screenshot 2024-09-11 at 9 24 20 PM" src="https://github.com/user-attachments/assets/f8840684-c828-4edd-a459-a54d1da00cb8">
+
+  - Generating Tiles
+<img width="1072" alt="Screenshot 2024-09-11 at 9 25 14 PM" src="https://github.com/user-attachments/assets/2cd93ffd-25f3-4111-886b-590b753c568a">
+
+
 - Testing UI and Tile Graphics 
   - When kingdom switches, mini-map UI should change 
 
