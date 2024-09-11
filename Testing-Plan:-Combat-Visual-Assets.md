@@ -3,11 +3,11 @@ Our Testing Plan for Combat Visual Assets consists of a combination of Unit Test
 * **Video Testing:** will be used due to ease and appropriate-ness in evaluating the successful implementation of visual assets in combat screen
 
 ### Test Classes
-**[CombatAreaTests.java](https://github.com/UQcsse3200/2024-studio-2/commit/729811aa2d65dba7d65996ce1c54f0ffbdd1f331)**
+* **[CombatAreaTests.java](https://github.com/UQcsse3200/2024-studio-2/commit/729811aa2d65dba7d65996ce1c54f0ffbdd1f331)**
 
-**CombatScreenTests.java** (to be implemented)
+* **CombatScreenTests.java** (to be implemented)
 
-**CombatTerrainFactoryTests.java** (to be implemented)
+* **CombatTerrainFactoryTests.java** (to be implemented)
 
 ### Video Testing
 * [Verifies that the Combat Screen UI Stats bars correctly updates after each combat turn](https://imgur.com/xb5wZz3)
