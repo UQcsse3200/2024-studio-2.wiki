@@ -36,10 +36,10 @@ To create a LootBox:
 
 ```EarlyGameLootTable lootTable = new EarlyGameLootTable();
 Entity player = new Entity(); // Replace with actual player entity
-LootBox lootBox = new LootBox(lootTable, 3, player);```
+LootBox lootBox = new LootBox(lootTable, 3, player);
 
 
-```ItemUsageContext context = new ItemUsageContext(player);
+ItemUsageContext context = new ItemUsageContext(player);
 try {
     lootBox.useItem(context);
 } catch (ConsumedException e) {
