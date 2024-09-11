@@ -17,9 +17,9 @@ To test the functionality and UI of the inventory and items we have a planned pr
 * Walk towards items until (expected value is to have a pop-up screen informing player can pick up the item by pressing "P" once player is in pick up range of the item)
 * Click on "E" to open the inventory window and click on a few slots (slots will have a click effect but will not do anything)
 * Hover mouse over any item in the inventory (expected value is to have a pop-up screen with information on the items description and the items quantity)
-* Press "E" again to get back to main screen and on the right side of the screen their should be an inventory hot bar with the top 5 inventory slots
-* Hover mouse over any item on the hot bar (expected value is to have a pop-up screen with information on the items description and the items quantity)
-* Click on item in the hot bar (expected value is for the item to disappear and the item effect should then be implemented) 
+* Press "E" again to get back to main screen and on the right side of the screen their should be an inventory hotbar with the top 5 inventory slots
+* Hover mouse over any item on the hotbar (expected value is to have a pop-up screen with information on the items description and the items quantity)
+* Click on item in the hotbar (expected value is for the item to disappear and the item effect should then be implemented) 
 
 **2. Usability Testing:**
 
