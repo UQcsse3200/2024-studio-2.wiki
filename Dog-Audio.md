@@ -95,8 +95,8 @@ dogSoundPlayer.playBarkingSound(volume);
 
 ## Testing
 
-[Current testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Dog-Audio)
-[Future testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Future-dog-audio-test-plans)
+- [Current testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Dog-Audio)
+- [Future testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Future-dog-audio-test-plans)
 
 
 [Back](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
