@@ -9,7 +9,7 @@ A non-playable character (NPC) of a snake. The snake comes from the land kingdom
  - animalName: "Snake"
  - soundPath: "sounds/snake-hiss.wav"
  - spritePath: "images/snake.atlas"
- - AnimationSpeed: 0.1f
+ - AnimationSpeed: 0.2f
 
 ## Key Components ## 
 
