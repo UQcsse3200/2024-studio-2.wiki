@@ -37,7 +37,8 @@ If data that you add is non-primitive (eg. ArrayList), you may need to manually 
 
 # Unit Testing
 - SaveHandlerTest covers read, write and deletion and ensures all of these methods work as intended.
-- Unit testing for the Quests struct serialization as well as additional save/load testing is performed in QuestManagerTest.
+- Unit testing for the QuestSave struct serialization as well as additional save/load testing is performed in QuestManagerTest.
+- Unit testing for the InventorySave struct serialization as well as additional save/load testing is performed in InventoryTest.
 
 # QA Testing
 **1. Functionality Testing:**
