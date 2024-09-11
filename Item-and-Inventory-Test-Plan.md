@@ -2,7 +2,7 @@ The documentation details the test plan for both items ([Abstract Item](Abstract
 
 # Unit Testing
 - The base `AbstractItem` class is extensively unit tested for each method.
-- The base `Inventory` class (and hence `InventoryInterface`) is also extensively unit tested per method.
+- The base `Inventory` class (and hence `InventoryInterface`) is also extensively unit tested per method. This includes testing for [saving inventory state](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-State-Saves).
 - The `ConsumableItem` class is extensively unit tested for each method.
 - The `AbstractFood` and it's concrete subclasses are tested method-wise.
 - The `AbstractPotion` and it's concrete subclasses are tested method-wise.
