@@ -81,10 +81,12 @@ Welcome to the 2024-studio-2 wiki!
 
 * ## Combat
   * [Combat Overview](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
-  * [Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
-  * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
-  * [CombatActions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
-  * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
+  * Combat Screen:
+    * [CombatScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
+    * [CombatActions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
+  * Combat Logic:
+    * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
+    * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
 
 * ## Mini-Games
   * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
