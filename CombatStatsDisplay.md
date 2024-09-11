@@ -22,7 +22,7 @@ The pixel arts used for the game were hand designed by the former Team 11 - UI S
 ## Usage
 The CombatStatsDisplay is instantiated and called within the createUI() method in CombatScreen.java:
 ``` Java
-public CombatScreen(GdxGame game, Screen screen, ServiceContainer container, Entity player, Entity enemy) {
+public class CombatScreen extends ScreenAdapter {
    ...
   /**
    * Creates the main game's ui including components for rendering ui elements to the screen and
@@ -45,3 +45,6 @@ public CombatScreen(GdxGame game, Screen screen, ServiceContainer container, Ent
     ServiceLocator.getEntityService().register(ui);
   }
 ```
+
+## UML Diagram
+The diagram below explains the interactions that CombatStatsComponent has with other classes.
