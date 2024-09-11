@@ -1,6 +1,8 @@
 # Introduction
 Overlays act as effective entity containers while pausing (disabling) all existing entities. Overlay instances are unique and managed by their respective screens. This works as disabled entities are not updated by the game engine. All components also work this way except for the inputComponents as they are not actually components. Overlays work by holding a list of entities and conditionally enabling them or disabling them based on the status of the overlay. The Screen handles overlay management and will dictate which overlay is to be displayed. 
 
+* TESTING: Visual testing was conducted for overlays please check sprint 2 form. 
+
 **main overlay package:** `com.csse3200.game.overlays`
 
 ## Overlays-MainGameScreen sequence diagram
