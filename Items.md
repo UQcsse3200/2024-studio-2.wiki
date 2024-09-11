@@ -14,7 +14,7 @@ The test plan is as follows:
 1. **Creation**: Ensures the items have been created with the correct fields
 2. **Interaction**: Ensures the items can be picked up on the map and interact with the Inventory Display. They can also interact with the player stats to apply their effects to their stat.
 
-**Concrete** subclasses (actual in-game items) include various Food classes and the healing potion class.
+**Concrete** subclasses (actual in-game items) include various [Food](Food) classes and the healing potion class.
 **Food** classes include:
 - [Apple](Apple)
 - [Carrot](Carrot)
@@ -22,7 +22,7 @@ The test plan is as follows:
 - [Candy](Candy)
 - [Chicken Leg](Chicken_Leg)
 
-**Potions** classes include:
+**[Potions](Potions)** classes include:
 - [Health Potion](Health_Potion)
 - Defense Potion
 - Attack Potion
