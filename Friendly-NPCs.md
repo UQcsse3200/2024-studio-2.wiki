@@ -362,3 +362,26 @@ This diagram illustrates the clear separation between configuration data and the
 This diagram provides a comprehensive view of the components involved in managing dialogues and item interactions within the game. It clearly delineates responsibilities and interactions between classes, aiding in understanding and extending the system.
 
 ***
+![Entity-Conversion-and-NPC-Configs](https://github.com/user-attachments/assets/21437a4c-0e79-422f-a8eb-ff521a33eec6)
+
+### UML Diagram: EntityConverter
+
+### Class `EntityConverter`:
+- **Attributes:**
+  - `configs`: Static instance of `NPCConfigs` loaded from `configs/NPCs.json`.
+
+- **Methods:**
+  - `convertToFriendly(Entity enemy, Entity player, List<Entity> enemies)`: Converts an enemy entity into a friendly NPC. Updates its animation, AI behaviour, components, and adds event triggers.
+  - `determineConfig(AnimationRenderComponent animator)`: Determines the `BaseEntityConfig` based on the entity's current animation.
+  - `removeEnemyComponents(Entity enemy)`: Removes enemy-specific components from the entity.
+  - `updateAIBehaviour(Entity enemy, Entity player, List<Entity> enemies)`: Updates the AI behaviour of the entity to reflect friendly behaviour.
+  - `updateAnimation(AnimationRenderComponent animator, BaseEntityConfig config)`: Updates the entity's animation to reflect its new friendly state.
+  - `updateComponents(Entity enemy, BaseEntityConfig config)`: Adds or updates components for the entity based on its new friendly configuration.
+  - `adjustMovementSpeed(Entity enemy)`: Adjusts the movement speed of the entity.
+  - `addEventTriggers(Entity entity, BaseEntityConfig config)`: Adds event triggers for dialogue initiation and termination based on the entity's configuration.
+  - `getHintText(BaseEntityConfig config)`: Retrieves hint text based on the entity's configuration.
+
+### Relationships:
+- **`EntityConverter`** uses **`NPCConfigs`** to access various NPC configurations.
+- **`EntityConverter`** modifies **`Entity`** instances by changing their components and behaviour.
+- **`EntityConverter`** utilises **`NPCFactory`** for initiating dialogues based on the entity’s configuration.
