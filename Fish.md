@@ -3,7 +3,7 @@ A non-playable character (NPC) representing a fish. The fish originates from the
 # Base NPC Attributes
  - Health: 30
  - Base Attack: 0
- - baseHint: {"Welcome to Animal Kingdom!", "I am Finny the Fish."}
+ - baseHint: ["Welcome to Animal Kingdom!", "I am Finny the Fish."]
  - animalName: "Fish"
  - soundPath: "sounds/FishBubble.wav"
  - spritePath: "images/Fish.atlas"
