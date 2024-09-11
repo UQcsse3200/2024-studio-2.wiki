@@ -28,4 +28,4 @@ To test the functionality and UI of the inventory and items we have a planned pr
 
 # User Testing
 **Note: this hasn't been done yet**
-- `User Testing` will consist of 5-10 users testing out the game and providing feedback based on their user experience.
+- `User Testing` will consist of 5-10 users testing out the game and providing feedback on `Item and Inventory` based on their user experience.
