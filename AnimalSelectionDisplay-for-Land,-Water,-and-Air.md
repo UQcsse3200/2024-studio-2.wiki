@@ -1,5 +1,3 @@
-# AnimalSelectionDisplay for Land, Water, and Air
-
 The `AnimalSelectionDisplay` class represents the user interface for selecting land animals in the game. This class extends the `AnimalSelectionDisplay` and provides specific information about land/air/water animals, such as the background image and the animals available for selection.
 
 ## Class Declaration
