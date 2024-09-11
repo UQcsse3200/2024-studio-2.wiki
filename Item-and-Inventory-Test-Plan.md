@@ -26,4 +26,5 @@ To test the functionality and UI of the inventory and items we have a planned pr
 
 * Ensure the inventory is toggled without lag, and that items can be rendered and picked up without lag.
 
-
+# User Testing
+this hasn't been done yet however `User Testing` will consist of 5-10 users testing out the game and providing feedback based on their user experience.
