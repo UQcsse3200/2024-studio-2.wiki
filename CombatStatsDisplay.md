@@ -1,5 +1,5 @@
 # Overview
-The game's combat system involves a one-on-one battle between the player and enemy NPCs it encounters on on the map. This one-on-one battle occurs on a new screen, on which the entities, buttons of potential move options, as well as the statistics of the player and enemy are displayed. 
+The game's combat system involves a one-on-one battle between the player and enemy NPCs it encounters on the map. This one-on-one battle occurs on a new screen, on which the entities, buttons of potential move options, as well as the statistics of the player and enemy are displayed. 
 
 The CombatStatsDisplay extends UIComponent, and is added as a component to a UI entity that is registered into the entity service inside the CombatScreen. The main purpose of this UIComponent is to display the stats bars of the players (health, hunger and experience) and enemy (health bar), as well as handling the functionality to update these stats bars based on CombatActions completed by the enemy and player. These stats bars in the CombatScreen can be seen below:
 
