@@ -106,7 +106,7 @@ public class SpecialKangaMove extends SpecialMove {
 ## Unit Testing
 - The `CombatMoveComponent` class is extensively unit tested for each method.
 - The base `CombatMove` class is extensively unit tested for each method.
-- The `SpecialMove` and it's concrete subclass 'SpecialKangaMove' are tested method-wise.
+- The `SpecialMove` and it's concrete subclass `SpecialKangaMove` are tested method-wise.
 
 
 # UML Diagram
