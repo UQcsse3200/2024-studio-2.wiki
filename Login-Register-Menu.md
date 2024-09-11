@@ -11,12 +11,17 @@ In the future, some features will be added, including:
 * * User data storage: Username, email and password are stored online.
 
 # 3. UI Implementation:
-We firstly initialize the Progress Bar with start value and min value at 0, maximum value at 1 with step size = 0.01f
+We firstly initialize the title, username, password and confirm password input field:
 ``` Java
-public LoadingDisplay() {
-    progress = 0;
-    progressBar = new ProgressBar(0, 1, 0.01f, false, skin);
-    progressBar.setValue(0);
+private void addInputField() {
+   title = new Label("Login", skin, "title-white");
+   usernameField = new TextField("", skin);
+   passwordField = new TextField("", skin);
+   passwordField.setPasswordMode(true);
+   passwordField.setPasswordCharacter('*');
+   confirmPasswordField = new TextField("", skin);
+   confirmPasswordField.setPasswordMode(true);
+   confirmPasswordField.setPasswordCharacter('*');
 }
 ```
 Then creating label and positioning the progress bar:
