@@ -69,7 +69,76 @@ Rather than treating music and sound effects as the same, they are handled indep
 
 # Testing:
 jUnit testing is conducted through the AudioMangerTest in the game, as mentioned in the following page:
+
 [AudioManager Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Audio-Manager-Testing)
+
+# Sequence Diagrams: AudioManager Interaction
+### Basic AudioManager Interaction
+
+The following sequence diagram demonstrates the basic interactions between the `AudioManager`, `ServiceLocator`, `ResourceService`, and the assets for both sound effects and music. It illustrates how sounds and music are played, stopped, and managed independently.
+
+#### Basic Sequence Diagram: Playing and Stopping Music and Sound Effects
+![image](https://github.com/user-attachments/assets/7868578e-cf1b-44dc-9c37-e81603362c59)
+
+
+#### Explanation
+This basic sequence diagram showcases the fundamental audio operations: playing and stopping sounds and music using the `AudioManager`.
+
+**Key Interactions:**
+1. **Playing Sound:**
+   - The `AudioManager` requests the `ResourceService` to load the sound asset.
+   - Once the asset is retrieved, the `AudioManager` plays the sound at the current `soundVolume`.
+   - The sound instance ID is saved, allowing it to be referenced later (for stopping or adjusting the sound).
+
+2. **Stopping Sound:**
+   - The `AudioManager` retrieves the sound asset again using the `ResourceService`.
+   - The sound is stopped using the saved instance ID, ensuring only the specific sound is halted.
+
+3. **Playing Music:**
+   - Similar to sound, the `AudioManager` retrieves the music asset via `ResourceService`.
+   - The music volume and looping settings are configured based on user settings before the playback starts.
+
+4. **Stopping Music:**
+   - The currently playing music is stopped through the `stop()` method on the `Music` instance.
+
+
+
+### Advanced Sequence: Playing Music, Applying Settings, and Muting
+
+#### Sequence Diagram
+![image](https://github.com/user-attachments/assets/b75d2466-108f-4c6e-a840-c76bb58977b4)
+*(Replace with a link to the image of the diagram)*
+
+#### Explanation
+This advanced sequence diagram delves deeper into how the `AudioManager` handles background music, audio settings, and mute/unmute functionality.
+
+**Key Interactions:**
+1. **Playing Music in a Game Area:**
+   - The game area (e.g., `ForestGameArea`) requests the `UserSettings` to retrieve the selected music track.
+   - The `AudioManager` then plays the chosen track by retrieving it through the `ServiceLocator` and `ResourceService`.
+   - The music is set to loop, and the volume is set according to the user's settings.
+
+2. **Pausing Music:**
+   - The game area calls the `AudioManager.stopMusic()` method, which directly stops the current `Music` instance.
+
+3. **Applying Audio Settings:**
+   - The game area retrieves user settings, such as audio and sound scales.
+   - If the game is muted, both music and sound volumes are set to 0.
+   - If unmuted, the last saved volumes for both music and sound are restored, ensuring a seamless transition.
+
+4. **Muting and Unmuting Audio:**
+   - The `AudioManager` stores the current music and sound volumes before muting.
+   - When unmuting, these saved volumes are restored to provide a consistent audio experience.
+
+### Why a Sequence Diagram?
+
+The sequence diagrams serve as a visual representation of how the `AudioManager` interacts with various game systems and assets during common operations. They clarify the flow of information and methods between components like `ServiceLocator`, `ResourceService`, `UserSettings`, and audio assets (e.g., `Music` and `Sound`).
+
+By breaking down these operations into simple and advanced flows, the diagrams demonstrate how the `AudioManager` efficiently manages audio playback and settings, ensuring smooth transitions between different states (e.g., playing, muting, stopping).
+
+- **Basic Sequence:** Covers essential audio functionality (play, stop).
+- **Advanced Sequence:** Includes more complex scenarios involving settings and mute/unmute behavior.
+
 
 
 
