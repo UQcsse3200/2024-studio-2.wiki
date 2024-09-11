@@ -54,7 +54,7 @@ public void applyChanges() {
 }
 ```
 
-### Integration with Pause Menu
+# Integration with Pause Menu
 
 The `SettingsMenuDisplay` was integrated into the pause menu to provide a smooth and intuitive experience for players to adjust game settings without needing to exit the game. This integration involved extending the `PauseDisplay` class to include a new button for opening the settings menu and handling the transition between the pause menu and the settings overlay.
 
