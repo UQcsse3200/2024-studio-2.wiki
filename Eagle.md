@@ -3,10 +3,7 @@ A non-playable character (NPC) of an eagle. The eagle comes from the sky kingdom
 # Base NPC Attributes
  - Health: 25
  - Base Attack: 0
- - baseHint: ["Welcome to Animal Kingdom!","I am Ethan the Eagle.","/cWhich tip do you wanna hear about?/s01What do potions do???/s02How to beat the final boss/s03Nothing. Bye"],
-      ["Potions heals you by (n) HP!","I hope this helped."],
-      ["Final boss?? That Kangaroo??","idk"],
-      ["Good luck!"]
+ - baseHint: ["Welcome to Animal Kingdom!", "I am Ethan the Eagle."]
  - animalName: "Eagle"
  - soundPath: "sounds/eagle-scream.wav"
  - spritePath: "images/eagle.atlas"
