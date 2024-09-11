@@ -40,16 +40,19 @@ Each NPC type is defined in JSON format with specific attributes such as:
 * **Sound Effects:** Specifies paths to sound assets that play during interactions.
 * **Behaviour:** Includes AI tasks such as wandering, avoiding enemies, or pausing.
 
-### Example JSON snippet for a Cow NPC:
+### Example JSON snippet for a lion NPC:
 ```json
 
 "cow": {
-    "baseHint": ["Welcome to Animal Kingdom!", "I am Charlie the Cow."],
-    "spritePath": "images/Cow.atlas",
-    "animationSpeed": 0.2,
-    "soundPath": ["sounds/mooing-cow.wav"],
-    "animalName": "Cow"
-  } 
+  "baseHint": [["Moo there, adventurer! Welcome to the kingdom.",
+    "We will be your guides",
+    "but before you can roam free...",
+    "you must complete the first steps and 2 step quests."]],
+  "spritePath": "images/Cow.atlas",
+  "animationSpeed": 0.2,
+  "soundPath": ["sounds/mooing-cow.wav"],
+  "animalName": "Cow"
+}
 ```
 ### Sound and Atlas Storage 
 **sounds.json**
@@ -107,7 +110,7 @@ private static final NPCConfigs configs =
 public static Entity createCow(Entity target, List<Entity> enemies) {
     BaseFriendlyEntityConfig config = configs.cow;
     return createFriendlyNPC(target, enemies, config);
-  }
+}
 ```
 
 ## Dialogue and Sound Integration
@@ -175,6 +178,8 @@ There were some additional non specific entity tests as seen below:
   - `createTurtle(Entity target, List<Entity> enemies)`: Creates a Turtle NPC.
   - `createEagle(Entity target, List<Entity> enemies)`: Creates an Eagle NPC.
   - `createSnake(Entity target, List<Entity> enemies)`: Creates a Snake NPC.
+  - `createFish(Entity target, List<Entity> enemies)`: Creates a Fish NPC.
+  - `createMagpie(Entity target, List<Entity> enemies)`: Creates a Magpie NPC.
 
 #### **Class `Entity`**:
 - **Methods**:
