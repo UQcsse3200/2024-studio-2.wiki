@@ -51,7 +51,7 @@ Welcome to the 2024-studio-2 wiki!
 
 * [Physics](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Physics): The physics Engine.
 
-* [Game State Saves](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Game-State-Saves): The save handler for the state of the game between sessions.
+* [Game State Saves](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-State-Saves): The save handler for the state of the game between sessions.
 
 * Game Screens and Areas
 
