@@ -233,6 +233,8 @@ Note: the green unlock symbol means public, the orange key means protected and t
 
 `* com.csse3200.game.components.AchievementDisplay`
 
+`* com.csse3200.game.components.AchievementPopup`
+
 
 ## Package: com.csse3200.game.components.quests;
 This package contains all the classes for quests in the game.
@@ -366,7 +368,20 @@ This package contains all the classes for quests in the game.
 * `dispose` dispose of the page
 These diagrams help to visualise the design and interactions between the quest management, tasks and UI elements in the game.
 
+### AchievementPopup: UI element that pops up on the game screen whenever an achievement is completed
+**Attributes:**
 
+* `showing` Flag indicating whether the popup is showing or not.
+* `popup` The image of the popup.
+
+
+**Methods:**
+
+* `create()` Initializes the class, adds a listener for achievement completion.
+* `showPopup()` Show the popup on the screen and save the completed achievement's status. 
+* `draw()` Draws the popup, handled by the stage. 
+* `generate()` Creates the popup and positions it on the screen.
+* `dispose()` Disposes of the popup.
 
 
 ## Package: com.csse3200.game.Overlays;
