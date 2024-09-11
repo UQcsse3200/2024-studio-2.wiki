@@ -7,7 +7,7 @@ A non-playable character (NPC) of a turtle. The turtle comes from the water king
  - animalName: "Turtle"
  - soundPath: "sounds/turtle-hiss.wav"
  - spritePath: "images/turtle.atlas"
- - AnimationSpeed: 0.5f
+ - AnimationSpeed: 0.2f
 
 ## Key Components ## 
 
