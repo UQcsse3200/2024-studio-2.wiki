@@ -29,7 +29,7 @@ TerrainComponent class manages the game's tiled map, rendering it with a camera 
 - TerrainFactory: Creates terrain and renderer.
 - TerrainChunk: Represents terrain chunks, managing tiles and grids.
 
-##Minimap
+## Minimap
 
 - Note: The appearence and positioning of the minimap frame assets are subject to change.
 
