@@ -5,7 +5,7 @@ This wiki outlines the testing plan for the BirdieDash mini-game, covering the t
 ### Testing Approach
 
 #### 1. **Unit Testing**
-   - **Objective**: Validate individual game components for correctness and proper interaction in isolation.
+   - **Objective**: To test that the individual game components are correctly and properly interacting.
    - **Tools**: JUnit for automated testing of core logic, such as collision detection and score calculations.
    - **Scope**: Focuses on testing the primary entities (Bird, Coin, Pipe, Spike), ensuring each behaves as expected during gameplay.
 
