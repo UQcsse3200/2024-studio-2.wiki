@@ -6,6 +6,9 @@ Attack on Animals is a game that allows players to select from three distinct ch
 - [Alligator](Alligator)
 - [Bird](Bird)
 
+##Audio
+- [Dog Audio)(Dog Audio)
+
 ## Camera
 
 The [game camera](https://github.com/UQcsse3200/2024-studio-2/wiki/Player-Camera) is designed to follow the movement of the player character, ensuring that they are always in the center of the screen during game play. This helps the player focus on the character promoting greater immersion in the game. 
