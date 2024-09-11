@@ -25,7 +25,7 @@ Each NPC is controlled by a simple AI system responsible for managing its moveme
 Details on the AI can be found here: [NPC AI Details](https://github.com/UQcsse3200/2024-studio-2/wiki/AI)
 
 Details on the Dialogue Box can be found here: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
-Details on how the Entities access the Dialogue box can be found here: [Service Locator (EntityChatService)](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
+Details on how the Entities access the Dialogue box can be found here: [Service Locator (DialogueBoxService)](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
 
 ###  Environmental Interaction ### 
 NPCs do not initiate interaction with the player. Instead, they add to the overall atmosphere of the game and reflect natural behaviour. The player can interact with NPCs that have been designed to deliver quests and/or progression hints.
@@ -117,7 +117,7 @@ public static Entity createCow(Entity target, List<Entity> enemies) {
 * **Dialogue Handling:** Each friendly NPC can initiate dialogues through the DialogueBoxService, using predefined hint texts and sound effects from their configuration.
 * **Sound Effects:** The NPCs can play associated sound effects during specific events, enhancing the game's immersion.
 
-This is all done in the `initiateDialogue(String[] animalSoundPaths, String[] hintText)` method, which plays the NPC's corresponding sound, and initiates the dialogue by updating the dialogue box with the given text. 
+This is all done in the `initiateDialogue(String[] animalSoundPaths, String[][] hintText)` method, which plays the NPC's corresponding sound, and initiates the dialogue by updating the dialogue box with the given text. 
 
 ## Testing Plan ## 
 - **Creation:** Ensure NPCs are created properly with correct stats and components
@@ -185,54 +185,55 @@ There were some additional non specific entity tests as seen below:
 - **Methods**:
   - `addComponent(Component component)`: Adds a component to the entity.
 
-#### **Class `EntityChatService`**:
+#### **Class `DialogueBoxService`**:
 - **Methods**:
-  - `updateText(String[] text)`: Updates the chat overlay with new text.
+  - `updateText(String[][] text)`: Updates the chat overlay with new text.
   - `disposeCurrentOverlay()`: Disposes of the current chat overlay.
 
 #### **Class `ServiceLocator`**:
 - **Methods**:
-  - `getEntityChatService()`: Provides access to the `EntityChatService`.
+  - `getDialogueBoxService()`: Provides access to the `DialogueBoxService`.
   - `getRenderService()`: Provides access to the `RenderService`.
   - `getResourceService()`: Provides access to the `ResourceService`.
 
 ### Relationships:
 - The `NPCFactory` class **uses** the `NPCConfigs` class to access various configurations.
 - The `NPCFactory` class **depends** on `Entity` for creating NPC instances and on `ServiceLocator` to access required services.
-- The `EntityChatService` class is used within the context of NPC interactions for handling dialogues.
+- The `DialogueBoxService` class is used within the context of NPC interactions for handling dialogues.
 
 This diagram illustrates the clear separation between configuration data and the logic responsible for creating NPCs, allowing for easy extension and maintenance of NPC types in the game.
 ***
-![ChatOverlay_EntityChatService_UML_v2](https://github.com/user-attachments/assets/1b9cac30-f9f9-4991-8d28-6b6f6e491741)
+![DialogueBox_DialogueBoxService_UML_v2](https://github.com/user-attachments/assets/1b9cac30-f9f9-4991-8d28-6b6f6e491741)
 
 ### UML Diagram: Entity Chat Service and Chat Overlay
 
-This UML diagram represents the interaction between the `EntityChatService` and the `ChatOverlay` components within the game. The design is organised into two primary packages: `com.csse3200.game.entities` and `com.csse3200.game.ui`.
+This UML diagram represents the interaction between the `DialogueBoxService` and the `DialogueBox` components within the game. The design is organised into two primary packages: `com.csse3200.game.entities` and `com.csse3200.game.ui`.
 
 #### 1. **Package: `com.csse3200.game.entities`**
 
-This package contains the `EntityChatService` class, which is responsible for managing chat overlays within the game.
+This package contains the `DialogueBoxService` class, which is responsible for managing chat overlays within the game.
 
-- **`EntityChatService`**:
+- **`DialogueBoxService`**:
   - **Attributes**:
     - `static final Logger logger`: A logger instance used for logging purposes.
-    - `ChatOverlay currentOverlay`: The current chat overlay being displayed.
+    - `DialogueBox currentOverlay`: The current chat overlay being displayed.
   - **Methods**:
-    - `EntityChatService()`: Constructor that initialises the `EntityChatService` object.
+    - `DialogueBoxService()`: Constructor that initialises the `DialogueBoxService` object.
     - `void disposeCurrentOverlay()`: Disposes of the current chat overlay if one exists.
+    - `void updateText(String[][] text)`: Updates the chat overlay with new text, replacing the current overlay.
     - `void updateText(String[] text)`: Updates the chat overlay with new text, replacing the current overlay.
 
 - **Relationships**:
-  - `EntityChatService` **uses**:
-    - `ChatOverlay`: To manage and display chat overlays.
+  - `DialogueBoxService` **uses**:
+    - `DialogueBox`: To manage and display chat overlays.
     - `Logger`: For logging activities.
     - `LoggerFactory`: To create the logger instance.
 
 #### 2. **Package: `com.csse3200.game.ui`**
 
-This package contains the `ChatOverlay` class, which handles the display and interaction of chat messages in the game.
+This package contains the `DialogueBox` class, which handles the display and interaction of chat messages in the game.
 
-- **`ChatOverlay`**:
+- **`DialogueBox`**:
   - **Attributes**:
     - `Stage stage`: The stage used to display UI elements.
     - `Skin skin`: A skin for styling the UI components.
@@ -242,10 +243,10 @@ This package contains the `ChatOverlay` class, which handles the display and int
     - `TextButton forwardButton`: A button for navigating to the next chat message.
     - `TextButton backwardButton`: A button for navigating to the previous chat message.
     - `final int screenWidth`: The width of the screen, used to position elements.
-    - `String[] hints`: An array of strings containing hints or messages to display.
+    - `String[][] hints`: An array of strings containing hints or messages to display.
     - `int currentHint`: An index that tracks the current hint being displayed.
   - **Methods**:
-    - `ChatOverlay(String[] labelText)`: Constructor that initialises the chat overlay with the provided text.
+    - `DialogueBox(String[][] labelText)`: Constructor that initialises the chat overlay with the provided text.
     - `void createBackgroundImage(String backgroundPath, float desiredHeight)`: Creates and positions the background image for the chat overlay.
     - `void createButtons(float labelX, float labelY, float newWidth)`: Creates the navigation buttons for the chat overlay.
     - `void handleForwardButtonClick()`: Handles the logic when the forward button is clicked.
@@ -253,7 +254,7 @@ This package contains the `ChatOverlay` class, which handles the display and int
     - `void dispose()`: Disposes of resources used by the chat overlay.
 
 - **Relationships**:
-  - `ChatOverlay` **uses**:
+  - `DialogueBox` **uses**:
     - `Stage`: To render UI elements.
     - `Skin`: To apply styles to UI components.
     - `Texture`: For managing the background image texture.
@@ -266,4 +267,4 @@ This package contains the `ChatOverlay` class, which handles the display and int
     - `ServiceLocator`: To retrieve services needed by the overlay.
     - `Align`: To align UI components within the overlay.
 
-This diagram illustrates the integration between the `EntityChatService` and `ChatOverlay` classes, highlighting the responsibilities and dependencies within the chat system of the game.
+This diagram illustrates the integration between the `DialogueBoxService` and `DialogueBox` classes, highlighting the responsibilities and dependencies within the chat system of the game.
