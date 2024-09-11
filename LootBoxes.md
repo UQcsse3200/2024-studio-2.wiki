@@ -34,7 +34,8 @@ The LootBox class also integrates with the game's event system and the PlayerInv
 Example Usage
 To create a LootBox:
 
-```EarlyGameLootTable lootTable = new EarlyGameLootTable();
+```
+EarlyGameLootTable lootTable = new EarlyGameLootTable();
 Entity player = new Entity(); // Replace with actual player entity
 LootBox lootBox = new LootBox(lootTable, 3, player);
 
@@ -44,4 +45,5 @@ try {
     lootBox.useItem(context);
 } catch (ConsumedException e) {
     System.out.println("Loot box is already consumed!");
-}```
+}
+```
