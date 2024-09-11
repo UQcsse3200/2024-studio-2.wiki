@@ -44,14 +44,14 @@ Some components of the BirdieDash mini-game require visual confirmation rather t
    - Each renderer class is visually confirmed if the corresponding game entities (Bird, Coin, Pipe, Spike) appear as expected on the screen and animate or interact correctly during gameplay.
 
 3. **BackgroundRenderer**
-   - Works as expected if the background scrolls seamlessly during gameplay, without graphical glitches or interruptions.
+   - Works as expected if the background scrolls smoothly during gameplay, without any glitches or interruptions.
 
 4. **CollisionHandler**
-   - Works if collisions between the bird and pipes, coins, or spikes trigger appropriate game events, such as increasing the score, ending the game, or playing an animation.
+   - Works if collisions between the bird and pipes, coins, or spikes trigger appropriate game events, such as increasing the score or ending the game.
 
 ### Visual Checks
 
-To confirm the visual elements work as intended:
+To confirm the visual elements work are working fine: 
 
 - **BirdieDashGameScreen** should display all entities, such as the bird, pipes, spikes, and coins. User inputs (spacebar for jumping) should be responsive.
 - **BirdRenderer, CoinRenderer, PipeRenderer, SpikeRenderer** should ensure smooth animations and that all objects appear correctly.
