@@ -3,7 +3,7 @@ A non-playable character (NPC) representing a cow. The cow originates from the l
 # Base NPC Attributes
  - Health: 30
  - Base Attack: 0
- - baseHint: {"Welcome to Animal Kingdom!", "I am Charlie the Cow."}
+ - baseHint: ["Welcome to Animal Kingdom!", "I am Charlie the Cow."]
  - animalName: "Cow"
  - soundPath: "sounds/mooing-cow.wav"
  - spritePath: "images/Cow.atlas"
