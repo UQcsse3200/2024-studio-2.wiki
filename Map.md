@@ -19,10 +19,10 @@ This UML diagram shows the relationship between the GameAreaDisplay and UICompon
 
 TerrainComponent class manages the game's tiled map, rendering it with a camera and loading or unloading terrain chunks as needed. It uses the TerrainResource class to handle the game's tiles. TerrainResource stores a collection of Tile objects, which represent individual terrain units. Each Tile has a texture and directional connections defined by BitSet attributes (up, right, down, left), which manage how tiles connect to each other. The orientation of each tile is determined by the TerrainOrientation enum, which specifies four possible directions: UP, RIGHT, DOWN, and LEFT.
 
-##Sequence Diagram
+## Sequence Diagram
 ![Sequence Diagram](https://github.com/user-attachments/assets/11333092-89c9-4df1-bc92-192343f9945c)
 
-# Summary：
+### Summary：
 - ForestGameArea: Manages the game environment, entities, and music.
 - TerrainLoaderComponent: Handles terrain loading and updates.
 - TerrainFactory: Creates terrain and renderer.
