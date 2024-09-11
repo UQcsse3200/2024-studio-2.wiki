@@ -1,7 +1,7 @@
-1. Overview/Description 
+# 1. Overview/Description 
 The Login/Register Menu is an essential feature that allows players to login to their existing account or create a new one to start using game services. It enhances user security while also providing an intuitive user experience.
 
-# Features:
+# 2. Features:
 There's currently UI only, no functionality has been implemented yet. 
 In the future, some features will be added, including:
 * * Login as guest: Allows users to login without creating an account, creating an account based on their phones ip address.
@@ -10,7 +10,7 @@ In the future, some features will be added, including:
 * * Password Reset: Offers users a way to reset their password if they forget it, ensuring account recovery.
 * * User data storage: Username, email and password are stored online.
 
-# UI Implementation:
+# 3. UI Implementation:
 We firstly initialize the Progress Bar with start value and min value at 0, maximum value at 1 with step size = 0.01f
 ``` Java
 public LoadingDisplay() {
@@ -34,7 +34,7 @@ private void addActors() {
     stage.addActor(table);
 }
 ```
-# Functionality Implementation:
+# 4. Functionality Implementation:
 In development.
 
 
