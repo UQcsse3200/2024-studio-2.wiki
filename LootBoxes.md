@@ -29,10 +29,10 @@ The LootBox class also integrates with the game's event system and the PlayerInv
 Example Usage
 To create a LootBox:
 
-``BaseLootTable lootTable = new CustomLootTable(); // Replace with actual loot table implementation``
-``Entity player = new Entity(); // Replace with actual player entity``
-``LootBox lootBox = new LootBox(lootTable, 3, player);``
-``To use the loot box:``
+'EarlyGameLootTable lootTable = new EarlyGameLootTable();
+Entity player = new Entity(); // Replace with actual player entity
+LootBox lootBox = new LootBox(lootTable, 3, player);'
+
 
 ``ItemUsageContext context = new ItemUsageContext(player);``
 ``try {``
