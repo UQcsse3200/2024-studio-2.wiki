@@ -10,13 +10,13 @@ The CombatStatsDisplay extends UIComponent, and is added as a component to a UI 
 * **Addition of Statistics Bars:** Statistics bars of the player and enemy are now displayed into the game screen, carefully adjusted to be positioned in spaces that are cohesive with the placements of the entities and buttons on the screen.
 
 ## Key Components
-# Animation of Statistics Bars
+### Animation of Statistics Bars
 Each of the statistics bars of the players and enemies are initialised and handled within this UI Component. More details on this can be found here: [Animation of Stats Bars](https://github.com/UQcsse3200/2024-studio-2/wiki/Animation_of_Stats_Bars)
 
-# Reflects Current Status of Player
+### Reflects Current Status of Player
 The statistics bars present in the CombatScreen will reflect any changes from the initial starting statistics of the players experienced while roaming the main game screen. 
 
-# Original Pixel-Art Designs
+### Original Pixel-Art Designs
 The pixel arts used for the game were hand designed by the former Team 11 - UI Stats, creating each bar pixel-by-pixel to create bars that matches the game's visual style, making them more cohesive with the rest of the pixelated world. 
 
 ## Usage
