@@ -1,4 +1,5 @@
-Food is a subclass of [Consumable Items](Consumable-Item). It represents the items that can resolve the hunger of the player's animal in the game. The actual items used will extend from this class while implementing their own texture.
+Food is a subclass of [Consumable Items](Consumable-Item). It represents the items that can resolve the hunger of the player's animal in the game. The items used will extend from this class while implementing their texture. This class has an additional field of the amount the stat's hunger will increase depending on the food type which will later increase the existing value by the call of `useItem` function and accessing `CombatStatCompnent` function `addHunger` to increase it.
+
 
 **Expected Behaviour**
 * To manage the effects, the function useItem has been modified to apply the effects for each call. The effects for each consumable item will be later implemented in its subclasses.
