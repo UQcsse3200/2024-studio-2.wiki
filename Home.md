@@ -76,6 +76,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Exit confirmation](https://github.com/UQcsse3200/2024-studio-2/wiki/Exit-Confirmation)
   * [Main Menu testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu-Display-Tests):
   * [Test cases: Help button](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-:-Help-Menu):
+  * [Test cases : Slides (Help Menu)](https://github.com/UQcsse3200/2024-studio-2/wiki/Test-Cases:-Slides-(Help-Menu))
 
 
 * [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
