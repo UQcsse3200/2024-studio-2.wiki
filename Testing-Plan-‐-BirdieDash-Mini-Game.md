@@ -6,11 +6,10 @@ This wiki outlines the testing plan for the BirdieDash mini-game, covering the t
 
 #### 1. **Unit Testing**
    - **Objective**: To test that the individual game components are correctly and properly interacting.
-   - **Tools**: JUnit for automated testing of core logic, such as collision detection and score calculations.
-   - **Scope**: Focuses on testing the primary entities (Bird, Coin, Pipe, Spike), ensuring each behaves as expected during gameplay.
+   - **Scope**: Focussing on testing the primary entities (Bird, Coin, Pipe, Spike), ensuring each of the classes behaves as expected during gameplay.
 
 #### 2. **UI/Visual Checks**
-   - **Objective**: Ensure that all visual elements are displayed correctly and interact smoothly within the game.
+   - **Objective**: Ensuring that all visual elements are displayed correctly and interact smoothly within the game.
    - **Scope**: Includes verifying animations, screen transitions, and responsiveness to user input.
 
 ### Testing Files
@@ -18,15 +17,15 @@ This wiki outlines the testing plan for the BirdieDash mini-game, covering the t
 Key files for unit testing the BirdieDash mini-game components include:
 
 1. **BirdTest.java**  
-   - Tests the behaviour and movement of the bird, including responses to player input and collision detection with other game objects (Pipes, Coins, and Spikes).  
+   - Testing the behaviour and movement of the bird, including responses to player input and collision detection with other game objects (Pipes, Coins, and Spikes).  
    [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/Minigame/source/core/src/test/com/csse3200/game/components/minigames/birdieDash/entities/BirdTest.java)
 
 2. **CoinTest.java**  
-   - Ensures that the coin component functions correctly, particularly its interaction with the bird (when collected) and disappearance upon collection.  
+   - Ensuring that the coin component functions correctly, particularly its interaction with the bird (when collected) and disappearance upon collection.  
    [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/Minigame/source/core/src/test/com/csse3200/game/components/minigames/birdieDash/entities/CoinTest.java)
 
 3. **PipeTest.java**  
-   - Validates the Pipe's behavior, ensuring it moves correctly and triggers appropriate game events upon collision with the bird.  
+   - Validating the Pipe's behaviour, ensuring it moves correctly and triggers appropriate game events upon collision with the bird.  
    [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/Minigame/source/core/src/test/com/csse3200/game/components/minigames/birdieDash/entities/PipeTest.java)
 
 4. **SpikeTest.java**  
