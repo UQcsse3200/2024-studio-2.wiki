@@ -150,65 +150,145 @@ There were some additional non specific entity tests as seen below:
    - **Verifies**: Ending dialogue hides the current overlay.
 
 ## UML Diagram ## 
-![Configs_UML_v2](https://github.com/user-attachments/assets/85850392-5104-458b-965e-817341dc64d6)
+![v2-NPCFactory-and-Configs-and-ServiceLocator-UML](https://github.com/user-attachments/assets/ce72e1f4-353f-4474-a0eb-735ecdcc4b9f)
+
+***
 
 ### UML Diagram: NPC Configuration and Factory Design
+### Class `BaseEntityConfig`:
+- #### Attributes:
+    * `health`: The health points of the entity, defaulting to 1.
+    * `hunger`: The hunger level of the entity.
+    * `defense`: The defense rating of the entity.
+    * `speed`: The speed of the entity.
+    * `experience`: The experience points gained from interacting with the entity.
+    * `isPlayer`: Boolean indicating if the entity is a player.
+    * `isEnemy`: Integer indicating if the entity is an enemy.
+    * `spritePath`: The path to the entity’s sprite image.
+    * `animationSpeed`: The speed at which the entity's animation plays.
+    * `soundPath`: Array of paths to the entity’s sound files.
+- #### Methods:
+    * `getSpritePath()`: Returns the path to the entity's sprite image.
+    * `isFriendly()`: Returns whether the entity is friendly.
+    * `setFriendly(boolean friendly)`: Sets whether the entity is friendly.
+    * `getAnimationSpeed()`: Returns the speed of the entity's animation.
+    * `getSoundPath()`: Returns the paths to the entity's sound files.
+### Class BaseFriendlyEntityConfig:
+- #### Attributes:
+    * `health`: The health points of the friendly entity.
+    * `hunger`: The hunger level of the friendly entity.
+    * `baseAttack`: The base attack strength of the friendly entity.
+    * `strength`: The strength of the friendly entity.
+    * `speed`: The speed of the friendly entity.
+    * `experience`: The experience points associated with the friendly entity.
+    * `hints`: Map of hint levels to hint strings.
+    * `hintLevel`: Current hint level.
+    * `currentHint`: The current hint being used.
+    * `animalName`: The name of the animal represented by the entity.
+    * `baseHint`: Array of base hint strings.
+    * `spritePath`: Path to the entity’s sprite image.
+    * `animationSpeed`: Speed of the entity's animation.
+    * `soundPath`: Array of paths for the entity’s sounds.
+- #### Methods:
+    * `getStringHintLevel()`: Returns the hint level as strings.
+    * `incrementHintLevel()`: Increments the hint level.
+    * `getSpritePath()`: Returns the path to the entity's sprite image.
+    * `setSpritePath(String spritePath)`: Sets the path to the entity's sprite image.
+    * `getAnimationSpeed()`: Returns the speed of the entity's animation.
+    * `setSoundPath(String[] soundPath)`: Sets the paths for the entity's sounds.
+    * `getHealth()`: Returns the health points of the friendly entity.
+    * `getAnimalName()`: Returns the name of the animal.
+    * `getBaseAttack()`: Returns the base attack strength.
+    * `getBaseHint()`: Returns the base hint strings.
+    * `setBaseHint(String[] baseHint)`: Sets the base hint strings.
+    * `restartCurrentHint()`: Resets the current hint to the initial state.
+    * `setHealth(int health)`: Sets the health points of the friendly entity.
+    * `getHunger()`: Returns the hunger level.
+    * `setHunger(int hunger)`: Sets the hunger level.
+    * `setBaseAttack(int baseAttack)`: Sets the base attack strength.
+    * `getStrength()`: Returns the strength of the entity.
+    * `setStrength(int strength)`: Sets the strength of the entity.
+    * `getDefense()`: Returns the defense rating.
+    * `setDefense(int defense)`: Sets the defense rating.
+    * `getSpeed()`: Returns the speed of the entity.
+    * `setSpeed(int speed)`: Sets the speed of the entity.
+    * `getExperience()`: Returns the experience points.
+    * `setExperience(int experience)`: Sets the experience points.
+### Class `BaseEnemyEntityConfig`:
+- #### Attributes:
+    * `health`: The health points of the enemy entity.
+    * `hunger`: The hunger level of the enemy entity.
+    * `baseAttack`: The base attack strength of the enemy entity.
+    * `strength`: The strength of the enemy entity.
+    * `speed`: The speed of the enemy entity.
+    * `experience`: The experience points associated with the enemy entity.
+- #### Methods:
+    * `getHealth()`: Returns the health points of the enemy entity.
+    * `setHealth(int health)`: Sets the health points of the enemy entity.
+    * `getHunger()`: Returns the hunger level.
+    * `setHunger(int hunger)`: Sets the hunger level.
+    * `getBaseAttack()`: Returns the base attack strength.
+    * `setBaseAttack(int baseAttack)`: Sets the base attack strength.
+    * `getStrength()`: Returns the strength of the enemy entity.
+    * `setStrength(int strength)`: Sets the strength of the enemy entity.
+    * `getDefense()`: Returns the defense rating.
+    * `setDefense(int defense)`: Sets the defense rating.
+    * `getSpeed()`: Returns the speed of the enemy entity.
+    * `setSpeed(int speed)`: Sets the speed of the enemy entity.
+    * `getExperience()`: Returns the experience points.
+    * `setExperience(int experience)`: Sets the experience points.
+### Class `NPCConfigs`:
+- #### Attributes:
+    * `BaseEntityConfig base`: Base configuration for all entities.
+    * `BaseFriendlyEntityConfig cow`: Configuration for Cow NPC.
+    * `BaseFriendlyEntityConfig fish`: Configuration for Fish NPC.
+    * `BaseFriendlyEntityConfig lion`: Configuration for Lion NPC.
+    * `BaseFriendlyEntityConfig turtle`: Configuration for Turtle NPC.
+    * `BaseFriendlyEntityConfig eagle`: Configuration for Eagle NPC.
+    * `BaseFriendlyEntityConfig snake`: Configuration for Snake NPC.
+    * `BaseFriendlyEntityConfig magpie`: Configuration for Magpie NPC.
+    * `BaseEnemyEntityConfig chicken`: Configuration for Chicken NPC.
+    * `BaseEnemyEntityConfig frog`: Configuration for Frog NPC.
+    * `BaseEnemyEntityConfig monkey`: Configuration for Monkey NPC.
+    * `BaseEnemyEntityConfig kangarooBoss`: Configuration for Kangaroo Boss NPC.
+### Class `NPCFactory`:
+- #### Attributes:
+    * `configs`: Instance of NPCConfigs holding all NPC configurations.
+- #### Methods:
+    * `createCow(Entity target, List<Entity> enemies)`: Creates a Cow NPC.
+    * `createFish(Entity target, List<Entity> enemies)`: Creates a Fish NPC.
+    * `createLion(Entity target, List<Entity> enemies)`: Creates a Lion NPC.
+    * `createTurtle(Entity target, List<Entity> enemies)`: Creates a Turtle NPC.
+    * `createEagle(Entity target, List<Entity> enemies)`: Creates an Eagle NPC.
+    * `createSnake(Entity target, List<Entity> enemies)`: Creates a Snake NPC.
+    * `createMagpie(Entity target, List<Entity> enemies)`: Creates a Magpie NPC.
+    * `createFriendlyNPC(Entity target, List<Entity> enemies, BaseFriendlyEntityConfig config)`: Creates a friendly NPC with specified configuration.
+    * `createFriendlyBaseNPC(Entity target, List<Entity> enemies)`: Creates a base friendly NPC.
+    * `initiateDialogue(String[] animalSoundPaths, String[] hintText)`: Initiates a dialogue with the NPC.
+    * `endDialogue()`: Ends the current dialogue.
 
-#### **Class `BaseEntityConfig`**:
-- **Attributes**:
-  - `health`: The health points of the entity, defaulting to 1.
-  - `baseAttack`: The base attack strength of the entity, defaulting to 0.
-  - `animalName`: (Protected) The name of the animal.
-  - `baseHint`: (Protected) Array of hint strings related to the entity.
-  - `soundPath`: (Protected) Array of paths for the entity's sounds.
-- **Methods**:
-  - `getSoundPath()`: Returns the paths to the entity's sound files.
-  - `getHealth()`: Returns the entity's health points.
-  - `getAnimalName()`: Returns the animal's name.
-  - `getBaseAttack()`: Returns the entity's base attack value.
-  - `getBaseHint()`: Returns the hint strings.
+### Class `Entity`:
+- #### Methods:
+    * `addComponent(Component component)`: Adds a component to the entity.
 
-#### **Class `NPCConfigs`**:
-- **Attributes**:
-  - Instances of various entity configurations such as `GhostKingConfig`, `CowConfig`, `LionConfig`, `TurtleConfig`, `EagleConfig`, and `SnakeConfig`.
+### Class `DialogueBoxService`:
+- #### Methods:
+    * `updateText(String[][] text)`: Updates the chat overlay with new text.
+    * `disposeCurrentOverlay()`: Disposes of the current chat overlay.
 
-#### **Class `NPCFactory`**:
-- **Attributes**:
-  - `configs`: Static instance of `NPCConfigs` holding all NPC configurations.
-- **Methods**:
-  - `createBaseNPC(Entity target)`: Creates a base NPC entity.
-  - `createFriendlyBaseNPC(Entity target, List<Entity> enemies)`: Creates a friendly base NPC entity.
-  - `createGhost(Entity target)`: Creates a Ghost NPC.
-  - `createGhostKing(Entity target)`: Creates a Ghost King NPC.
-  - `createCow(Entity target, List<Entity> enemies)`: Creates a Cow NPC.
-  - `createLion(Entity target, List<Entity> enemies)`: Creates a Lion NPC.
-  - `createTurtle(Entity target, List<Entity> enemies)`: Creates a Turtle NPC.
-  - `createEagle(Entity target, List<Entity> enemies)`: Creates an Eagle NPC.
-  - `createSnake(Entity target, List<Entity> enemies)`: Creates a Snake NPC.
-  - `createFish(Entity target, List<Entity> enemies)`: Creates a Fish NPC.
-  - `createMagpie(Entity target, List<Entity> enemies)`: Creates a Magpie NPC.
-
-#### **Class `Entity`**:
-- **Methods**:
-  - `addComponent(Component component)`: Adds a component to the entity.
-
-#### **Class `DialogueBoxService`**:
-- **Methods**:
-  - `updateText(String[][] text)`: Updates the chat overlay with new text.
-  - `disposeCurrentOverlay()`: Disposes of the current chat overlay.
-
-#### **Class `ServiceLocator`**:
-- **Methods**:
-  - `getDialogueBoxService()`: Provides access to the `DialogueBoxService`.
-  - `getRenderService()`: Provides access to the `RenderService`.
-  - `getResourceService()`: Provides access to the `ResourceService`.
+### Class `ServiceLocator`:
+- #### Methods:
+    * `getDialogueBoxService()`: Provides access to the DialogueBoxService.
+    * `getRenderService()`: Provides access to the RenderService.
+    * `getResourceService()`: Provides access to the ResourceService.
 
 ### Relationships:
-- The `NPCFactory` class **uses** the `NPCConfigs` class to access various configurations.
-- The `NPCFactory` class **depends** on `Entity` for creating NPC instances and on `ServiceLocator` to access required services.
-- The `DialogueBoxService` class is used within the context of NPC interactions for handling dialogues.
+* The `NPCFactory` class uses the `NPCConfigs` class to access various configurations.
+* The `NPCFactory` class depends on `Entity` for creating NPC instances and on `ServiceLocator` to access required services.
+* The `DialogueBoxService` class is used within the context of NPC interactions for handling dialogues.
 
 This diagram illustrates the clear separation between configuration data and the logic responsible for creating NPCs, allowing for easy extension and maintenance of NPC types in the game.
+
 ***
 ![DialogueBox_DialogueBoxService_UML_v2](https://github.com/user-attachments/assets/1b9cac30-f9f9-4991-8d28-6b6f6e491741)
 
@@ -275,3 +355,5 @@ This package contains the `DialogueBox` class, which handles the display and int
     - `Align`: To align UI components within the overlay.
 
 This diagram illustrates the integration between the `DialogueBoxService` and `DialogueBox` classes, highlighting the responsibilities and dependencies within the chat system of the game.
+
+***
