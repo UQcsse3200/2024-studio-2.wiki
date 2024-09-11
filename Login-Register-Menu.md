@@ -11,7 +11,19 @@ In the future, some features will be added, including:
 * * User data storage: Username, email and password are stored online.
 
 # 3. UI Implementation:
-We firstly initialize the title, username, password and confirm password input field:
+We firstly initialize the table and title:
+``` Java
+public void initializeTable() {
+   table = new Table();
+   topTable = new Table();
+   contentTable = new Table();
+   table.setBackground(new TextureRegionDrawable(new TextureRegion(backgroundTexture)));
+   table.setSize(663, 405);
+   title = new Label("Login", skin, "title-white");
+}
+```
+
+Then, initializing the username, password and confirm password input field:
 ``` Java
 private void addInputField() {
    title = new Label("Login", skin, "title-white");
@@ -24,21 +36,18 @@ private void addInputField() {
    confirmPasswordField.setPasswordCharacter('*');
 }
 ```
-Then creating label and positioning the progress bar:
+
+Next, initializing buttons:
 ``` Java
-private void addActors() {
-    table = new Table();
-    table.setFillParent(true);
-
-    loadingLabel = new Label("Loading...", skin);
-
-    table.add(loadingLabel).expandX().padTop(50);
-    table.row();
-    table.add(progressBar).width(300).padTop(20);
-
-    stage.addActor(table);
+private void addButtons() {
+   closeButton = new Button(new TextureRegionDrawable(new TextureRegion(closeButtonTexture)));
+   submitButton = new TextButton("Submit", skin);
+   switchButton = new TextButton("Switch to Register", skin);
 }
 ```
+
+Finally, implementing position, size and for these things we implemented before.
+
 # 4. Functionality Implementation:
 In development.
 
