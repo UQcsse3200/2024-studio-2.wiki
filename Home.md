@@ -1,5 +1,5 @@
 Welcome to the 2024-studio-2 wiki!
-* Entities, Components
+* ## Entities, Components
 
   * [Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
   * [Entity Component System (ECS)](https://github.com/UQcsse3200/2024-studio-2/wiki/Entity-Component-System-(ECS))
@@ -12,7 +12,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Statistics-Tracking)
   * [Quests](https://github.com/UQcsse3200/2024-studio-2/wiki/Quests)
   * [Pop Up Dialog Box Template](https://github.com/UQcsse3200/2024-studio-2/wiki/Implementing-a-Flexible-Popup-Dialog-System-for-Enhanced-User-Interaction)
-* Inventory and Items
+* ## Inventory and Items
 
   * [UML](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-and-Items-UML) (Note - this contains the UML describing the interaction between all the below objects).
   * [Inventory](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory)
@@ -56,20 +56,20 @@ Welcome to the 2024-studio-2 wiki!
 
 * [Game State Saves](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-State-Saves): The save handler for the state of the game between sessions.
 
-* Game Screens and Areas
+* ## Game Screens and Areas
 
   * [Game Screens](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-Screens)
   * [Preserving Screens](https://github.com/UQcsse3200/2024-studio-2/wiki/Preserving-Screens)
   * [Game Area](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-Areas)
 
-* [Map](https://github.com/UQcsse3200/2024-studio-2/wiki/Map)
+* ## [Map](https://github.com/UQcsse3200/2024-studio-2/wiki/Map)
 
   * [Map Tiles](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tiles)
   * [Map Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Testing)
 
 * [Concurrency & Threading](https://github.com/UQcsse3200/2024-studio-2/wiki/Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 
-* [Main Menu](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu)
+* ## [Main Menu](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Menu)
 
   * [Settings](https://github.com/UQcsse3200/2024-studio-2/wiki/Settings): The Settings Screen.
   * [Help](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu): The help menu
@@ -79,12 +79,12 @@ Welcome to the 2024-studio-2 wiki!
   * [Test cases : Slides (Help Menu)](https://github.com/UQcsse3200/2024-studio-2/wiki/Test-Cases:-Slides-(Help-Menu))
 
 
-* [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
+* ## [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
   * [Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
   * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
   * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
 
-* Mini-Games
+* ## Mini-Games
   * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
   * [Mini-Game Menu Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGame-Menu-Screen)
   * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
@@ -106,13 +106,13 @@ Welcome to the 2024-studio-2 wiki!
       * [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
       * [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
 
-* Final Boss
+* ## Final Boss
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
   * [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss)
   * [Kangaroo Boss Animation](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Animation)
   * [Kangaroo Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move)
 
-* Screens
+* ## Screens
   * Loading 
     * [Loading Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Loading-Display)
     * [Loading Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Loading-Screen)
