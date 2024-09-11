@@ -3,7 +3,7 @@ A non-playable character (NPC) of a lion. The lion comes from the land kingdom a
 # Base NPC Attributes
  - Health: 40
  - Base Attack: 0
- - baseHint: {"Welcome to Animal Kingdom!", "I am Lenny the Lion."}
+ - baseHint: ["Welcome to Animal Kingdom!", "I am Lenny the Lion."]
  - animalName: "Lion"
  - soundPath: "sounds/tiger-roar.wav"
  - spritePath: "images/lion.atlas"
