@@ -8,3 +8,6 @@ Our Testing Plan for Combat Visual Assets consists of a combination of Unit Test
 **CombatScreenTests.java** (to be implemented)
 
 **CombatTerrainFactoryTests.java** (to be implemented)
+
+### Video Testing
+* [Verifies that the Combat Screen UI Stats bars correctly updates after each combat turn](https://imgur.com/xb5wZz3)
