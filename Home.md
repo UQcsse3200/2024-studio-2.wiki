@@ -84,26 +84,25 @@ Welcome to the 2024-studio-2 wiki!
   * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
 
 * Mini-Games
-
+  * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
   * [Mini-Game Menu Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGame-Menu-Screen)
-  * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
-  * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
-  * [BirdieDash Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-%E2%80%90-BirdieDash-Mini-Game)
   * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
   * [Mini-game Renderer](https://github.com/UQcsse3200/2024-studio-2/wiki/MinigameRenderer)
     * [Snake Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components) - This includes the Apple, grid, Snake and SnakeGame renderer.
-  * [Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plans)
-  * Key classes
-    * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
-    * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
-    * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
-    * [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
-    * [Snake Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
-    * [Snake Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
-    * [Snake Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
-    * [Direction Enum](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
-    * [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
-    * [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
+  * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
+    * [BirdieDash Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-%E2%80%90-BirdieDash-Mini-Game)
+  * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
+    * [Snake Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plans)
+    * Key classes
+      * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
+      * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
+      * [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
+      * [Snake Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
+      * [Snake Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
+      * [Snake Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
+      * [Direction Enum](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
+      * [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
+      * [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
 
 * Final Boss
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
