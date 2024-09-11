@@ -20,6 +20,8 @@ Avoid removing or deleting this service as it causes lag between game screens as
 
 - **`public void updateText(String[][] text)`**: Updates the text displayed in the current dialogue box overlay. If no overlay exists, a new `DialogueBox` is created with the provided hints.
 
+- **`public void updateText(String[] text)`**: Same as the one above, except it is method overloaded with the String[] this time
+
 ### Usage
 
 This service is used to manage and update dialogue boxes in the game. It ensures that the dialogue boxes display the correct hints to the player and handles the lifecycle of these overlays.
