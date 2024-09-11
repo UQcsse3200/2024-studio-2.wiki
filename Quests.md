@@ -411,4 +411,8 @@ Note: the green unlock symbol means public, the orange key means protected and t
 For further information regarding the UML diagram please checkout Overlays Wiki Page -> [Overlays](https://github.com/UQcsse3200/2024-studio-2/wiki/Overlays)
 
 The UML diagrams showcase the connections throughout the packages and overlay quests. 
+
+# References:
+
+* Sonar cloud was used for testing purposes. 
  
