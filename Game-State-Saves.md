@@ -50,9 +50,9 @@ If data that you add is non-primitive (eg. ArrayList), you may need to manually 
 **1. Functionality Testing:**
 
 To test the functionality of saves, we have a step by step process described below:
-* Input default quest data (manually or automated depending on application)
-* Complete tasks as displayed on the quest menu
-* Ensure that tasks proceed properly based on their associated events
+* Add relevant information to save data through gameplay
+* Close and reopen the game, as well as just returning to main menu and reloading
+* Ensure that the game data properly loads when clicking load, and is reset when clicking start.
 
 **2. Usability Testing:**
 
