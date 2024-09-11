@@ -438,5 +438,14 @@ public abstract class SpecialMove extends CombatMove {
 
 # Testing Plan
 
+## Unit Testing
+- The `CombatMoveComponent` class is extensively unit tested for each method.
+- The base `CombatMove` class is extensively unit tested for each method.
+- The `AttackMove` class is extensively unit tested for each method.
+- The `GuardMove` class is extensively unit tested for each method.
+- The `SleepMove` class is extensively unit tested for each method.
+- The `SpecialMove` and it's concrete subclasses are tested method-wise.
+
 
 # UML Diagram
+![UML - Combat Moves](https://github.com/user-attachments/assets/34c71068-f1ab-4f5c-b8e2-0369d35c301c)
