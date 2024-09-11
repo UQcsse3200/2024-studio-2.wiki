@@ -38,4 +38,13 @@ This is the style of writing used on each button. Colours for buttons were chang
 The button skins were all created on an app called 'pixaki' this is only available on iPad but would highly recommend for simple pixel art and implementing this style. images can be easily pasted and sections can be cut and pasted anywhere. Using layers means mistakes can be reverted and other uses for same image can be used. Adobe illustrator would also work.
 
 # Implementation
+This will make a 'startBtn' with the skin '.../Start1.png'.
+```
+startBtn = new Button (new TextureRegionDrawable(new TextureRegion(new Texture("images/ButtonsMain/Start1.png"))));
+```
+How to add a button, to a table.
+```
+menuButtonTable.add(startBtn).size(buttonWidth, buttonHeight).padTop(padTopSpacing);
+```
 
+# Testing
