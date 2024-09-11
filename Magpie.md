@@ -3,7 +3,7 @@ A non-playable character (NPC) representing a magpie. The magpie originates from
 # Base NPC Attributes
  - Health: 30
  - Base Attack: 0
- - baseHint: {"Welcome to Animal Kingdom!", "I am Maggie the Magpie."}
+ - baseHint: ["Welcome to Animal Kingdom!", "I am Maggie the Magpie."]
  - animalName: "Magpie"
  - soundPath: "sounds/aus-magpie.wav"
  - spritePath: "images/magpie.atlas"
