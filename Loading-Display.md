@@ -155,7 +155,7 @@ if (loadingDisplay.isLoadingFinished()) {
 ```
 
 ## UML 
-<img width="1021" alt="image" src="https://github.com/user-attachments/assets/7904378c-da06-42bc-a025-30be9e2f3bb7">
+![LoadingDisplay](https://github.com/user-attachments/assets/6c70c7af-7338-401e-a364-3266a6731c54)
 
 
 [Back](https://github.com/UQcsse3200/2024-studio-2/wiki)
