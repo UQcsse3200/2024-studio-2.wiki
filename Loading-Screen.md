@@ -35,6 +35,7 @@ public LoadingScreen(GdxGame game) {
 
     createUI();
 }
+```
 
 ## Methods 
 
