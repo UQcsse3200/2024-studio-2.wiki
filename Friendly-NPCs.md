@@ -1,7 +1,12 @@
 # Overview #
+The game includes a variety of Friendly Non-Playable Characters (NPCs) designed to enhance the immersive experience and contribute to the game's dynamic environment. These NPCs — such as Cow, Lion, Turtle, Snake, Eagle, Fish and Magpie — provide atmosphere, interact with players by giving helpful hints, and may offer quests. NPCs do not have collision boxes, allowing them to move freely and interact naturally with the game world. 
 
-The game features a range of Friendly Non-Playable Characters (NPCs) designed to enhance the immersive experience for the player and contribute to the game's dynamic environment. The game currently includes the following NPCs: Cow, Lion, Turtle, Snake, Eagle, and Fish. Some NPCs may interact directly with the player giving helpful hints and may provide quests to the player. They do not possess a bounce box, but play a crucial role in the gameplay, avoiding other entities and moving around in a natural manner.
- 
+The updated NPC spawning system in the game now utilises JSON configuration files to manage NPC attributes, behaviours, and assets. This approach allows for greater flexibility and ease of maintenance, as NPC properties are defined externally rather than hard-coded in the game.
+
+### Key Changes
+* **NPC Configuration:** NPCs are now configured using JSON files located in the configs/ directory. Each NPC type (e.g., Cow, Lion, Turtle) has specific configurations stored in NPCs.json.
+* **Dynamic Creation:** NPC entities are dynamically created in the game using the NPCFactory class. This factory reads the JSON configurations and initialises NPC entities with the appropriate components and behaviours.
+
 ## Extra Documentation ## 
 Details specific to the NPCs, including their respective quests and progression tasks, as well the interactive dialogue box can be found below.
  * [Cow (NPC)](Cow (NPC))
@@ -28,83 +33,88 @@ NPCs do not initiate interaction with the player. Instead, they add to the overa
 ### Pixel-Art Design ### 
 The NPCs are designed with a pixel-art aesthetic that matches the game's visual style, making them visually cohesive with the rest of the world.
 
-## Example NPC: Turtle
-A simple NPC implementation:
+## JSON Configuration
+Each NPC type is defined in JSON format with specific attributes such as:
+
+* **Animation:** Defines the animation paths and speed.
+* **Sound Effects:** Specifies paths to sound assets that play during interactions.
+* **Behaviour:** Includes AI tasks such as wandering, avoiding enemies, or pausing.
+
+### Example JSON snippet for a Cow NPC:
+```json
+
+"cow": {
+    "baseHint": ["Welcome to Animal Kingdom!", "I am Charlie the Cow."],
+    "spritePath": "images/Cow.atlas",
+    "animationSpeed": 0.2,
+    "soundPath": ["sounds/mooing-cow.wav"],
+    "animalName": "Cow"
+  } 
+```
+### Sound and Atlas Storage 
+**sounds.json**
+```json 
+{
+  "gameSounds" : [
+    "sounds/aus-magpie.wav",
+    "sounds/mooing-cow.wav", // sound for cow example
+    "sounds/tiger-roar.wav",
+    "sounds/turtle-hiss.wav",
+    "sounds/snake-hiss.wav",
+    "sounds/FishBubble.wav",
+    "sounds/eagle-scream.wav",
+    "sounds/QuestComplete.wav",
+    "sounds/Impact4.ogg"
+  ],
+  "gameMusic" : [
+    "sounds/BGM_03_mp3.mp3",
+    "sounds/heartbeat.mp3"
+  ],
+  "backgroundMusic" : "sounds/BGM_03_mp3.mp3"
+}
+```
+**textures.json**
+```json
+{ // ... rest of the textures for other components
+  "forestTextureAtlases" : [
+    "images/terrain_iso_grass.atlas",
+    "images/chicken.atlas",
+    "images/frog.atlas",
+    "images/monkey.atlas",
+    "images/Cow.atlas", // cow gif/atlas
+    "images/Fish.atlas",
+    "images/snake.atlas",
+    "images/lion.atlas",
+    "images/eagle.atlas",
+    "images/turtle.atlas",
+    "images/magpie.atlas",
+    "images/final_boss_kangaroo.atlas"
+  ]
+}
+```
+## Updated NPC Factory Methods
+* **Factory Structure:** NPCFactory contains methods like createCow, createFish, createLion, etc. Each method fetches the relevant configuration from the JSON file and passes it to a base creation method.
+* **Component Addition:** Each NPC is equipped with essential components such as PhysicsComponent, AITaskComponent, AnimationRenderComponent, and specific AI tasks like WanderTask and AvoidTask.
+
+### Example Creation of Cow NPC
+The FNPC is first set up in a base method called `createFriendlyNPC(Entity target, List<Entity> enemies, BaseFriendlyEntityConfig config)`. 
 ```java
-  /**
-   * Creates a Turtle NPC.
-   */
-  public static Entity createTurtle(Entity target, List<Entity> enemies) {
-    TurtleConfig config = configs.turtle;
+private static final NPCConfigs configs =
+      FileLoader.readClass(NPCConfigs.class, "configs/NPCs.json");
+
+// ... createFriendlyNPC method 
+
+public static Entity createCow(Entity target, List<Entity> enemies) {
+    BaseFriendlyEntityConfig config = configs.cow;
     return createFriendlyNPC(target, enemies, config);
   }
 ```
 
-It is important to note that on the forest game area the sounds need to be loaded separately:
+## Dialogue and Sound Integration
+* **Dialogue Handling:** Each friendly NPC can initiate dialogues through the DialogueBoxService, using predefined hint texts and sound effects from their configuration.
+* **Sound Effects:** The NPCs can play associated sound effects during specific events, enhancing the game's immersion.
 
-```java
-  public void unloadAssets() {
-    logger.debug("Unloading assets");
-    ResourceService resourceService = ServiceLocator.getResourceService();
-    resourceService.unloadAssets(forestTextures);
-    resourceService.unloadAssets(forestTextureAtlases);
-    resourceService.unloadAssets(forestSounds);
-    for (String[] sounds : soundArrays) {
-      resourceService.unloadAssets(sounds);
-    }
-    resourceService.unloadAssets(forestMusic);
-  }
-```
-Where soundArrays is 
-```java
-  private static final List<String[]> soundArrays = List.of(
-          new String[] {"sounds/mooing-cow.mp3"},
-          new String[] {"sounds/tiger-roar.mp3"},
-          new String[] {"sounds/turtle-hiss.mp3"},
-          new String[] {"sounds/snake-hiss.mp3"},
-          new String[] {"sounds/eagle-scream.mp3"}
-  );
-
-```
-
-1. `createFriendlyBaseNPC` initialises common base properties between all friendly NPCS. This includes attaching entities for the sound and EnitytChatService
-2. `TurtleConfig` provides specific settings for the Turtle, such as health and attack stats.
-
-### TurtleConfig Class ### 
-Below is a simple class outlining the Turtle's configurations, including the NPCs 'baseAttack', 'animalName', etc. All NPCs have a similar class, with differing values for their corresponding statistics as demonstrated by inheriting from BaseEntityConfig. This allowed for far more flexible implementation of the code above.
-
-```java
-public class TurtleConfig extends BaseEntityConfig {
-    protected TurtleConfig() {
-        this.baseHint = new String[]{"Welcome to Animal Kingdom!", "I am Tilly the Turtle."};
-        this.spritePath = "images/turtle.atlas";
-        this.animationSpeed = 0.5f;
-        this.soundPath = new String[] {"sounds/turtle-hiss.mp3"};
-        this.health = 20;
-        this.baseAttack = 0;
-        this.animalName = "Turtle";
-    }
-}
-
-```
-
-
-
-### NPC Configurations ### 
-NPCS are configured using the `NPCConfigs` class, which holds various configuration settings for different types of NPCs. This class is responsible for loading and providing access to these configurations, which are defined in JSON files.
-```java
-public class NPCConfigs {
-  public BaseEntityConfig ghost = new BaseEntityConfig();
-  public GhostKingConfig ghostKing = new GhostKingConfig();
-  public CowConfig cow = new CowConfig();
-  public LionConfig lion = new LionConfig();
-  public TurtleConfig turtle = new TurtleConfig();
-  public EagleConfig eagle = new EagleConfig();
-}
-```
-We can see the configurations for all the NPCs above. This class is used by the `NPCFactory` to create NPC entities with the appropriate settings.
-
-This class is crucial for managing NPCs, allowing for easy configuration and management of the multiple NPC types included in the game. Each NPC type will have its own set of parameters such as health, attack power, which are all specified in the respective configuration classes (CowConfig, TurtleConfig, etc.).
+This is all done in the `initiateDialogue(String[] animalSoundPaths, String[] hintText)` method, which plays the NPC's corresponding sound, and initiates the dialogue by updating the dialogue box with the given text. 
 
 ## Testing Plan ## 
 - **Creation:** Ensure NPCs are created properly with correct stats and components
