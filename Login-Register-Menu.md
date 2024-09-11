@@ -97,4 +97,4 @@ private void updateUI() {
 In development.
 
 # 5. Testing
-Nothing to test currently
+Nothing to test currently as there is only UI implementation.
