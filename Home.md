@@ -9,7 +9,6 @@ Welcome to the 2024-studio-2 wiki!
   * [Components](https://github.com/UQcsse3200/2024-studio-2/wiki/Components)
   * [Configuring Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Configuring-Entities)
   * [Events](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System)
-  * [Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Statistics-Tracking)
   * [Quests](https://github.com/UQcsse3200/2024-studio-2/wiki/Quests)
   * [Pop Up Dialog Box Template](https://github.com/UQcsse3200/2024-studio-2/wiki/Implementing-a-Flexible-Popup-Dialog-System-for-Enhanced-User-Interaction)
 * ## Inventory and Items
@@ -120,6 +119,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss)
   * [Kangaroo Boss Animation](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Animation)
   * [Kangaroo Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move)
+  * [Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Statistics-Tracking)
 
 * ## Screens
   * Loading 
