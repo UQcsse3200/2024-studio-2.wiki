@@ -22,11 +22,11 @@ TerrainComponent class manages the game's tiled map, rendering it with a camera 
 ##Sequence Diagram
 ![Sequence Diagram](https://github.com/user-attachments/assets/11333092-89c9-4df1-bc92-192343f9945c)
 
-Summary：
-ForestGameArea: Manages the game environment, entities, and music.
-TerrainLoaderComponent: Handles terrain loading and updates.
-TerrainFactory: Creates terrain and renderer.
-TerrainChunk: Represents terrain chunks, managing tiles and grids.
+## Summary：
+- ForestGameArea: Manages the game environment, entities, and music.
+- TerrainLoaderComponent: Handles terrain loading and updates.
+- TerrainFactory: Creates terrain and renderer.
+- TerrainChunk: Represents terrain chunks, managing tiles and grids.
 
 ## Orientations
 ### Orthogonal
