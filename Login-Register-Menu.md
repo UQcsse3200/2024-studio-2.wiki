@@ -46,7 +46,53 @@ private void addButtons() {
 }
 ```
 
-Finally, implementing position, size and for these things we implemented before.
+Finally, implementing position, size and for these things we implemented before. The name of function is "updateUI()" because it clears the contents every time the function is called. The function checks if the application is in login mode to create the appropriate login UI, or otherwise generates the register UI.
+```Java
+private void updateUI() {
+        table.clear();  // Clear the table to re-add elements
+
+        // Update title
+        if (isLoginMode) {
+            title.setText("Login");
+        } else {
+            title.setText("Register");
+        }
+
+        topTable.top().padTop(10);
+        topTable.add(title).expandX().center().padTop(5);
+        topTable.row();
+        topTable.add(closeButton).size(80, 80).right().expandX().padRight(-25).padTop(-110);
+
+        // Add title, username, and password fields
+        contentTable.add(new Label("Username:", skin)).padRight(10);
+        contentTable.add(usernameField).width(200).padBottom(10);
+        contentTable.row();
+        contentTable.add(new Label("Password:", skin)).padRight(10);
+        contentTable.add(passwordField).width(200).padBottom(10);
+        contentTable.row();
+        // If it's the register screen, add the confirm password field
+        if (!isLoginMode) {
+            contentTable.add(new Label("Confirm Password:", skin)).padRight(10);
+            contentTable.add(confirmPasswordField).width(200).padBottom(10);
+            contentTable.row();
+        }
+
+
+        // Add submit and switch buttons
+        contentTable.add(submitButton).colspan(2).padBottom(10);
+        contentTable.row();
+        contentTable.add(switchButton).colspan(2);
+
+        // Update switch button text
+        switchButton.setText(isLoginMode ? "Switch to Register" : "Switch to Login");
+
+
+        table.add(topTable).expandX().fillX(); // Top-right table
+        table.row().padTop(30f);
+        table.add(contentTable).expandX().expandY().padLeft(50);
+        table.row().padTop(30f);
+    }
+```
 
 # 4. Functionality Implementation:
 In development.
