@@ -16,7 +16,7 @@ Fullscreen Checkbox: A checkbox to toggle fullscreen mode.
 Resolution Dropdown: A SelectBox for selecting from available screen resolutions.
 Code Example: Creating UI Components
 
-```
+```java
 Label audioScaleLabel = new Label("Audio:", skin);
 Slider audioScaleSlider = new Slider(0, 100, 1, false, skin);
 audioScaleSlider.setValue(settings.audioScale);
@@ -37,7 +37,7 @@ Buttons
 
 The settings menu retrieves and saves settings using the UserSettings class. This ensures that any changes persist across game sessions and are consistently applied throughout the game.
 Code Example: Applying Changes to UserSettings
-```
+```java
 public void applyChanges() {
     UserSettings.Settings settings = UserSettings.get();
 
@@ -53,6 +53,73 @@ public void applyChanges() {
     UserSettings.set(settings, true);
 }
 ```
+
+### Integration with Pause Menu
+
+The `SettingsMenuDisplay` was integrated into the pause menu to provide a smooth and intuitive experience for players to adjust game settings without needing to exit the game. This integration involved extending the `PauseDisplay` class to include a new button for opening the settings menu and handling the transition between the pause menu and the settings overlay.
+
+#### Design Decisions
+
+1. **Overlay System:**
+   The settings menu was added as an overlay in the `PausableScreen` class. This system allows multiple UI elements to be layered on top of each other while maintaining game state integrity. The `OverlayType` enum was extended to include `SETTINGS_OVERLAY`, ensuring that the settings menu could be dynamically added or removed based on player input.
+
+2. **Smooth Transitions:**
+   When the player selects the settings option in the pause menu, the game displays the settings overlay. The pause menu itself is hidden temporarily, and touch interaction with it is disabled to prevent any unintentional interactions. This design ensures that the focus remains solely on the settings menu when it is open.
+
+3. **Separation of Concerns:**
+   The settings logic is encapsulated in the `SettingsMenuDisplay` class, allowing the pause menu to remain focused on handling pause-specific functionalities. This separation of concerns ensures that the settings system remains reusable and can be displayed in other contexts outside of the pause menu if necessary.
+
+4. **Button Events and Interaction:**
+   Buttons such as "Apply" and "Close" were given dedicated event listeners. When the player clicks the "Apply" button, settings changes (such as resolution or audio levels) are immediately applied by invoking `applyChanges()` from the `SettingsMenuDisplay` class. The "Close" button transitions the player back to the pause menu, hiding the settings overlay.
+
+5. **Background and Layout Adjustments:**
+   The settings menu is displayed with a semi-transparent background to maintain visual consistency with other game screens, while the UI layout is centered and adjusted to fit different screen resolutions. This ensures that players can always view the settings menu clearly, regardless of their screen setup.
+
+#### Code Example: Integration in PauseDisplay
+The `PauseDisplay` class was extended to handle settings transitions. Here's how it interacts with the settings overlay:
+
+```java
+settingsBtn.addListener(new ChangeListener() {
+    @Override
+    public void changed(ChangeEvent event, Actor actor) {
+        logger.debug("Settings button clicked");
+        openSettings();  // Call method to open settings overlay
+    }
+});
+
+private void openSettings() {
+    screen.addOverlay(Overlay.OverlayType.SETTINGS_OVERLAY);
+}
+```
+
+Code Example: PausableScreen Overlay System
+In the `PausableScreen`, overlays are managed using a stack-like system. The settings overlay is added similarly to other overlays like the quest or pause menu.
+```java
+switch (overlayType) {
+    case SETTINGS_OVERLAY:
+        enabledOverlays.addFirst(new SettingsOverlay());  // Add settings overlay
+        break;
+    // Other overlay types...
+}
+```
+### Resolving UI Conflicts
+One of the challenges during integration was ensuring that the settings menu correctly interacted with the pause menu. Initially, there were issues where the settings menu would interfere with the pause menu controls, preventing the player from reopening the settings after closing it. This was resolved by ensuring proper visibility toggling and input handling through Scene2D's Touchable interface:
+
+## Design Choices and Their Impact
+Flexibility: By designing the settings menu as an overlay, it can be reused in different parts of the game. This makes the system more flexible, as the settings can be invoked from both the main menu and the pause screen without duplicating code.
+
+### Immediate Feedback: 
+The "Apply" button allows players to see the effect of their changes immediately, enhancing user experience. Any changes to resolution, audio, or FPS are applied instantly, providing immediate visual or auditory feedback. Furthermore, these are stored globally, which transitions seamlessly across sessions and saves.
+
+### Player Experience: 
+Players can seamlessly transition between gameplay and settings adjustment, maintaining immersion in the game. The pause menu remains a key feature, with settings adjustments taking place in a familiar environment.
+
+Common Issues Encountered During Integration
+### Background Clarity: 
+The settings menu's background originally interfered with UI elements, making text difficult to read. This was fixed by adjusting the transparency and ensuring that the UI layout was always centered and properly padded.
+### Button Interaction Issues: 
+Initially, clicking "Close" after opening the settings menu prevented the settings menu from being reopened. This issue was resolved by properly managing the state of the pause menu using the Touchable interface.
+
 ## Common Questions
 **I changed my resolution and now I can't see the game! How do I get back?**
 
