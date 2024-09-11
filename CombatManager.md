@@ -2,7 +2,7 @@
 The `CombatManager` class controls the turn-based combat system between two entities: the player and the enemy. It handles move selection, move generation (of the enemy), move sequencing, move execution, and the application of effects such as attacks and status conditions. The class is responsible for managing the combat loop, checking for end conditions, and processing actions based on player and enemy decisions.
 Based on the specification in the [Combat System], there are 16 UNIQUE move combinations, each with UNIQUE sequencings. The CombatManager class handles all of these.
 
-## Initialization / Construction
+## Initialisation / Construction
 The CombatManager class extends the Component class. It is initialised with:
 - Player Entity: The entity representing the player character.
 - Enemy Entity: The entity representing the opponent in combat.
