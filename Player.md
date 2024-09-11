@@ -7,7 +7,7 @@ Attack on Animals is a game that allows players to select from three distinct ch
 - [Bird](Bird)
 
 ## Audio
-- [Dog Audio)(Dog Audio)
+- [Dog Audio](Dog Audio)
 
 ## Camera
 
