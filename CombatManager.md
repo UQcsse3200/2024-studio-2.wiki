@@ -1,0 +1,47 @@
+## Overview
+The `CombatManager` class controls the turn-based combat system between two entities: the player and the enemy. It handles move selection, move generation (of the enemy), move sequencing, move execution, and the application of effects such as attacks and status conditions. The class is responsible for managing the combat loop, checking for end conditions, and processing actions based on player and enemy decisions.
+Based on the specification in the [Combat System], there are 16 UNIQUE move combinations, each with UNIQUE sequencings. The CombatManager class handles all of these.
+
+## Initialization / Construction
+The CombatManager class extends the Component class. It is initialised with:
+- Player Entity: The entity representing the player character.
+- Enemy Entity: The entity representing the opponent in combat.
+
+The constructor sets up the combat environment by retrieving the necessary components from the player and enemy entities, including their combat stats and move capabilities.
+```java
+public CombatManager(Entity player, Entity enemy) {
+        this.player = player;
+        this.enemy = enemy;
+
+        this.playerStats = player.getComponent(CombatStatsComponent.class);
+        this.enemyStats = enemy.getComponent(CombatStatsComponent.class);
+
+        this.playerAction = null;
+        this.enemyAction = null;
+
+        this.playerMove = player.getComponent(CombatMoveComponent.class);
+        this.enemyMove = enemy.getComponent(CombatMoveComponent.class);
+    }
+```
+
+## Significant Methods
+### `onPlayerActionSelected()`
+Handles the player's action selection. This method:
+1. Parses the player's chosen action.
+2. Checks for status effects like confusion.
+3. Generates the enemy's move.
+4. Executes the actions for both entities.
+5. Processes any ongoing status effects.
+6. Checks if the combat has ended.
+
+### `selectEnemyMove()`
+Generates the enemy's move. At the current implementation, the move is randomly selected. The selection is influenced by the enemy's stamina and the availability of special moves.
+
+### `executeMoveCombination()`
+Executes the moves chosen by the player and enemy. This method handles the 16 UNIQUE combinations of moves and applies the appropriate sequencing. In any case when damage is inflicted, the manager checks if either entity's health is at zero, and exits combat appropriately before playing the next move.
+
+### `processStatusEffects()`
+Processes status effects like bleeding that affect the entity over time.
+
+### `checkForConfusion()`
+Checks if the player is confused. If so, it randomly selects a new action for the player.
