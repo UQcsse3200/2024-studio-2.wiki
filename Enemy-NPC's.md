@@ -9,7 +9,7 @@ A list of enemy NPCs implemented in the game, as well as their respective stats,
  * [Monkey (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Monkey-(Enemy-NPC))
  * [Bear (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Bear-(Enemy-NPC))
 
-Enemies are spawned by the [Map Team](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tiles), and are responsible for generating and placing enemy entities within the game world. The system uses a supplier to generate entities of the selected enemy type and spawns them randomly within the specified proximity range. The number of enemies spawned is determined in the configuration settings. This method of generation ensures that enemies are spawned in a way that provides a challenging and engaging experience for the player. 
+Enemies are spawned by the [Map Team](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tiles), who are responsible for generating and placing enemy entities within the game world, specifically in the [ForestGameArea](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/main/com/csse3200/game/areas/ForestGameArea.java). It uses a supplier to generate entities of the selected enemy type and spawns them randomly within the specified proximity range. The number of enemies spawned is determined in the configuration settings. This method of generation ensures that enemies are spawned in a way that is challenging for the player while keeping the game novel. 
 
 ## Feature Components ##
 ### NPC Design ###
