@@ -67,8 +67,9 @@ Rather than treating music and sound effects as the same, they are handled indep
 ### Stopping background music
 `AudioManager.stopMusic();  // Stop currently playing music`
 
-
-
+# Testing:
+jUnit testing is conducted through the AudioMangerTest in the game, as mentioned in the following page:
+[AudioManager Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Audio-Manager-Testing)
 
 
 
