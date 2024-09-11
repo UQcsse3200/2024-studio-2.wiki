@@ -86,6 +86,7 @@ Welcome to the 2024-studio-2 wiki!
     * [CombatScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
     * [CombatActions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
     * [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
+    * [CombatStatsDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay)
   * Combat Logic:
     * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
     * [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
