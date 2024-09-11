@@ -5,6 +5,7 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 - `TerrainFactory`: Where terrains get created, by choosing the orientation and filling in the tiles. When creating the factory, the desired tile orientation can be chosen. The `TerrainFactory` can then be used to create all the terrains in your game.
 - `TerrainLoaderComponent`: This component is responsible for dynamically loading and unloading terrain chunks based on the player's position, ensuring that only the relevant sections of the terrain are rendered as the player moves through the game world.
 - `TerrainTile`: Represents a single tile in the terrain. This can be modified to add features like walking speed, particle effects, and sound effects.
+- `GameAreaDisplay`: Represents the UI ascpect of map generation. This class sets up a Minimap frame in the top-right corner of the screen which will eventually house the minimap in later iterations of the game (a task reserved for future sprints). The minimap frame will change aesthetically based on what kingdome the player is in. 
 
 ## UML Diagram
 ![UML](https://github.com/user-attachments/assets/f1f55358-2bc5-45d8-8293-5f8638a63e23)
