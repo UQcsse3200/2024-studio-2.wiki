@@ -29,6 +29,23 @@ TerrainComponent class manages the game's tiled map, rendering it with a camera 
 - TerrainFactory: Creates terrain and renderer.
 - TerrainChunk: Represents terrain chunks, managing tiles and grids.
 
+##Minimap
+
+- Note: The appearence and positioning of the minimap frame assets are subject to change.
+
+![minimap 1](https://github.com/user-attachments/assets/e70ed2bf-d802-455b-82fd-c7aeff90a2e9)
+
+![minimap 2](https://github.com/user-attachments/assets/32565497-23f6-45c9-8852-9cb4fe22fe72)
+
+![minimap 3](https://github.com/user-attachments/assets/8752c940-053c-49b0-ba72-7c32dc72750a)
+
+The minimap will be housed in a different frame depending on the player's location on the map (kingdoms).
+
+- Since there isn't a seamless way to switch maps implemented as of sprint-2, the minimap frame changes with the animal the player chose for now.
+- This can easily be changed whenever proper progression mechanics to change kingdoms will be implemented given how `GameAreaDisplay` is set up.
+- The same applies to UI component positioning on the HUD.
+
+
 ## Orientations
 ### Orthogonal
 <img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/terrain/orthogonal.png" width="500"/>
