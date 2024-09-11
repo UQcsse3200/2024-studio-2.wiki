@@ -7,7 +7,7 @@ The documentation details the test plan for both items ([Abstract Item](Abstract
 - The `AbstractFood` and it's concrete subclasses are tested method-wise.
 - The `AbstractPotion` and it's concrete subclasses are tested method-wise.
 - The `ItemFactory` and `ItemProximityTask` are tested. In particular, we check that an item triggers the creation a chat overlay when a player is positioned close to it, and does not when far away.
-
+- The `Foods` class is extensively test for each food item. More specifically, each item is tested that it actually adds the right amount of hunger to the player stats.
 
 # QA Testing
 **1. Functionality Testing:**
