@@ -117,4 +117,8 @@ LoadingScreen loadingScreen = new LoadingScreen(game);
 game.setScreen(loadingScreen);
 ```
 
+## UML 
+
+![LoadingDisplay](https://github.com/user-attachments/assets/cce77851-428e-4ce7-a5ec-2a1b11101f8d)
+
 [Back](https://github.com/UQcsse3200/2024-studio-2/wiki)
