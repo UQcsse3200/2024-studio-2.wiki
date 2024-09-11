@@ -48,7 +48,7 @@ private void addButtons() {
 
 Finally, implementing position, size and for these things we implemented before. The name of function is "updateUI()" because it clears the contents every time the function is called. The function checks if the application is in login mode to create the appropriate login UI, or otherwise generates the register UI.
 ```Java
-private void updateUI() {
+    private void updateUI() {
         table.clear();  // Clear the table to re-add elements
 
         // Update title
