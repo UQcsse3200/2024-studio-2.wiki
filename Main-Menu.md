@@ -27,8 +27,6 @@ The **Main Menu** is the primary interface through which players can navigate th
 - The main menu is designed to adjust dynamically based on screen resolution and fullscreen/windowed mode, ensuring a consistent experience across different devices and display settings.
 
 # UML diagram
-![sprint 1 uml](https://github.com/user-attachments/assets/9506ba15-7aed-464a-94b4-c3a0390e0ef3)
+![UML sprint 2](https://github.com/user-attachments/assets/5212c86e-25ad-49f2-a257-87972519cbda)
 
-# UML for Slides (Nested Class)
-![image](https://github.com/user-attachments/assets/539e2e7d-071e-4c67-9067-efb8325e892a)
 
