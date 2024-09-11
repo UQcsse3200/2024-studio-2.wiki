@@ -78,5 +78,5 @@ game.setScreen(selectionScreen);
 
 ## Additions 
 For Sprint 2, new additions Animal Screen Kingdom have been made corresponding to the specific Land and Display :
-
+[AnimalSelectionDisplay-for-Land,-Water,-and-Air](https://github.com/UQcsse3200/2024-studio-2/wiki/AnimalSelectionDisplay-for-Land,-Water,-and-Air)
 
