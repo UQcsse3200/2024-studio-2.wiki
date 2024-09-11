@@ -12,7 +12,7 @@ A non-playable character (NPC) of a lion. The lion comes from the land kingdom a
 ## Key Components ## 
 
 ### Message Box ### 
-This entity has an event listener for when it is paused by a character's proximity. On initial pause the FNPC triggers initiateDialogue which creates a dialogue box from the DialogueBoxService and initiates that animals sound bite. 
+This entity has an event listener that activates when it pauses near the player, triggering the `initiateDialogue` function. This function displays a dialogue box using the `DialogueChatService` and plays the NPC's designated sound bite. This interaction mechanism ensures that the NPC can communicate hints or quest information in an engaging manner.
 
 ### Drawing Lion ###
 Details on Lion animation <br>
