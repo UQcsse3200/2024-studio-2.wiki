@@ -79,7 +79,8 @@ Welcome to the 2024-studio-2 wiki!
   * [Test cases : Slides (Help Menu)](https://github.com/UQcsse3200/2024-studio-2/wiki/Test-Cases:-Slides-(Help-Menu))
 
 
-* ## [Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
+* ## Combat
+  * [Combat Overview](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
   * [Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
   * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
   * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
