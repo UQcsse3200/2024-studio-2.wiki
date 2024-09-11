@@ -54,3 +54,5 @@ Automation will be a core part of this strategy, ensuring that tests are run fre
 - **Security Testing**: Introducing automated security tests to identify vulnerabilities, ensuring the system is protected against common threats such as XSS, SQL injection, and other potential exploits.
 
 By adopting a comprehensive testing strategy, the project will be well-equipped to handle new features, performance demands, and the overall complexity of the system as it grows. This approach ensures a high-quality, reliable, and maintainable product for end-users.
+
+[Back](https://github.com/UQcsse3200/2024-studio-2/wiki/Dog-Audio)
