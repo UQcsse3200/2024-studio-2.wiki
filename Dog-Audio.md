@@ -93,6 +93,5 @@ dogSoundPlayer.updatePantingSound(isDogMoving, volume);
 dogSoundPlayer.playBarkingSound(volume);
 ```
 
-
-
+[Back](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
 
