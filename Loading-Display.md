@@ -26,6 +26,7 @@ public LoadingDisplay() {
     currentMessageIndex = (int) (Math.random() * loadingMessages.length);
     currentMessage = loadingMessages[currentMessageIndex];
 }
+```
 
 ## Methods 
 
