@@ -4,16 +4,17 @@ A non-playable character (NPC) of a snake. The snake comes from the land kingdom
 # Base NPC Attributes
  - Health: 30
  - Base Attack: 0
- - baseHint: {"Welcome to Animal Kingdom!", "I am Sam the Snake."}
+ - baseHint: ["HHIISSSSSSS, I am the mighty Snake of the Jungle!","You look very tasty and I am very hungry","Go play a game and collect me some apples...","/msOr I will eat you whole!"]
+
  - animalName: "Snake"
- - soundPath: {"sounds/snake-hiss.mp3"}
+ - soundPath: ["sounds/snake-hiss.mp3"]
  - spritePath: "images/snake.atlas"
  - AnimationSpeed: 0.1f
 
 ## Key Components ## 
 
 ### Message Box ### 
-This entity has an event listener for when it is paused by a character's proximity. On initial pause the FNPC triggers initiateDialogue which creates a dialogue box from the DialogueBoxService and initiates that animals sound bite. 
+This entity has an event listener that activates when it pauses near the player, triggering the `initiateDialogue` function. This function displays a dialogue box using the `DialogueChatService` and plays the NPC's designated sound bite. This interaction mechanism ensures that the NPC can communicate hints or quest information in an engaging manner.
 
 ### Drawing Snake ###
 Details on Snake animation <br>
