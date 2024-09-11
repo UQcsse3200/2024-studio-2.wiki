@@ -21,6 +21,8 @@ Welcome to the 2024-studio-2 wiki!
 
 * [Service Locator](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
 
+* [Audio Manager](https://github.com/UQcsse3200/2024-studio-2/wiki/Audio-Manager)
+
 * [Event Service](https://github.com/UQcsse3200/2024-studio-2/wiki/Eventservice)
 
 * [Overlays](https://github.com/UQcsse3200/2024-studio-2/wiki/Overlays)
