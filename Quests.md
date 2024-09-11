@@ -180,6 +180,7 @@ table.add(achievementName);
 ```
 AchievementPopup popup = new AchievementPopup();
 ...
+// in PlayerFactory, or a derivative
 Player.addComponent(popup);
 ```
 
