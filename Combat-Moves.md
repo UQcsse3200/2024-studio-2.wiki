@@ -439,12 +439,12 @@ public abstract class SpecialMove extends CombatMove {
 # Testing Plan
 
 ## Unit Testing
-- The `CombatMoveComponent` class is extensively unit tested for each method.
-- The base `CombatMove` class is extensively unit tested for each method.
-- The `AttackMove` class is extensively unit tested for each method.
-- The `GuardMove` class is extensively unit tested for each method.
-- The `SleepMove` class is extensively unit tested for each method.
-- The `SpecialMove` and it's concrete subclasses are tested method-wise.
+- The `CombatMoveComponent` class is extensively [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/CombatMoveComponentTest.java) for each method.
+- The base `CombatMove` class is extensively [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/CombatMoveTest.java) for each method.
+- The `AttackMove` class is extensively [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/AttackMoveTest.java) for each method.
+- The `GuardMove` class is extensively [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/GuardMoveTest.java) for each method.
+- The `SleepMove` class is extensively [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/SleepMoveTest.java) for each method.
+- The `SpecialMove` and it's concrete subclasses are [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/SpecialMoveTest.java) method-wise.
 
 
 # UML Diagram
