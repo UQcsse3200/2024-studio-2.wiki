@@ -7,7 +7,7 @@ A non-playable character (NPC) of a snake. The snake comes from the land kingdom
  - baseHint: ["HHIISSSSSSS, I am the mighty Snake of the Jungle!","You look very tasty and I am very hungry","Go play a game and collect me some apples...","/msOr I will eat you whole!"]
 
  - animalName: "Snake"
- - soundPath: ["sounds/snake-hiss.wav"]
+ - soundPath: "sounds/snake-hiss.wav"
  - spritePath: "images/snake.atlas"
  - AnimationSpeed: 0.1f
 
