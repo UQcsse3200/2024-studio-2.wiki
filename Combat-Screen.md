@@ -6,7 +6,7 @@ An instance of `CombatScreen` is created with the following essential components
 * [CombatActions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions): central event listener and handler.
 * [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager): manages combat logic.
 * `CombatExitDisplay`: exit buttons to return to the main game.
-* `CombatStatsDisplay`: UI for player and enemy's stats.
+* [CombatStatsDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay): UI for player and enemy's stats.
 * `CombatButtonDisplay`: Buttons used to select player's combat move.
 
 ## Entering Combat Sequence of Events
