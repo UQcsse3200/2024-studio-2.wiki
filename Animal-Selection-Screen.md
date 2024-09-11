@@ -76,4 +76,7 @@ game.setScreen(selectionScreen);
 ![Animal Selection Screen](https://github.com/user-attachments/assets/ca35c13f-2980-4109-a94b-00a06bb7b80e)
 
 
+## Additions 
+For Sprint 2, new additions Animal Screen Kingdom have been made corresponding to the specific Land and Display :
+
 
