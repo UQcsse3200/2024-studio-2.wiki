@@ -2,7 +2,20 @@
 
 The transition to the combat scene involves a cutscene that plays before the player enters the combat phase with an enemy NPC. This cutscene serves to introduce the enemy, display relevant stats, and set the stage for the upcoming battle. The following class, `EnemyCutsceneScreen`, manages the cutscene and handles the transition to the combat screen.
 
-![image](https://github.com/user-attachments/assets/72450852-e097-4d31-832b-d9f426fee1cd)
+### For chicken enemy NPCs:
+
+![image](https://github.com/user-attachments/assets/301be14e-9eaf-41ec-b4f6-7735567869a9)
+
+
+### For monkey enemy NPCs:
+
+![image](https://github.com/user-attachments/assets/b7bdc23e-0de3-4e89-baf2-30807162bd56)
+
+### For frog enemy NPCs:
+
+![image](https://github.com/user-attachments/assets/46a65b32-4cf9-4251-8316-7ea0a8272023)
+
+
 
 ## Details ##
 * Initialization: Sets up the necessary services and initializes the cutscene screen.
