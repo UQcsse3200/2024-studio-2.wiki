@@ -175,6 +175,14 @@ Label achievementName = new Label("Test Achievement", skin);
 Label achievementDescription = new Label("Lorem ipsum", skin);
 table.add(achievementName);
 ```
+
+**Using a new AchievementPopup:**
+```
+AchievementPopup popup = new AchievementPopup();
+...
+Player.addComponent(popup);
+```
+
 # Testing plan:
 The testing plan is as follow:
 
