@@ -28,3 +28,7 @@ The **Main Menu** is the primary interface through which players can navigate th
 
 # UML diagram
 ![sprint 1 uml](https://github.com/user-attachments/assets/9506ba15-7aed-464a-94b4-c3a0390e0ef3)
+
+# UML for Slides (Nested Class)
+![image](https://github.com/user-attachments/assets/539e2e7d-071e-4c67-9067-efb8325e892a)
+
