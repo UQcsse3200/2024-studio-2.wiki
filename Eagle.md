@@ -7,7 +7,7 @@ A non-playable character (NPC) of an eagle. The eagle comes from the sky kingdom
  - animalName: "Eagle"
  - soundPath: "sounds/eagle-scream.wav"
  - spritePath: "images/eagle.atlas"
- - AnimationSpeed: 0.1f
+ - AnimationSpeed: 0.2f
         
 ## Key Components ## 
 
