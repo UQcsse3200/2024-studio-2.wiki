@@ -15,7 +15,7 @@ Welcome to the 2024-studio-2 wiki!
 * Inventory and Items
 
   * [UML](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Inventory-and-Items-UML) (Note - this contains the UML describing the interaction between all the below objects).
-  * [Inventory](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Inventory)
+  * [Inventory](Inventory)
   * [Items](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Items)
   * [Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Home/Item-and-Inventory-Test-Plan)
 
