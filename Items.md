@@ -9,6 +9,7 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 #Example Usage
 ##AbstractItems
 
+
 ## Testing Plan 
 The test plan is as follows:
 1. **Creation**: Ensures the items have been created with the correct fields
@@ -37,4 +38,22 @@ The expected interaction between the player and items is that when a user comes 
 ## UML Diagram
 This diagram represents the overview of the Items and their action in the game and their interaction with the display and player stats
 ![image](https://github.com/user-attachments/assets/2aae8086-ba47-4666-b1ba-ac56e9548a66)
+
+# Class Descriptions
+`* package com.csse3200.game.inventory.items.food`
+`* package com.csse3200.game.inventory.items`
+
+## package com.csse3200.game.inventory.items
+This package contains all the item classes required for the game
+### AbstractItems: An abstract class that contains the fields that are used to identify each item and their details of usage and applications
+**Attributes**
+* `useItem()` -  This method is to be defined by other subclasses as some items may have different functionality and effects when this function is trigegered
+* `isEmpty()` - Checks if the the item's quantity has been depleted
+* `setTexturePath()` - Sets a texture path for the items to be displayed on the map
+* `getTexturePath()` - retieves the texture path of the item
+
+
+
+
+
 
