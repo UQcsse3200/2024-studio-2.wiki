@@ -290,70 +290,75 @@ There were some additional non specific entity tests as seen below:
 This diagram illustrates the clear separation between configuration data and the logic responsible for creating NPCs, allowing for easy extension and maintenance of NPC types in the game.
 
 ***
-![DialogueBox_DialogueBoxService_UML_v2](https://github.com/user-attachments/assets/1b9cac30-f9f9-4991-8d28-6b6f6e491741)
+![v2-DialoguBoxService-and-Related-Classes-UML](https://github.com/user-attachments/assets/a177cf03-b9d5-4436-9dd5-2aa163282607)
 
-### UML Diagram: Entity Chat Service and Chat Overlay
+### UML Diagram: DialogueBoxService and ItemProximityTask
 
-This UML diagram represents the interaction between the `DialogueBoxService` and the `DialogueBox` components within the game. The design is organised into two primary packages: `com.csse3200.game.entities` and `com.csse3200.game.ui`.
+### Class `DialogueBoxService`:
+- #### Attributes:
+    * `logger`: Logger for logging debug and error messages.
+    * `currentOverlay`: The current dialogue box overlay being displayed.
+    * `hints`: A 2D array of strings containing hints to be displayed in the dialogue box.
+- #### Methods:
+    * `DialogueBoxService(Stage stage)`: Constructor that initialises the service with a stage.
+    * `String[][] getHints()`: Returns the array of hints.
+    * `DialogueBox getCurrentOverlay()`: Returns the current dialogue box overlay.
+    * `void disposeCurrentOverlay()`: Disposes of the current dialogue box overlay.
+    * `void hideCurrentOverlay()`: Hides the current dialogue box overlay.
+    * `void updateText(String[][] text)`: Updates the text displayed in the dialogue box.
+    * `void updateText(String[] text)`: Updates the text displayed in the dialogue box (overloaded).
+  
+### Class `DialogueBox`:
+- #### Methods:
+    * `DialogueBox(Stage stage)`: Constructor that initialises the dialogue box with a stage.
+    * `void dispose()`: Disposes of the dialogue box.
+    * `void hideDialogueBox()`: Hides the dialogue box.
+    * `void showDialogueBox(String[][] text)`: Shows the dialogue box with the specified text.
 
-#### 1. **Package: `com.csse3200.game.entities`**
+### Class `ItemProximityTask`:
+- #### Attributes:
+    * `logger`: Logger for logging debug and error messages.
+    * `item`: The item to be picked up when in proximity.
+    * `itemPickedUp`: Boolean flag indicating if the item has been picked up.
+- #### Methods:
+    * `ItemProximityTask(Entity target, int priority, float proximityThreshold, AbstractItem item)`: Constructor initialising the task with a target entity, priority, proximity threshold, and item.
+    * `void start()`: Starts the task and adds an event listener for item pick-up.
+    * `void addToInventory()`: Adds the item to the player's inventory if in proximity.
+    * `int getPriority()`: Returns the priority of the task based on item proximity or pick-up status.
+    * `void handleTargetMovedAway()`: Handles the case when the target moves away, hiding the dialogue overlay.
+    * `void handleTargetMovedClose()`: Updates the dialogue box with information about the item when the target moves close.
+    * `boolean hasPlayerPickedUpNearItem()`: Checks if the item has been picked up by the player.
 
-This package contains the `DialogueBoxService` class, which is responsible for managing chat overlays within the game.
+### Class `PlayerInventoryDisplay`:
+- #### Methods:
+    * `boolean hasSpaceFor()`: Checks if there is space in the player's inventory for a new item.
+    * `void addItem(AbstractItem item)`: Adds the specified item to the inventory.
 
-- **`DialogueBoxService`**:
-  - **Attributes**:
-    - `static final Logger logger`: A logger instance used for logging purposes.
-    - `DialogueBox currentOverlay`: The current chat overlay being displayed.
-  - **Methods**:
-    - `DialogueBoxService()`: Constructor that initialises the `DialogueBoxService` object.
-    - `void disposeCurrentOverlay()`: Disposes of the current chat overlay if one exists.
-    - `void updateText(String[][] text)`: Updates the chat overlay with new text, replacing the current overlay.
-    - `void updateText(String[] text)`: Updates the chat overlay with new text, replacing the current overlay.
+### Class `EventHandler`:
+- #### Methods:
+    * `String getLastTriggeredEvent()`: Returns the last triggered event.
 
-- **Relationships**:
-  - `DialogueBoxService` **uses**:
-    - `DialogueBox`: To manage and display chat overlays.
-    - `Logger`: For logging activities.
-    - `LoggerFactory`: To create the logger instance.
+### Class `AbstractItem`:
+- #### Methods:
+    * `String getDescription()`: Returns the description of the item.
 
-#### 2. **Package: `com.csse3200.game.ui`**
+### Class `ServiceLocator`:
+- #### Methods:
+    * `DialogueBoxService getDialogueBoxService()`: Provides access to the `DialogueBoxService`.
+    * `void registerDialogueBoxService(DialogueBoxService service)`: Registers a new `DialogueBoxService`.
+    * `RenderService getRenderService()`: Provides access to the `RenderService`.
 
-This package contains the `DialogueBox` class, which handles the display and interaction of chat messages in the game.
+### Class `RenderService`:
+- #### Methods:
+    * `Stage getStage()`: Provides access to the game stage.
 
-- **`DialogueBox`**:
-  - **Attributes**:
-    - `Stage stage`: The stage used to display UI elements.
-    - `Skin skin`: A skin for styling the UI components.
-    - `Texture backgroundTexture`: The texture used for the background of the chat overlay.
-    - `Image backgroundImage`: An image created from the background texture.
-    - `Label label`: A label for displaying chat messages or hints.
-    - `TextButton forwardButton`: A button for navigating to the next chat message.
-    - `TextButton backwardButton`: A button for navigating to the previous chat message.
-    - `final int screenWidth`: The width of the screen, used to position elements.
-    - `String[][] hints`: An array of strings containing hints or messages to display.
-    - `int currentHint`: An index that tracks the current hint being displayed.
-  - **Methods**:
-    - `DialogueBox(String[][] labelText)`: Constructor that initialises the chat overlay with the provided text.
-    - `void createBackgroundImage(String backgroundPath, float desiredHeight)`: Creates and positions the background image for the chat overlay.
-    - `void createButtons(float labelX, float labelY, float newWidth)`: Creates the navigation buttons for the chat overlay.
-    - `void handleForwardButtonClick()`: Handles the logic when the forward button is clicked.
-    - `void handleBackwardButtonClick()`: Handles the logic when the backward button is clicked.
-    - `void dispose()`: Disposes of resources used by the chat overlay.
+### Relationships:
+* The `DialogueBoxService` class uses `DialogueBox`, `Stage`, `Logger`, and `LoggerFactory`.
+* The `ItemProximityTask` class interacts with `Entity`, `AbstractItem`, `PlayerInventoryDisplay`, `DialogueBoxService`, `EventHandler`, and `ServiceLocator`.
+* `PlayerInventoryDisplay` handles `AbstractItem`.
+* `EventHandler` and `ServiceLocator` provide necessary services and event management for `ItemProximityTask`.
+* `ServiceLocator` provides instances of `DialogueBoxService` and `RenderService`, which are used by `ItemProximityTask`.
 
-- **Relationships**:
-  - `DialogueBox` **uses**:
-    - `Stage`: To render UI elements.
-    - `Skin`: To apply styles to UI components.
-    - `Texture`: For managing the background image texture.
-    - `Image`: To display the background image.
-    - `Label`: To display chat text.
-    - `TextButton`: For forward and backward navigation buttons.
-    - `InputListener`: To handle user input for the buttons.
-    - `TextureRegionDrawable`: For creating drawable regions from textures.
-    - `Gdx`: To access global game resources.
-    - `ServiceLocator`: To retrieve services needed by the overlay.
-    - `Align`: To align UI components within the overlay.
-
-This diagram illustrates the integration between the `DialogueBoxService` and `DialogueBox` classes, highlighting the responsibilities and dependencies within the chat system of the game.
+This diagram provides a comprehensive view of the components involved in managing dialogues and item interactions within the game. It clearly delineates responsibilities and interactions between classes, aiding in understanding and extending the system.
 
 ***
