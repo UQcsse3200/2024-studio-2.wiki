@@ -35,6 +35,10 @@ To clear saves:
   SaveHandler.delete(GameState.class, "saves");
 ```
 
+To clean the GameState fields but not remove the JSON saves:
+``` Java
+  GameState.clearState();
+```
 If data that you add is non-primitive (eg. ArrayList), you may need to manually serialize the class by implementing JSON.Serialize. Please see [here](https://libgdx.com/wiki/utils/reading-and-writing-json) for more information.
 
 # Unit Testing
