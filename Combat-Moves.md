@@ -449,8 +449,24 @@ public abstract class SpecialMove extends CombatMove {
   - **`SleepMove`**: [Unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/SleepMoveTest.java) at **95.5% coverage**, with **49.4% duplication**.
   - **`SpecialMove`** and its subclasses are [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/SpecialMoveTest.java) with **80.0% coverage**.
 
-- **Code Duplication**:
-  - Notably, both `GuardMove` and `SleepMove` classes exhibit high duplication rates (50.6% and 49.4%, respectively). Future efforts should focus on reducing these duplications through code consolidation or refactoring.
+### Code Duplication
+- Both `GuardMove` and `SleepMove` classes exhibit high duplication rates (50.6% and 49.4%, respectively). Future efforts should focus on reducing these duplications through code consolidation or refactoring.
+
+## Integration Testing
+
+- **Objective**: Integration testing ensures that combat moves function as intended within the broader combat system, including interactions between different entities (players, enemies, bosses) during combat.
+- **Focus**: This testing involves checking that moves (`AttackMove`, `GuardMove`, `SleepMove`, `SpecialMove`) correctly update the combat stats of entities in real combat scenarios.
+- **Approach**: Integration testing will be carried out by simulating combat scenarios in the `CombatManager`, ensuring that combat moves trigger correctly and lead to expected results (e.g., damage, healing, stamina changes).
+- **Event System Integration**: Combat moves are tested to ensure proper interaction with the event system, where events like `combatWin`, `combatLoss`, and `onDamageTaken` are triggered as expected.
+
+## Play Testing
+
+- **Objective**: Play testing focuses on the player's experience with combat moves in the game.
+- **Areas of Focus**:
+  - Ensuring that moves are executed smoothly during combat and that the feedback (e.g., damage dealt, health recovered) is communicated clearly to the player.
+  - Evaluating whether the stamina management for moves like `AttackMove` and `GuardMove` creates engaging combat dynamics.
+  - Testing special moves (`SpecialMove`) to ensure they enhance boss fights and provide unique combat interactions.
+- **Player Experience**: Ensures that combat moves add to the player's sense of strategy and accomplishment during battles, while verifying that no bugs or unexpected behavior disrupt the flow of combat.
 
 
 # UML Diagram
