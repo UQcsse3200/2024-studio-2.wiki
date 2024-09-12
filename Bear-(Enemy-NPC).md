@@ -40,7 +40,7 @@ Creation of bear enemy NPC, along with texture and animation:
   }
 ```
 
-The bear is also assigned animations. "Chase" for when it is chasing the player. "float" for when it is idle, and "spawn" for when it is first spawned in.
+The bear is also assigned animations. "Chase" for when it is chasing the player. "float" for when it is idle, and "spawn" for when it is first spawned in:
 ```java
 animator.addAnimation("chase", 0.5f, Animation.PlayMode.LOOP);
 animator.addAnimation("float", 0.5f, Animation.PlayMode.LOOP);
