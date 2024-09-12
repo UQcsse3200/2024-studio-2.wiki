@@ -15,13 +15,13 @@ The amount of enemies are determined by the spawn configurations:
 ```java public int NUM_CHICKENS;
     public int NUM_FROGS;
     public int NUM_MONKEYS;
-    public int NUM_BEARS;`
+    public int NUM_BEARS;```
 
 The numbers for each enemy type are defined in the `entitySpawn` json file:
 ```java "NUM_CHICKENS" : 4,
   "NUM_FROGS" : 4,
   "NUM_MONKEYS" : 5,
-  "NUM_BEARS" : 4, ... `
+  "NUM_BEARS" : 4, ... ```
 
 
 ## Feature Components ##
