@@ -99,7 +99,7 @@ private static Entity createBaseEnemy(Entity target, EnemyType type) {
 - Combat Initiation
 - Enemy NPCs initiate combat depending on player vicinity.
 
-### Testing Methods ###
+#### Testing Methods ####
 * Visual Testing through running the game to ensure that: 
   * Enemy NPCs have spawned in the correct locations.
   * Animations and textures have loaded for the monkey, chicken and frog.
