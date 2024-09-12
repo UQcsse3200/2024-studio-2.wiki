@@ -9,7 +9,6 @@ Each stat has a statName that is used as the string for events listeners and a d
 # Usage
 `Stat` has the following constructor
 ```java
-    
     public Stat(String statName, String description, int current,  Integer max, Boolean hasMax, StatType type) {
         this.statName = statName;
         this.statDescription = description;
@@ -35,7 +34,6 @@ Stats can be instantiated by adding them to `assets/endgameStats.config` file :
 ```
 Stats are Initialised through the StatSaveManager
 ```java
-
     private static final String CONFIG_PATH = "configs/endgameStats.json";
     private static final String SAVE_PATH = "saves/endgameStats.json";
 
@@ -46,7 +44,6 @@ Stats are Initialised through the StatSaveManager
 ```
 And loaded into or from saves
 ```java
-
     // Check if save file exists and is not empty
     FileHandle saveFile = Gdx.files.local(SAVE_PATH);
     if (!saveFile.exists() || saveFile.length() == 0) {
@@ -69,7 +66,6 @@ And loaded into or from saves
 ```
 Stats are added using the `StatManager` component in the player factory
 ```java
-  
     player.addComponent((new StatManager(player)));
 ```
 # Event Handling
