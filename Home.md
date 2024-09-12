@@ -121,7 +121,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss)
   * [Kangaroo Boss Animation](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Animation)
   * [Kangaroo Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move)
-  * [Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Statistics-Tracking)
+  * [End Game Stats](https://github.com/UQcsse3200/2024-studio-2/wiki/End-Game-Statistics)
 
 * ## Screens
   * Loading 
