@@ -27,6 +27,17 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 
 The function `useItems()` originally defined in, **AbstractItem** handles the usage of an item and is overridden by other classes such as **ConsumableItems**, **TimedUsedItems** and **Food** as they apply their applicable effects and decrease their quantity per usage.
 
+A example of how `useItem()` is implemented:
+```java
+@Override
+    public void useItem(ItemUsageContext context) {
+        if (super.isEmpty()) {
+            throw new ConsumedException();
+        }
+        this.quantity--;
+    }
+```
+
 # Example Usage
 ## AbstractItems 
 An item can be created by overriding the `useItem()` function to apply its effects and add additional parameters to include its effects. For instance, food inherits from **AbstractFood** which inherits from **AbstractFood**
