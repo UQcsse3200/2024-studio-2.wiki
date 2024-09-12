@@ -1,8 +1,11 @@
+# Usage 
 Achievements are loaded from Assets/configs/achievements.json and a save is loaded in Assets/saves/achievements.json by the AchievementsManager.
 Achievements are read from the AchievementsManager and supporting events and triggers are handled in QuestManager.
 When an achievement is completed it will show in the logbook.
 When an achievement is completed but not yet seen it will have a "new" effect placed on it.
 First time defeats, completion of mini-games to specific standards or pick ups of items trigger achievements.
+
+# Current achievements 
 The following are the current achievements and the contents of Assets/configs/achievements.json.
 ```json
 [
