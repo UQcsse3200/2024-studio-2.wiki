@@ -68,7 +68,7 @@ An example interaction with the demo is shown below.
 
 <img width="650" src="https://github.com/user-attachments/assets/5f0f47cd-0068-458c-8f08-07026badf7c1">
 
-## Modify Pass Time Window
+## Modify Time Frame for Passing Event
 If you wish to make the input time frame for passing the quick-time event longer or shorter, you can modify the `QUICK_TIME_WINDOW` static variable in the `QuickTimeEventDisplay` class. By default it is set to 40 ms.
 
 # UML Diagram
