@@ -35,7 +35,7 @@ Tests the creation of projectiles, which is currently only the banana, to ensure
 Tests the ProjectileAttackComponent to verify that it correctly handles collision-based attack logic.
 
 ### Methods ###
-[View Projectile Attack Component Tests]()
+[View Projectile Attack Component Tests](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/ProjectileAttackComponentTest.java)
 - shouldNotAttackOtherLayer(): Verifies that the projectile does not deal damage to a target entity if it is on a different physics layer.
 
 ## Shoot Task Tests ##
