@@ -10,6 +10,15 @@ The following test styles were used during the testing process for Sprint 2
 - Visual Inspection
 
 # Test Areas #
+## Enemy Combat Cut Scene Test ##
+Visual testing to verify that the cut-scene for enemies before combat is triggering correctly, displaying and formatting correctly as well. 
+### Chicken Combat Cut Scene Test ###
+
+### Bear Combat Cut Scene Test ###
+
+### Frog Combat Cut Scene Test ###
+
+
 ## Projectile Factory Tests ##
 Tests the creation of projectiles, which is currently only the banana, to ensure they are instantiated correctly with the necessary components.
 ### Methods ###
