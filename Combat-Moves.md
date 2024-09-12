@@ -438,13 +438,19 @@ public abstract class SpecialMove extends CombatMove {
 
 # Testing Plan
 
-## Unit Testing
-- The `CombatMoveComponent` class is extensively [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/CombatMoveComponentTest.java) for each method.
-- The base `CombatMove` class is extensively [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/CombatMoveTest.java) for each method.
-- The `AttackMove` class is extensively [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/AttackMoveTest.java) for each method.
-- The `GuardMove` class is extensively [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/GuardMoveTest.java) for each method.
-- The `SleepMove` class is extensively [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/SleepMoveTest.java) for each method.
-- The `SpecialMove` and it's concrete subclasses are [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/SpecialMoveTest.java) method-wise.
+## Unit Testing and Coverage Summary
+
+- The **move package** is thoroughly tested, with an overall code coverage of **91.0%** across the various move-related classes.
+- Here’s the breakdown of the classes and their respective test coverage:
+  - **`CombatMoveComponent`**: [Unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/CombatMoveComponentTest.java) with **90.8% coverage**. This ensures that most of its methods and functionality are verified.
+  - **`CombatMove`**: [Unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/CombatMoveTest.java) with **100% coverage**, guaranteeing all methods and logic are exercised by the test suite.
+  - **`AttackMove`**: [Unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/AttackMoveTest.java) achieving **93.9% coverage**, ensuring most functionality is tested.
+  - **`GuardMove`**: [Unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/GuardMoveTest.java), with **95.0% coverage**. However, there is **50.6% duplication**, indicating opportunities for refactoring.
+  - **`SleepMove`**: [Unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/SleepMoveTest.java) at **95.5% coverage**, with **49.4% duplication**.
+  - **`SpecialMove`** and its subclasses are [unit tested](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/combat/move/SpecialMoveTest.java) with **80.0% coverage**.
+
+- **Code Duplication**:
+  - Notably, both `GuardMove` and `SleepMove` classes exhibit high duplication rates (50.6% and 49.4%, respectively). Future efforts should focus on reducing these duplications through code consolidation or refactoring.
 
 
 # UML Diagram
