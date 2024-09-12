@@ -27,6 +27,7 @@ Test cases have been added to test new classes that have been created
 ## Projectile Factory Tests ##
 Tests the creation of projectiles, which is currently only the banana, to ensure they are instantiated correctly with the necessary components.
 ### Methods ###
+[View Projectile Factory Tests](https://github.com/UQcsse3200/2024-studio-2/blob/ee4ac7cf0d0e6c9cab5e4a90284e61c5438a3b8f/source/core/src/test/com/csse3200/game/entities/factories/ProjectileFactoryTest.java#L32)
 - TestBananaCreation(): Tests the creation of a banana projectile.
 - TestBananaIsEntity(): Verifies that the created banana is an instance of the Entity class.
 - TestBananaHasComponents(): Ensures that the banana has all required components, such as PhysicsComponent, PhysicsMovementComponent, BananaAnimationController, ProjectileAttackComponent, HitboxComponent, and ColliderComponent.
