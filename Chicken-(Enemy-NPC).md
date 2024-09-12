@@ -41,7 +41,8 @@ public static Entity createChicken(Entity target) {
     chicken.getComponent(PhysicsMovementComponent.class).changeMaxSpeed(new Vector2(config.speed, config.speed));
 
     return chicken;
-  }```
+  }
+```
 
 Enemy Chicken NPCs are spawned in `ForestGameTerrain` class through randomisation based on the player's position:
 ```java
