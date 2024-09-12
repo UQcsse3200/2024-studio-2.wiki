@@ -1,7 +1,14 @@
 ## Test Objectives: ##
-The main functionalities that were tested in this sprint were: 
-- Banana Projectile Attack functionality
-- Enemy combat cut screen 
+In this sprint, we added a bear enemy to the game which will be the strongest enemy of the forest biome which has the combat stats, including health, attack, defense, and speed. Moreover, monkey Throwing banana is to enhance the behavior of Monkey enemy NPCs by implementing a new feature where they can throw bananas and spawn banana items within the game. This will add a unique attack mechanic and a new item for players to interact with (dodge).
+
+### Features Added ###
+- New Enemy Bear: combat stats for bear are health, attack, defense, and speed.
+
+- Monkey Throwing banana functionality and animations: Adding Projectile entities for banana throwing
+
+- Banana Spawn: Every monkeys spawn banana items once in the game. These bananas will later make minor damage.
+
+- Animation and UI Enhancements: Smooth animations for the enemy image and text labels.
 
 ## Testing Approach ##
 The following test styles were used during the testing process for Sprint 2
@@ -9,7 +16,13 @@ The following test styles were used during the testing process for Sprint 2
 - Pass/fail (JUnit assertions)
 - Visual Inspection
 
-# Test Areas #
+# Test Areas: # 
+Test cases have been added to test new classes that have been created
+
+## Test Documentation ##
+[Bear Enemy NPCs](https://github.com/UQcsse3200/2024-studio-2/wiki/Bear-(Enemy-NPC))
+[Monkey Projectile Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Projectile-Entities)
+[Monkey Banana Attack](https://github.com/UQcsse3200/2024-studio-2/wiki/Banana-Attack-(Monkey-NPC))
 
 ## Projectile Factory Tests ##
 Tests the creation of projectiles, which is currently only the banana, to ensure they are instantiated correctly with the necessary components.
