@@ -10,17 +10,6 @@ The following test styles were used during the testing process for Sprint 2
 - Visual Inspection
 
 # Test Areas #
-## Enemy Combat Cut Scene Test ##
-Visual testing to verify that the cut-scene for enemies before combat is triggering correctly, displaying and formatting correctly as well. 
-### Chicken Combat Cut Scene Test ###
-
-### Bear Combat Cut Scene Test ###
-
-### Frog Combat Cut Scene Test ###
-The syntax isn't easy to remember if you don't use it often, but here you go, with the link you provided:
-
-https://github.com/user-attachments/assets/d3232c27-0234-41a1-8e7c-b7f7a87313b8
-
 
 ## Projectile Factory Tests ##
 Tests the creation of projectiles, which is currently only the banana, to ensure they are instantiated correctly with the necessary components.
@@ -43,6 +32,18 @@ Tests the ShootTask to verify its behaviour for firing projectiles when within r
 ### Methods ###
 - shouldShootWhenInRangeAndWaitTimeElapsed(): Verifies that the ShootTask fires a projectile (triggers the "FireBanana" event) when the target is within range and the wait time has passed.
 - shouldShootOnlyWhenInDistance(): Ensures that the ShootTask only fires when the target is within a specified distance range and does not shoot when the target is too far away.
+
+## Enemy Combat Cut Scene Test ##
+Visual testing to verify that the cut-scene for enemies before combat is triggering correctly, displaying and formatting correctly as well. 
+### Chicken Combat Cut Scene Test ###
+
+### Bear Combat Cut Scene Test ###
+
+### Frog Combat Cut Scene Test ###
+The syntax isn't easy to remember if you don't use it often, but here you go, with the link you provided:
+
+https://github.com/user-attachments/assets/d3232c27-0234-41a1-8e7c-b7f7a87313b8
+
 
 
 
