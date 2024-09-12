@@ -80,7 +80,7 @@ Note that with this current implementation, projectiles do not track their targe
 
 ## ProjectileAttackComponent 
 This Component provides the logic for when a projectile entity collides with any other entity (Excluding other projectiles). This logic is to dispose of the projectile entity, and if the entity has the CombatStatsComponent, to deal damage (currently 2 health points for all projectiles).
-### onCollisionStart
+### onCollisionStart()
 ```java
 private void onCollisionStart(Fixture me, Fixture other) {
     if (hitboxComponent.getFixture() != me) {
