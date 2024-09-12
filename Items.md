@@ -28,6 +28,7 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 The function `useItems()` originally defined in, **AbstractItem** handles the usage of an item and is overridden by other classes such as **ConsumableItems**, **TimedUsedItems** and **Food** as they apply their applicable effects and decrease their quantity per usage.
 
 A example of how `useItem()` is implemented:
+### ConsumableItems `useItem()`
 ```java
 @Override
     public void useItem(ItemUsageContext context) {
@@ -37,6 +38,8 @@ A example of how `useItem()` is implemented:
         this.quantity--;
     }
 ```
+
+
 
 # Example Usage
 ## AbstractItems 
@@ -53,6 +56,15 @@ public static class Apple extends AbstractFood {
             this.setTexturePath(path);
             this.setDescription("This is an apple");
         }
+    }
+```
+
+### TimedUseItem `useItem()`
+```java
+@Override
+    public void useItem(ItemUsageContext context) {
+        super.useItem(context);
+        effectStartTime = gameTime.getTime();
     }
 ```
 
