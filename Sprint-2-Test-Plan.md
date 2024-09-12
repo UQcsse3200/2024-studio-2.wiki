@@ -19,7 +19,7 @@ Visual testing to verify that the cut-scene for enemies before combat is trigger
 ### Frog Combat Cut Scene Test ###
 The syntax isn't easy to remember if you don't use it often, but here you go, with the link you provided:
 
-<img src="https://github.com/user-attachments/assets/d3232c27-0234-41a1-8e7c-b7f7a87313b8" height= "300" width="200">
+https://github.com/user-attachments/assets/d3232c27-0234-41a1-8e7c-b7f7a87313b8
 
 
 ## Projectile Factory Tests ##
