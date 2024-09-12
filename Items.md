@@ -39,7 +39,14 @@ A example of how `useItem()` is implemented:
     }
 ```
 
-
+### TimedUseItem `useItem()`
+```java
+@Override
+    public void useItem(ItemUsageContext context) {
+        super.useItem(context);
+        effectStartTime = gameTime.getTime();
+    }
+```
 
 # Example Usage
 ## AbstractItems 
@@ -56,15 +63,6 @@ public static class Apple extends AbstractFood {
             this.setTexturePath(path);
             this.setDescription("This is an apple");
         }
-    }
-```
-
-### TimedUseItem `useItem()`
-```java
-@Override
-    public void useItem(ItemUsageContext context) {
-        super.useItem(context);
-        effectStartTime = gameTime.getTime();
     }
 ```
 
