@@ -48,3 +48,4 @@ public class CombatScreen extends ScreenAdapter {
 
 ## UML Diagram
 The diagram below explains the interactions that CombatStatsComponent has with other classes.
+![UML Diagram](https://github.com/user-attachments/assets/240b4146-03d5-4595-9429-039508ee0e2f)
