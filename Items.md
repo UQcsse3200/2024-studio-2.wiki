@@ -7,6 +7,20 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 - **ItemUsageContext**: This class is used to keep track of the items usage activity through the game
 - **ItemFactory**: A factory class for creating various item entities in the game.
 
+**Concrete** subclasses (actual in-game items) include various [Food](Food) classes and the healing potion class.
+**Food** classes include:
+- [Apple](Apple)
+- [Carrot](Carrot)
+- [Meat](Meat)
+- [Candy](Candy)
+- [Chicken Leg](Chicken_Leg)
+
+**[Potions](Potions)** classes include:
+- [Health Potion](Health_Potion)
+- Defense Potion
+- Attack Potion
+- Speed Potion
+
 # Example Usage
 ## AbstractItems 
 An item can be created by overriding the `useItem()` function to apply its effects and add additional parameters to include its own effects. For instance food inherits from **AbstractFood** which inherits from **AbstractFood**
@@ -50,20 +64,6 @@ public static Entity createHealthPotion(Entity target) {
 The test plan is as follows:
 1. **Creation**: Ensures the items have been created with the correct fields
 2. **Interaction**: Ensures the items can be picked up on the map and interact with the Inventory Display. They can also interact with the player stats to apply their effects to their stat.
-
-**Concrete** subclasses (actual in-game items) include various [Food](Food) classes and the healing potion class.
-**Food** classes include:
-- [Apple](Apple)
-- [Carrot](Carrot)
-- [Meat](Meat)
-- [Candy](Candy)
-- [Chicken Leg](Chicken_Leg)
-
-**[Potions](Potions)** classes include:
-- [Health Potion](Health_Potion)
-- Defense Potion
-- Attack Potion
-- Speed Potion
 
 ## Player interaction
 The expected interaction between the player and items is that when a user comes in a certain range (2.0f) of the item the functionality `@pickUpItem` can be activated which is also displayed as a pop-up dialogue to inform the user can pick up the certain item in range using key command "P". This is all handled in `ItemProximityTask` and `ItemFactory`
