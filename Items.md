@@ -110,6 +110,7 @@ This diagram represents the overview of the Items and their action in the game a
 
 # Class Descriptions
 `* package com.csse3200.game.inventory.items.food`
+
 `* package com.csse3200.game.inventory.items`
 
 ## package com.csse3200.game.inventory.items
