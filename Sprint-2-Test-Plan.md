@@ -30,6 +30,7 @@ Tests the creation of projectiles, which is currently only the banana, to ensure
 Tests the TouchAttackComponent to verify that it correctly handles collision-based attack logic.
 
 ### Methods ###
+[View Touch Attack Component Tests]()
 - shouldNotAttackOtherLayer(): Verifies that the attack does not occur if the target entity is on a different physics layer.
 - shouldNotAttackWithoutCombatComponent(): Ensures that the attack is ignored if the target entity does not have a CombatStatsComponent.
 
