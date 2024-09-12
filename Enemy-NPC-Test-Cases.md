@@ -110,3 +110,9 @@ Tests the creation of projectiles, which is currently only the banana, to ensure
 - **`TestBananaIsEntity()`**: Verifies that the created banana is an instance of the `Entity` class.
 - **`TestBananaHasComponents()`**: Ensures that the banana has all required components, such as `PhysicsComponent`, `PhysicsMovementComponent`, `BananaAnimationController`, `ProjectileAttackComponent`, `HitboxComponent`, and `ColliderComponent`.
 
+# Touch Attack Component Tests #
+Tests the `TouchAttackComponent` to verify that it correctly handles collision-based attack logic.
+
+### Methods ###
+- **`shouldNotAttackOtherLayer()`**: Verifies that the attack does not occur if the target entity is on a different physics layer.
+- **`shouldNotAttackWithoutCombatComponent()`**: Ensures that the attack is ignored if the target entity does not have a `CombatStatsComponent`.
