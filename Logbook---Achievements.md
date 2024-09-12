@@ -1,3 +1,8 @@
+# Overview 
+* **Achievement** - contains information about an achievement
+* **AchievementManager** - manages setup, saving and loading of achievements
+* **QuestManager** - manages setup of Achievements listeners
+
 # Usage 
 Achievements are loaded from Assets/configs/achievements.json and a save is loaded in Assets/saves/achievements.json by the AchievementsManager.
 Achievements are read from the AchievementsManager and supporting events and triggers are handled in QuestManager.
