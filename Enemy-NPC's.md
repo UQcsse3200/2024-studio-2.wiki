@@ -10,12 +10,14 @@ A list of enemy NPCs implemented in the game, as well as their respective stats,
  * [Bear (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Bear-(Enemy-NPC))
 
 Enemies are spawned by the [Map Team](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tiles), who are responsible for generating and placing enemy entities within the game world, specifically in the [ForestGameArea](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/main/com/csse3200/game/areas/ForestGameArea.java). It uses a supplier to generate entities of the selected enemy type and spawns them randomly within the specified proximity range. The number of enemies spawned is determined in the configuration settings. This method of generation ensures that enemies are spawned in a way that is challenging for the player while keeping the game novel. 
-The amount of enemies are determined by the spawn configurations: 
+The amount of enemies are determined by the spawn configurations:
+ 
 `java public int NUM_CHICKENS;
     public int NUM_FROGS;
     public int NUM_MONKEYS;
     public int NUM_BEARS;`
-and defined int the `entitySpawn` json file:
+
+The numbers for each enemy type are defined in the `entitySpawn` json file:
 `java "NUM_CHICKENS" : 4,
   "NUM_FROGS" : 4,
   "NUM_MONKEYS" : 5,
