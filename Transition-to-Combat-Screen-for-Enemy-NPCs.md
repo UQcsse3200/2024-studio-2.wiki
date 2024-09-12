@@ -26,9 +26,67 @@ The implementation and definition for the enemy combat cut scene screen can be f
 * UI Creation: Creates and animates UI elements, including enemy images and stats labels.
 * Transition Management: Handles the transition from the cutscene to the combat screen.
 
+## Setup Transition Screen
+```java
+        // Load background texture and create Image actor
+        Texture backgroundTexture = new Texture("images/transitionBg.jpg");
+        Image backgroundImage = new Image(backgroundTexture);
+
+        // Set background image to cover the whole screen
+        backgroundImage.setSize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+
+        // Create black bars
+        Texture topBarTexture = new Texture("images/black_bar.png");
+        Texture bottomBarTexture = new Texture("images/black_bar.png");
+```
+## Add more Enemy To game (If needed)
+
+Add new Enemy Type (com/csse3200/game/entities/Entity.java)
+```java
+  public enum EnemyType {
+    KANGAROO,
+    CHICKEN,
+    MONKEY,
+    FROG,
+    BEAR
+  }
+```
+
+
+Add Label and Texture For Enemy NPCs
+```java
+// Select enemy image and name based on enemy type
+        switch (enemy.getEnemyType()) {
+            case CHICKEN:
+                enemyImageTexture = new Texture("images/chicken_idle.png");
+                enemyNameLabel = new Label("Chicken", labelStyle);
+                break;
+            case FROG:
+                enemyImageTexture = new Texture("images/frog_idle.png");
+                enemyNameLabel = new Label("Frog", labelStyle);
+                break;
+            case MONKEY:
+                enemyImageTexture = new Texture("images/monkey_idle.png");
+                enemyNameLabel = new Label("Monkey", labelStyle);
+                break;
+            case BEAR:
+                enemyImageTexture = new Texture("images/bear_idle.png");
+                enemyNameLabel = new Label("Bear", labelStyle);
+                break;
+            default:
+                enemyImageTexture = new Texture("images/final_boss_kangaroo_idle.png");
+                enemyNameLabel = new Label("Kanga", labelStyle);
+                break;
+        }
+```
+
 ## Usage ## 
 To use this cutscene screen, instantiate it with the game instance, previous screen, service container, player entity, and enemy entity. It will automatically handle the transition to the combat screen after displaying the cutscene for a set duration.
 
 ```java
 game.setScreen(new EnemyCutsceneScreen(game, previousScreen, previousScreenServices, playerEntity, enemyEntity));
+```
+
+```java
+game.addEnemyCutsceneScreen(player, enemy);
 ```
