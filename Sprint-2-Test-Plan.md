@@ -9,4 +9,27 @@ The following test styles were used during the testing process for Sprint 2
 - Pass/fail (JUnit assertions)
 - Visual Inspection
 
-## Test Areas ##
+# Test Areas #
+## Projectile Factory Tests ##
+Tests the creation of projectiles, which is currently only the banana, to ensure they are instantiated correctly with the necessary components.
+### Methods ###
+- TestBananaCreation(): Tests the creation of a banana projectile.
+- TestBananaIsEntity(): Verifies that the created banana is an instance of the Entity class.
+- TestBananaHasComponents(): Ensures that the banana has all required components, such as PhysicsComponent, PhysicsMovementComponent, BananaAnimationController, ProjectileAttackComponent, HitboxComponent, and ColliderComponent.
+
+## Touch Attack Component Tests ##
+Tests the TouchAttackComponent to verify that it correctly handles collision-based attack logic.
+
+### Methods ###
+- shouldNotAttackOtherLayer(): Verifies that the attack does not occur if the target entity is on a different physics layer.
+- shouldNotAttackWithoutCombatComponent(): Ensures that the attack is ignored if the target entity does not have a CombatStatsComponent.
+
+## Shoot Task Tests ##
+Tests the ShootTask to verify its behaviour for firing projectiles when within range and the correct wait time has elapsed.
+
+### Methods ###
+- shouldShootWhenInRangeAndWaitTimeElapsed(): Verifies that the ShootTask fires a projectile (triggers the "FireBanana" event) when the target is within range and the wait time has passed.
+- shouldShootOnlyWhenInDistance(): Ensures that the ShootTask only fires when the target is within a specified distance range and does not shoot when the target is too far away.
+
+
+
