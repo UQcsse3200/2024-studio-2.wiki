@@ -101,3 +101,12 @@ The following components are being tested as part of the enemy creation and comb
 ```create()```: Creates the component and sets up event listeners
 
 ```onCollisionStart```: Handles the "collisionStart" event
+
+# Projectile Factory Tests #
+Tests the creation of projectiles, such as the banana, to ensure they are instantiated correctly with the necessary components.
+
+### Methods ###
+- **`TestBananaCreation()`**: Tests the creation of a banana projectile.
+- **`TestBananaIsEntity()`**: Verifies that the created banana is an instance of the `Entity` class.
+- **`TestBananaHasComponents()`**: Ensures that the banana has all required components, such as `PhysicsComponent`, `PhysicsMovementComponent`, `BananaAnimationController`, `ProjectileAttackComponent`, `HitboxComponent`, and `ColliderComponent`.
+
