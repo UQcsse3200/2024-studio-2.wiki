@@ -5,10 +5,28 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 - **ItemProximityTask** - This is the list of actions the player must take to pick up an item on the map. It detects when a player is in proximity to the item
 - **ConsumedException**: Throws an error if the item has no `quantity` left to use the item.
 - **ItemUsageContext**: This class is used to keep track of the items usage activity through the game
+- **ItemFactory**: A factory class for creating various item entities in the game.
 
 #Example Usage
 ##AbstractItems
 
+
+##ItemFactory
+To create and set up item entities to spawn on the map:
+`public static Entity createItem(Entity target, AbstractItem item) {
+        AITaskComponent aiComponent = new AITaskComponent()
+                .addTask(new ItemProximityTask(target,20, 1f, item));
+
+        Entity itemEntity = new  Entity().addComponent(new TextureRenderComponent(item.getTexturePath()))
+                .addComponent(new PhysicsComponent())
+                .addComponent(aiComponent);
+        itemEntity.getComponent(PhysicsComponent.class).setBodyType(BodyDef.BodyType.StaticBody);
+        return itemEntity;
+    }
+
+`public static Entity createHealthPotion(Entity target) {
+        return createItem(target, new HealingPotion(1));
+    }`
 
 ## Testing Plan 
 The test plan is as follows:
