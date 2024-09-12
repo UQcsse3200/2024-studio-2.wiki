@@ -21,9 +21,15 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 - Attack Potion
 - Speed Potion
 
+# Code Details
+
+## UseItems
+
+The function `useItems()` originally defined in, **AbstractItem** handles the usage of an item and is overridden by other classes such as **ConsumableItems**, **TimedUsedItems** and **Food** as they apply their applicable effects and decrease their quantity per usage.
+
 # Example Usage
 ## AbstractItems 
-An item can be created by overriding the `useItem()` function to apply its effects and add additional parameters to include its own effects. For instance food inherits from **AbstractFood** which inherits from **AbstractFood**
+An item can be created by overriding the `useItem()` function to apply its effects and add additional parameters to include its effects. For instance, food inherits from **AbstractFood** which inherits from **AbstractFood**
 ```java
 public static class Apple extends AbstractFood {
         private final static String path = "images/foodtextures/apple.png";
@@ -89,10 +95,10 @@ This diagram represents the overview of the Items and their action in the game a
 This package contains all the item classes required for the game
 ### AbstractItems: An abstract class that contains the fields that are used to identify each item and their details of usage and applications
 **Attributes**
-* `useItem()` -  This method is to be defined by other subclasses as some items may have different functionality and effects when this function is trigegered
+* `useItem()` -  This method is to be defined by other subclasses as some items may have different functionality and effects when this function is triggered
 * `isEmpty()` - Checks if the the item's quantity has been depleted
 * `setTexturePath()` - Sets a texture path for the items to be displayed on the map
-* `getTexturePath()` - retieves the texture path of the item
+* `getTexturePath()` - retrieves the texture path of the item
 
 
 
