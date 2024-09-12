@@ -163,4 +163,5 @@ More complex stats will be calculated for such as win percentages / item usages 
 Stat saves will need to be flushed and removed on game exit and new game start, only being saved when the game is loaded.
 
 # UML
-<img width="872" alt="Screenshot 2024-08-28 at 8 56 20 PM" src="https://github.com/user-attachments/assets/ada208e6-18bb-4259-abef-ca3b4475a53c">
+
+![StatUML](https://github.com/user-attachments/assets/f528fd01-834f-4ff5-bb3f-40fd8afa320f)
