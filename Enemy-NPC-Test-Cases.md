@@ -103,7 +103,7 @@ The following components are being tested as part of the enemy creation and comb
 ```onCollisionStart```: Handles the "collisionStart" event
 
 # Projectile Factory Tests #
-Tests the creation of projectiles, such as the banana, to ensure they are instantiated correctly with the necessary components.
+Tests the creation of projectiles, which is currently only the banana, to ensure they are instantiated correctly with the necessary components.
 
 ### Methods ###
 - **`TestBananaCreation()`**: Tests the creation of a banana projectile.
