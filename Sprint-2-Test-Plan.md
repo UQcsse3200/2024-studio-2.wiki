@@ -35,11 +35,14 @@ Tests the ShootTask to verify its behaviour for firing projectiles when within r
 
 ## Enemy Combat Cut Scene Test ##
 Visual testing to verify that the cut-scene for enemies before combat is triggering correctly, displaying and formatting correctly as well. 
-### Chicken Combat Cut Scene Test ###
+### Chicken Combat Cut Scene Visual Test ###
 
-### Bear Combat Cut Scene Test ###
+### Bear Combat Cut Scene Visual Test ###
 
-### Frog Combat Cut Scene Test ###
+### Monkey Combat Cut Scene Visual Test ###
+https://youtu.be/jB9eHA0PIXQ
+
+### Frog Combat Cut Scene Visual Test ###
 The syntax isn't easy to remember if you don't use it often, but here you go, with the link you provided:
 
 https://github.com/user-attachments/assets/d3232c27-0234-41a1-8e7c-b7f7a87313b8
