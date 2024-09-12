@@ -25,4 +25,11 @@ The defeated enemy is converted to a friendly NPC.
 ## 6. Defeat
 If a player is defeated in battle, then there should be some sort of penalty.
 
+
+## UML Diagram
+
+![image](https://github.com/user-attachments/assets/fbd5c2e9-6eee-4fe1-93ef-dd8f30554af3)
+
+The UML diagram above illustrates the overall architecture of the combat system within the game. It includes key components such as the CombatScreen, CombatManager, CombatButtonDisplay, and their interactions with game areas and entities. The CombatScreen handles rendering the combat interface, while the CombatManager manages the logic behind combat actions. Components like CombatStatsComponent and CombatActions help facilitate the tracking of player and enemy statistics as well as the actions performed during a combat sequence. This structure ensures that combat events, such as attacking, guarding, or using items, are handled efficiently and effectively in the game’s flow.
+
 THIS SECTION IS A W.I.P.
