@@ -18,6 +18,8 @@ Visual testing to verify that the cut-scene for enemies before combat is trigger
 
 ### Frog Combat Cut Scene Test ###
 
+https://github.com/user-attachments/assets/d3232c27-0234-41a1-8e7c-b7f7a87313b8
+
 
 ## Projectile Factory Tests ##
 Tests the creation of projectiles, which is currently only the banana, to ensure they are instantiated correctly with the necessary components.
