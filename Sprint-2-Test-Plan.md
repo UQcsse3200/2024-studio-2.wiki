@@ -39,8 +39,8 @@ Visual testing to verify that the cut-scene for enemies before combat is trigger
 
 ### Bear Combat Cut Scene Visual Test ###
 
-### Monkey Combat Cut Scene Visual Test ###
-https://youtu.be/jB9eHA0PIXQ
+### [Monkey Combat Cut Scene Visual Test](https://youtu.be/jB9eHA0PIXQ) ###
+
 
 ### Frog Combat Cut Scene Visual Test ###
 The syntax isn't easy to remember if you don't use it often, but here you go, with the link you provided:
