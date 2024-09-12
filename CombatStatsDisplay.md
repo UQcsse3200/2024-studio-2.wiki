@@ -88,3 +88,7 @@ The diagram below explains the interactions that CombatStatsComponent has with o
 - `UIComponent` then extends and makes use of various other classes such as `RenderComponent`, `Component`, `Renderable`, `Disposable`, `Comparable` (blue lines is extends, green lines is usage)
 - `RenderComponent` provides necessary code to display UI elements on the game screen
 - `Component` allows the CombatStatsDisplay class to be displayed on screen
+
+## Sequence Diagrams
+### Updating Health Bar on Attack
+![image](https://github.com/user-attachments/assets/8279bf6d-cb68-41bf-acf6-fb3eb44b18a0)
