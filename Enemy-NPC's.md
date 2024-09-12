@@ -109,6 +109,8 @@ private static Entity createBaseEnemy(Entity target, EnemyType type) {
   * Run task makes the owner (monkey) run from player.
 
 * JUnit Tests to cover entity behaviour and event triggers (see [Enemy NPC Test Cases](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Test-Cases))
+### [Sprint 2 Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Sprint-2-Test-Plan) ###
+The test plan for Sprint 2 outlines the approach and scope for testing the latest iteration of the Enemy NPCs and functionalities and features implemented. The plan focuses on ensuring that the new features and functionality implemented during this sprint meet the required quality and functionality standards. By identifying key test areas, outlining the testing approach, and estimating resource requirements, this plan documents the testing done on these functionalities to ensure that all important aspects of this feature are thoroughly validated.
 
 ## UML Diagram ##
 <img width="1056" alt="image" src="https://github.com/user-attachments/assets/5c353cf1-dd14-4c55-9bd5-0f6f5b31d824">
