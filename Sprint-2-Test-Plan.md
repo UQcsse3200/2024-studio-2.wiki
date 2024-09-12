@@ -20,9 +20,9 @@ The following test styles were used during the testing process for Sprint 2
 Test cases have been added to test new classes that have been created
 
 ## Test Documentation ##
-[Bear Enemy NPCs](https://github.com/UQcsse3200/2024-studio-2/wiki/Bear-(Enemy-NPC))
-[Monkey Projectile Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Projectile-Entities)
-[Monkey Banana Attack](https://github.com/UQcsse3200/2024-studio-2/wiki/Banana-Attack-(Monkey-NPC))
+- [Bear Enemy NPCs](https://github.com/UQcsse3200/2024-studio-2/wiki/Bear-(Enemy-NPC))
+- [Monkey Projectile Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Projectile-Entities)
+- [Monkey Banana Attack](https://github.com/UQcsse3200/2024-studio-2/wiki/Banana-Attack-(Monkey-NPC))
 
 ## Projectile Factory Tests ##
 Tests the creation of projectiles, which is currently only the banana, to ensure they are instantiated correctly with the necessary components.
