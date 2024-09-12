@@ -1,0 +1,66 @@
+# Overview
+Projectiles are entities that have single purpose of moving towards a target entity. Currently, the only implementation is the [Banana](https://github.com/UQcsse3200/2024-studio-2/wiki/Banana-Attack-(Monkey-NPC)) entity. 
+
+# Implementation
+Projectile entities consist of 2 parts, the ProjectileMovementTask class which handles the entity AI, and ProjectileAttackComponent class which handles collisions. They are created in the ProjectileFactory.
+
+## ProjectileMovementTask
+This task is the only task that projectile entities should have. It piggybacks on the MovementTask, which provides most of the implementation of moving the entity and updating its status (if it has reached its destination).
+
+### start()
+```java  
+public void start() {
+    super.start();
+    System.out.println("firing banana");
+
+    movementTask = new MovementTask(targetPosition);
+    movementTask.create(owner);
+    movementTask.start();
+
+    this.owner.getEntity().getEvents().trigger("ProjectileMove");
+}
+```
+Initialises the MovementTask to go towards the position of the target entity, and starts the animation that the entity has associated with the ProjectileMove name, hence all projectile entities will need an animation of this name.
+
+### update()
+```java
+public void update() {
+    if (movementTask.getStatus() != Status.ACTIVE) {
+        owner.getEntity().setEnabled(false);
+        AnimationRenderComponent animationRenderComponent = owner.getEntity().getComponent(AnimationRenderComponent.class);
+        animationRenderComponent.stopAnimation();
+        owner.getEntity().dispose();
+    }
+    movementTask.update();
+  }
+```
+Every frame the task gets update, which either moves the entity further towards its target position, or if it has reached its target position, disposes of the entity. If dispose is called here, it means that the entity has NOT collided with any other entities. 
+
+Note that with this current implementation, projectiles do not track their target, they get the position of the target entity when created, and move towards that position with constant velocity.
+
+## ProjectileAttackComponent 
+This Component provides the logic for when a projectile entity collides with any other entity (Excluding other projectiles). This logic is to dispose of the projectile entity, and if the entity has the CombatStatsComponent, to deal damage (currently 2 health points for all projectiles).
+###onCollisionStart
+```java
+private void onCollisionStart(Fixture me, Fixture other) {
+    if (hitboxComponent.getFixture() != me) {
+        // Not triggered by hitbox, ignore
+        return;
+    }
+
+    if (!PhysicsLayer.contains(targetLayer, other.getFilterData().categoryBits)) {
+        // Doesn't match our target layer, ignore
+        return;
+    }
+
+    // does damage if player
+    Entity target = ((BodyUserData) other.getBody().getUserData()).entity;
+    target.getComponent(CombatStatsComponent.class).addHealth(-2); //placeholder value
+    
+    // disposes of projectile
+    Entity owner = getEntity();
+    ProjectileMovementTask task = (ProjectileMovementTask) owner.getComponent(AITaskComponent.class).getCurrentTask();
+    task.movementTask.stop();
+  }
+```
+When a collision is detected, first it is checked if the collision was triggered by the hitbox of the entity, and was on the right physics layer. If one is false then the collision is ignored. Otherwise, the entity it collides with takes damage if it can, and the projectile entity is disposed of.
