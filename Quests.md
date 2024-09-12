@@ -416,5 +416,8 @@ The UML diagrams showcase the connections throughout the packages and overlay qu
 
 # References:
 
-* Sonar cloud was used for testing purposes. 
+* Sonar cloud was used for testing purposes for the `com.csse3200.game.components.quests` package while the `com.csse3200.game.Overlays` package was visually tested, along with all the methods that were not visually tested in the `com.csse3200.game.components.quests` package.
+
+![image](https://github.com/user-attachments/assets/4127de6f-25cf-440e-b00d-ec285707ab59) 
+ 
  
