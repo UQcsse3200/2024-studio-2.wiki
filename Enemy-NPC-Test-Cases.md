@@ -116,3 +116,10 @@ Tests the `TouchAttackComponent` to verify that it correctly handles collision-b
 ### Methods ###
 - **`shouldNotAttackOtherLayer()`**: Verifies that the attack does not occur if the target entity is on a different physics layer.
 - **`shouldNotAttackWithoutCombatComponent()`**: Ensures that the attack is ignored if the target entity does not have a `CombatStatsComponent`.
+
+# Shoot Task Tests #
+Tests the `ShootTask` to verify its behavior for firing projectiles when within range and the correct wait time has elapsed.
+
+### Methods ###
+- **`shouldShootWhenInRangeAndWaitTimeElapsed()`**: Verifies that the `ShootTask` fires a projectile (triggers the "FireBanana" event) when the target is within range and the wait time has passed.
+- **`shouldShootOnlyWhenInDistance()`**: Ensures that the `ShootTask` only fires when the target is within a specified distance range and does not shoot when the target is too far away.
