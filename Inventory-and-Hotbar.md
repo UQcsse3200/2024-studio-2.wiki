@@ -43,3 +43,6 @@ the UML for this class
 
 ## Class locations
 **Package:** `com/csse3200/game/components/player/PlayerInventoryHotbarDisplay.java`
+## Sequence Diagram
+![image](https://github.com/user-attachments/assets/ae9d36d7-5302-44f8-b993-be7c75ddbb27)
+ 
