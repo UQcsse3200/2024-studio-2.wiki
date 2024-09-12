@@ -31,6 +31,8 @@ Stats can be instantiated by adding them to `assets/endgameStats.config` file :
     "type": "ITEM"
   },
 ]
+
+# Saving and Loading
 ```
 Stats are Initialised through the StatSaveManager
 ```java
@@ -63,6 +65,20 @@ And loaded into or from saves
         // Save the updated stats back to the save file
         saveFile.writeString(json.prettyPrint(stats), false);
     }
+They are saved to `assets/saves/endgameStats.json` where they are loaded until the file is manually reset.
+```java
+[
+{
+	class: com.csse3200.game.components.stats.Stat
+	statName: AppleCollected
+	statDescription: Apples collected by player
+	statCurrent: 5
+	statMax: null
+	statHasMax: false
+	type: ITEM
+}
+]
+```
 ```
 Stats are added using the `StatManager` component in the player factory
 ```java
@@ -139,6 +155,11 @@ Play testing will focus on the player experience and ensuring that the statistic
 Stats are displayed at the end of the game, following the defeat of the final Kangaroo Boss. This is achieved within the `StatDisplay` class using the GDXLib table ui system.
 
 <img width="1392" alt="Screen Shot 2024-09-12 at 9 11 10 am" src="https://github.com/user-attachments/assets/a555a484-132d-4246-96ab-000e5b5df825">
+
+# Improvements
+More complex stats will be calculated for such as win percentages / item usages / steps taken / damage dealt / taken
+
+Stat saves will need to be flushed and removed on game exit and new game start, only being saved when the game is loaded.
 
 # UML
 <img width="872" alt="Screenshot 2024-08-28 at 8 56 20 PM" src="https://github.com/user-attachments/assets/ada208e6-18bb-4259-abef-ca3b4475a53c">
