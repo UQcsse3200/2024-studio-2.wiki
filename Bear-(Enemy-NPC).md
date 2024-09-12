@@ -46,3 +46,12 @@ animator.addAnimation("chase", 0.5f, Animation.PlayMode.LOOP);
 animator.addAnimation("float", 0.5f, Animation.PlayMode.LOOP);
 animator.addAnimation("spawn", 1.0f, Animation.PlayMode.NORMAL);
 ```
+
+The bear is also assigned components. CombatStatsCompoennt give it the correct attributes to inherit into the combat screen, as you can see there are variations of the stats to keep things unpredictable. Animator is added to give the bear animations, and animation controller is used to trigger the different animations.
+```java
+bear
+        .addComponent(new CombatStatsComponent(config.getHealth() + (int)(Math.random() * 2) - 1, 0,
+                    config.getBaseAttack() + (int)(Math.random() * 2), 0, 0, 0, 0, false, false))
+        .addComponent(animator)
+        .addComponent(new BearAnimationController());
+```
