@@ -72,7 +72,6 @@ Stats are added using the `StatManager` component in the player factory
 ## Event Service Integration
 The `StatManager` integrates with the EventService by registering event listeners for each stat using its statName. When an event with the matching name is triggered, `incrementStat` is invoked, modifying the corresponding stat based on the provided operation.
 
-```
 Stats are managed within the StatManager. Firstly they are setup and a listener is registered for now only tracking item collection
 ```java
     void setupStats() {
@@ -84,18 +83,18 @@ Stats are managed within the StatManager. Firstly they are setup and a listener 
     }
 ```
 Then a listener is added for the stat name which is made up of 'item.getName()' + "Collected"
-```
+```java
     private void subscribeToStatEvents(Stat  stat) {
         player.getEvents().addListener(stat.getStatName(), () -> this.incrementStat(stat.getStatName(), "add", 1));
     }
 
 ```
 If an "addItem" event is triggered handle the collection of an item by triggering the subscribeToStatEvents listener
-```
+```java
     void handleCollection(AbstractItem item){
         player.getEvents().trigger(item.getName() + "Collected");
     }
-
+```
 ## Logging
 `StatManager` uses logging to provide information when updating stats. This is for debugging and tracking operations during gameplay:
 ```java
