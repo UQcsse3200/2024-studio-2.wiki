@@ -61,6 +61,7 @@ Visual testing to verify that the cut-scene for enemies before combat is trigger
 Tests that the bear has correct stats and components. Added to the existing EnemyFactoryTest.java file.
 
 ### Methods ###
+[View Bear Tests in Enemy Factory Tests](https://github.com/UQcsse3200/2024-studio-2/blob/dd89f8f253ef4ff4638b3dc98c0c11a4177f5d99/source/core/src/test/com/csse3200/game/entities/factories/EnemyFactoryTest.java#L42)
 - TestBearCreation(): Verifies that the Bear entity exists after calling for its creation.
 - TestBearIsEntity(): Verifies that the Bear is of an entity class.
 - TestBearHasComponents(): Ensures that the bear has all the necessary components: PhysicsComponent, PhysicsMovementComponent, BearAnimationController, CombatStatsComponent, HitboxComponent, ColliderComponent.
