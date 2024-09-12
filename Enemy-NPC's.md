@@ -87,7 +87,8 @@ private static Entity createBaseEnemy(Entity target, EnemyType type) {
 ```
 
 ## Testing Plan ##
-### Sub-Feature Functionalities to be Tested & Validated ###
+### Sprint 1 ###
+#### Sub-Feature Functionalities to be Tested & Validated ####
 - Enemy creation
 - Enemies show up in the game
 - Animations are loaded correctly
