@@ -21,24 +21,29 @@ Creation of monkey enemy NPC, along with texture and animation:
 
 public static Entity createMonkey(Entity target) {
     Entity monkey = createBaseEnemy(target, EnemyType.MONKEY);
-    BaseEntityConfig config = configs.monkey;
+    BaseEnemyEntityConfig config = configs.monkey;
 
     AnimationRenderComponent animator =
             new AnimationRenderComponent(
-                    ServiceLocator.getResourceService().getAsset("images/monkey.atlas", TextureAtlas.class));
+                    ServiceLocator.getResourceService().getAsset(config.getSpritePath(), TextureAtlas.class));
     animator.addAnimation("run_down", 0.1f, Animation.PlayMode.LOOP);
     animator.addAnimation("run_up", 0.1f, Animation.PlayMode.LOOP);
     animator.addAnimation("run_left", 0.1f, Animation.PlayMode.LOOP);
     animator.addAnimation("run_right", 0.1f, Animation.PlayMode.LOOP);
-    //implement other monkey enemy NPC movement animation
+    animator.addAnimation("run_left_down", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("run_right_down", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("run_left_up", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("run_right_up", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("wait", 0.1f, Animation.PlayMode.LOOP);
 
     monkey
-            .addComponent(new CombatStatsComponent(config.health, config.baseAttack))
+            .addComponent(new CombatStatsComponent(config.getHealth() + (int)(Math.random() * 2) - 1, 0,
+                    config.getBaseAttack() + (int)(Math.random() * 2), 0, 0, 0))
             .addComponent(animator)
             .addComponent(new MonkeyAnimationController());
 
     monkey.getComponent(AnimationRenderComponent.class).scaleEntity();
-    monkey.getComponent(PhysicsMovementComponent.class).changeMaxSpeed(new Vector2(config.speed, config.speed));
+    monkey.getComponent(PhysicsMovementComponent.class).changeMaxSpeed(new Vector2(config.getSpeed(), config.getSpeed()));
 
     return monkey;
   }
