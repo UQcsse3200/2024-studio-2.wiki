@@ -91,4 +91,5 @@ The diagram below explains the interactions that CombatStatsComponent has with o
 
 ## Sequence Diagrams
 ### Updating Health Bar on Attack
+The following sequence diagram illustrates the interactions between the variables within the CombatStatsDisplay to update the health bar. Further sequence diagrams will be developed once the functionality of experience and hunger are clarified with other teams and the design committee.
 ![image](https://github.com/user-attachments/assets/8279bf6d-cb68-41bf-acf6-fb3eb44b18a0)
