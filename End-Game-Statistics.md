@@ -111,6 +111,12 @@ If an "addItem" event is triggered handle the collection of an item by triggerin
         player.getEvents().trigger(item.getName() + "Collected");
     }
 ```
+
+# Stat Display 
+Stats are displayed at the end of the game, following the defeat of the final Kangaroo Boss. This is achieved within the `StatDisplay` class using the GDXLib table ui system.
+
+<img width="1392" alt="Screen Shot 2024-09-12 at 9 11 10 am" src="https://github.com/user-attachments/assets/a555a484-132d-4246-96ab-000e5b5df825">
+
 ## Logging
 `StatManager` uses logging to provide information when updating stats. This is for debugging and tracking operations during gameplay:
 ```java
@@ -150,11 +156,6 @@ Unit Tests are complete for all `Stat` functionality with good coverage. Current
 Integration testing will ensure that all stats are accurately tracked and can be displayed appropriately. This will involve entities passing stat updates through the event handler and confirming that accurate results are obtained.
 ## Play Testing
 Play testing will focus on the player experience and ensuring that the statistics tracking positively adds to the users sense of accomplishment and progression through the game.
-
-# Stat Display 
-Stats are displayed at the end of the game, following the defeat of the final Kangaroo Boss. This is achieved within the `StatDisplay` class using the GDXLib table ui system.
-
-<img width="1392" alt="Screen Shot 2024-09-12 at 9 11 10 am" src="https://github.com/user-attachments/assets/a555a484-132d-4246-96ab-000e5b5df825">
 
 # Improvements
 More complex stats will be calculated for such as win percentages / item usages / steps taken / damage dealt / taken
