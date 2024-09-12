@@ -72,7 +72,7 @@ Enemy Bear NPCs are spawned in `ForestGameTerrain` class through randomisation b
   }
 ```
 
-** Number of Bear Spawns **
+## Number of Bear Spawns ##
 The number of bear spawns is determined by the "NUM_BEARS" variable, in the entitySpawn.json file.
 ```java
   "NUM_BEARS" : 4,
