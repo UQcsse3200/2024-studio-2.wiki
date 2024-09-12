@@ -42,6 +42,7 @@ Tests the ProjectileAttackComponent to verify that it correctly handles collisio
 Tests the ShootTask to verify its behaviour for firing projectiles when within range and the correct wait time has elapsed.
 
 ### Methods ###
+[View Shoot Task tests](https://github.com/UQcsse3200/2024-studio-2/blob/ee4ac7cf0d0e6c9cab5e4a90284e61c5438a3b8f/source/core/src/test/com/csse3200/game/components/tasks/ShootTaskTest.java#L24)
 - shouldShootWhenInRangeAndWaitTimeElapsed(): Verifies that the ShootTask fires a projectile (triggers the "FireBanana" event) when the target is within range and the wait time has passed.
 - shouldShootOnlyWhenInDistance(): Ensures that the ShootTask only fires when the target is within a specified distance range and does not shoot when the target is too far away.
 
