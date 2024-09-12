@@ -31,9 +31,13 @@ Stats can be instantiated by adding them to `assets/endgameStats.config` file :
     "type": "ITEM"
   },
 ]
+```
+Stats are added using the `StatManager` component in the player factory
+```java
+    player.addComponent((new StatManager(player)));
+```
 
 # Saving and Loading
-```
 Stats are Initialised through the StatSaveManager
 ```java
     private static final String CONFIG_PATH = "configs/endgameStats.json";
@@ -65,7 +69,7 @@ And loaded into or from saves
         // Save the updated stats back to the save file
         saveFile.writeString(json.prettyPrint(stats), false);
     }
-They are saved to `assets/saves/endgameStats.json` where they are loaded until the file is manually reset.
+They are saved to `assets/saves/endgameStats.json`. These stats are used for tracking until the file is manually reset.
 ```java
 [
 {
@@ -79,11 +83,7 @@ They are saved to `assets/saves/endgameStats.json` where they are loaded until t
 }
 ]
 ```
-```
-Stats are added using the `StatManager` component in the player factory
-```java
-    player.addComponent((new StatManager(player)));
-```
+
 # Event Handling
 ## Event Service Integration
 The `StatManager` integrates with the EventService by registering event listeners for each stat using its statName. When an event with the matching name is triggered, `incrementStat` is invoked, modifying the corresponding stat based on the provided operation.
