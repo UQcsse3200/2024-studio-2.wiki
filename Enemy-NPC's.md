@@ -16,7 +16,9 @@ Enemies are spawned by the [Map Team](https://github.com/UQcsse3200/2024-studio-
 The NPC enemy design will be consistent using pixel art for enemies which aligning with the game's aesthetic and style guidelines. Unique and recognisable enemy character sprites will be used, collaborating with the design committee and studio to ensure consistency with the game's vision.
 
 ### Player Interaction
-Enemy NPCs remain invisible and dormant until the player enters a designated proximity radius, at which point they spawn and give chase. Upon reaching a specific distance from the player, they engage the player in battle (developed in conjunction with the combat feature team). 
+Enemy NPCs remain invisible and dormant until the player enters a designated proximity radius, at which point they spawn and give chase. Upon reaching a specific distance from the player, they engage the player in battle (developed in conjunction with the combat feature team).
+An [enemy cut screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Combat-Screen-for-Enemy-NPCs) displaying the enemy's stats - attack and health, is displayed before combat is engaged. 
+
 Details about each sub-feature functionality can be found below: 
  * [Enemy NPC Spawns](https://github.com/UQcsse3200/2024-studio-2/wiki/Spawn-animation)
  * [Enemy NPC Player Detection](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Player-Detection)
