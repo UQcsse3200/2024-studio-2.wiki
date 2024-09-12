@@ -4,7 +4,7 @@ When an achievement is completed it will show in the logbook.
 When an achievement is completed but not yet seen it will have a "new" effect placed on it.
 First time defeats, completion of mini-games to specific standards or pick ups of items trigger achievements.
 The following are the current achievements and the contents of Assets/configs/achievements.json.
-
+```json
 [
 {
   "questName": "AppleAdvancement",
@@ -170,3 +170,4 @@ The following are the current achievements and the contents of Assets/configs/ac
     "iconPath": "images/final_boss_kangaroo_idle.png"
   }
 ]
+```
