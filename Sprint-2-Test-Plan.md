@@ -55,7 +55,16 @@ Visual testing to verify that the cut-scene for enemies before combat is trigger
 
 ### [Frog Combat Cut Scene Visual Test](https://github.com/user-attachments/assets/d3232c27-0234-41a1-8e7c-b7f7a87313b8) ###
 
+## Added Tests for Bear ##
+Tests that the bear has correct stats and components. Added to the existing EnemyFactoryTest.java file.
 
+### Methods ###
+- TestBearCreation(): Verifies that the Bear entity exists after calling for its creation.
+- TestBearIsEntity(): Verifies that the Bear is of an entity class.
+- TestBearHasComponents(): Ensures that the bear has all the necessary components: PhysicsComponent, PhysicsMovementComponent, BearAnimationController, CombatStatsComponent, HitboxComponent, ColliderComponent.
+- TestBearStats(): Ensures that the bear has the correct stats. Health should be between 13 an 17 inclusive.
+- TestBearAnimation(): Ensure that the bear has correct animations. Should have a float animation and a chase animation.
+- TestBearSetPosition(): Verifies that the bear has the correct position on the map.
 
 
 
