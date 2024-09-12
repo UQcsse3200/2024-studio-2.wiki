@@ -71,7 +71,7 @@ Stats are added using the `StatManager` component in the player factory
 ```java
   
     player.addComponent((new StatManager(player)));
-
+```
 # Event Handling
 ## Event Service Integration
 The `StatManager` integrates with the EventService by registering event listeners for each stat using its statName. When an event with the matching name is triggered, `incrementStat` is invoked, modifying the corresponding stat based on the provided operation.
