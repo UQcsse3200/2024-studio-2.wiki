@@ -34,8 +34,9 @@ Tests the ShootTask to verify its behaviour for firing projectiles when within r
 - shouldShootOnlyWhenInDistance(): Ensures that the ShootTask only fires when the target is within a specified distance range and does not shoot when the target is too far away.
 
 ## Enemy Combat Cut Scene Test ##
-Visual testing to verify that the cut-scene for enemies before combat is triggering correctly, displaying and formatting correctly as well. 
-### Chicken Combat Cut Scene Visual Test ###
+Visual testing to verify that the cut-scene for enemies before combat is triggering correctly, displaying and formatting correctly as well. The videos recording the functionalities as a test can be found below: 
+
+### [Chicken Combat Cut Scene Visual Test](https://youtu.be/-sXCj03JyKs) ###
 
 ### Bear Combat Cut Scene Visual Test ###
 
