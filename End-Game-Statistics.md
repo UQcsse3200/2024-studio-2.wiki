@@ -150,12 +150,47 @@ logger.info("stat not found in stats");
 Note: No stat can go below a value of 0.
 
 # Testing Plan
-## Unit Testing
-Unit Tests are complete for all `Stat` functionality with good coverage. Currently unit testing is not completed for the `StatManager` as additional research on the use of Mock and jUnit is required.
+
+## Unit Testing and Coverage Summary
+
+- **`Stat` Class**:
+  - The `Stat` class is thoroughly unit tested, with **94% method coverage** and **90% line coverage**.
+  - The following functionalities are covered by the tests:
+    - Constructor validation, ensuring the correct instantiation of stat attributes (`statName`, `statDescription`, `current`, `max`, `hasMax`, and `type`).
+    - `getCurrent()`, `getMax()`, `hasMax()` methods for retrieving stat values and max limits.
+    - The `setCurrent()`, `addValue()`, and `subtractValue()` methods to ensure stat values are correctly updated, including boundary cases like exceeding max values and reducing below zero.
+    - `update()` method to handle different operations (`set`, `add`, `subtract`) and confirm stat updates.
+    - JSON serialisation and deserialisation (`write(Json)` and `read(Json, JsonValue)`), ensuring that stats are correctly saved and loaded.
+    - The `toString()` method to ensure a correct string representation of the stat object.
+
+### Code Duplication:
+- There is no significant code duplication observed in the `Stat` class, as the focus remains on ensuring each method functions independently and covers its intended functionality.
+
 ## Integration Testing
-Integration testing will ensure that all stats are accurately tracked and can be displayed appropriately. This will involve entities passing stat updates through the event handler and confirming that accurate results are obtained.
+
+- **Stat Manager and Stat Display Integration**:
+  - Integration testing for the **`StatManager`** and **`StatDisplay`** components was primarily done through playtesting and visual validation.
+  - **Focus**: Ensuring the following:
+    - **StatManager** properly tracks and updates statistics during gameplay based on events (e.g., item collection or combat events).
+    - **StatDisplay** correctly renders the statistics at the end of the game, after defeating the final boss, showing the right values for collected items, defeated enemies, and player stats.
+  
+  - **Approach**: Integration testing was performed by simulating real gameplay, where item collection events and combat events trigger stat updates. The final boss defeat scenario tested the correct display of all accumulated statistics.
+
+- **StatSaveManager**:
+  - This component was visually verified to ensure correct functionality during gameplay.
+  - **Focus**: Checking that stats are properly saved and loaded between game sessions.
+  - **Testing Approach**:
+    - Game progress was saved after events (such as item collection or combat victories).
+    - Upon reloading the game, the stats were checked for consistency, ensuring no data loss or corruption in the save file.
+    - The system also ensures that new stats added in configuration are correctly merged into the save file.
+
 ## Play Testing
-Play testing will focus on the player experience and ensuring that the statistics tracking positively adds to the users sense of accomplishment and progression through the game.
+
+- **Objective**: Play testing was performed to ensure the `StatManager`, `StatDisplay`, and `StatSaveManager` work cohesively during a full playthrough, especially during combat and after defeating the final boss.
+- **Areas of Focus**:
+  - **Stat Updates**: Ensuring stats like "items collected", "enemies defeated", and "player actions" were updated correctly during gameplay and reflected in the UI.
+  - **Stat Display**: Verifying that the end-game display shows accurate and readable statistics after defeating the final boss.
+  - **Saving and Loading**: Ensuring stats were accurately saved to and loaded from the save file during different game sessions.
 
 # Improvements
 More complex stats will be calculated for such as win percentages / item usages / steps taken / damage dealt / taken
