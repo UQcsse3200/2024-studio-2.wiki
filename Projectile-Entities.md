@@ -2,7 +2,19 @@
 Projectiles are entities that have single purpose of moving towards a target entity. Currently, the only implementation is the [Banana](https://github.com/UQcsse3200/2024-studio-2/wiki/Banana-Attack-(Monkey-NPC)) entity. 
 
 # Implementation
-Projectile entities consist of 2 parts, the ProjectileMovementTask class which handles the entity AI, and ProjectileAttackComponent class which handles collisions. They are created in the ProjectileFactory.
+Projectile entities consist of 3 parts: the `ProjectileFactory` class, which handles the creation of projectile entities; the `ProjectileMovementTask` class, which handles the entity AI; and the `ProjectileAttackComponent` class, which handles collisions. They are created in the `ProjectileFactory`.
+
+## ProjectileFactory
+The `ProjectileFactory` class is responsible for creating projectile entities with predefined components and configurations. It provides methods for creating various types of projectiles, such as the banana projectile, by combining different components that define the behavior, physics, and rendering of the projectiles.
+
+### Key Responsibilities:
+- **Centralised Creation of Projectiles**: The factory provides a method for each type of projectile (e.g., `createBanana`) that initialises the necessary components and sets up the properties and behaviour.
+- **Configuration Management**: Projectile properties like speed, damage, and animations are loaded from JSON configuration files, making it easy to adjust these properties without altering the core code.
+- **Component Composition**: Each projectile is built with a combination of components for physics (`PhysicsComponent`), AI (`AITaskComponent`), collisions (`ProjectileAttackComponent`), and rendering (`AnimationRenderComponent`).
+
+### Example Method: `createBanana(Entity target)`
+This method creates a banana projectile entity that chases a specified target (such as a player). It sets up the `ProjectileMovementTask` to handle movement logic, attaches necessary components for rendering and animation, and configures the projectile's physics and collision behaviour.
+
 
 ## ProjectileMovementTask
 This task is the only task that projectile entities should have. It piggybacks on the MovementTask, which provides most of the implementation of moving the entity and updating its status (if it has reached its destination).
