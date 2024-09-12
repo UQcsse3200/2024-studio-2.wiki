@@ -80,6 +80,18 @@ Add Label and Texture For Enemy NPCs
         }
 ```
 
+Add more Label for Enemy Stats
+```java
+// Create labels for stats
+        CombatStatsComponent stats = enemy.getComponent(CombatStatsComponent.class);
+        Label healthLabel = new Label("Health: " + stats.getHealth() + "/" + stats.getMaxHealth(), labelStyle);
+        Label hungerLabel = new Label("Hunger: " + stats.getHunger() + "/" + stats.getMaxHunger(), labelStyle);
+        Label strengthLabel = new Label("Strength: " + stats.getStrength(), labelStyle);
+        Label defenseLabel = new Label("Defense: " + stats.getDefense(), labelStyle);
+        Label speedLabel = new Label("Speed: " + stats.getSpeed(), labelStyle);
+        Label experienceLabel = new Label("Experience: " + stats.getExperience() + "/" + stats.getMaxExperience(), labelStyle);
+```
+
 ## Usage ## 
 To use this cutscene screen, instantiate it with the game instance, previous screen, service container, player entity, and enemy entity. It will automatically handle the transition to the combat screen after displaying the cutscene for a set duration.
 
