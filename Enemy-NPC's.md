@@ -51,7 +51,8 @@ Types of enemies:
 private enum EnemyType {
     FROG,
     CHICKEN,
-    MONKEY;
+    MONKEY,
+    BEAR;
   }
 ```
 Example implementation of Base Enemy to create a new enemy NPC of Monkey type: 
