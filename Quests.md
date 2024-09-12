@@ -13,7 +13,7 @@ The quest system in the game is designed to provide the players with engaging qu
 * **AchievementPopup:** UI element on the screen that displays whenever an achievement is completed
 
 # Quest list (at the end of sprint 2)
-The quests at the end of sprint 2 are mainly designed to test desired functionality, such as events triggering quest progression, completion and summoning the final boss. Throughout the project, these quests will be developed in accordance with the design document found at: [Quest Design Principles](https://docs.google.com/document/d/1wU8tCjtxcwhCAz9ChNnB_ZTt52dNG77u0xnt-aH6nrA/edit#heading=h.kep2koeo5cvc). The 7 quests that are playable in the game at the end of the first sprint are:
+The quests at the end of sprint 2 are mainly designed to test desired functionality, such as events triggering quest progression, completion and summoning the final boss. Throughout the project, these quests will be developed in accordance with the design document found at: [Quest Design Principles](https://docs.google.com/document/d/1wU8tCjtxcwhCAz9ChNnB_ZTt52dNG77u0xnt-aH6nrA/edit#heading=h.kep2koeo5cvc). The 7 quests that are playable in the game at the end of the second sprint are:
 1. **First steps:** a quest designed to get the player used to the movement functionality of the game by listening for whether or not the player has started moving (taken 5 steps). 
 2. **2 Task quest:** a quest designed to get the player used to the movement and attack functionality of the game by listening for whether or not the player has started moving, entered the attack field of any entity and started attacking the said entity. 
 3. **Final Boss:** a quest designed to introduce the player to the final boss, "kangaboss" and to summon him to the map. 
