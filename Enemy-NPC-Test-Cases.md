@@ -118,7 +118,7 @@ Tests the `TouchAttackComponent` to verify that it correctly handles collision-b
 - **`shouldNotAttackWithoutCombatComponent()`**: Ensures that the attack is ignored if the target entity does not have a `CombatStatsComponent`.
 
 # Shoot Task Tests #
-Tests the `ShootTask` to verify its behavior for firing projectiles when within range and the correct wait time has elapsed.
+Tests the `ShootTask` to verify its behaviour for firing projectiles when within range and the correct wait time has elapsed.
 
 ### Methods ###
 - **`shouldShootWhenInRangeAndWaitTimeElapsed()`**: Verifies that the `ShootTask` fires a projectile (triggers the "FireBanana" event) when the target is within range and the wait time has passed.
