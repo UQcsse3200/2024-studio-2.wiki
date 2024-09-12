@@ -51,8 +51,6 @@ Visual testing to verify that the cut-scene for enemies before combat is trigger
 
 ### [Chicken Combat Cut Scene Visual Test](https://youtu.be/-sXCj03JyKs) ###
 
-### Bear Combat Cut Scene Visual Test ###
-
 ### [Monkey Combat Cut Scene Visual Test](https://youtu.be/jB9eHA0PIXQ) ###
 
 
