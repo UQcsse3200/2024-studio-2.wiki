@@ -81,3 +81,7 @@ The diagram below explains the interactions that CombatStatsComponent has with o
     * `updateHealthUI(CombatStatsComponent playerStats, CombatStatsComponent enemyStats)`: Updates the frame and label of the player hunger bars being shown on screen, based on the stats components being provided.
     * `draw()`: Inherited method from UIComponent, currently unused.
     * `dispose()`: Used to clear all of the images, animations and labels once the CombatScreen is no longer currently in use.
+- #### Relationships:
+![image](https://github.com/user-attachments/assets/35349acf-68c0-4a36-8ea3-5b97d1a4b0cd)
+- Uses CombatStatsComponent, Image, Label, TextureAtlas, Animation, Table as seen in the first UML Diagram
+- CombatStatsDisplay extends UIComponent, which then extends and makes use of various other classes such as RenderComponent, Component, Renderable, Disposable, Comparable (blue lines is extends, green lines is usage)
