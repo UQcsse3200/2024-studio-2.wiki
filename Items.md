@@ -7,13 +7,14 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 - **ItemUsageContext**: This class is used to keep track of the items usage activity through the game
 - **ItemFactory**: A factory class for creating various item entities in the game.
 
-#Example Usage
-##AbstractItems
+# Example Usage
+## AbstractItems
 
 
-##ItemFactory
+## ItemFactory
 To create and set up item entities to spawn on the map:
-`public static Entity createItem(Entity target, AbstractItem item) {
+`
+public static Entity createItem(Entity target, AbstractItem item) {
         AITaskComponent aiComponent = new AITaskComponent()
                 .addTask(new ItemProximityTask(target,20, 1f, item));
 
@@ -22,11 +23,14 @@ To create and set up item entities to spawn on the map:
                 .addComponent(aiComponent);
         itemEntity.getComponent(PhysicsComponent.class).setBodyType(BodyDef.BodyType.StaticBody);
         return itemEntity;
-    }
+    } 
+`
 
-`public static Entity createHealthPotion(Entity target) {
+`
+public static Entity createHealthPotion(Entity target) {
         return createItem(target, new HealingPotion(1));
-    }`
+    }
+`
 
 ## Testing Plan 
 The test plan is as follows:
