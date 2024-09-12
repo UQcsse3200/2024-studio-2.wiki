@@ -13,7 +13,7 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 
 ## ItemFactory
 To create and set up item entities to spawn on the map:
-`
+```java
 public static Entity createItem(Entity target, AbstractItem item) {
         AITaskComponent aiComponent = new AITaskComponent()
                 .addTask(new ItemProximityTask(target,20, 1f, item));
@@ -26,11 +26,11 @@ public static Entity createItem(Entity target, AbstractItem item) {
     } 
 `
 
-`
+```java
 public static Entity createHealthPotion(Entity target) {
         return createItem(target, new HealingPotion(1));
     }
-`
+```
 
 ## Testing Plan 
 The test plan is as follows:
