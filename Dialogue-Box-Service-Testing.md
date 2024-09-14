@@ -53,3 +53,7 @@ This class contains unit tests for the `DialogueBoxService` class, which manages
 8. **`buttonsExist`**: Checks that the forward and backward buttons exist and are properly initialised.
    - **Checks**:
      - The forward and backward buttons are not `null` when the dialogue box is updated with new text.
+
+Additionally, testing UI and resizing of elements present a large challenge hence the resizing methods inside the DialogueBoxService and DialogueBox were visually tested. Such methods include: DialogueBoxService::resizeElements and DialogueBox::resizeElements. To see this please see the video below: 
+
+[![CSSE3200 Screen Resizing Visual Test](https://github.com/user-attachments/assets/8df2e96e-fc72-4aab-ae7d-1b06d755e2f7)](https://youtu.be/k2hU3qXwdGE "CSSE3200 Screen Resizing Visual Test")
