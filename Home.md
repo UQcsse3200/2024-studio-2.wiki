@@ -131,5 +131,6 @@ Welcome to the 2024-studio-2 wiki!
     * [Loading Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Loading-Screen)
 
 * ## Story line
-  * [Stage 1 : Dog's Story](https://github.com/UQcsse3200/2024-studio-2/wiki/Story-Line)
+  * [Stage 1 : Dog's Story](https://github.com/UQcsse3200/2024-studio-2/wiki/Story-Line-%5BDog's%5D)
+  * [Stage 2 : Crocodiles Story](https://github.com/UQcsse3200/2024-studio-2/wiki/Story-Line-%5BCrocodile's%5D)
 
