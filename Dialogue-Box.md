@@ -3,6 +3,8 @@ IMPORTANT NODE: It is ideal to use the Dialogue Box Service in order to interact
 # Overview
 The `DialogueBox` class is used to create a chat overlay in the game, allowing for quest hints and messages to be displayed to the player. This class leverages LibGDX's Scene2D UI framework to create and manage the overlay, including text labels and navigation buttons. This is triggered when the player stops near a paused friendly NPC, the buttons allowing the player to switch back and forth between the contents of the message box at their own pace. 
 
+Keyboard inputs have also been designed to flick through messages, this is the left and right arrow keys. These have been implemented as InputComponents as documented in ([../wiki/Using-the-Input-System](https://github.com/UQcsse3200/2024-studio-2/wiki/Using-the-Input-System)). 
+
 ## Key Components 
 
 - **Stage:** The `stage` object from LibGDX's Scene2D framework where all UI elements are added and rendered.
