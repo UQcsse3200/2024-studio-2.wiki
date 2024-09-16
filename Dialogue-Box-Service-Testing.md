@@ -54,6 +54,28 @@ This class contains unit tests for the `DialogueBoxService` class, which manages
    - **Checks**:
      - The forward and backward buttons are not `null` when the dialogue box is updated with new text.
 
+Related to this there is the left and right arrow control of the dialogue box hints as well. These tests are included in this documentation as it relates specifically to the dialogue box testing. These have been tested in the KeyboardDialogueBoxInputComponentTest file. Specific testing for this includes:
+
+1. **`testKeyDownRightArrow()`**: Simulates pressing the RIGHT arrow key.
+- **Checks**: 
+  - Calls `dialogueBoxService.getCurrentOverlay()`.
+  - Triggers `dialogueBox.handleForwardButtonClick()`.
+
+2. **`testKeyDownLeftArrow()`**: Simulates pressing the LEFT arrow key.
+- **Checks**: 
+  - Calls `dialogueBoxService.getCurrentOverlay()`.
+  - Triggers `dialogueBox.handleBackwardButtonClick()`.
+
+3. **`testKeyUp()`**: Simulates releasing the RIGHT arrow key.
+- **Checks**: 
+  - Returns `true`, indicating the key release was processed.
+
+4. **`testKeyDownWhenDisabled()`**: Simulates pressing the RIGHT arrow key when the component is disabled.
+- **Checks**: 
+  - Returns `false`, indicating input is ignored.
+
 Additionally, testing UI and resizing of elements present a large challenge hence the resizing methods inside the DialogueBoxService and DialogueBox were visually tested. Such methods include: DialogueBoxService::resizeElements and DialogueBox::resizeElements. To see this please see the video below: 
 
 [![CSSE3200 Screen Resizing Visual Test](https://github.com/user-attachments/assets/8df2e96e-fc72-4aab-ae7d-1b06d755e2f7)](https://youtu.be/k2hU3qXwdGE "CSSE3200 Screen Resizing Visual Test")
+
+
