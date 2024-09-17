@@ -95,7 +95,12 @@ private void createUI() {
     ServiceLocator.getEntityService().register(ui);
 }
 ```
+## New Components and Features
+### MoonActor
+The MoonActor class is responsible for rendering the moon that acts as the new loading progress indicator. The moon remains static at the center of the screen and gradually fills from the bottom to the top as the loading progresses. The moon also has adjustable opacity to blend with the background.
 
+### LoadingDisplay
+The LoadingDisplay class now integrates the MoonActor instead of the progress bar. The moon fills up over a set duration and blends into the background using opacity settings. Text overlays appear in front of the moon to inform the user about the current loading stage.
 ## Dependencies 
 This class relies on the following components:
 
@@ -119,6 +124,9 @@ game.setScreen(loadingScreen);
 
 ## UML 
 
+![image](https://github.com/user-attachments/assets/ef671084-03ce-41d2-b91c-6d37da7d3fae)
+
+### Old UML:
 ![LoadingDisplay](https://github.com/user-attachments/assets/cce77851-428e-4ce7-a5ec-2a1b11101f8d)
 
 [Back](https://github.com/UQcsse3200/2024-studio-2/wiki)
