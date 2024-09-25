@@ -95,7 +95,7 @@ Default Settings:
 Ignore Attached Body: Ensures the light does not collide with the entity to which it is attached.
 Softness Length: Controls how much light bleeds through objects.
 Contact Filter: Controls which physics objects the light interacts with
-```
+
 
 # Dark Theme Implementation
 In addition to individual lights, the game supports a dark theme using ambient light. By setting a low-intensity ambient light, the environment becomes dark, and only areas with specific light sources (like the player’s light) are illuminated.
