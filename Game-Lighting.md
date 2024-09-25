@@ -91,6 +91,7 @@ public static void applyDefaultLightingSettings(Light light) {
     light.setSoftnessLength(3f);  // Create a smooth lighting effect around edges
     light.setContactFilter(PhysicsLayer.DEFAULT, PhysicsLayer.NONE, PhysicsLayer.ALL);  // Ensure light interacts with all physics objects
 }
+```
 Default Settings:
 Ignore Attached Body: Ensures the light does not collide with the entity to which it is attached.
 Softness Length: Controls how much light bleeds through objects.
