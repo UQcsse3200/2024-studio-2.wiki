@@ -136,4 +136,4 @@ Welcome to the 2024-studio-2 wiki!
   * [Stage 2 : Crocodiles Story](https://github.com/UQcsse3200/2024-studio-2/wiki/Story-Line-%5BCrocodile's%5D)
 
 * ## Lighting
-  * [Lighting overview](https://github.com/UQcsse3200/2024-studio-2/wiki)
+  * [Lighting overview](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-Lighting)
