@@ -27,6 +27,7 @@ The goal is to collect as many fish eggs as possible while avoiding enemies such
    - Each egg has a hitbox, which allows the player to pick it up when they come into contact with it.
 
 Fish Egg: 
+
 <img width="325" alt="Screenshot 2024-09-29 at 9 59 57 PM" src="https://github.com/user-attachments/assets/be82545c-9a71-4f17-91fb-34b960c0c183">
 
 4. **Medal System:**
@@ -53,13 +54,15 @@ The angler Fish turns red showing danger (it get triggered when the fish is eith
    - Eels also illuminate parts of the maze when they appear, giving the player a brief view of the surrounding area. They deal 5 damage upon contact.
 
 The electricity from the Eel:
+
 <img width="657" alt="Screenshot 2024-09-29 at 10 01 53 PM" src="https://github.com/user-attachments/assets/b630fb32-279d-4985-803b-65a548303cd4">
 
 3. **Jellyfish:**
    - Jellyfish float through the maze and can deal 10 damage when they come into contact with the fish.
    - Their movement is unpredictable, adding another layer of difficulty for the player.
 
-Enemies (Angler Fish, Electric Eel and the Jelly Fish)
+Enemies (Angler Fish, Electric Eel and the Jelly Fish):
+
 <img width="642" alt="Screenshot 2024-09-29 at 10 00 04 PM" src="https://github.com/user-attachments/assets/df76195b-e4e6-4ce3-903d-ac20525826c3">
 
 ### Health and Damage System:
