@@ -107,6 +107,7 @@ Welcome to the 2024-studio-2 wiki!
     * [BirdieDash Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-%E2%80%90-BirdieDash-Mini-Game)
   * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
     * [Snake Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plans)
+  * [UnderWater Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/MazeUnderwater-Mini%E2%80%90Game)
     * Key classes
       * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
       * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
