@@ -1,0 +1,81 @@
+**Overview:**
+
+*MazeUnderwater* is an underwater mini-game in the main game, where the player navigates through a maze to find the lost fish eggs. A big tide has scattered the Fish eggs, and it's the player's mission to recover as many FishEggs as possible while navigating through the underwater dark maze, avoiding dangerous sea creatures. The player controls the lost fish in the maze, and must safely find the eggs and make their way back home. The number of eggs collected directly impacts the medal the player earns, with more eggs leading to a better medal and score.
+
+When the game starts the screen looks like this:
+<img width="1278" alt="Screenshot 2024-09-29 at 9 59 45 PM" src="https://github.com/user-attachments/assets/821381a1-73a0-44e0-a363-cf16c285d66e">
+
+**Background Story:**
+
+After a powerful tide swept through the underwater world, group of precious fish eggs were separated from their home. Now, the fish must brave the dangerous waters filled with angler fish, electric eels, jelly fish and also the maze obstacles to rescue the fish eggs and find a way home. However, it’s not going to be easy. The maze is dark, and visibility is limited. The player can only see a small radius around the fish, increasing the challenge of the game.
+
+**Main Objective:**
+
+The goal is to collect as many fish eggs as possible while avoiding enemies such as the angler fish, electric eels, jelly fish and navigating through the maze. The more eggs you collect, the better score and medal the player will earn at the end of the game.
+
+### Game Mechanics:
+
+1. **Maze Navigation:**
+   - The player moves the fish through a maze with limited visibility. Walls of the maze are represented as squares.
+   - The maze design includes complex paths and traps, requiring players to carefully explore in order to find all the hidden fish eggs.
+
+2. **Limited Sight Radius:**
+   - The fish has a restricted sight radius, meaning players can only see a small area around the fish. This adds difficulty as players need to remember or guess the path while avoiding dangers.
+
+3. **Fish-Egg Collection:**
+   - The fish eggs are scattered throughout the maze. Collecting them is the main task of the game.
+   - Each egg has a hitbox, which allows the player to pick it up when they come into contact with it.
+
+Fish Egg: 
+<img width="325" alt="Screenshot 2024-09-29 at 9 59 57 PM" src="https://github.com/user-attachments/assets/be82545c-9a71-4f17-91fb-34b960c0c183">
+
+4. **Medal System:**
+   - The number of eggs collected determines the medal the player receives at the end of the game:
+     - Bronze for a small number of eggs.
+     - Silver for a moderate collection.
+     - Gold for collecting most or all of the eggs.
+   - Medals and scores are saved for future reference.
+
+### Enemies and Hazards:
+
+1. **Angler Fish:**
+   - The Angler Fish is the main antagonist of the game. It chases the player throughout the maze using a pathfinding algorithm.
+   - It deals 20 damage upon collision and poses a significant threat to the fish.
+   - The Angler Fish has a bounding box that determines its hit area, and it chases the player based on the maze's pathfinding system.
+
+The angler Fish turns red showing danger:
+
+<img width="702" alt="Screenshot 2024-09-29 at 10 08 06 PM" src="https://github.com/user-attachments/assets/c054da0c-eaae-498e-9c85-fd18cdad8e79">
+
+2. **Electric Eel:**
+   - The eels pop out from the sides of the screen every few seconds. If the player is hit by an eel, the fish is stunned for a short time.
+   - The eel's stun effect temporarily freezes the fish, making it easier for other enemies (like the Angler Fish) to catch up.
+   - Eels also illuminate parts of the maze when they appear, giving the player a brief view of the surrounding area. They deal 5 damage upon contact.
+
+The electricity from the Eel:
+<img width="657" alt="Screenshot 2024-09-29 at 10 01 53 PM" src="https://github.com/user-attachments/assets/b630fb32-279d-4985-803b-65a548303cd4">
+
+3. **Jellyfish:**
+   - Jellyfish float through the maze and can deal 10 damage when they come into contact with the fish.
+   - Their movement is unpredictable, adding another layer of difficulty for the player.
+
+Enemies (Angler Fish, Electric Eel and the Jelly Fish)
+<img width="642" alt="Screenshot 2024-09-29 at 10 00 04 PM" src="https://github.com/user-attachments/assets/df76195b-e4e6-4ce3-903d-ac20525826c3">
+
+### Health and Damage System:
+
+- Angler Fish starts the game with 100 health points.
+- Each collision with an enemy reduces health:
+  - Angler fish: 20 damage.
+  - Jellyfish: 10 damage.
+  - Electric Eel: 5 damage.
+- If the fish's health reaches zero, the game ends, and the player is taken to the end-game screen.
+
+### End Game and Score:
+
+- The game ends once the angler fish reaches the end of the maze or loses all health (out of 100).
+- A score is calculated based on the number of eggs collected.
+- A scoreboard displays the player’s performance and awards a medal based on the number of eggs collected.
+
+- **End Game Screen:**
+   - After the fish successfully exits the maze, the game will display an end-game screen showing the player’s score, collected medals, and the two options to retry or exit to the Main game screen.
