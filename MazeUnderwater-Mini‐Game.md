@@ -29,9 +29,11 @@ The goal is to collect as many fish eggs as possible while avoiding enemies such
    - The fish eggs are scattered throughout the maze. Collecting them is the main task of the game.
    - Each egg has a hitbox, which allows the player to pick it up when they come into contact with it.
 
-Fish Egg: 
+Fish Eggs: 
 
 <img width="325" alt="Screenshot 2024-09-29 at 9 59 57 PM" src="https://github.com/user-attachments/assets/be82545c-9a71-4f17-91fb-34b960c0c183">
+
+<img width="1269" alt="Screenshot 2024-09-29 at 10 26 34 PM" src="https://github.com/user-attachments/assets/0e83ff0f-5e49-4096-84f4-121c5fdcedc5">
 
 4. **Medal System:**
    - The number of eggs collected determines the medal the player receives at the end of the game:
@@ -76,6 +78,8 @@ Enemies (Angler Fish, Electric Eel and the Jelly Fish):
   - Jellyfish: 10 damage.
   - Electric Eel: 5 damage.
 - If the fish's health reaches zero, the game ends, and the player is taken to the end-game screen.
+
+<img width="348" alt="Screenshot 2024-09-29 at 10 27 11 PM" src="https://github.com/user-attachments/assets/43da79da-888e-436b-bcfb-df8335128d7b">
 
 ### End Game and Score:
 
