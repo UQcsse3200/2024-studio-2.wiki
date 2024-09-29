@@ -51,7 +51,7 @@ Fish Eggs:
 
 The angler Fish turns red showing danger (it get triggered when the fish is either hit by the electric eel or the jelly fish):
 
-<img width="702" alt="Screenshot 2024-09-29 at 10 08 06 PM" src="https://github.com/user-attachments/assets/c054da0c-eaae-498e-9c85-fd18cdad8e79">
+<img width="565" alt="Screenshot 2024-09-29 at 10 32 41 PM" src="https://github.com/user-attachments/assets/dbab251f-fe44-4975-b180-5532f38c60a8">
 
 2. **Electric Eel:**
    - The eels pop out from the sides of the screen every few seconds. If the player is hit by an eel, the fish is stunned for a short time.
