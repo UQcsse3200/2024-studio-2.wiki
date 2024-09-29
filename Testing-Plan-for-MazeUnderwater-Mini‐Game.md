@@ -61,13 +61,13 @@ To confirm that visual elements work correctly, manual visual testing is require
 The maze should display with clear boundaries, and the fish should only see within a limited radius, enhancing the gameplay challenge.
 
 2. **Angler Fish, Eel, and Jellyfish Animations:**  
-All enemies must animate smoothly. The Angler Fish should visibly chase the player, the Eel should appear at intervals from the sides, and the Jellyfish should float through the maze.
+All enemies (angler fish, electric eel and the jelly fish) must animate smoothly. The Angler Fish should visibly chase the player, the Eel should appear at intervals from the sides, and the Jellyfish should float through the maze.
 
 3. **MazeNPCFactory and MazeObstacleFactory:**  
-Ensure that NPCs and obstacles are generated and rendered correctly in the game world. Walls should block the player’s movement, and enemies should appear in their designated areas.*
+Ensure that NPCs and obstacles are generated and rendered correctly in the game world. Walls should block the player’s movement, and enemies (angler fish, electric eel and the jelly fish) should appear in their designated areas.
 
 4. **MazeGameArea and MazeTouchAttack:**  
-Ensure that the game area responds correctly to player input and that interactions between the player and enemies trigger the appropriate visual effects.
+Ensure that the game area responds correctly to player input and that interactions between the player and enemies (angler fish, electric eel and the jelly fish) triggers the appropriate visual effects.
 
 5. **End Game Screen and Medal Display:**  
-The end game screen should display correctly, showing the player's score, the number of fish eggs collected, and the medal awarded. The screen should be interactive, allowing players to retry or exit the game.
+The end game screen should display correctly, showing the player's score, the number of fish eggs collected by the player, and the medal awarded based on the score. The screen should be interactive, allowing players to retry or exit the game and go to the main menu screen.
