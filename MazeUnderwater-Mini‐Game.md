@@ -13,6 +13,9 @@ After a powerful tide swept through the underwater world, group of precious fish
 
 The goal is to collect as many fish eggs as possible while avoiding enemies such as the angler fish, electric eels, jelly fish and navigating through the maze. The more eggs you collect, the better score and medal the player will earn at the end of the game.
 
+**Controls:**
+* W S A D: Navigate the fish in four directions (Up, Down, Left, Right)
+
 ### Game Mechanics:
 
 1. **Maze Navigation:**
