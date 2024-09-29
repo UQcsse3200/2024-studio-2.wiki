@@ -43,7 +43,7 @@ Fish Egg:
    - It deals 20 damage upon collision and poses a significant threat to the fish.
    - The Angler Fish has a bounding box that determines its hit area, and it chases the player based on the maze's pathfinding system.
 
-The angler Fish turns red showing danger:
+The angler Fish turns red showing danger (it get triggered when the fish is either hit by the electric eel or the jelly fish):
 
 <img width="702" alt="Screenshot 2024-09-29 at 10 08 06 PM" src="https://github.com/user-attachments/assets/c054da0c-eaae-498e-9c85-fd18cdad8e79">
 
