@@ -1,6 +1,6 @@
 # Overview
 
-The Kanga boss is an enemy in the game with animations reflecting two primary states:
+The Kanga (Land) boss is an enemy in the game with animations reflecting two primary states:
 
 - **Chase Animation**: The Kanga aggressively chases the player.
 
