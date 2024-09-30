@@ -69,33 +69,6 @@ public class SpecialKangaMove extends SpecialMove {
         processStatusEffects(enemyStats);
     }
 
-    /**
-     * Check if the player has a CONFUSION status effect, which will cause them to use a random move instead
-     */
-    public void checkForConfusion(CombatStatsComponent playerStats) {
-        if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.CONFUSION)) {
-            logger.info("Entity is confused and will use a random move.");
-
-            int rand = (int) (Math.random() * 3);
-            playerAction = switch (rand) {
-                case 0 -> Action.ATTACK;
-                case 1 -> Action.GUARD;
-                case 2 -> Action.SLEEP;
-                default -> null;
-            };
-        }
-    }
-
-    /**
-     * Processes active status effects (to be called at the end of each turn).
-     */
-    public void processStatusEffects(CombatStatsComponent entityStats) {
-        if (entityStats.hasStatusEffect(CombatStatsComponent.StatusEffect.BLEEDING)) {
-            logger.info("Entity is bleeding and takes damage.");
-            entityStats.setHealth(entityStats.getHealth() - 5);
-        }
-    }
-
     .
     .
     .
