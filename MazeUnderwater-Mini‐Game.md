@@ -81,6 +81,15 @@ Enemies (Angler Fish, Electric Eel and the Jelly Fish):
 
 <img width="348" alt="Screenshot 2024-09-29 at 10 27 11 PM" src="https://github.com/user-attachments/assets/43da79da-888e-436b-bcfb-df8335128d7b">
 
+### Maze/ Path finding
+The MazeUnderwater game features a dynamic pathfinding system used primarily by the Angler Fish to chase the fish through the maze. The path finding algorithm allows the Angler Fish to navigate around walls and obstacles, following the fish's movements without getting stuck. This adds a level of difficulty, as the player must constantly avoid being cornered by the Angler Fish while searching for the lost fish eggs. The maze's complexity and the limited sight radius of the player make the pathfinding a crucial aspect of the game, forcing players to think strategically while exploring.
+
+### Status Effects
+In MazeUnderwater, different enemies apply unique status effects on the player, making each encounter a new challenge. The key status effects include:
+
+Stun (Electric Eel): When the player is hit by an Electric Eel, the fish is briefly stunned, losing control for a short duration. While stunned, the Electric Eel also illuminates parts of the maze, giving players a temporary advantage in navigating the maze.
+Damage (Angler Fish, Jellyfish): The Angler Fish deals significant damage (20 points) when it successfully collides with the fish, while Jellyfish inflict lighter damage (10 points) with their random movements. These effects reduce the player’s health, adding urgency to avoid enemies while finding fish eggs.
+
 ### End Game and Score:
 
 - The game ends once the angler fish reaches the end of the maze or loses all health (out of 100).
@@ -89,3 +98,12 @@ Enemies (Angler Fish, Electric Eel and the Jelly Fish):
 
 - **End Game Screen:**
    - After the fish successfully exits the maze, the game will display an end-game screen showing the player’s score, collected medals, and the two options to retry or exit to the Main game screen.
+
+### Wireframes
+
+
+### UML Diagrams 
+
+
+### Sequence Diagram 
+
