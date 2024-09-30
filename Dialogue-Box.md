@@ -1,7 +1,7 @@
 IMPORTANT NODE: It is ideal to use the Dialogue Box Service in order to interact with the DialogueBox. This ensures less lag and that only 1 Dialogue Box may be present on the screen. 
 
 # Overview
-The `DialogueBox` class is used to create a chat overlay in the game, allowing for quest hints and messages to be displayed to the player. This class leverages LibGDX's Scene2D UI framework to create and manage the overlay, including text labels and navigation buttons. This is triggered when the player stops near a paused friendly NPC, the buttons allowing the player to switch back and forth between the contents of the message box at their own pace. 
+The `DialogueBox` class is used to create a chat overlay in the game, allowing for quest hints and messages to be displayed to the player. This class leverages LibGDX's Scene2D UI framework to create and manage the overlay, including text labels and navigation buttons. This is triggered when the player stops near a paused friendly NPC, the buttons allowing the player to switch back and forth between the contents of the message box at their own pace. The DialogueBox automatically resizes with the screen to ensure visually appealing and functional gameplay.
 
 Keyboard inputs have also been designed to flick through messages, this is the left and right arrow keys. These have been implemented as InputComponents as documented in ([../wiki/Using-the-Input-System](https://github.com/UQcsse3200/2024-studio-2/wiki/Using-the-Input-System)). 
 
@@ -41,6 +41,7 @@ Keyboard inputs have also been designed to flick through messages, this is the l
 - `void dispose()`
 - `TextButton getForwardButton()`
 - `TextButton getBackwardButton()`
+- `public void resizeElements()`
 
 ## Example Usage:
 The ChatEntityService directly utilises the ChatOverlay class as multiple entities are sharing the class and will need to be required over multiple screens and places. A ChatOverlay is created with the specific hint you want to show broken up into parts stored as a String[][].
