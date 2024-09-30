@@ -8,7 +8,7 @@ For Leviathan, the Water Area boss, its special ability allows it to shoot out w
 # Implementation
 
 
-## `LeviathanTask` class
+## `LeviathanTask` class - an amalgamation of `ChaseTask` and `ShootTask`
 
 ```java
 
