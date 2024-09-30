@@ -7,7 +7,7 @@ For Griffin, the Air Area boss, the special ability is that, instead of chasing 
 
 # Implementation
 
-## `GriffinTask` class
+## `GriffinTask` class - an amalgamation of `RunTask` and `ShootTask`
 
 ```java
 
