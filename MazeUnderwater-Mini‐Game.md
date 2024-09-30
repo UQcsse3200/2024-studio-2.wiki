@@ -92,12 +92,13 @@ The MazeUnderwater game features a dynamic pathfinding system used primarily by 
 ### Status Effects
 In MazeUnderwater, different enemies apply unique status effects on the player, making each encounter a new challenge. The key status effects include:
 
-Stun (Electric Eel): When the player is hit by an Electric Eel, the fish is briefly stunned, losing control for a short duration. While stunned, the Electric Eel also illuminates parts of the maze, giving players a temporary advantage in navigating the maze.
-Damage (Angler Fish, Jellyfish): The Angler Fish deals significant damage (20 points) when it successfully collides with the fish, while Jellyfish inflict lighter damage (10 points) with their random movements. These effects reduce the player’s health, adding urgency to avoid enemies while finding fish eggs.
+Stun (Electric Eel): When the player is hit by an Electric Eel, the fish is briefly stunned, losing control for a short duration. While stunned, the Electric Eel also illuminates parts of the maze, giving players a temporary advantage in navigating the maze. This effect is a double-edged sword that can help the player get their bearings, but also could lead to them getting hit by a combo attack from multiple enemies.
+
+Pause (Enemies): When the enemies run into the player, they are stunned from a brief period. This prevents the player being hit repeatedly and dying instantly.
 
 ### End Game and Score:
 
-- The game ends once the angler fish reaches the end of the maze or loses all health (out of 100).
+- The game ends once all fish eggs are collected or the player loses all health (out of 100).
 - A score is calculated based on the number of eggs collected.
 - A scoreboard displays the player’s performance and awards a medal based on the number of eggs collected.
 
