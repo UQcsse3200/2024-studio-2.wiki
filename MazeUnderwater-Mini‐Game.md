@@ -49,14 +49,16 @@ Fish Eggs:
    - It deals 20 damage upon collision and poses a significant threat to the fish.
    - The Angler Fish has a bounding box that determines its hit area, and it chases the player based on the maze's pathfinding system.
 
-The angler Fish turns red showing danger (it get triggered when the fish is either hit by the electric eel or the jelly fish):
+The angler Fish turns red showing danger as the game difficulty increases:
 
 <img width="565" alt="Screenshot 2024-09-29 at 10 32 41 PM" src="https://github.com/user-attachments/assets/dbab251f-fe44-4975-b180-5532f38c60a8">
 
 2. **Electric Eel:**
-   - The eels pop out from the sides of the screen every few seconds. If the player is hit by an eel, the fish is stunned for a short time.
+   - The eels have no light source when they are not charged and can appear to pop out at the player.
+   - If the player is hit by an eel, the fish is stunned for a short time.
    - The eel's stun effect temporarily freezes the fish, making it easier for other enemies (like the Angler Fish) to catch up.
-   - Eels also illuminate parts of the maze when they appear, giving the player a brief view of the surrounding area. They deal 5 damage upon contact.
+   - Eels also illuminate parts of the maze when they stun the player, giving the player a brief view of the surrounding area. 
+   - They deal 5 damage upon contact.
 
 The electricity from the Eel:
 
@@ -64,7 +66,10 @@ The electricity from the Eel:
 
 3. **Jellyfish:**
    - Jellyfish float through the maze and can deal 10 damage when they come into contact with the fish.
-   - Their movement is unpredictable, adding another layer of difficulty for the player.
+   - There are green and blue jellyfish.
+   - The blue jellyfish have unpredictable movement, but are slow
+   - The green jellyfish continually patrol between two points and are faster.
+The jellyfish add another layer of difficulty for the player.
 
 Enemies (Angler Fish, Electric Eel and the Jelly Fish):
 
@@ -113,7 +118,7 @@ Our team used four methods to increase the difficulty throughout the game. These
 - Dim lighting of player
 - Dim lighting of enemies
 
-To fine-tune the rate of difficulty increase, user-testing was conducted to get an estimate of how many tries it took player to reach each of the medal cutoffs. Our ideal targets were: a Bronze medal should be achievable in 1-3 tries. A Silver medal should take 3-8 tries. Gold was made to be difficult for testers who played the minigame a lot.
+To fine-tune the rate of difficulty increase, user-testing was conducted to get an estimate of how many tries it took players to reach each of the medal cutoffs. Our ideal targets were: a Bronze medal should be achievable in 1-3 tries. A Silver medal should take 3-8 tries. Gold was made to be difficult for testers who played the minigame a lot.
 
 
 ### Wireframes
