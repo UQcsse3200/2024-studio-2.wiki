@@ -70,6 +70,8 @@
 
 [Settings](Settings)
 
+[MiniGames](MiniGames)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
