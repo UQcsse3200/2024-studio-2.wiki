@@ -10,3 +10,5 @@ The food items that will be created from this class are:
 * Broccoli
 * Meat (Steak Slice)
 * Chicken drumstick
+* Sushi 
+* Milk Bucket
