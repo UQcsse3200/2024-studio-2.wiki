@@ -139,3 +139,4 @@ Welcome to the 2024-studio-2 wiki!
 
 * ## Lighting
   * [Lighting overview](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-Lighting)
+  * [components](https://github.com/UQcsse3200/2024-studio-2/wiki/Lighting-Components)
