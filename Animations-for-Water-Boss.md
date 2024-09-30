@@ -1,6 +1,6 @@
 # Overview
 
-The Leviathan (Water) boss is an enemy in the game with animations reflecting two primary states:
+The Leviathan (Water) boss is an enemy in the game with animations reflecting four primary states:
 
 - **Wander Animation**: The Leviathan idly moves within its territory when not engaged with the player.
 - **Chase Animation**: The Leviathan aggressively chases the player.
