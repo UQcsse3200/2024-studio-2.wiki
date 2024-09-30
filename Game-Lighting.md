@@ -123,3 +123,6 @@ In this example:
 
 The point light has a distance of 8f and a soft coral color.
 The light follows the player as it moves.
+
+# UML diagram 
+![image](https://github.com/user-attachments/assets/583aa94a-8b0b-4306-9bba-9075bcc49a64)
