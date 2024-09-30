@@ -123,10 +123,22 @@ Welcome to the 2024-studio-2 wiki!
 * ## Final Boss
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
   * [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss)
-  * [Kangaroo Boss Animation](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Animation)
-  * [Kangaroo Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move)
   * [End Game Stats](https://github.com/UQcsse3200/2024-studio-2/wiki/End-Game-Statistics)
-  * [Special Interaction for Land Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Land-Boss)
+
+  * Special Interaction for Bosses
+    * [Special Interaction for Land Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Land-Boss)
+    * [Special Interaction for Water Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Water-Boss)
+    * [Special Interaction for Air Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Air-Boss)
+
+  * Animations for Bosses
+    * [Animations for Land Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Land-Boss)
+    * [Animations for Water Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Water-Boss)
+    * [Animations for Air Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Air-Boss)
+
+  * Special Move for Bosses
+    * [Kangaroo Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move)
+    * [Water Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Water-Boss-Special-Move)
+    * [Air Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Boss-Special-Move)
 
 * ## Screens
   * Loading 
