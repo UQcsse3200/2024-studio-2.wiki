@@ -4,7 +4,7 @@ This document outlines the testing strategy and objectives for the `KeyboardDial
 ## Test Cases
 
 ### 1. **Setup**
-- **Objective**: Initialize the necessary components and mock services.
+- **Objective**: Initialise the necessary components and mock services.
 - **Method**: `setUp()`
 - **Actions**:
   - Instantiate `KeyboardDialogueBoxInputComponent`.
