@@ -6,35 +6,56 @@ The special move inflicts the player with debuffs `BLEEDING` (loses health at th
 # Implementation
 ## `SpecialWaterMove` - special move unique to Leviathan
 ```java
-public class SpecialKangaMove extends SpecialMove {
-    private static final Logger logger = LoggerFactory.getLogger(SpecialKangaMove.class);
+/**
+ * The SpecialWaterMove class represents Water boss's special combat move, which inflicts debuffs
+ * on the player and buffs Water boss's own stats. This move is unique to Water boss and impacts both
+ * the target and the attacker.
+ */
+public class SpecialWaterMove extends SpecialMove {
+    private static final Logger logger = LoggerFactory.getLogger(SpecialWaterMove.class);
 
-    public SpecialKangaMove(String moveName, int staminaCost) {
+    /**
+     * Constructs the SpecialWaterMove with the given move name and stamina cost.
+     *
+     * @param moveName    the name of the special move.
+     * @param staminaCost the stamina cost required to perform the special move.
+     */
+    public SpecialWaterMove(String moveName, int staminaCost) {
         super(moveName, staminaCost);
     }
 
     /**
-     * Applies debuffs (confusion and bleeding) to the player.
+     * Applies debuffs and status effect(s) to the target player after the move is executed.
      *
-     * @param targetStats combat stats of the target (player).
+     * @param targetStats combat stats of the target (player) that will be affected by the debuffs.
      */
     @Override
     protected void applyDebuffs(CombatStatsComponent targetStats) {
+        // Applies debuffs to target's stats
+        targetStats.addStrength(-15);
+        targetStats.addDefense(-15);
+
+        // Inflicting CONFUSION status effect, which causes the target to use a random move for 2 turns
         targetStats.addStatusEffect(CombatStatsComponent.StatusEffect.CONFUSION);
-        targetStats.addStatusEffect(CombatStatsComponent.StatusEffect.BLEEDING);
-        logger.info("Kanga inflicted confusion and bleeding on the player.");
+        // Inflicting POISONED status effect, which causes the target to lose health for 3 turns
+        targetStats.addStatusEffect(CombatStatsComponent.StatusEffect.POISONED);
+
+        logger.info("{} inflicted CONFUSION and POISONED.", targetStats.isPlayer() ? "PLAYER" : "ENEMY");
     }
 
     /**
-     * Buffs Kanga's strength and defense after the special move.
+     * Buffs attacker's strength and defense stats after the special move.
      *
-     * @param attackerStats combat stats of the attacker (Kanga).
+     * @param attackerStats combat stats of the attacker, who is performing the special move.
      */
     @Override
     protected void applyBuffs(CombatStatsComponent attackerStats) {
-        attackerStats.addStrength(15);
-        attackerStats.addDefense(10);
-        logger.info("Kanga increased its strength and defense.");
+        attackerStats.addStrength(20);
+        attackerStats.addDefense(15);
+        logger.info("{} increased its strength to {} and defense to {}.",
+                attackerStats.isPlayer() ? "PLAYER" : "ENEMY",
+                attackerStats.getStrength(),
+                attackerStats.getDefense());
     }
 }
 ```
@@ -67,33 +88,6 @@ public class SpecialKangaMove extends SpecialMove {
         // The effect of any status ailments that afflict the player/enemy are applied at the end of each round.
         processStatusEffects(playerStats);
         processStatusEffects(enemyStats);
-    }
-
-    /**
-     * Check if the player has a CONFUSION status effect, which will cause them to use a random move instead
-     */
-    public void checkForConfusion(CombatStatsComponent playerStats) {
-        if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.CONFUSION)) {
-            logger.info("Entity is confused and will use a random move.");
-
-            int rand = (int) (Math.random() * 3);
-            playerAction = switch (rand) {
-                case 0 -> Action.ATTACK;
-                case 1 -> Action.GUARD;
-                case 2 -> Action.SLEEP;
-                default -> null;
-            };
-        }
-    }
-
-    /**
-     * Processes active status effects (to be called at the end of each turn).
-     */
-    public void processStatusEffects(CombatStatsComponent entityStats) {
-        if (entityStats.hasStatusEffect(CombatStatsComponent.StatusEffect.BLEEDING)) {
-            logger.info("Entity is bleeding and takes damage.");
-            entityStats.setHealth(entityStats.getHealth() - 5);
-        }
     }
 
     .
