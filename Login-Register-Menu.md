@@ -94,7 +94,14 @@ private void updateUI() {
 ```
 
 # 4. Functionality Implementation:
-In development.
+## 4.1 PlayFab
+## 4.2 PlayFab SDK Implementation
+## 4.3 Login Methods
+## 4.4 Register Methods
+## 4.5 Login Register Application
+## 4.6 Guest Login
+Indevelopment.
 
 # 5. Testing
-Nothing to test currently as there is only UI implementation.
+## 5.1 Register Unit Testing
+## 5.2 Login Unit Testing
