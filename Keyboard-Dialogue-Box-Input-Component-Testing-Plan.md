@@ -1,7 +1,5 @@
-# Testing Plan for KeyboardDialogueBoxInputComponent
-
 ## Overview
-This document outlines the testing strategy and objectives for the `KeyboardDialogueBoxInputComponent` class in the `com.csse3200.game.ui.dialoguebox` package. The aim is to ensure that the component correctly processes keyboard inputs and interacts properly with the `DialogueBoxService` and its overlay. This has 100% coverage for the keyboard input handling for the Dialogue Box.
+This document outlines the testing strategy and objectives for the `KeyboardDialogueBoxInputComponent` class in the `com.csse3200.game.ui.dialoguebox` package. The aim is to ensure that the component correctly processes keyboard inputs and interacts properly with the `DialogueBoxService` and its overlay (left and right arrow). This has 100% coverage for the keyboard input handling for the Dialogue Box.
 
 ## Test Cases
 
