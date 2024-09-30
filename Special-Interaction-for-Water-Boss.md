@@ -184,7 +184,7 @@ Entity npc = new Entity().addComponent(aiComponent);
 ```
 
 
-## In `ForestGameArea` class, add listener to the boss entity to listen to the event to spawn water spiral
+## In `ForestGameArea` class, add listener to the boss entity to listen to the event to spawn Water Spiral
 
 ```java
   private void spawnWaterBoss() {
