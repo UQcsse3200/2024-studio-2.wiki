@@ -17,6 +17,136 @@ Kanga boss also has the special ability to spawn little Joeys to attack the play
 
 # Implementation
 
+## `KangaBossAnimationController` class
+
+```java
+public class KangaBossAnimationController extends Component {
+    AnimationRenderComponent animator;
+
+    @Override
+    public void create() {
+        super.create();
+        animator = this.entity.getComponent(AnimationRenderComponent.class);
+        entity.getEvents().addListener("wanderLeft", this::animateWanderLeft);
+        entity.getEvents().addListener("wanderRight", this::animateWanderRight);
+        entity.getEvents().addListener("chaseLeft", this::animateChaseLeft);
+        entity.getEvents().addListener("chaseRight", this::animateChaseRight);
+    }
+
+    private void animateWanderLeft() {
+        animator.setFlipX(true);
+        animator.startAnimation("wander");
+    }
+
+    private void animateWanderRight() {
+        animator.setFlipX(false);
+        animator.startAnimation("wander");
+    }
+
+    private void animateChaseLeft() {
+        animator.setFlipX(true);
+        animator.startAnimation("chase");
+    }
+
+    private void animateChaseRight() {
+        animator.setFlipX(false);
+        animator.startAnimation("chase");
+    }
+}
+```
+
+### Used in `BossFactory` class
+
+```java
+    public static Entity createKangaBossEntity(Entity target) {
+        Entity kangarooBoss = createBossNPC(target, Entity.EnemyType.KANGAROO);
+        BaseEnemyEntityConfig config = configs.kangarooBoss;
+        kangarooBoss.setEnemyType(Entity.EnemyType.KANGAROO);
+
+        AnimationRenderComponent animator =
+                new AnimationRenderComponent(
+                        ServiceLocator.getResourceService().getAsset(config.getSpritePath(), TextureAtlas.class));
+        animator.addAnimation("wander", 0.1f, Animation.PlayMode.LOOP);
+        animator.addAnimation("chase", 0.1f, Animation.PlayMode.LOOP);
+
+        kangarooBoss.addComponent(animator)
+            .addComponent(new KangaBossAnimationController());
+
+        kangarooBoss.getComponent(AnimationRenderComponent.class).scaleEntity();
+        kangarooBoss.scaleHeight(4.0f);
+
+        return kangarooBoss;
+    }
+```
+
+## `JoeyAnimationController`
+```java
+public class JoeyAnimationController extends Component {
+    AnimationRenderComponent animator;
+
+    @Override
+    public void create() {
+        super.create();
+        // Get the AnimationRenderComponent associated with the entity and store it in the animator field
+        animator = this.entity.getComponent(AnimationRenderComponent.class);
+        entity.getEvents().addListener("spawnStart", this::animateSpawn);
+        entity.getEvents().addListener("wanderLeft", this::animateWanderLeft);
+        entity.getEvents().addListener("wanderRight", this::animateWanderRight);
+        entity.getEvents().addListener("chaseLeft", this::animateChaseLeft);
+        entity.getEvents().addListener("chaseRight", this::animateChaseRight);
+    }
+
+    private void animateSpawn() {
+        animator.startAnimation("spawn");
+    }
+
+    private void animateWanderLeft() {
+        animator.setFlipX(true);
+        animator.startAnimation("wander");
+    }
+
+    private void animateWanderRight() {
+        animator.setFlipX(false);
+        animator.startAnimation("wander");
+    }
+
+    private void animateChaseLeft() {
+        animator.setFlipX(true);
+        animator.startAnimation("chase");
+    }
+
+    private void animateChaseRight() {
+        animator.setFlipX(false);
+        animator.startAnimation("chase");
+    }
+}
+```
+
+### Used in `EnemyFactory` class
+
+```java
+public static Entity createJoey(Entity target) {
+    Entity joey = createBaseEnemy(target, EnemyType.JOEY);
+    BaseEnemyEntityConfig config = configs.joey;
+    joey.setEnemyType(Entity.EnemyType.JOEY);
+
+    AnimationRenderComponent animator =
+            new AnimationRenderComponent(
+                    ServiceLocator.getResourceService().getAsset(config.getSpritePath(), TextureAtlas.class));
+    animator.addAnimation("wander", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("chase", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("spawn", 1.0f, Animation.PlayMode.NORMAL);
+
+    joey.addComponent(animator)
+        .addComponent(new JoeyAnimationController());
+
+    joey.getComponent(AnimationRenderComponent.class).scaleEntity();
+
+    return joey;
+  }
+```
+
+
 # Testing Plan
 
 # UML Diagram
