@@ -1,7 +1,7 @@
 # Overview
 A special move used in combat by Leviathan Boss, which extends from the `SpecialMove` abstract class (covered in [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves))
 
-The special move inflicts the player with debuffs `BLEEDING` (loses health at the end of each turn) and `CONFUSION` (causes the player to use a random move), and also buffs Kanga's strength and defense attributes.
+The special move inflicts the player with ...
 
 # Implementation
 ## `SpecialWaterMove` - special move unique to Leviathan
