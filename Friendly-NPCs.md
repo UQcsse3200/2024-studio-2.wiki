@@ -150,7 +150,7 @@ There were some additional non specific entity tests as seen below:
    - **Verifies**: Ending dialogue hides the current overlay.
 
 ## UML Diagram ## 
-![v2-NPCFactory-and-Configs-and-ServiceLocator-UML](https://github.com/user-attachments/assets/ce72e1f4-353f-4474-a0eb-735ecdcc4b9f)
+![NPCConfig_and_Factory_Design](https://github.com/user-attachments/assets/88e86ebb-f3bf-4837-b43a-2b8cb6ee2d93)
 
 ***
 
@@ -247,9 +247,14 @@ There were some additional non specific entity tests as seen below:
     * `BaseFriendlyEntityConfig eagle`: Configuration for Eagle NPC.
     * `BaseFriendlyEntityConfig snake`: Configuration for Snake NPC.
     * `BaseFriendlyEntityConfig magpie`: Configuration for Magpie NPC.
+    * `BaseFriendlyEntityConfig friendlyChicken`: Configuration for Chicken NPC.
+    * `BaseFriendlyEntityConfig friendlyFrog`: Configuration for Frog NPC.
+    * `BaseFriendlyEntityConfig friendlyMonkey`: Configuration for Monkey NPC.
+    * `BaseFriendlyEntityConfig friendlyBear`: Configuration for Bear NPC.
     * `BaseEnemyEntityConfig chicken`: Configuration for Chicken NPC.
     * `BaseEnemyEntityConfig frog`: Configuration for Frog NPC.
     * `BaseEnemyEntityConfig monkey`: Configuration for Monkey NPC.
+    * `BaseEnemyEntityConfig bear`: Configuration for Bear NPC.
     * `BaseEnemyEntityConfig kangarooBoss`: Configuration for Kangaroo Boss NPC.
 ### Class `NPCFactory`:
 - #### Attributes:
@@ -262,6 +267,10 @@ There were some additional non specific entity tests as seen below:
     * `createEagle(Entity target, List<Entity> enemies)`: Creates an Eagle NPC.
     * `createSnake(Entity target, List<Entity> enemies)`: Creates a Snake NPC.
     * `createMagpie(Entity target, List<Entity> enemies)`: Creates a Magpie NPC.
+    * `createChicken(Entity target, List<Entity> enemies)`: Creates a Chicken NPC.
+    * `createFrog(Entity target, List<Entity> enemies)`: Creates an Frog NPC.
+    * `createMonkey(Entity target, List<Entity> enemies)`: Creates a Monkey NPC.
+    * `createBear(Entity target, List<Entity> enemies)`: Creates a Bear NPC.
     * `createFriendlyNPC(Entity target, List<Entity> enemies, BaseFriendlyEntityConfig config)`: Creates a friendly NPC with specified configuration.
     * `createFriendlyBaseNPC(Entity target, List<Entity> enemies)`: Creates a base friendly NPC.
     * `initiateDialogue(String[] animalSoundPaths, String[] hintText)`: Initiates a dialogue with the NPC.
@@ -362,26 +371,54 @@ This diagram illustrates the clear separation between configuration data and the
 This diagram provides a comprehensive view of the components involved in managing dialogues and item interactions within the game. It clearly delineates responsibilities and interactions between classes, aiding in understanding and extending the system.
 
 ***
-![Entity-Conversion-and-NPC-Configs](https://github.com/user-attachments/assets/21437a4c-0e79-422f-a8eb-ff521a33eec6)
+![EntityConversion_ForestGameArea](https://github.com/user-attachments/assets/ac7625d8-cb1d-4c33-bcaf-5587c5dae826)
 
-### UML Diagram: EntityConverter
 
-### Class `EntityConverter`:
+### UML Diagram: Entity Conversion in ForestGameArea
+
+### Class `ForestGameArea`:
 - **Attributes:**
-  - `configs`: Static instance of `NPCConfigs` loaded from `configs/NPCs.json`.
+  - No explicit attributes are shown in this partial diagram, but the class relies on external utility classes like `RandomUtils` and `Vector2` to handle game logic.
 
 - **Methods:**
-  - `convertToFriendly(Entity enemy, Entity player, List<Entity> enemies)`: Converts an enemy entity into a friendly NPC. Updates its animation, AI behaviour, components, and adds event triggers.
-  - `determineConfig(AnimationRenderComponent animator)`: Determines the `BaseEntityConfig` based on the entity's current animation.
-  - `removeEnemyComponents(Entity enemy)`: Removes enemy-specific components from the entity.
-  - `updateAIBehaviour(Entity enemy, Entity player, List<Entity> enemies)`: Updates the AI behaviour of the entity to reflect friendly behaviour.
-  - `updateAnimation(AnimationRenderComponent animator, BaseEntityConfig config)`: Updates the entity's animation to reflect its new friendly state.
-  - `updateComponents(Entity enemy, BaseEntityConfig config)`: Adds or updates components for the entity based on its new friendly configuration.
-  - `adjustMovementSpeed(Entity enemy)`: Adjusts the movement speed of the entity.
-  - `addEventTriggers(Entity entity, BaseEntityConfig config)`: Adds event triggers for dialogue initiation and termination based on the entity's configuration.
-  - `getHintText(BaseEntityConfig config)`: Retrieves hint text based on the entity's configuration.
+  - `spawnConvertedNPCs(Entity defeatedEnemy)`: Spawns NPCs that have been converted after defeating an enemy.
+  - `calculateSpawnPosition(Entity entity)`: Calculates a random spawn position for an entity within the game area.
+  - `spawnEntityAtVector(Entity entity, Vector2 pos)`: Spawns the provided entity at the given `Vector2` position.
+  - `loadAssets()`: Loads game assets, such as textures and sounds.
+  - `logger.warn()`: Logs warning messages.
+  - `logger.info()`: Logs informational messages.
+
+### Class `NPCFactory`:
+- **Methods:**
+  - `createChicken(Entity player, List<Entity> enemies)`: Creates a chicken NPC in relation to the player and enemies.
+  - `createFrog(Entity player, List<Entity> enemies)`: Creates a frog NPC in relation to the player and enemies.
+  - `createMonkey(Entity player, List<Entity> enemies)`: Creates a monkey NPC in relation to the player and enemies.
+  - `createBear(Entity player, List<Entity> enemies)`: Creates a bear NPC in relation to the player and enemies.
+
+### Class `Entity`:
+- **Methods:**
+  - `getPosition()`: Retrieves the current position of the entity as a `Vector2`.
+  - `getEnemyType()`: Returns a string indicating the type of enemy the entity represents.
+  - `getEvents()`: Retrieves the event handler for the entity.
+
+### Class `Vector2`:
+- **Attributes:**
+  - `x`: The x-coordinate of the position.
+  - `y`: The y-coordinate of the position.
+
+- **Methods:**
+  - `Vector2(float x, float y)`: Constructor to initialize a new `Vector2` with x and y coordinates.
+
+### Class `RandomUtils`:
+- **Methods:**
+  - `random(GridPoint2 minPos, GridPoint2 maxPos)`: Generates a random position between the specified minimum and maximum grid points.
 
 ### Relationships:
-- **`EntityConverter`** uses **`NPCConfigs`** to access various NPC configurations.
-- **`EntityConverter`** modifies **`Entity`** instances by changing their components and behaviour.
-- **`EntityConverter`** utilises **`NPCFactory`** for initiating dialogues based on the entity’s configuration.
+- **`ForestGameArea`** calls **`NPCFactory`** to create new NPCs such as chickens, frogs, monkeys, and bears.
+- **`ForestGameArea`** uses **`Entity`** to interact with the entities in the game and obtain their position via `getPosition()`.
+- **`ForestGameArea`** uses **`Vector2`** to handle the positions of NPCs.
+- **`ForestGameArea`** utilizes **`RandomUtils`** to generate random spawn positions within a specific range.
+- **`Entity`** interacts with **`Vector2`** to retrieve its positional data.
+
+> **Note**: This diagram provides a partial view of the `ForestGameArea` class and its associated relationships. The full class contains additional attributes and methods not covered in this diagram.
+
