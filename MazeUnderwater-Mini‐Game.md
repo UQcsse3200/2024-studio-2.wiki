@@ -99,6 +99,23 @@ Damage (Angler Fish, Jellyfish): The Angler Fish deals significant damage (20 po
 - **End Game Screen:**
    - After the fish successfully exits the maze, the game will display an end-game screen showing the player’s score, collected medals, and the two options to retry or exit to the Main game screen.
 
+### Lighting Design Decisions
+- A limited sight radius was chosen as it fit the theme of a dark underwater labyrinth while also leading to more tense gameplay.
+- The angler lighting was made to change colour from green -> yellow -> red-orange -> red as more fish eggs were collected and the difficulty of the game increased. This colour scheme was chosen as green is a colour typically associated with safety whereas red is typically associated with danger. This gives a clear visual indication of difficulty to the player and leads to more tense gameplay.
+- Small blue and green lights were added to the jellyfish as this fits the underwater aesthetic
+- A white flickering light appears when the eel is charged with electricity or when it electrocutes the player. This was added to create more juice for the eel.
+
+### Difficulty Testing
+The game progressively gets harder as more fish eggs are collected. This makes the difficulty margin between the medal cutoffs more substantial.
+Our team used four methods to increase the difficulty throughout the game. These were:
+- Increase number of enemies
+- Increase speed of enemies
+- Dim lighting of player
+- Dim lighting of enemies
+
+To fine-tune the rate of difficulty increase, user-testing was conducted to get an estimate of how many tries it took player to reach each of the medal cutoffs. Our ideal targets were: a Bronze medal should be achievable in 1-3 tries. A Silver medal should take 3-8 tries. Gold was made to be difficult for testers who played the minigame a lot.
+
+
 ### Wireframes
 
 
