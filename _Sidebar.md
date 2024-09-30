@@ -70,7 +70,12 @@
 
 [Settings](Settings)
 
-[MiniGames](MiniGames)
+<details>
+ <summary>Mini-Games</summary>
+  * [Snake](Snake-Mini‐Game)
+  * [Birdie Dash](BirdieDash-MiniGame)
+  * [Underwater Maze](MazeUnderwater-Mini‐Game)
+</details>
 
 ## Troubleshooting
 
