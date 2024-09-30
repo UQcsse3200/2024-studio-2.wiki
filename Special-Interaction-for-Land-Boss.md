@@ -100,7 +100,10 @@ public class KangaJoeyTask extends DefaultTask implements PriorityTask {
 }
 ```
 
-## Usage - attached to aiComponent, which is then added to the Entity
+## Usage in `BossFactory` class in `createBossNPC()` method
+
+Attach the 'KangaJoeyTask' task to an AITaskComponent for Kanga boss, which is then added to its Entity
+
 ```java
 AITaskComponent aiComponent = new AITaskComponent();
 
@@ -110,6 +113,71 @@ if (type == Entity.EnemyType.KANGAROO) {
 }
 
 Entity npc = new Entity().addComponent(aiComponent);
+```
+
+## In `ForestGameArea` class, add listener to the boss entity to listen to the event to spawn joey
+
+```java
+  private void spawnKangarooBoss() {
+      if (!kangarooBossSpawned) {
+          Entity kangarooBoss = BossFactory.createKangaBossEntity(player);
+          kangarooBoss.getEvents().addListener("spawnJoey", this::spawnJoeyEnemy);
+          spawnEntityOnMap(kangarooBoss);
+          enemies.add(kangarooBoss);
+          kangarooBossSpawned = true;
+      }
+  }
+
+  private void spawnJoeyEnemy(Entity kanga) {
+    if (kanga != null) {
+      Entity joey = EnemyFactory.createJoey(player);
+
+      Vector2 kangarooBossPos = kanga.getPosition();
+
+      // Define the area around the Kangaroo boss where the Joey can be spawned
+      GridPoint2 minPos = new GridPoint2((int) kangarooBossPos.x - 2, (int) kangarooBossPos.y - 2);
+      GridPoint2 maxPos = new GridPoint2((int) kangarooBossPos.x + 2, (int) kangarooBossPos.y + 2);
+
+      GridPoint2 spawnPos = RandomUtils.random(minPos, maxPos);
+
+      spawnEntityAt(joey, spawnPos, true, false);
+      enemies.add(joey);
+    }
+  }
+```
+
+## where the Joey enemy is created in the `EnemyFactory` class
+
+```java
+  /**
+   * Creates a joey enemy.
+   *
+   * @param target entity to chase (player in most cases, but does not have to be)
+   * @return enemy joey entity
+   */
+  public static Entity createJoey(Entity target) {
+    Entity joey = createBaseEnemy(target, EnemyType.JOEY);
+    BaseEnemyEntityConfig config = configs.joey;
+    joey.setEnemyType(Entity.EnemyType.JOEY);
+
+    AnimationRenderComponent animator =
+            new AnimationRenderComponent(
+                    ServiceLocator.getResourceService().getAsset(config.getSpritePath(), TextureAtlas.class));
+    animator.addAnimation("wander", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("chase", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("spawn", 1.0f, Animation.PlayMode.NORMAL);
+
+    joey
+            .addComponent(new CombatStatsComponent(config.getHealth(), config.getHunger(), config.getBaseAttack(), config.getDefense(), config.getSpeed(), config.getExperience(), 100, false, false))
+            .addComponent(new CombatMoveComponent(moveSet))
+            .addComponent(animator)
+            .addComponent(new JoeyAnimationController());
+
+    joey.getComponent(AnimationRenderComponent.class).scaleEntity();
+    joey.getComponent(PhysicsMovementComponent.class).changeMaxSpeed(new Vector2(config.getSpeed(), config.getSpeed()));
+
+    return joey;
+  }
 ```
 
 # Testing Plan
