@@ -106,4 +106,4 @@ Damage (Angler Fish, Jellyfish): The Angler Fish deals significant damage (20 po
 
 
 ### Sequence Diagram 
-
+<img width="1341" alt="Screenshot 2024-09-30 at 12 36 06 PM" src="https://github.com/user-attachments/assets/01a3a9bc-6a4a-485b-8ec4-f7757cf5a927">
