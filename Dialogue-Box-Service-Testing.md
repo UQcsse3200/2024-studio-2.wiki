@@ -74,6 +74,28 @@ Related to this there is the left and right arrow control of the dialogue box hi
 - **Checks**: 
   - Returns `false`, indicating input is ignored.
 
+Furthermore, entities that are interacting with the player will have an outline. The following tests check for the correct implementation and functionality.
+1. **`shouldReturnCorrectVisibilityBoolean()`**: 
+- **Checks**: 
+  - Returns false when overlay is not visible and true when it is.
+2. **`shouldHighlightEntitySprite()`**: 
+- **Checks**: 
+  - The current NPC has the correct animator "selected" which has the outline.
+  - The hints are updated correctly
+3. **`shouldUnhighlightEntitySprite()`**: 
+- **Checks**: 
+  - The current NPC has the correct animator "float" which does not have the outline as it is no longer interacting with the player.
+4. **`shouldNotStartFloatAnimationIfNoPreviousEntity()`**: 
+- **Checks**: 
+  - The current NPC remains selected and outlined as the text is updated.
+5. **`shouldUnhighlightEntitySpriteAndHighlightNewEntity()`**: 
+- **Checks**: 
+  - The interaction when a player stops interacting with one NPC and interacts with another.
+  - This ensures that the old NPC is unselected and the new NPC is selected.
+6. **`shouldStartAnimationWhenAnimatorIsNotNull()`**: 
+- **Checks**: 
+  - The NPC is highlighted when interacting with player.
+
 Additionally, testing UI and resizing of elements present a large challenge hence the resizing methods inside the DialogueBoxService and DialogueBox were visually tested. Such methods include: DialogueBoxService::resizeElements and DialogueBox::resizeElements. To see this please see the video below: 
 
 [![CSSE3200 Screen Resizing Visual Test](https://github.com/user-attachments/assets/8df2e96e-fc72-4aab-ae7d-1b06d755e2f7)](https://youtu.be/k2hU3qXwdGE "CSSE3200 Screen Resizing Visual Test")
