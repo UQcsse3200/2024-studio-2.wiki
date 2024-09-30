@@ -169,9 +169,9 @@ public class LeviathanTask extends DefaultTask implements PriorityTask {
 
 ```
 
-## Usage in `BossFactory` in `createBossNPC()`
+## Usage in `BossFactory` class in `createBossNPC()` method
 
-Attach the Task to aiComponent, which is then added to the Entity
+Attach the 'LeviathanTask' task to an AITaskComponent for Leviathan boss, which is then added to its Entity
 
 ```java
 AITaskComponent aiComponent = new AITaskComponent();
@@ -181,6 +181,62 @@ if (type == Entity.EnemyType.WATER_BOSS) {
 }
 
 Entity npc = new Entity().addComponent(aiComponent);
+```
+
+
+## In `ForestGameArea` class, add listener to the boss entity to listen to the event to spawn joey
+
+```java
+  private void spawnWaterBoss() {
+    if (!waterBossSpawned) {
+      Entity waterBoss = BossFactory.createWaterBossEntity(player);
+      waterBoss.getEvents().addListener("spawnWaterSpiral", this::spawnWaterSpiral);
+      spawnEntityOnMap(waterBoss);
+      enemies.add(waterBoss);
+      waterBossSpawned = true;
+    }
+  }
+
+  private void spawnWaterSpiral(Entity boss) {
+    if (boss != null) {
+      Entity waterSpiral = ProjectileFactory.createWaterSpiral(player);
+
+      float posX = (boss.getPosition().x - player.getPosition().x) > 0 ? -1 : 1;
+      float posY = (boss.getPosition().y - player.getPosition().y) > 0 ? 1 : -1;
+
+      Vector2 pos = new Vector2(boss.getPosition().x + posX, boss.getPosition().y + posY);
+
+      spawnEntityAtVector(waterSpiral, pos);
+    }
+  }
+```
+
+## where the Water Spiral is created in the `ProjectileFactory` class
+
+```java
+  public static Entity createWaterSpiral(Entity target) {
+    Entity waterSpiral = createBaseProjectile(target);
+    BaseEnemyEntityConfig config = configs.waterSpiral;
+
+    AITaskComponent aiTaskComponent = new AITaskComponent();
+    aiTaskComponent.addTask(new ProjectileMovementTask(target, 10));
+
+    waterSpiral.addComponent(aiTaskComponent);
+
+    TextureAtlas waterSpiralAtlas = ServiceLocator.getResourceService().getAsset(config.getSpritePath(), TextureAtlas.class);
+
+    AnimationRenderComponent animator = new AnimationRenderComponent(waterSpiralAtlas);
+    animator.addAnimation("waterSpiral", 0.1f, Animation.PlayMode.LOOP);
+
+    waterSpiral
+            .addComponent(animator)
+            .addComponent(new WaterSpiralAnimationController());
+    waterSpiral.setScale(3.0f, 3.0f);
+
+    waterSpiral.getComponent(PhysicsMovementComponent.class).changeMaxSpeed(new Vector2(config.getSpeed(), config.getSpeed()));
+
+    return waterSpiral;
+  }
 ```
 
 
