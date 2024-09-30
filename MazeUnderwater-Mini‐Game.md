@@ -113,7 +113,7 @@ Pause (Enemies): When the enemies run into the player, they are stunned from a b
 
 ### Difficulty Testing
 The game progressively gets harder as more fish eggs are collected. This makes the difficulty margin between the medal cutoffs more substantial.
-Our team used four methods to increase the difficulty throughout the game. These were:
+Four methods were employed to increase the difficulty throughout the game. These were:
 - Increase number of enemies
 - Increase speed of enemies
 - Dim lighting of player
