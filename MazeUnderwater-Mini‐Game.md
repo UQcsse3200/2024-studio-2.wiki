@@ -107,9 +107,22 @@ Pause (Enemies): When the enemies run into the player, they are stunned from a b
 
 ### Lighting Design Decisions
 - A limited sight radius was chosen as it fit the theme of a dark underwater labyrinth while also leading to more tense gameplay.
+
 - The angler lighting was made to change colour from green -> yellow -> red-orange -> red as more fish eggs were collected and the difficulty of the game increased. This colour scheme was chosen as green is a colour typically associated with safety whereas red is typically associated with danger. This gives a clear visual indication of difficulty to the player and leads to more tense gameplay.
+
+<img width="310" alt="Screenshot 2024-10-01 at 11 18 47 AM" src="https://github.com/user-attachments/assets/a8d786c0-9423-48f2-b0f2-5e43b85238c2">
+
+<img width="202" alt="Screenshot 2024-10-01 at 11 18 38 AM" src="https://github.com/user-attachments/assets/68a64f99-abe1-4d86-99b1-5371e9e6cf57">
+
 - Small blue and green lights were added to the jellyfish as this fits the underwater aesthetic
+
+<img width="228" alt="Screenshot 2024-10-01 at 11 19 42 AM" src="https://github.com/user-attachments/assets/043ba61c-4d55-404a-a7b3-63ba84bd8140">
+
 - A white flickering light appears when the eel is charged with electricity or when it electrocutes the player. This was added to create more juice for the eel.
+
+<img width="387" alt="Screenshot 2024-10-01 at 11 23 07 AM" src="https://github.com/user-attachments/assets/9300c3e3-8dc9-4db5-96c1-7626fa63b93b">
+
+<img width="224" alt="Screenshot 2024-10-01 at 11 23 58 AM" src="https://github.com/user-attachments/assets/b29ca2ff-3db7-41d7-aead-c005eae67106">
 
 ### Difficulty Testing
 The game progressively gets harder as more fish eggs are collected. This makes the difficulty margin between the medal cutoffs more substantial.
@@ -120,7 +133,6 @@ Four methods were employed to increase the difficulty throughout the game. These
 - Dim lighting of enemies
 
 To fine-tune the rate of difficulty increase, user-testing was conducted to get an estimate of how many tries it took players to reach each of the medal cutoffs. Our ideal targets were: a Bronze medal should be achievable in 1-3 tries. A Silver medal should take 3-8 tries. Gold was made to be difficult for testers who played the minigame a lot.
-
 
 ### Wireframes
 <img width="396" alt="Screenshot 2024-10-01 at 11 02 09 AM" src="https://github.com/user-attachments/assets/61b14d6f-9c31-4c67-bd44-5becd4b77e15">
