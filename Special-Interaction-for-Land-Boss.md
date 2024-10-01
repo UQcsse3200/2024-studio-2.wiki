@@ -182,4 +182,8 @@ Entity npc = new Entity().addComponent(aiComponent);
 
 # Testing Plan
 
+## Visual Testing - https://youtu.be/yU9CXT3zjS0
+
+https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
+
 # UML Diagram
