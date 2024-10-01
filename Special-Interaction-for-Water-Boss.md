@@ -246,3 +246,5 @@ Entity npc = new Entity().addComponent(aiComponent);
 https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
 
 # UML Diagram
+![leviathan](https://github.com/user-attachments/assets/1958b8a5-8672-46d9-a05b-6ba604b6f1b6)
+
