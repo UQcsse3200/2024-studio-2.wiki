@@ -218,4 +218,5 @@ class SpecialKangaMoveTest {
 
 
 # UML Diagram
-![UML - SpecialkangaMove](https://github.com/user-attachments/assets/85d94135-07a2-4892-adc7-6c412bc07986)
+
+![special kanga move](https://github.com/user-attachments/assets/8155d5fe-b89b-46dc-bec4-893fa2cec82a)
