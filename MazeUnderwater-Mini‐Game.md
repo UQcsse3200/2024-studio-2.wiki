@@ -108,6 +108,8 @@ Pause (Enemies): When the enemies run into the player, they are stunned from a b
 ### Lighting Design Decisions
 - A limited sight radius was chosen as it fit the theme of a dark underwater labyrinth while also leading to more tense gameplay.
 
+<img width="539" alt="Screenshot 2024-10-01 at 11 27 22 AM" src="https://github.com/user-attachments/assets/99291889-0270-470a-8de4-522f831abc05">
+
 - The angler lighting was made to change colour from green -> yellow -> red-orange -> red as more fish eggs were collected and the difficulty of the game increased. This colour scheme was chosen as green is a colour typically associated with safety whereas red is typically associated with danger. This gives a clear visual indication of difficulty to the player and leads to more tense gameplay.
 
 <img width="310" alt="Screenshot 2024-10-01 at 11 18 47 AM" src="https://github.com/user-attachments/assets/a8d786c0-9423-48f2-b0f2-5e43b85238c2">
