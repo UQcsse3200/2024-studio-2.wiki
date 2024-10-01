@@ -139,7 +139,7 @@ Gold Screen: If the player collects 16 or more fish eggs, corresponding to a Gol
 
 - Small blue and green lights were added to the jellyfish as this fits the underwater aesthetic
 
-<img width="621" alt="Screenshot 2024-10-01 at 2 33 31 PM" src="https://github.com/user-attachments/assets/f4440a02-81c0-45ef-811d-7eb2ed78ba38">
+<img width="288" alt="Screenshot 2024-10-01 at 2 55 56 PM" src="https://github.com/user-attachments/assets/2014a2de-2f91-463c-babd-f3be7ad82b49">
 
 - A white flickering light appears when the eel is charged with electricity or when it electrocutes the player. This was added to create more juice for the eel.
 
