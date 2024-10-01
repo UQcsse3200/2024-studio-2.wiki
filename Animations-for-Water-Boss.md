@@ -132,3 +132,5 @@ public static Entity createWaterSpiral(Entity target) {
 https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
 
 # UML Diagram
+
+![waterAnimation](https://github.com/user-attachments/assets/27748513-90a0-4f7e-8631-de394c75dc68)
