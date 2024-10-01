@@ -124,7 +124,11 @@ Bronze Screen: If the player collects 8 or more but fewer than 12 fish eggs, cor
 
 Silver Screen: If the player collects 12 or more fish eggs, corresponding to a Silver Medal.
 
+<img width="1281" alt="Screenshot 2024-10-01 at 3 05 24 PM" src="https://github.com/user-attachments/assets/51bb9d89-37be-4291-8bde-8e709fd744c2">
+
 Gold Screen: If the player collects 16 or more fish eggs, corresponding to a Gold Medal.
+
+<img width="1275" alt="Screenshot 2024-10-01 at 3 04 04 PM" src="https://github.com/user-attachments/assets/b09995ce-da22-4915-90d9-a4165584006f">
 
 ### Lighting Design Decisions
 - A limited sight radius was chosen as it fit the theme of a dark underwater labyrinth while also leading to more tense gameplay.
