@@ -123,7 +123,7 @@ To fine-tune the rate of difficulty increase, user-testing was conducted to get 
 
 
 ### Wireframes
-
+<img width="396" alt="Screenshot 2024-10-01 at 11 02 09 AM" src="https://github.com/user-attachments/assets/61b14d6f-9c31-4c67-bd44-5becd4b77e15">
 
 ### UML Diagrams 
 
