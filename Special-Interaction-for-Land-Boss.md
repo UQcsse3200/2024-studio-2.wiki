@@ -187,3 +187,5 @@ Entity npc = new Entity().addComponent(aiComponent);
 https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
 
 # UML Diagram
+
+![kanga joey task](https://github.com/user-attachments/assets/bcdf4394-4810-4e98-9338-6addb06246e6)
