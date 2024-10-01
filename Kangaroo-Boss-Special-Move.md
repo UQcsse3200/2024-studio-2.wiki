@@ -120,17 +120,6 @@ public class SpecialKangaMove extends SpecialMove {
 
 ### `SpecialKangaMoveTest`
 ```java
-package com.csse3200.game.components.combat.move;
-
-import com.csse3200.game.components.CombatStatsComponent;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-import org.mockito.ArgumentCaptor;
-import org.mockito.Mockito;
-
-import static org.mockito.Mockito.*;
-import static org.junit.jupiter.api.Assertions.*;
-
 /**
  * Unit tests for the SpecialKangaMove class.
  * These tests use Mockito to mock the behaviour of dependent components (e.g., CombatStatsComponent).
