@@ -3,7 +3,7 @@ The SpecialWaterMove is a special move used in combat by the Water Boss (Leviath
 
 This move applies at random one of the two status effects to the player:
 - **CONFUSION**: The player executes a random move.
-- **POISONED**: The player loses health at the end of each turn.
+- **POISONED**: Lasts 2 turns. Sleep will restore stamina but not health. The Player's stamina is also decreased by 30% before each affected turn.
 
 In addition to debuffing the player, the move also buffs Leviathan's strength and defense.
 
@@ -218,4 +218,5 @@ class SpecialWaterMoveTest {
 
 
 # UML Diagram
+![special water move](https://github.com/user-attachments/assets/a264fe7f-1012-4faf-9d4e-4e7e00bb0c1d)
 
