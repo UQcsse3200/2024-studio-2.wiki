@@ -80,6 +80,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Test cases : Slides (Help Menu)](https://github.com/UQcsse3200/2024-studio-2/wiki/Test-Cases:-Slides-(Help-Menu))
   * [Buttons : Main Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Buttons-Main-Screen-%E2%80%90-Skins)
   * [UI : Start Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Start-Screen-UI)
+  * [Interactive animal on mainmenu](https://github.com/UQcsse3200/2024-studio-2/wiki/Interactive-animal-(Main-Menu))
 
 
 * ## Combat
