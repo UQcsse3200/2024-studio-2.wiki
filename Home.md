@@ -97,7 +97,6 @@ Welcome to the 2024-studio-2 wiki!
     * [Quick-Time Events](https://github.com/UQcsse3200/2024-studio-2/wiki/Quick%E2%80%90Time-Events)
 
 * ## Mini-Games
-  * [MiniGameMenuScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGameMenuScreen)
   * [Mini-Game Menu Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGame-Menu-Screen)
   * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
   * [Mini-game Integration](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-Integration)
@@ -109,16 +108,6 @@ Welcome to the 2024-studio-2 wiki!
     * [UnderWater Mini-Game Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-for-MazeUnderwater-Mini%E2%80%90Game)
   * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
     * [Snake Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plans)
-    * Key classes
-      * [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen)
-      * [EndSnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/EndSnakeScreen)
-      * [Apple Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food))
-      * [Snake Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component)
-      * [Snake Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game)
-      * [Snake Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid)
-      * [Direction Enum](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum)
-      * [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid)
-      * [Grid-cell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell)
 
 * ## Final Boss
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
