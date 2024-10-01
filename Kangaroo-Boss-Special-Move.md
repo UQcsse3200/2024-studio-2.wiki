@@ -3,7 +3,7 @@ The SpecialKangaMove is a special move used in combat by the Kanga Boss, extendi
 
 This move applies at random one of the two status effects to the player:
 - **CONFUSION**: The player executes a random move.
-- **BLEEDING**: The player loses health at the end of each turn.
+- **BLEEDING**: Lasts 3 turns. Guard will block only 30% of incoming damage instead of 50%. The player's health and stamina are also decreased by 9% (Turn 1 of Bleeding), 6% (Turn 2), then 3% (Turn 3) before each affected turn.
 
 In addition to debuffing the player, the move also buffs Kanga’s strength and defense.
 
