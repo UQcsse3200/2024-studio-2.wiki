@@ -96,14 +96,35 @@ Stun (Electric Eel): When the player is hit by an Electric Eel, the fish is brie
 
 Pause (Enemies): When the enemies run into the player, they are stunned from a brief period. This prevents the player being hit repeatedly and dying instantly.
 
-### End Game and Score:
+### Scoring and Medals System
+In MazeUnderwater, the scoring and medal system is based on the number of fish eggs collected by the player. The more fish eggs the player collects, the higher the medal they earn at the end of the game. The game ends once all fish eggs are collected or the player loses all health (out of 100). This system motivates players to explore the maze and strategically collect as many eggs as possible while avoiding enemies.
 
-- The game ends once all fish eggs are collected or the player loses all health (out of 100).
 - A score is calculated based on the number of eggs collected.
 - A scoreboard displays the player’s performance and awards a medal based on the number of eggs collected.
 
-- **End Game Screen:**
-   - After the fish successfully exits the maze, the game will display an end-game screen showing the player’s score, collected medals, and the two options to retry or exit to the Main game screen.
+Medal Criteria:
+
+Bronze Medal: Collect 8 fish eggs.
+Silver Medal: Collect 12 fish eggs.
+Gold Medal: Collect 16 or more fish eggs.
+
+<img width="313" alt="Screenshot 2024-10-01 at 2 32 14 PM" src="https://github.com/user-attachments/assets/47f270d6-3acf-42ee-925e-a2eb15db26a4">
+
+### End Game Screen and the change of Screen Colour:
+
+After the fish successfully exits the maze, the game will display an end-game screen showing the player’s score, collected medals, and the two options to retry or exit to the Main game screen, also the game's screen colour will change to reflect the player's performance:
+
+Green Screen: If the player collects fewer than 8 fish eggs (no medal earned).
+
+<img width="1272" alt="Screenshot 2024-10-01 at 2 32 04 PM" src="https://github.com/user-attachments/assets/c1e037cf-661e-4951-9348-b845285f0d07">
+
+Bronze Screen: If the player collects 8 or more but fewer than 12 fish eggs, corresponding to a Bronze Medal.
+
+<img width="1283" alt="Screenshot 2024-10-01 at 2 37 24 PM" src="https://github.com/user-attachments/assets/d2916626-cb00-4d4c-9e9c-79a1c05da684">
+
+Silver Screen: If the player collects 12 or more fish eggs, corresponding to a Silver Medal.
+
+Gold Screen: If the player collects 16 or more fish eggs, corresponding to a Gold Medal.
 
 ### Lighting Design Decisions
 - A limited sight radius was chosen as it fit the theme of a dark underwater labyrinth while also leading to more tense gameplay.
@@ -118,7 +139,7 @@ Pause (Enemies): When the enemies run into the player, they are stunned from a b
 
 - Small blue and green lights were added to the jellyfish as this fits the underwater aesthetic
 
-<img width="228" alt="Screenshot 2024-10-01 at 11 19 42 AM" src="https://github.com/user-attachments/assets/043ba61c-4d55-404a-a7b3-63ba84bd8140">
+<img width="621" alt="Screenshot 2024-10-01 at 2 33 31 PM" src="https://github.com/user-attachments/assets/f4440a02-81c0-45ef-811d-7eb2ed78ba38">
 
 - A white flickering light appears when the eel is charged with electricity or when it electrocutes the player. This was added to create more juice for the eel.
 
