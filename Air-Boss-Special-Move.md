@@ -3,7 +3,7 @@ The SpecialAirMove is a special move used in combat by the Air Boss (Griffin), e
 
 This move applies at random one of the two status effects to the player:
 - **CONFUSION**: The player executes a random move.
-- **SHOCKED**: The player loses health at the end of each turn.
+- **SHOCKED**: Lasts 3 turns. Attacks are debuffed by 30%. The player's health is also decreased by 15% before each affected turn.
 
 In addition to debuffing the player, the move also buffs Griffin's strength and defense.
 
@@ -213,3 +213,4 @@ class SpecialAirMoveTest {
 
 
 # UML Diagram
+![special air move](https://github.com/user-attachments/assets/6429bb1f-c1b3-4101-9778-ea45f27315c5)
