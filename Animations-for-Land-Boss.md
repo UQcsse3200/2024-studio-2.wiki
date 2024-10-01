@@ -153,3 +153,5 @@ public static Entity createJoey(Entity target) {
 https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
 
 # UML Diagram
+
+![kangaAnimation](https://github.com/user-attachments/assets/003b1fbe-ee12-4bd6-8d0a-b3f843a1566c)
