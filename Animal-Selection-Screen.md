@@ -101,8 +101,12 @@ For Sprint 2, new additions Animal Screen Kingdom have been made corresponding t
 [AnimalSelectionDisplay-for-Land,-Water,-and-Air](https://github.com/UQcsse3200/2024-studio-2/wiki/AnimalSelectionDisplay-for-Land,-Water,-and-Air)
 
 ## Responsive Design Images
+
+###Before
+![PHOTO-2024-09-11-09-04-26](https://github.com/user-attachments/assets/bce9aef8-84f5-49cf-88bf-55eddc06b190)
+
+###After 
 ![Screenshot 2024-10-03 at 2 21 22 AM](https://github.com/user-attachments/assets/f8c178b6-0dda-4498-80d8-4010ebbba5ae)
-![Screenshot 2024-10-03 at 2 21 30 AM](https://github.com/user-attachments/assets/38a25a8e-89ab-4253-aed5-20798843e233)
 
 
 
