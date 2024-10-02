@@ -102,10 +102,11 @@ For Sprint 2, new additions Animal Screen Kingdom have been made corresponding t
 
 ## Responsive Design Images
 
-###Before
+### Before
 ![PHOTO-2024-09-11-09-04-26](https://github.com/user-attachments/assets/bce9aef8-84f5-49cf-88bf-55eddc06b190)
 
-###After 
+### After
+
 ![Screenshot 2024-10-03 at 2 21 22 AM](https://github.com/user-attachments/assets/f8c178b6-0dda-4498-80d8-4010ebbba5ae)
 
 
