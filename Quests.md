@@ -242,8 +242,9 @@ This package contains all the classes for quests in the game.
 * `isAchievement` True if quest achievement has been unlocked.
 * `isSecretQuest` True if the quest is hidden (possible xp and levels).
 * `isActive` True if quest is active (not completed or failed).
-* `questDialogue`questDialogue is a dict that relatesDialogueKey(String npcName, Integer ProgressionLevel) to a dialogue map relevant to the npc
+* `questDialogue`questDialogue is a listo that relatesDialogueKey(String npcName, Integer ProgressionLevel) to a dialogue map relevant to the npc
 * `taskCompletionTriggers` Triggers for task completion. 
+
 
 **Methods:**
 
