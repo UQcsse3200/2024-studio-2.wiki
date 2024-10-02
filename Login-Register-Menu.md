@@ -95,9 +95,51 @@ private void updateUI() {
 
 # 4. Functionality Implementation:
 ## 4.1 PlayFab
+PlayFab will handle backend services for the Login/Register system. This includes user authentication, data storage, and account management. The integration will allow the application to store and retrieve user credentials securely.
 ## 4.2 PlayFab SDK Implementation
-## 4.3 Login Methods
-## 4.4 Register Methods
+Using the PlayFab Client SDK, we will implement methods to register and log in users. The SDK provides a straightforward interface to communicate with PlayFab’s backend, handling tasks like account creation, password resets, and guest login (in development).
+https://github.com/PlayFab/JavaSDK/tree/master/PlayFabSDK
+## 4.3 Register Method
+```Java
+public static Response registerUser(String username, String email, String password) {
+        RegisterPlayFabUserRequest request = new RegisterPlayFabUserRequest();
+        request.Username = username;
+        request.Email = email;
+        request.Password = password;
+        request.DisplayName = username;
+
+        PlayFabResult<RegisterPlayFabUserResult> result = PlayFabClientAPI.RegisterPlayFabUser(request);
+
+        if (result.Result != null) {
+            String succeedMsg = result.Result.Username + " has successfully registered.";
+            return new Response(succeedMsg, true);
+        } else {
+            String errorMsg = result.Error.errorMessage;
+            System.out.println(errorMsg);
+            return new Response(errorMsg, false);
+        }
+    }
+```
+## 4.4 Login Method
+```Java
+public static Response loginUser(String username, String password) {
+        LoginWithPlayFabRequest request = new LoginWithPlayFabRequest();
+        request.Username = username;
+        request.Password = password;
+
+        PlayFabResult<LoginResult> result = PlayFabClientAPI.LoginWithPlayFab(request);
+
+        if (result.Result != null) {
+            String succeedMsg = "Welcome " + request.Username + ".";
+            System.out.println(succeedMsg);
+            return new Response(succeedMsg, true);
+        } else {
+            String errorMsg = result.Error.errorMessage;
+            System.out.println(result.Error.errorMessage);
+            return new Response(errorMsg, false);
+        }
+    }
+```
 ## 4.5 Login Register Application
 ## 4.6 Guest Login
 Indevelopment.
