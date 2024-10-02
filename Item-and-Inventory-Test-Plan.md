@@ -29,10 +29,12 @@ To test the functionality and UI of the inventory and items we have a planned pr
 
 * Check that the Inventory display is clear with each item slot being separated properly.
 * Test that items are displayed clearly on screen and the pop-up when moving close to the item provides a helpful message.
+* Ensure the item uses are considered as a combat move so it will have a turn base effect with the enemy
 
 **3. Performance Testing:**
 
 * Ensure the inventory is toggled without lag, and that items can be rendered and picked up without lag.
+* Ensure all slots in the UI of inventory can fit 
 
 # User Testing
 ### User Test plan:
