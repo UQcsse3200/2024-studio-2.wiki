@@ -11,10 +11,14 @@ Note: overlays are usually triggered through listeners (player Entity's EventSer
 ![Sequence diagram](https://www.planttext.com/api/plantuml/png/hPH1Ri8m44NtFiKimu8BH5L55wYhgfMerFKqcGGBPumyJghSldQSKA2bH2qBa70cxt_RJwp4e_DjOvIIdMPmLaWfO-qUi2p1TkGCzke9DJzYGvl24J7SBU4bB9DxABosB7aSVawpsVXE3kF2Qx-dHGwTrQL2uq5Nq5X74rl0Rv6X2GbGXmYG8UCySda_yN9m93uRaR0SVWeKhNF4Fc5xpVKXG8qlHiQQlVRzXbod2qgajwqrOqgs2BYK3xAdGbUwK6I4OcdBffzJytJbjEqFutzfn2MaEwgi0pG6A48qIIWvzZh1VkNa8EJNZE-6ogp2iBL5nCtQHgt5anEeTHT6njC55C1WGKU0eLRBvNJyO-lmN7EQ699ISKTD0CptAyrFYftfT339ClW0jzNtUvflNje34_hjGBlkumVkwAAF4N5qAZEaZBX_IPdoVYz_Vht7UxXkwQoADxBKk_OMaauINjRqIDBuMOMlyCVu2G00)
 
 # Other overlays
-## PauseOverlay
-![image](https://github.com/user-attachments/assets/3d3ad4d4-d8fd-49ba-ad50-d77803042b48)
+## PauseOve
+<img width="735" alt="Screenshot 2024-10-03 at 12 07 06 am" src="https://github.com/user-attachments/assets/04381416-746e-4953-ae85-a76113d7c15f">
+rlay
+
 ## QuestOverlay
-![image](https://github.com/user-attachments/assets/226eeb01-d546-4f4a-b12d-b21c188c3895)
+<img width="624" alt="Screenshot 2024-10-03 at 12 07 31 am" src="https://github.com/user-attachments/assets/ce45c87e-b339-4aa4-9206-4c3ee01e58b5">
+
+
 # Usage
 Pause overlay and Quest overlay pause the main game and sit on top. Waking and resting uses the following methods
 
