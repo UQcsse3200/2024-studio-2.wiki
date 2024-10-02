@@ -297,25 +297,35 @@ This package contains all the classes for quests in the game.
 
 **Attributes:**
 * `quests` Map to store quests.
-* `eventService` Event service to handle global events.
 * `logger` Logger for logging quest related attributes. 
 * `questComplete` Sound effect for quest completion.
 * `relevantQuests` Map of relevant quests. As of Sprint 1 the String[] should contain only one quest as only one is accessed.
+* `achievements` Array to store achievements.
+* `questComplete` Sound effect for quest completion.
+* `achievementComplete` Sound effect for achievement completion.
+* `player` The player Entity. 
 
 **Methods:**
-* `landKingdomSetup()` Setups land kingdom quests for item collection. 
-* `Task[] createTasks()` Sets up the tasks for quests. 
 * `createQuestDialogues()` Sets up the dialogue for quests and NPC integration.
+
+* `setupItemCollectionsTask()` Setup item collection task listener.
+* `setupAchievements()` Setup achievements task listener.
+* `handleMiniGameAdvancement()` Subscribes to mini game triggers and sends it as a specific achievement completion trigger.
+* `handleEnemyAdvancement()` Subscribes to enemy beaten triggers and sends it as a specific achievement completion trigger.
+* `handleItemAdvancement()` Subscribes to item triggers and sends it as a specific achievement completion trigger.
+* `handleEnemyQuest()` Setup enemy task listener.
 * `addQuests(Task[] tasks, Map<DialogueKey, String[]> guideQuestDialogues)` Adds quests to the games quest list. 
-* `testQuests()` Creates the tasks for the quests and dialogues.
-* `setupPotionsTask()` Sets up the potion task for inventory. 
 * `subscribeToQuestEvents(QuestBasic quest)` Subscribes to event notifications for tasks quest.
+* `subscribeToAchievementEvents(QuestBasic quest)` Adds a listener for the achievement, which completes the achievement when triggered.
 * `addQuest(QuestBasic quest)` Adds a new quest to the manager.
+* `loadQuest()`  Automatically loads and registers all of the quests stored in GameState.
 * `getAllQuests()` Gets a list of all quests in QuestManager.
 * `getQuest(String questName)` Returns a quest by name.
 * `failQuest(String questName)` Checks if quest is failed.
 * `progressQuest(String questName, String taskName)` Progresses the  quest based on completion and updates the quest status.
 * `canProgressQuest(QuestBasic quest, String taskName)` Determines if a quest can be progressed based on its current state and the provided task name.
+* `getActiveQuests()` Gets the list of active quests. 
+* `completeAchievement()` Completes the achievement by changing the state of the achievement and triggering an achievement popup
 * `completeTask(QuestBasic quest)` Completes the task of the updates the quest progression.
 * `handleQuestCompletion(QuestBasic quest)` Handle quest completion.
 
