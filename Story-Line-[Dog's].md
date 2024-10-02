@@ -11,6 +11,6 @@ Spike was always a good boy, reminded of it every single day by his best friend.
 ![Untitled 21](https://github.com/user-attachments/assets/86d48e3d-c39f-4e11-8c71-45f9bc7b9cca)
 ![123](https://github.com/user-attachments/assets/c145a30f-f4e6-422c-a544-a0c7c37ed501)
 
-### Implementation
+### Implementation 
 
-### Testing
+Using the StoryScreen class loads the textures (images) above. You can find this class in com/csse3200/game/screens/StoryScreen.
