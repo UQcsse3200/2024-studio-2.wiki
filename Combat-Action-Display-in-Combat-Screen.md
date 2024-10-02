@@ -7,8 +7,12 @@ To further enhance the player's experience in the game, combat will be illustrat
 ### Animation of Statistics Bars
 Each of the statistics bars of the players and enemies are initialised and handled within this UI Component. More details on this can be found here: [Animation of Stats Bars](https://github.com/UQcsse3200/2024-studio-2/wiki/Animation-of-Stats-Bars)
 
-### Reflects Current Status of Player
-The dialogue boxes illustrate the current player . 
+### Reflects Current Status of Player and Enemy
+The dialogue boxes illustrates the current changes in both the player and enemy stats. After stating the moves made by each entity, the dialogue boxes state the value changes in stats.
+![image](https://github.com/user-attachments/assets/8d87551d-8820-42f2-b1fe-0bc0f46ac616)
+![image](https://github.com/user-attachments/assets/9191e4bf-7902-4b2f-9aa5-4b53c73e6f3e)
+![image](https://github.com/user-attachments/assets/a1b1f53d-ac71-4d31-82dc-4d57e991c25e)
+![image](https://github.com/user-attachments/assets/6349fa45-88dd-4a25-ac41-f40156c5715f) 
 
 ### Cohesive Use of Dialogue Box Service
 To reduce duplicated code, the Dialogue Box Service developed by Team 4 was used to display the desired text within the combat screen. The simple use of the service allowed its seamless integration, and development of listener and trigger knowledge to allow for the text to appear in sync with the combat animations and actions. 
