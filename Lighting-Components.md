@@ -79,3 +79,7 @@ The `FadeLightsDayTimeComponent` is responsible for dynamically adjusting the di
 # UML diagram 
 ![image](https://github.com/user-attachments/assets/583aa94a-8b0b-4306-9bba-9075bcc49a64)
 
+# Sequence diagram
+![image](https://github.com/user-attachments/assets/e6f2ddaa-433c-4411-b509-5d776b3ce26b)
+
+
