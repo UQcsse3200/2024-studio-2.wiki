@@ -94,3 +94,5 @@ timeDisplay.draw(spriteBatch);
 
 Customization
 Position: The time label can be repositioned by adjusting the table's layout. It is currently positioned at the top-right of the screen with a slight padding (padRight).
+
+![image](https://github.com/user-attachments/assets/38c4aa05-c88e-4fd5-8738-686f7bb4a449)
