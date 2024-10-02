@@ -4,7 +4,7 @@ All buttons followed the same UI. Two button sizes were created and each used fr
 # Button Skin
 
 ### Plain no text large button
-This was used on main buttons, and can be combined with the buttons text.
+This was used on main buttons, and can be combined with the labels like in examples below.
 
 ![Untitled 14](https://github.com/user-attachments/assets/d353f9e5-69cb-4d7e-970c-f4da8286a693)
 
@@ -30,21 +30,25 @@ These skins were used over the mute and unmute buttons. This was created separat
 
 
 # Button Text
-This is the style of writing used on each button. Colours for buttons were changed depending on use. This can be used in other areas, and colours can be changed depending on use. Not the shadowing of each letter should be a lighter colour than main colour of writing.
+This is the style of writing used on each button. Colours for buttons were changed depending on use. 
 
 ![Writing UI](https://github.com/user-attachments/assets/139a809b-0d10-4655-933e-6cb0d7b7ef50)
 
 # Creation
 The button skins were all created on an app called 'pixaki' this is only available on iPad but would highly recommend for simple pixel art and implementing this style. images can be easily pasted and sections can be cut and pasted anywhere. Using layers means mistakes can be reverted and other uses for same image can be used. Adobe illustrator would also work.
 
-# Implementation
-This will make a 'startBtn' with the skin '.../Start1.png'.
+# Initialisation
 ```
-startBtn = new Button (new TextureRegionDrawable(new TextureRegion(new Texture("images/ButtonsMain/Start1.png"))));
+# This will initialise the start label
+startLabel = new Label("Start", skin, "button-red");
+
+# This will initialise the start button skin
+startBtn = new Button(new TextureRegionDrawable(new TextureRegion(new Texture("images/ButtonsMain/BlankLarge.png"))));
+
+# set the style
+startLabel.setStyle(skin.get(style, Label.LabelStyle.class));
 ```
 How to add a button, to a table.
 ```
 menuButtonTable.add(startBtn).size(buttonWidth, buttonHeight).padTop(padTopSpacing);
 ```
-
-# Testing
