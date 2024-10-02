@@ -29,3 +29,7 @@ The `CombatActions` class is initialised with instances of:
 ### `onSleep()`
 - Handler function for the listener which is triggered on the click of the 'Sleep' combat button.
 - Executes the sleep action in the CombatManager, and emits an "onSleep" trigger containing the player and enemy's stats. This is used for updating the stats UI.
+
+### `onItem()`
+- Handler function for the listener which is triggered on the click of the 'Item' combat button to also trigger the inventory toggle. 
+- To use the item combat action the player must use an item to trigger the combat action in ComnatManager, which emits an "onItems" trigger containing the player and enemy's stats. This is used for updating the stats UI.
