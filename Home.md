@@ -92,6 +92,7 @@ Welcome to the 2024-studio-2 wiki!
     * [CombatInventoryDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatInventoryDisplay)
     * [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
     * [CombatStatsDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay)
+    * [CombatAnimationDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animations)
     * [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets)
   * Combat Logic:
     * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
