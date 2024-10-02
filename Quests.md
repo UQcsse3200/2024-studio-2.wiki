@@ -242,8 +242,9 @@ This package contains all the classes for quests in the game.
 * `isAchievement` True if quest achievement has been unlocked.
 * `isSecretQuest` True if the quest is hidden (possible xp and levels).
 * `isActive` True if quest is active (not completed or failed).
-* `questDialogue`questDialogue is a listo that relatesDialogueKey(String npcName, Integer ProgressionLevel) to a dialogue map relevant to the npc
+* `questDialogue`questDialogue is a list that relatesDialogueKey(String npcName, Integer ProgressionLevel) to a dialogue map relevant to the npc
 * `taskCompletionTriggers` Triggers for task completion. 
+* `currentTaskIndex` Number of tasks completed for current quest.
 
 
 **Methods:**
@@ -263,7 +264,10 @@ This package contains all the classes for quests in the game.
 * `isAchievement()` Returns true if quest achievement has been unlocked.
 * `isSecret()` Returns true if the quest is secret (e.g. progression, XP, etc). 
 * `isActive()` Returns true if the quest is active.
-* `getDialogue(String npcName)`  Returns the current quest dialogue for the given npc.
+* `setActive()` Sets the quest to an active status. 
+* `getQuestDialogue()` Returns the dialogue associated with the quest.
+* `getFollowQuests` Return the next following quest.
+
 
 ### Task: Handles the tasks for each quest.
 
