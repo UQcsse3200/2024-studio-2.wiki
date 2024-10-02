@@ -16,15 +16,14 @@ The quest system in the game is designed to provide the players with engaging qu
 * **TabButton:** Constructs a new tabButton with the specified text, skin, and background image.
 
 
-# Quest list (at the end of sprint 2)
-The quests at the end of sprint 2 are mainly designed to test desired functionality, such as events triggering quest progression, completion and summoning the final boss. Throughout the project, these quests will be developed in accordance with the design document found at: [Quest Design Principles](https://docs.google.com/document/d/1wU8tCjtxcwhCAz9ChNnB_ZTt52dNG77u0xnt-aH6nrA/edit#heading=h.kep2koeo5cvc). The 7 quests that are playable in the game at the end of the second sprint are:
-1. **First steps:** a quest designed to get the player used to the movement functionality of the game by listening for whether or not the player has started moving (taken 5 steps). 
-2. **2 Task quest:** a quest designed to get the player used to the movement and attack functionality of the game by listening for whether or not the player has started moving, entered the attack field of any entity and started attacking the said entity. 
-3. **Final Boss:** a quest designed to introduce the player to the final boss, "kangaboss" and to summon him to the map. 
-4. **Talk to Guide:** a quest designed to force the player to talk to the cow so they can complete the first steps and 2 task quest. 
-5. **Potion Collection:** a quest designed to collect 5 defense potions for the guide. 
-6. **Listen to Advice:** a quest designed to force player to go to guide again to know next step.
-7. **Retrieve weapon:** a quest designed so player has to play the snake minigame - game popup  (still to be integrated only the quest exists)
+# Quest list (at the end of sprint 3)
+The quests at the end of sprint 3 are are finalised and work in the form of triggers and integration with other teams. Throughout the project, these quests will be developed in accordance with the design document found at: [Quest Design Principles](https://docs.google.com/document/d/1wU8tCjtxcwhCAz9ChNnB_ZTt52dNG77u0xnt-aH6nrA/edit#heading=h.kep2koeo5cvc). There are an overall amount of 15 quests however due to the biomes not being in place only 5 works fully. The 5 quests that are playable in the game at the end of the  sprint are:
+
+1. **Guide's Intro:** The player begins by talking to the Guide (a cow character), which introduces them to the game world.
+2. **Guide's Request:** After the intro, the player must collect potions scattered across the kingdom for the Guide.
+3. **Defeat Chickens:** The player is tasked with defeating a number of chickens that threaten the peace.
+4. **Play Snake Minigame: **The player plays a snake minigame to train and retrieve a sword.
+5. **Kangaroo Boss Challenge: **This is a major boss battle against the Kangaroo Boss, unlocked after several other tasks.
 
 
 # Quest Structure:
