@@ -185,6 +185,8 @@ The testing plan is as follow:
 
 [InventoryCollectionTest](https://github.com/UQcsse3200/2024-studio-2/wiki/InventoryCollectionTest)
 
+[AchievementTest](https://github.com/UQcsse3200/2024-studio-2/wiki/AchievementTest)
+
 The display, overlays and achievements were visually tested in the form of YouTube videos (p.s. if you are a tutor, please see team 5's sprint 1 achievement form)
 
 # UML Diagram:
