@@ -76,7 +76,7 @@ This will load and display the Crocodile's story, transitioning from the `Animal
 ---
 
 ### Future Enhancements
-- **Bird Story**: The bird story currently uses placeholder images and will need updates to reflect the actual story.
+- **Bird Story**: The bird story currently uses placeholder images and will need updates to reflect the actual story. - which will be integrated by Team 6
 - **Additional Animals**: Future updates may involve adding more animals and corresponding stories by expanding the `loadStoryTextures` method.
 
 ### Conclusion
