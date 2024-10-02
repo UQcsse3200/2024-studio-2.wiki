@@ -24,13 +24,246 @@ The text to be displayed was developed to suit all possible situations in combat
 To make the screen less cluttered when Dialogue Boxes appear, the buttons are temporarily removed and re-added once the Dialogue Boxes disappear through the use of event listeners and triggers.  
 
 ## Usage
-The display of DialogueBox logic for combat is instantiated within the createUI() method in :
+The display of Dialogue Box logic and removal buttons is contained within multiple different files. The first occurs within CombatButtonDisplay.java:
 ``` Java
-public class CombatScreen extends ScreenAdapter {
+public class CombatScreen extends UIComponent {
    ...
-  // Code in here
-  }
+    @Override
+    public void create() {
+        super.create();
+        logger.debug("CombatButtonDisplay::Create() , before calling addActors");
+        addActors();
+        entity.getEvents().addListener("displayCombatResults", this::hideButtons);
+        entity.getEvents().addListener("itemClicked", this::onItemClicked);
+        entity.getEvents().addListener("hideCurrentOverlay", this::addActors);
+        entity.getEvents().addListener("disposeCurrentOverlay", this::addActors);
+        entity.getEvents().addListener("endOfCombatDialogue", this::displayEndCombatDialogue);
+        // Add a listener to the stage to monitor the DialogueBox visibility
+        dialogueBoxListener = new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (!ServiceLocator.getDialogueBoxService().getIsVisible()) {
+                    logger.debug("DialogueBox is no longer visible, adding actors back.");
+                    addActors();
+                }
+            }
+        };
+        stage.addListener(dialogueBoxListener);
+        createBackgroundForHints();
+        createTextForHints();
+    }
+    ...
+    /**
+     * Hides the buttons on the combat screen
+     */
+    public void hideButtons() {
+        logger.debug(String.format("The dialogue box is present in CombatButDisplay: %b", ServiceLocator.getDialogueBoxService().getIsVisible()));
+        table.remove();
+    }
+    ...
+    /**
+     * Function used to display the specific text for the DialogueBox at the end of combat
+     * @param enemyEntity Entity of the enemy that was encountered in combat
+     * @param winStatus Boolean that states if the player has won in combat or not (false)
+     */
+    public void displayEndCombatDialogue(Entity enemyEntity, boolean winStatus) {
+        String[][] endText;
+        stage.removeListener(dialogueBoxListener);
+
+        ChangeListener endDialogueListener = new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                // Check if the DialogueBox is not visible
+                if (!ServiceLocator.getDialogueBoxService().getIsVisible()) {
+                    logger.debug("DialogueBox is no longer visible, combat screen can be exited.");
+                    entity.getEvents().trigger("finishedEndCombatDialogue", enemyEntity);
+                }
+            }
+        };
+
+        // New listener for end of game
+        stage.addListener(endDialogueListener);
+        if (winStatus) {
+            endText = new String[][]{{"You tamed the wild animal. Say hi to your new friend!"}};
+        } else {
+            endText = new String[][]{{"You lost to the beast. Try leveling up, and powering up " +
+                    "before battling again."}};
+        }
+        ServiceLocator.getDialogueBoxService().updateText(endText);
+    }
+    ...
+    /**
+     * Function used to display the specific text for the DialogueBox at the end of combat
+     * @param enemyEntity Entity of the enemy that was encountered in combat
+     * @param winStatus Boolean that states if the player has won in combat or not (false)
+     */
+    public void displayEndCombatDialogue(Entity enemyEntity, boolean winStatus) {
+        String[][] endText;
+        stage.removeListener(dialogueBoxListener);
+
+        ChangeListener endDialogueListener = new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                // Check if the DialogueBox is not visible
+                if (!ServiceLocator.getDialogueBoxService().getIsVisible()) {
+                    logger.debug("DialogueBox is no longer visible, combat screen can be exited.");
+                    entity.getEvents().trigger("finishedEndCombatDialogue", enemyEntity);
+                }
+            }
+        };
+
+        // New listener for end of game
+        stage.addListener(endDialogueListener);
+        if (winStatus) {
+            endText = new String[][]{{"You tamed the wild animal. Say hi to your new friend!"}};
+        } else {
+            endText = new String[][]{{"You lost to the beast. Try leveling up, and powering up " +
+                    "before battling again."}};
+        }
+        ServiceLocator.getDialogueBoxService().updateText(endText);
+    }
+}
 ```
+Within here, three listeners are set:
+* displayCombatResults listener: triggered from CombatManager.java, triggering the combat buttons added to the stage to be removed
+* endOfCombatDialogue: triggered from CombatActions.java, it triggers the end of combat dialogue logic (different from the regular logic), creating a new listener specifically for end of combat so that the game returns to the main game screen after the disappearance of the end game dialogue box from the screen.
+* dialogueBoxListener: listens for changes in the stage (which will only be the appearance and disappearance of the dialogue box), and checks that if the dialogue box has disappeared, the buttons should be re-added to the stage using addActors()
+
+Within CombatManager.java, whenever a move is executed using executeMoveCombination(Action playerAction, Action enemyAction), the         displayCombatResults() and initStatsCopies() are called. Copies are made of both the player and enemy components so that changes in the player and enemy stats can be tracked. displayCombatResults() creates the neccessary array of strings used by the DialogueBoxService using both the calculateStatChanges() and playerStatusEffects() methods. Within the methods below, they also trigger displayCombatResults and finishedEndCombatDialogue so that the listeners in CombatButtonDisplay can handle the logic accordingly:
+
+``` Java
+public class CombatManager extends Component {
+   ...
+    /**
+     * Displays the results of the combat moves in that turn on the game screen in a DialogueBox
+     */
+    private void displayCombatResults() {
+        List<String> moveTextList = new ArrayList<>();
+        String playerMoveDetails = playerAction.name();
+        String enemyMoveDetails = enemyAction.name();
+        boolean playerStatChange = false;
+        boolean enemyStatChange = false;
+
+        String[] entityStatChanges = calculateStatChanges();
+
+        if (!entityStatChanges[0].isEmpty()) {
+            playerStatChange = true;
+        }
+        if (!entityStatChanges[1].isEmpty()) {
+            enemyStatChange = true;
+        }
+        logger.info(entityStatChanges[1]);
+        logger.info(String.format("The enemyStat change value is %b", enemyStatChange));
+
+
+        if (moveChangedByConfusion) {
+            moveTextList.add(String.format("The enemy confused you into %sing!", playerMoveDetails));
+        } else if (playerMoveDetails.equals("ITEM")) {
+            moveTextList.add(String.format("You decided to use an %s.", playerMoveDetails));
+        } else {
+            moveTextList.add(String.format("You decided to %s.", playerMoveDetails));
+        }
+        if (enemyMoveDetails.equals("SLEEP") || enemyMoveDetails.equals("GUARD")) {
+            moveTextList.add(String.format("The enemy decided to %s!", enemyMoveDetails));
+        } else {
+            moveTextList.add(String.format("The enemy used their %s!", enemyMoveDetails));
+        }
+
+        if (playerStatChange) {
+            moveTextList.add(entityStatChanges[0]);
+        }
+        if (enemyStatChange) {
+            moveTextList.add(entityStatChanges[1]);
+        }
+
+        String statusEffects = playerStatusEffects();
+
+        if (!statusEffects.isEmpty()) {
+            moveTextList.add(statusEffects);
+        }
+
+        // Convert the ArrayList to a 2D array for updateText
+        String[][] moveText = new String[1][moveTextList.size()];
+        moveText[0] = moveTextList.toArray(new String[0]);
+
+        ServiceLocator.getDialogueBoxService().updateText(moveText);
+
+        // Add the listener to initiate enemy animations when enemy move indicated on dialogue box:
+        addDialogueBoxListener();
+
+        entity.getEvents().trigger("displayCombatResults");
+    }
+
+    ...
+    /**
+     * Function used to display the specific text for the DialogueBox at the end of combat
+     * @param enemyEntity Entity of the enemy that was encountered in combat
+     * @param winStatus Boolean that states if the player has won in combat or not (false)
+     */
+    public void displayEndCombatDialogue(Entity enemyEntity, boolean winStatus) {
+        String[][] endText;
+        stage.removeListener(dialogueBoxListener);
+
+        ChangeListener endDialogueListener = new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                // Check if the DialogueBox is not visible
+                if (!ServiceLocator.getDialogueBoxService().getIsVisible()) {
+                    logger.debug("DialogueBox is no longer visible, combat screen can be exited.");
+                    entity.getEvents().trigger("finishedEndCombatDialogue", enemyEntity);
+                }
+            }
+        };
+
+        // New listener for end of game
+        stage.addListener(endDialogueListener);
+        if (winStatus) {
+            endText = new String[][]{{"You tamed the wild animal. Say hi to your new friend!"}};
+        } else {
+            endText = new String[][]{{"You lost to the beast. Try leveling up, and powering up " +
+                    "before battling again."}};
+        }
+        ServiceLocator.getDialogueBoxService().updateText(endText);
+    }
+}
+```
+The final class containing relevant logic is CombatActions.java, as this is where the logic regarding different combat scenarios are handled. The existing functionality in this class that was needed is the onCombatWin and onCombatLoss, as this was previously where exiting the combat screen was handled. This has been replaced instead to trigger the endOfCombatDialogue() method contained in CombatManager.java, where game exits are handled after the Dialogue Box is no longer in screen (this method used to enfore no exit from the combat screen until the Dialogue Boxes are gone).
+``` Java
+public class CombatActions extends Component {
+  /**
+   * Swaps from combat screen to Main Game screen in the event of a won combat sequence.
+   * 'Kills' enemy entity on return to combat screen.
+   */
+  private void onCombatWin(Entity enemy) {
+    logger.debug("Returning to main game screen after combat win.");
+    // Reset player's stamina.
+    manager.getPlayer().getComponent(CombatStatsComponent.class).setStamina(100);
+    this.manager.getPlayer().getEvents().trigger("defeatedEnemy",this.manager.getEnemy());
+    this.manager.getPlayer().getComponent(PlayerInventoryDisplay.class).regenerateDisplay();
+    // For CombatStatsDisplay to update
+    entity.getEvents().trigger("onCombatWin", manager.getPlayerStats());
+
+    // For CombatButtonDisplay DialogueBox
+    entity.getEvents().trigger("endOfCombatDialogue", enemy, true);
+    int enemyExp = enemy.getComponent(CombatStatsComponent.class).getExperience();
+    manager.getPlayer().getComponent(CombatStatsComponent.class).addExperience(enemyExp);
+    ... (commented code from other teams)
+  }
+
+  /**
+   * Swaps from combat screen to Game Over screen upon the event that the player is defeated in battle.
+   */
+  private void onCombatLoss(Entity enemy) {
+    logger.debug("Returning to main game screen after combat loss.");
+    manager.getPlayer().getComponent(CombatStatsComponent.class).setStamina(100);
+    // For CombatStatsDisplay to update
+    entity.getEvents().trigger("onCombatLoss", manager.getPlayerStats());
+
+    // For CombatButtonDisplay DialogueBox
+    entity.getEvents().trigger("endOfCombatDialogue", enemy, false);
+  }
+}
+
 
 ## Testing Plan
 Testing plans were developed and completed for the three key functionalities involved with displaying the combat actions. These are:
