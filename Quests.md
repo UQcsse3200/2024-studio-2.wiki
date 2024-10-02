@@ -45,7 +45,7 @@ Each quest consists of:
 ## Player input 
 ![Sequence diagram](https://www.planttext.com/api/plantuml/png/vPJ1Ri8m38RlUGgBI-707g0Q4n9ZsZHD0_44eJLLH9faZeF4syyDK8bDRDmsYHxQ-ez_n_bgTHfP4wVMAXMtnW7vY4fNx0c2rNiaKCe7Xa0Oet4D5FFLh01GnzNn0xpYVkqrrOkilBYGUERRu1qwBazLiXyZ5Cj27HAVyYxxQokKS6RxKkH-3FETPA-GTgR24XhaBCJXg3nRKZburgwsqfRuhjdyZiaq3T9m8CVWDtHfC88n4BeQAS92fuZlEoH9Lg9zOxQyOM8VIP2TuLfsoa-u5lyFbnGvcJiQ8ZsQs1b1NT05LAzbkdtK0Uu3rR_ztgXXR6VUMgpOUBTALILdtYJR5LnxRr6x0qgpkPWBamam9OI_ceUkCQZwpe1rt4hS1ekCTHwKGBuvViuyFOSXaPkIQofF-Lzz0W00)
 ## Talk to guide tasks progression 
-![image](https://github.com/user-attachments/assets/c235c021-76e6-4845-a34f-c70c244630d2)
+![image](https://github.com/user-attachments/assets/271a398e-03af-4c26-a0bd-4a8b00f248b6)
 
 # Example usage:
 
