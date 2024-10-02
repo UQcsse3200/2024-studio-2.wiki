@@ -102,6 +102,9 @@ private void updateUI() {
 ## 4.6 Guest Login
 Indevelopment.
 
-# 5. Testing
-## 5.1 Register Unit Testing
-## 5.2 Login Unit Testing
+# 5. UML
+The UML includes LoginRegisterDisplay.java, PlayFab.java and NotifManager.
+
+# 6. Testing
+## 6.1 Register Unit Testing
+## 6.2 Login Unit Testing
