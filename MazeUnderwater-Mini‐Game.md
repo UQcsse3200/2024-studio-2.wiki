@@ -167,6 +167,9 @@ To fine-tune the rate of difficulty increase, user-testing was conducted to get 
 ### UML Diagrams 
 ![image](https://github.com/user-attachments/assets/6b48ae8e-a7f9-4fa4-bf19-6ba8b94cb55a)
 
+![image](https://github.com/user-attachments/assets/4a55b584-0ee8-47b7-b4b9-d862b0fba095)
+
+
 
 ### Sequence Diagram 
 <img width="1341" alt="Screenshot 2024-09-30 at 12 36 06 PM" src="https://github.com/user-attachments/assets/01a3a9bc-6a4a-485b-8ec4-f7757cf5a927">
