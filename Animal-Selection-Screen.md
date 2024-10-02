@@ -40,13 +40,32 @@ public void render(float delta) {
     stage.draw();
 }
 ```
+Certainly! Below is a detailed section for the **`resize(int width, int height)`** method in your **`AnimalSelectionScreen`** class, along with the code snippet. This section can be added to your existing documentation to elaborate on how screen resizing is handled.
+
+---
+
 ### resize(int width, int height): Updates the stage's viewport size when the screen is resized.
+
+The **`resize`** method is crucial for maintaining the user interface's responsiveness when the window or screen size changes. It updates the viewport of the stage to reflect the new dimensions, ensuring that all UI elements scale appropriately without distortion.
+
 ```java
 @Override
 public void resize(int width, int height) {
     stage.getViewport().update(width, height, true);
+    updateButtonPositions();  // Dynamically update button positions based on new dimensions
 }
 ```
+
+**Functionality:**
+
+- **Viewport Update**: The `stage.getViewport().update(width, height, true);` line updates the stage's viewport, allowing it to adapt to the new screen dimensions. The third parameter, set to `true`, ensures that the viewport maintains its aspect ratio.
+  
+- **Dynamic Button Positioning**: After updating the viewport, the **`updateButtonPositions()`** method is called to adjust the positions of the buttons dynamically. This ensures that buttons are consistently placed relative to the updated screen size.
+
+**Usage:**
+When the game window is resized, either by user action or changing the screen resolution, the **`resize`** method will be invoked automatically by the LibGDX framework, allowing for seamless transitions and an optimal user experience.
+
+---
 ### dispose(): Disposes of the stage to free up resources.
 ```java
 @Override
@@ -80,4 +99,11 @@ game.setScreen(selectionScreen);
 For Sprint 2, new additions Animal Screen Kingdom have been made corresponding to the specific Land and Display :
 
 [AnimalSelectionDisplay-for-Land,-Water,-and-Air](https://github.com/UQcsse3200/2024-studio-2/wiki/AnimalSelectionDisplay-for-Land,-Water,-and-Air)
+
+# RESIZING INTEGRATION IMAGES 
+
+![Screenshot 2024-10-03 at 2 21 30 AM](https://github.com/user-attachments/assets/38a25a8e-89ab-4253-aed5-20798843e233)
+![Screenshot 2024-10-03 at 2 21 30 AM](https://github.com/user-attachments/assets/f701abed-7224-4d19-9493-99eeeebd8cd9)
+
+
 
