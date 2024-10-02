@@ -47,4 +47,6 @@ Processes status effects like bleeding that affect the entity over time.
 Checks if the player is confused. If so, it randomly selects a new action for the player.
 
 ### 'Sequence diagram '
+The diagram outlines the core mechanics of a combat encounter, including the interaction between the Player, Enemy, and the CombatManager responsible for managing the battle.
+
 ![image](https://github.com/user-attachments/assets/36c32855-f9b5-420a-a011-9fd454c281f3)
