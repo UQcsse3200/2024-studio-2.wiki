@@ -31,3 +31,9 @@ public class CombatScreen extends ScreenAdapter {
   // Code in here
   }
 ```
+
+## Testing Plan
+Testing plans were developed and completed for the three key functionalities involved with displaying the combat actions. These are:
+* **Removal and Re-Appearance of Combat Buttons in Combat Screen**
+* **Post-Combat Dialogue Before Screen Exit**
+* **Display of Dialogue Boxes Reflecting the Actions made by Player and Enemy**
