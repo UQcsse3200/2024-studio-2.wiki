@@ -406,6 +406,28 @@ These diagrams help to visualise the design and interactions between the quest m
 * `saveAchievements()` Saves the provided list of achievements to the save 'saves/achievements.json'.
 
 
+### Achievement: Represents an achievement.
+
+**Attributes:**
+
+* `questName` Gets the quest names.
+* `questDescription` Gets the quest descriptions.
+* `completed` Flag to check if completed. 
+* `seen` Flag to check if seen. 
+* `type` Checks the achievement type.
+* `iconPath` Gets icon path.
+
+**Methods:**
+
+* `getQuestName()` Returns the quest's name as a String.
+* `getQuestDescription()` Returns the quest's description as a String.
+* `isCompleted()` Checks if the achievement has been completed; returns true if completed, false otherwise.
+* `complete()` Marks the achievement as completed.
+* `isSeen()` Checks if the achievement has been seen; returns true if seen, false otherwise.
+* `setSeen()` Marks the achievement as seen.
+* `getType()` Returns the achievement type.
+* `getPath()` Returns the file path to the achievement's icon.
+* `toString()` Returns a string representation of the achievement.
 
 
 ## Package: com.csse3200.game.Overlays;
