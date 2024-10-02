@@ -335,8 +335,8 @@ This package contains all the classes for quests in the game.
 
 * `showing` Flag to see if popup is displaying
 * `questCompleted` Label for quest completion. 
-* `eventService`  Event service for UI.
 * `fontScale` Scale of font size.
+* `questDetails` Label for quest details. 
 
 **Methods:**
 
@@ -391,6 +391,21 @@ These diagrams help to visualise the design and interactions between the quest m
 * `draw()` Draws the popup, handled by the stage. 
 * `generate()` Creates the popup and positions it on the screen.
 * `dispose()` Disposes of the popup.
+
+
+### AchievementManager: Manages the achievements in the game by loading them from a config file.
+
+**Attributes:**
+
+* `achievements` The list of achievements. 
+
+
+**Methods:**
+
+* `getAchievements()` Returns the current save (list of all achievements).
+* `saveAchievements()` Saves the provided list of achievements to the save 'saves/achievements.json'.
+
+
 
 
 ## Package: com.csse3200.game.Overlays;
