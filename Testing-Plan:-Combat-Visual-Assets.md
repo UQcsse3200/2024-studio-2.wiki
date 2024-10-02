@@ -13,3 +13,5 @@ Our Testing Plan for Combat Visual Assets consists of a combination of Unit Test
 
 ### Video Testing
 * [Verifies correctness of listener/triggers in CombatStatsDisplay and Combat Area as well as correctness of methods in CombatStatsDisplay](https://drive.google.com/file/d/1UyFrVF9OuHnSsFk5Kq3JdfceW11MA6Yd/view?usp=sharing)
+
+* [CombatInventoryDisplay visual components, rendering updates, and event trigger/listener validation](https://drive.google.com/file/d/1YTZI0kFwXRfdT-KSGZozRnHBMLW_Hg7I/view?usp=share_link)
