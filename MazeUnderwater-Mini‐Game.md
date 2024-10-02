@@ -169,6 +169,9 @@ To fine-tune the rate of difficulty increase, user-testing was conducted to get 
 
 ![image](https://github.com/user-attachments/assets/4a55b584-0ee8-47b7-b4b9-d862b0fba095)
 
+![PHOTO-2024-10-02-02-31-21](https://github.com/user-attachments/assets/998bfc1d-0699-4c00-b142-2de385b1500e)
+
+
 
 
 ### Sequence Diagram 
