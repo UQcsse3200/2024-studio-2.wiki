@@ -222,7 +222,8 @@ The display, overlays and achievements were visually tested in the form of YouTu
 
 This UML diagram represents an overview of the Quests system in the game, detailing their structure and interactions within the project. 
 
-<img width="504" alt="Screenshot 2024-09-10 at 3 29 32 pm" src="https://github.com/user-attachments/assets/4af62fa0-d3f9-4b50-a3f3-b044110b0ec0">
+![Doc1-1](https://github.com/user-attachments/assets/d490e4e8-4799-4dd9-beaa-d962ed8387f7)
+
 
 
 Note: the green unlock symbol means public, the orange key means protected and the red lock means private.
