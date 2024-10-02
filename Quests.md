@@ -9,7 +9,7 @@ The quest system in the game is designed to provide the players with engaging qu
 * **QuestPopup:** the UI that prints 'Quest Completed' to the game screen when a quest has been completed.
 * **QuestOverlay:** Represents an overlay that displays quest-related information. (Further detailed information can be found here -> [Overlays](https://github.com/UQcsse3200/2024-studio-2/wiki/Overlays)
 * **QuestHidden:** a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
-* **AchievementDisplay:** Display that contains all of the UI elements of the achievements page
+* **AchievementDisplay:** Display that contains all of the UI elements of the achievements page [Logbook Achievements](https://github.com/UQcsse3200/2024-studio-2/wiki/Logbook---Achievements)
 * **AchievementPopup:** UI element on the screen that displays whenever an achievement is completed
 
 # Quest list (at the end of sprint 2)
