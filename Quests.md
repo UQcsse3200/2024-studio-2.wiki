@@ -48,71 +48,40 @@ Each quest consists of:
 # Example usage:
 
 ## Tasks
-Tasks are initialized like: `Task stepsTask = new Task("steps", "Take your first steps", "Just start moving!", 1);`
+Tasks are initialized like:  `Task talkToWaterSage = new Task(
+                "talkToWaterSage",
+                "Talk to the Water Sage",
+                "Speak with the Water Sage to gain their trust and begin your quest.",
+                1, 0, false, false
+        );`
 
-First, initialize a Task list with some tasks: `List<Task> tasks = List.of(stepsTask);`
 
 ## DialogueKey
 To set up dialogue string arrays, e.g.: 
-```java
-String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", 
-                              "Here let me help with your quest...","Press Spacebar!"};
-```
 
-```java
-String[] test2StepTextProg2 = new String[]{"Yippeee!", "You completed your Quest!"};
-```
+ `String[][] defeatWaterBossDialogue = {
+                {"When you’re prepared, confront the Sky Seraph in an epic battle!"}
+        };`
+
 
 To map up NPC character dialogue for test tasks to the dialogue string arrays:
-```java
-Map<DialogueKey, String[]> test2TaskQuestDialogue = Map.of(
-     new DialogueKey("Cow", 1), test2StepTextProg1,
-     new DialogueKey("Cow", 2), test2StepTextProg2
-);
-```
+`dialogues.add(new DialogueKey("Cow", cowInitialDialogue));`
 
-## QuestBasic (extents AbstractQuest)
+## Quest (extents AbstractQuest)
 To initialise a basic quest with the values of your choice:
 
-```java
-QuestBasic finalQuest = new QuestBasic("Final Boss", "Complete quest 1 and 2 to summon the boss", tasks3, false,false,null,null);
-```
+`quest = new QuestBasic("First Steps", "Take your first steps in this world!", List.of(stepsTask), false, null, null, true, false, 0, null);`
 
 
 ## QuestManager (extends Component) 
 
-**Initialise quests:**
 
-```java
-List<QuestBasic> allQuests = List.of(firstStepsQuest, taskQuest, finalBossQuest);
-
-QuestManager questManager = new QuestManager(allQuests);
-```
-
-**How to create a single task quest:**
-```java
-List<Task> tasks = List.of(stepsTask);
-
-QuestBasic firstStepsQuest = new QuestBasic("First Steps","Take your first steps in this world!", tasks, false,false,null,null);
-
-addQuest(firstStepsQuest);
-```
-
-**How to create a 2 step task:**
-
-```java
-String[] test2StepTextProg1 = new String[]{"Welcome to Animal Kingdom!", "Here let me help with your quest...","Press Spacebar!"};
-```
 
 **Managing dialogue:**
 
-```java
-DialogueKey dialogueKey = new DialogueKey("Cow", 1);
-
-String[] npcDialogue = questManager.getDialogue(dialogueKey);
-
-displayDialogue(npcDialogue);
-```
+`List<DialogueKey> dialogues = new ArrayList<>();`
+`dialogues.add(new DialogueKey("Cow", cowInitialDialogue));`
+`return dialogues;`
 
 **Completing and updating quests:**
 
@@ -143,6 +112,7 @@ QuestDisplay questDisplay = new QuestDisplay();
 ```java
 questDisplay.create();
 ```
+
 
 
 ## QuestPopup
