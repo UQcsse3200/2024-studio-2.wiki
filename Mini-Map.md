@@ -4,6 +4,10 @@ The Mini Map feature provides players with a visual representation of their curr
 # 2. Features:
 There are some features of mini map, including:
 * Dynamic Updating: Both player and enemy positions are displayed as dot point (green dot point and red dot point) in real-time as the game progresses.
+
+
+# 3. Implementation:
+Firstly, we need to transfer real-world position to mini map's position. Player will have the coordination of (0,0), which is center of the mini map.
 ```Java
 private Vector2 transferToMiniMapPos(Entity entity) {
         Vector2 playerPos = player.getPosition();
@@ -18,9 +22,6 @@ private Vector2 transferToMiniMapPos(Entity entity) {
         return enityMiniMapPos;
     }
 ```
-
-# 3. Implementation:
-Firstly, we need to transfer real-world position to mini map's position. Player will have the coordination of (0,0), which is center of the mini map.
 The update() will be called once per frame, so I used it to update the position of player and enemies in the mini map.
 ``` Java
 @Override
