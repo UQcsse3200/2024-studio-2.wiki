@@ -49,7 +49,7 @@ Welcome to the 2024-studio-2 wiki!
 
 * [Animations](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations): Adding animations to entities.
 
-* [Audio](https://github.com/UQcsse3200/2024-studio-2/wiki/Audio-System): Playing audio.
+* [Audio](https://github.com/UQcsse3200/2024-studio-2/wiki/Audio-Manager): Playing audio.
 
 * [AI](https://github.com/UQcsse3200/2024-studio-2/wiki/AI): Adding AI to entities.
 
