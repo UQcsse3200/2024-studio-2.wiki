@@ -21,4 +21,4 @@ Triggered upon game win in combat.
 * **Behavioural Adjustments:** Specific events like `PauseStart` and `PauseEnd` are used to manage how and when the NPC interacts with the player.
 
 ## Testing Plan
-[EntityConverter Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/EntityConverter-Test-Plan)
+[EntityConverter Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/EntityConverter-Testing)
