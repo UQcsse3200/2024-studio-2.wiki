@@ -88,6 +88,7 @@ Welcome to the 2024-studio-2 wiki!
   * Combat Screen:
     * [CombatScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
     * [CombatActions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
+    * [CombatButtonDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatButtonDisplay)
     * [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
     * [CombatStatsDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay)
     * [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets)
