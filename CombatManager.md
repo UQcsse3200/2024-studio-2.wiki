@@ -50,3 +50,8 @@ Checks if the player is confused. If so, it randomly selects a new action for th
 The diagram outlines the core mechanics of a combat encounter, including the interaction between the Player, Enemy, and the CombatManager responsible for managing the battle.
 
 ![image](https://github.com/user-attachments/assets/36c32855-f9b5-420a-a011-9fd454c281f3)
+
+### 'Class Diagram"
+The CombatManager class serves as the central orchestrator, handling interactions between the Player and Enemy entities. It utilizes CombatStatsComponent to track the health, strength, defense, and other attributes of the combatants. The CombatMoveComponent class is responsible for executing combat actions based on the selected moves. Additionally, the CombatManager maintains a specialmoveStore to manage special moves that can be used during combat.
+![image](https://github.com/user-attachments/assets/7bad628c-ec79-4c9b-bee1-d25e829f0955)
+
