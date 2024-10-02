@@ -9,6 +9,6 @@ This plan outlines the tests conducted to verify the creation and behavior of ba
 - `testIsSeen()` 
 - `testSetSeen()`
 - `testGetType()` 
-- `testGetIconPath()`The following tests basic setter and getter functions for the Achievement class
+- `testGetIconPath()`The above tests basic setter and getter functions for the Achievement class
 - `testSerialization()`Checks whether serialization of the achievement works or not
 - `testDeserialization()` Checks whether deserialization of the achievement works or not
