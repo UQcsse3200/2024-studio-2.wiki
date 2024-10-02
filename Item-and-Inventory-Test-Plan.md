@@ -20,6 +20,9 @@ To test the functionality and UI of the inventory and items we have a planned pr
 * Press "E" again to get back to main screen and on the right side of the screen their should be an inventory hotbar with the top 5 inventory slots
 * Hover mouse over any item on the hotbar (expected value is to have a pop-up screen with information on the items description and the items quantity)
 * Click on item in the hotbar (expected value is for the item to disappear and the item effect should then be implemented) 
+* Access inventory through combat by clicking on the items button. (Expected value is for the inventory to appear with all the items in inventory)
+* Use items during Combat (Expected outcome is for the action of using an item become a turn base event)
+* Attempt to use defense or attack potions in main game area (Expected outcome: dialogue box will appear stating item can only be used in combat and inventory will prevent player from using it)
 
 **2. Usability Testing:**
 
