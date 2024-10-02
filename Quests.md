@@ -206,7 +206,7 @@ Note: the green unlock symbol means public, the orange key means protected and t
 
 `* com.csse3200.game.components.DialogueKey`
 
-`* com.csse3200.game.components.QuestBasic `
+`* com.csse3200.game.components.Quest `
 
 `* com.csse3200.game.components.QuestManager`
 
@@ -224,6 +224,11 @@ Note: the green unlock symbol means public, the orange key means protected and t
 
 `* com.csse3200.game.components.AchievementPopup`
 
+`* com.csse3200.game.components.AchievementManager`
+
+`* com.csse3200.game.components.TabButton`
+
+`* com.csse3200.game.components.LogButton`
 
 ## Package: com.csse3200.game.components.quests;
 This package contains all the classes for quests in the game.
