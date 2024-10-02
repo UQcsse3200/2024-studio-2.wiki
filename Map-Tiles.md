@@ -117,7 +117,7 @@ Tiles can also affect gameplay depending on the terrain type. For example, movin
 
 ### Populating Landmarks for the Map
 Landmarks, such as buildings or points of interest, can be placed on the map to mark important locations. These are stored as coordinates using the Vector2 class. To add a landmark, populate the landmarks list with Vector2 positions that represent world coordinates. 
-
+```java
 public void preloadLandmarks() {
     landmarks = new ArrayList<>();
     landmarks.add(new Vector2(500, 800));  // Example
