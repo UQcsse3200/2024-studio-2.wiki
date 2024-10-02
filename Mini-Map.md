@@ -6,6 +6,7 @@ There are some features of mini map, including:
 * * Dynamic Updating: Both player and enemy positions are displayed as dot point (green dot point and red dot point) in real-time as the game progresses.
 
 # 3. Implementation:
+The update() will be called once per frame, so I used it to update the position of player and enemies in the mini map.
 ``` Java
 @Override
     public void update() {
