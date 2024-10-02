@@ -69,6 +69,13 @@ _* water around sand:_
 ![sand with water corner](https://github.com/user-attachments/assets/ebd877d3-efee-4b88-a444-18472a2f0950)
 
 
+**4.sky tiles
+
+ Here is the combined display of the map. The display is composed of 3x3 tiles, with a total of four combinations. Each combination has three different configurations: one-third, two-thirds
+
+![sky wiki page 1](https://github.com/user-attachments/assets/8541ec02-e2c1-4495-aced-4ea921757659)
+
+![sky wiki page 2](https://github.com/user-attachments/assets/4b7b1b16-0491-421b-a3ea-f800e6757fb4)
 
 
 
