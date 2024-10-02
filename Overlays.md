@@ -235,5 +235,6 @@ Note: the green unlock symbol means public, the orange key means protected and t
 * `createUI():` Creates and sets up the UI components for the pause overlay. 
 
 
+
 This UML diagram encompasses all the dependencies and connections of the overlays class.
 
