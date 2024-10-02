@@ -22,8 +22,8 @@ The quests at the end of sprint 3 are are finalised and work in the form of trig
 1. **Guide's Intro:** The player begins by talking to the Guide (a cow character), which introduces them to the game world.
 2. **Guide's Request:** After the intro, the player must collect potions scattered across the kingdom for the Guide.
 3. **Defeat Chickens:** The player is tasked with defeating a number of chickens that threaten the peace.
-4. **Play Snake Minigame: **The player plays a snake minigame to train and retrieve a sword.
-5. **Kangaroo Boss Challenge: **This is a major boss battle against the Kangaroo Boss, unlocked after several other tasks.
+4. **Play Snake Minigame:** The player plays a snake minigame to train and retrieve a sword.
+5. **Kangaroo Boss Challenge:** This is a major boss battle against the Kangaroo Boss, unlocked after several other tasks.
 
 
 # Quest Structure:
