@@ -13,6 +13,10 @@ When an achievement is completed it will show in the logbook.
 When an achievement is completed but not yet seen it will have a "new" effect placed on it.
 First time defeats, completion of mini-games to specific standards or pick ups of items trigger achievements.
 
+# UML diagram
+
+<img width="450" alt="Screenshot 2024-10-02 at 11 57 48 pm" src="https://github.com/user-attachments/assets/351ae596-0091-46c1-932b-20db0c8e631d">
+
 # Current achievements 
 The following are the current achievements and the contents of Assets/configs/achievements.json.
 ```json
