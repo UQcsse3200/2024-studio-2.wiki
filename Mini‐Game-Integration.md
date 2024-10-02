@@ -11,6 +11,6 @@ A play game button has been implemented into the DialogueBox Class. This button 
 
 The play game button then boots up the associated mini-game screen. Note that we have used preserving screens so when the player returns to the main game it is as if nothing has changed. To be able to boot up the screen, access to the gdxgame instance is needed. Passing it through the various classas was inpractical. So, a GdxGameManager was implemented to access the game instance. 
 
-![image](https://github.com/user-attachments/assets/5f577122-d25f-4787-aa12-3bd800133ea5)
+![image](https://github.com/user-attachments/assets/aae8c81d-f8fc-4c0e-ab66-1ba7a293965e)
 ![image](https://github.com/user-attachments/assets/a73e7ecd-e67c-44b1-9c58-efcb1d1718bc)
 
