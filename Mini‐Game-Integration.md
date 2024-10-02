@@ -1,7 +1,7 @@
 ## Description
 This wiki page will breifly discuss the mini-game integration into the main game.
 
-Each mini-game is associated with an NPC Character. Snake mini-game is associated with the snake and Birdie Dash is associated with the magpie. Each NPC has it's own story of why it wants you to complete a mini-game. The snake NPC is very hungry and wants you to collect some apples for it to eat. Magpies notoriously want shiny things. This magpie wants you to collect coins.
+Each mini-game is associated with an NPC Character. Snake mini-game is associated with the snake npc, Birdie Dash is associated with the magpie npc and the underwater maze is associated with the clown fish npc. Each NPC has it's own story of why it wants you to complete a mini-game. The snake NPC is very hungry and wants you to collect some apples for it to eat. Magpies notoriously want shiny things. This magpie wants you to collect coins. The clown fish was looking after some fish eggs and a tide came through and the fish got lost. It is getting dark so you must help the fish by collecting all the fish eggs in the dark.
 
 ![image](https://github.com/user-attachments/assets/0dc2779e-0ece-4de0-bc90-7cb6ecc520db)
 
