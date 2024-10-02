@@ -8,6 +8,8 @@ The CombatStatsDisplay extends UIComponent, and is added as a component to a UI 
 ### Key Changes:
 * **Stats Table:** The Stats Table is no longer present in the CombatScreen, being removed as the player and enemy entities (both enemy NPCs and boss NPCs) can now successfully be spawned on the Combat Screen
 * **Addition of Statistics Bars:** Statistics bars of the player and enemy are now displayed into the game screen, carefully adjusted to be positioned in spaces that are cohesive with the placements of the entities and buttons on the screen.
+* **Addition of Dialogue Boxes in Combat:** Using the Dialogue Box Service, combat is now illustrated, enhancing and clarifying the player combat experience. Further explored in [Combat Action Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Action-Display)
+* **Addition of Status Effects in Combat:** New UI components have been implemented to reflect the addition of status effects caused by boss NPCs. This is further explored in [Displaying Status Effect UI](https://github.com/UQcsse3200/2024-studio-2/wiki/Displaying-Status-Effect-UI). 
 
 ## Key Components
 ### Animation of Statistics Bars
@@ -18,6 +20,9 @@ The statistics bars present in the CombatScreen will reflect any changes from th
 
 ### Original Pixel-Art Designs
 The pixel arts used for the game were hand designed by the former Team 11 - UI Stats, creating each bar pixel-by-pixel to create bars that matches the game's visual style, making them more cohesive with the rest of the pixelated world. 
+
+### Player Status Effects Displayed
+Different status effect images and labels are displayed whenever the player is afflicted with a status effect. The status effect images were hand designed by Team 10, creating each bar pixel-by-pixel to create bars that match the game's visual style, making them more cohesive with the rest of the pixelated world. 
 
 ## Usage
 The CombatStatsDisplay is instantiated and called within the createUI() method in CombatScreen.java:
