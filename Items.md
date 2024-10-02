@@ -17,15 +17,17 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 
 **[Potions](Potions)** classes include:
 - [Health Potion](Health_Potion)
-- Defense Potion
-- Attack Potion
-- Speed Potion
+- [Defense Potion](Defense_Potion)
+- [Attack Potion](Attack_Potion)
+- [Speed Potion](Speed_Potion)
 
 # Code Details
 
 ## UseItems
 
-The function `useItems()` originally defined in, **AbstractItem** handles the usage of an item and is overridden by other classes such as **ConsumableItems**, **TimedUsedItems** and **Food** as they apply their applicable effects and decrease their quantity per usage.
+The function `useItems()` originally defined in, **AbstractItem** handles the usage of an item and is overridden by other classes such as **ConsumableItems**, **TimedUsedItems** and **Food** as they apply their applicable effects and decrease their quantity per usage. This function can also be called in [CombatActions](CombatActions) as is considered a combat move in the combat context. `useItem` can also be restricted from use depending on the conditions the player are:
+* Defense and attack potions are prohibited to be used outside of combat 
+* Speed potions are prohibited from being used in Combat 
 
 A example of how `useItem()` is implemented:
 ### ConsumableItems `useItem()`
