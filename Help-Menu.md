@@ -221,6 +221,7 @@ Speed: The dog's movement speed is controlled by the speed variable.
 Ensures the dog remains within the help menu's viewable area by clamping its position.
 
 ## UML DIAGRAM (Slides class)
-![image](https://github.com/user-attachments/assets/c178dee7-d20a-45d0-8d97-7f2a7b573b96)
+![image](https://github.com/user-attachments/assets/aa1872d4-d46d-4f2d-bc7f-69172b302722)
+
 
 
