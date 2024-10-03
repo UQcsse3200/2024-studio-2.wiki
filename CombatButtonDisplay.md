@@ -61,7 +61,7 @@ For changing the text to the combat hints for a button or adding a button to inc
 ## Implementation Details
 
 ### Combat Button Initialization
-The class initializes four buttons (`Attack`, `Guard`, `Sleep`, `Items`) in the `addActors()` method. Each button has an associated `ChangeListener`, which triggers corresponding events (e.g., `Attack`, `Guard`) when clicked.
+The class initializes four buttons (`Attack`, `Guard`, `Sleep`, `Items`) in the `addActors()` method. Each button has an associated `ChangeListener`, which triggers corresponding events (e.g., `Attack`, `Guard`) when clicked and provides a combat hints dialogue box to provide the user information how each combat action when mouse hovering over button.
 
 ### Combat Dialogue Handling
 The class listens for visibility changes in the dialogue box using `dialogueBoxListener`. When the dialogue box appears, the buttons are hidden; when it disappears, the buttons are restored.
