@@ -30,4 +30,5 @@ This details the tests run for the creation of a [turtle](https://github.com/UQc
 2. **`TestTurtleSetPosition`**: Verifies that the turtle entity is placed correctly at the specified position (0,0) and can be moved to that location.
 
 ## Visual Testing ##
-![turtle test](https://github.com/user-attachments/assets/e43c1790-750e-410e-bb36-2fe1d2672f34)
+
+<img width="596" alt="Screenshot 2024-10-03 at 2 49 29 pm" src="https://github.com/user-attachments/assets/b52f3c4f-26ec-4482-82a6-d19bc1a2b0a3">
