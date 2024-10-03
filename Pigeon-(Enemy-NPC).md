@@ -42,7 +42,7 @@ Creation of pigeon enemy NPC, along with texture and animation:
 ```
 
 ## Pigeon Special Ability ## 
-The pigeon has the special ability to steal items from the user. It will swoop in and steal an item from the users inventory. Here is how the task is implemented:
+The pigeon has the special ability to steal items from the map. It will swoop in and steal an available item from the map. Here is how the task is implemented:
 
 ```java
 case EnemyType.PIGEON -> {
