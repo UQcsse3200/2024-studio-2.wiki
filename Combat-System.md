@@ -155,18 +155,22 @@ The type of quick-time event is different for each kingdom.
 * **Sky Kingdom**: multiple keys, multiple time frames
 
 ## 7. Special
-A special move may be used by an enemy in place of the other three combat moves. The effect of a special move is different for each enemy, but in general they belong to one of four categories:
+A special move may be used by a Boss in place of the other three combat moves. Special moves apply a negative status effect to the player.
 
-1. **Status ailments**: the enemy applies a negative status effect to the player
-2. **Buffs**: the enemy buffs one or more of it’s stats
-3. **Debuffs**: the enemy debuffs one or more of the player's stats
-4. **Confusion**: the enemy confuses the player causing them to sometimes use a random move 
+**Status effects**: 
+  - Bleeding (Kanga Boss): _Lasts 3 turns._ Guard will block only 30% of incoming damage instead of 50%. The player's health and stamina are also decreased by 9% (Turn 1 of Bleeding), 6% (Turn 2), then 3% (Turn 3) before each affected turn.
+  - Poisoned (Water Boss): _Lasts 2 turns._ Sleep will restore stamina but not health. The Player's stamina is also decreased by 30% before each affected turn.
+  - Shocked (Air Boss): _Lasts 3 turns._ Attacks are debuffed by 30%. The player's health is also decreased by 15% before each affected turn.
+  - Confused: _Lasts 1 turn._ the enemy confuses the player causing them to use a random move. 
 
-An enemy can only use a special move if they have completed a move combo on the previous turn. A move combo is a series of three moves which an enemy must perform consecutively before they can activate their special. The move combo will be different for each enemy, but it will always be the same for an enemy type. For example, a chicken enemy has to perform the move combo “attack, guard, guard” before it is able to perform its special. 
+Specifically, every Boss will randomly apply either Confused or their associated status effect. (E.g. The Kanga Boss will randomly apply one of Confused or Bleeding.)
 
-If an enemy completes their move combo, then the counter resets after the fourth move (regardless of if they use their counter or some other move). Similarly, if an enemy performs another move part way through their move combo then the counter resets.
 
-The player can block negative special moves (status ailments, debuffs, confusion) by using guard on the same turn. As such, by learning the unique move combos for each enemy, a player can predict when an enemy might be gearing up to use a special move and hence plan accordingly.
+A Boss can only use a special move if they have completed a move combo on the previous turn. A move combo is a series of three moves which an enemy must perform consecutively before they can activate their special. The move combo will be different for each enemy, but it will always be the same for an enemy type. 
+
+If an enemy completes their move combo, then the counter resets after the fourth move (regardless of if they use their counter or some other move). Similarly, if an enemy performs another move part way through their move combo then the counter resets. A player can only have one status effect applied at a time, so a Special Move will not be made while there is an active status effect.
+
+The player can block negative special moves by using guard on the same turn. As such, by learning the unique move combos for each enemy, a player can predict when an enemy might be gearing up to use a special move and hence plan accordingly.
 
 ## 8. Items
 Items may be used by the player during combat in place of a combat move. Only one item can be used each turn. The types of items that can be used in combat are:
