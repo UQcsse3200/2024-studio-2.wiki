@@ -263,10 +263,11 @@ public class CombatActions extends Component {
     entity.getEvents().trigger("endOfCombatDialogue", enemy, false);
   }
 }
-
+```
 
 ## Testing Plan
 Testing plans were developed and completed for the three key functionalities involved with displaying the combat actions. These are:
 * **Removal and Re-Appearance of Combat Buttons in Combat Screen**
 * **Post-Combat Dialogue Before Screen Exit**
 * **Display of Dialogue Boxes Reflecting the Actions made by Player and Enemy**
+The testing can be found in the [Combat Testing for Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets)
