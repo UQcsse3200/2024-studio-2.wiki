@@ -125,6 +125,30 @@ public static Entity createWindGust(Entity target) {
 
 https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
 
+For visual confirmation of the animations and behaviour of the **Griffin (Air Boss)** and its **Wind Gust** projectile, a video recording was created to ensure the following aspects are functioning as intended:
+
+1. **Wander Animation (Griffin)**: The Griffin boss flies around its designated area when not engaged with the player. The animation smoothly reflects its wandering state, with correct left and right flipping depending on the direction of its movement.
+   
+2. **Chase Animation (Griffin)**: When the player is detected, the Griffin boss transitions into a chase animation. The animation runs smoothly, with the boss flipping its orientation based on the direction it is chasing, ensuring there are no visible glitches.
+
+3. **Wind Gust Animation**: The special ability of the Griffin allows it to shoot a gust of wind toward the player while flying. This animation was confirmed to play correctly, with the projectile following a smooth and accurate trajectory toward the player.
+
+All these animations were visually confirmed in the gameplay environment and documented through the video above. This method of visual testing compensates for the limitations of automated testing in areas of graphical rendering, ensuring that the animations behave as expected in a live game scenario.
+
+## Code Coverage & Reliability Report
+
+The automated testing results show that the **Boss Factory** and related systems for the Griffin boss have a **76.4% code coverage**, focusing primarily on logic and functionality. The remaining 23.6% of the code, which is not covered by tests, mainly deals with the visual rendering of animations and effects, which have been verified through the visual testing mentioned above.
+
+### Code Coverage Summary:
+- **Line Coverage**: 76.0% — This measures how much of the executable code has been tested. The uncovered lines are primarily related to graphical rendering, which is better tested visually rather than through automation.
+
+### Bugs and Vulnerabilities:
+- **Bugs**: 0 — No bugs were identified in the code.
+- **Vulnerabilities**: 0 — No security vulnerabilities were detected, ensuring that the system is secure and reliable.
+
+### Maintainability:
+- **Code Smells**: 7 — These refer to minor inefficiencies in the code that could be improved for better readability and maintainability. However, none of these affect the performance or functionality of the game.
+
 
 # UML Diagram
 ![airAnimation](https://github.com/user-attachments/assets/c7cf604c-acd8-494e-a210-ebecacae5f33)
