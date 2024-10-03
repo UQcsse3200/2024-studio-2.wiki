@@ -17,3 +17,5 @@ Our Testing Plan for Combat Visual Assets consists of a combination of Unit Test
 * [CombatInventoryDisplay visual components, rendering updates, and event trigger/listener validation](https://drive.google.com/file/d/1YTZI0kFwXRfdT-KSGZozRnHBMLW_Hg7I/view?usp=share_link)
 
 * [Verification of Dialogue Box in Combat, Disappear/Reappearance of Buttons, Prevention from Exit of Combat Screen Until Dialog is Complete](https://drive.google.com/file/d/1bH4ZMVbgLZ6ULEsXlHnThWX1e4C6LZPY/view?usp=sharing)
+
+* [Verification of Status Bar UI with Kanga Boss](https://drive.google.com/file/d/1OFzdwDFK1RW5QpFFb6Y9MicF4m_ZpG3m/view?usp=sharing)
