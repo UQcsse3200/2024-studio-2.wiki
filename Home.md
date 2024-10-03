@@ -135,6 +135,8 @@ Welcome to the 2024-studio-2 wiki!
     * [Water Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Water-Boss-Special-Move)
     * [Air Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Boss-Special-Move)
 
+  * [Triggers for Bosses](https://github.com/UQcsse3200/2024-studio-2/wiki/Triggers-for-Bosses)
+
 * ## Screens
   * Loading 
     * [Loading Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Loading-Display)
