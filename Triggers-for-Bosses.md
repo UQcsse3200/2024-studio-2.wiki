@@ -1,5 +1,8 @@
-# Implementation
+# Overview
 
+Handle the event triggers and event listeners which spawn the boss into the main game (After completing required quests).
+
+# Implementation
 
 ### In `QuestManager`, triggers for the events which spawns the boss "defeat...Boss", and also once the boss is defeated "...BossDefeated".
 ```java
