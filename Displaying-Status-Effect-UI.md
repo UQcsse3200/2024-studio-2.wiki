@@ -1,14 +1,25 @@
 # Overview
 The combat has improved its difficulty of boss matches. Status effects can now be afflicted onto the player whenever a boss NPC uses their special move. To ensure that the player is aware of this, the relevant status bar for each status effect (poisoned, confused, shocked, bleeding) is displayed on the screen whilst the status effect has not worn off. An appropriate label is also displayed on screen with the status effect bar to further ensure the player is aware of the status effect. 
- 
 
+Each of the pixel arts below are handmade by Christian Almario of Team 10, drawing each pixel-by-pixel.
+ 
 ## Pixel Arts:
-* **Health Bar:** The health bar used to describe the health of the player and/or enemy 
+* **Confusion Bar:** The status effect bar used to describe the status effect of confusion on the player.
+![confusion_stat](https://github.com/user-attachments/assets/7068eb44-2582-418d-8036-2fcfde3ad434)
+
+* **Shocked Bar:** The status effect bar used to describe the status effect of being shocked on the player.
+![shock_stat](https://github.com/user-attachments/assets/27958cf3-a09e-4db7-ac8c-fd25f9c0cae9)
+
+* **Poisoned Bar:** The status effect bar used to describe the status effect of being poisoned on the player.
+![poison_stat](https://github.com/user-attachments/assets/a9e30663-9b48-4060-b832-4e3604b4d400)
+
+* **Bleeding Bar:** The status effect bar used to describe the status effect of bleeding on the player.
+![bleeding_stat](https://github.com/user-attachments/assets/09a5f3f5-0eab-4a06-a0ae-676012de8fd0)
 
 ## Usage
 The code below shows the additional methods and lines of code added to the [CombatStatsDisplay.java](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay) and CombatStatsComponent.java. Underneath is a step-by-step explanation of how the display and removal of the bars functions.
 
-***CombatStatsDisplay.java
+###CombatStatsDisplay.java
 ```Java
 ...
 /**
@@ -163,8 +174,37 @@ public class CombatStatsDisplay extends UIComponent {
     }
 }
 ```
-**CombatStatsComponent.java
+
+###CombatStatsComponent.java
 ```Java
+public class CombatStatsComponent extends Component {
+   ...
+  /**
+   * Adds a status effect to the entity. Status effects can impact combat in different ways.
+   * For example, 'CONFUSED' may cause an entity to randomly attack, while 'BLEEDING' may
+   * cause gradual health loss over time.
+   * @param effect The status effect to add
+   */
+  public void addStatusEffect(StatusEffect effect) {
+    statusEffects.add(effect);
+    entity.getEvents().trigger("statusEffectAdded", effect);
+    logger.info("Added status effect: {}", effect);
+  }
+
+  /**
+   * Removes a status effect from the entity. This can be used to stop the negative
+   * impact of certain effects, such as stopping health loss from 'BLEEDING'.
+   *
+   * @param effect The status effect to remove
+   */
+  public void removeStatusEffect(StatusEffect effect) {
+    if (statusEffects.contains(effect)) {
+      statusEffects.remove(effect);
+      logger.info("Removed status effect: {}", effect);
+      entity.getEvents().trigger("statusEffectRemoved");
+    }
+  }
+}
 
 ```
 
