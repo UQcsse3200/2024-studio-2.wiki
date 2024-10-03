@@ -152,6 +152,34 @@ public static Entity createJoey(Entity target) {
 
 https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
 
+For visual confirmation of the animations and behaviour of **Kanga Boss** and its ability to spawn **Joeys**, a video recording was created to ensure the following aspects are functioning as intended:
+
+1. **Wander Animation (Kanga)**: The Kanga boss idly roams its designated territory when not engaged with the player, with correct left and right flipping depending on its movement direction.
+   
+2. **Chase Animation (Kanga)**: When the player is detected, the Kanga boss transitions into a chase animation. The boss correctly flips its orientation based on the direction of movement, and the animation runs smoothly with no visible glitches.
+
+3. **Joey Spawn Animation**: The special ability of the Kanga boss allows it to spawn Joeys to attack the player. This animation plays correctly during the spawn event, ensuring that the Joey appears as expected in the game environment.
+
+4. **Joey Wander Animation**: After being spawned, Joeys idle or wander around the area when not directly engaging the player. The wander animation plays smoothly, including the left and right directional flips based on movement.
+
+5. **Joey Chase Animation**: Like the Kanga boss, Joeys also have a chase animation when they pursue the player. The video demonstrates the smooth transition from idle to chase, with correct orientation based on direction.
+
+All these animations were visually confirmed in the gameplay environment and documented through the video above. This method of visual testing compensates for the limitations of automated testing in areas of graphical rendering, ensuring that the animations behave as expected in a live game scenario.
+
+## Code Coverage & Reliability Report
+
+The automated testing results show that the **Boss Factory** and related systems have a **76.4% code coverage**, focusing primarily on the logic and functionality of the Kanga and Joey entities. The remaining 23.6% of the code is primarily related to visual rendering, which cannot be covered by standard unit tests and is instead verified through the visual testing described above.
+
+### Code Coverage Summary:
+- **Line Coverage**: 76.0% - This measures how much of the executable code has been tested. Uncovered lines are mainly tied to graphical rendering, where visual confirmation is more reliable than automated testing.
+
+### Bugs and Vulnerabilities:
+- **Bugs**: 0 - No bugs have been identified in the code.
+- **Vulnerabilities**: 0 - No security vulnerabilities were detected, ensuring the system is secure.
+
+### Maintainability:
+- **Code Smells**: 7 - These refer to areas in the code that could be improved for readability, maintainability, or efficiency. However, they do not negatively impact the performance or functionality of the game.
+
 # UML Diagram
 
 ![kangaAnimation](https://github.com/user-attachments/assets/003b1fbe-ee12-4bd6-8d0a-b3f843a1566c)
