@@ -143,4 +143,16 @@ Handle the event triggers and event listeners which spawn the boss into the main
 ```
 
 # UML Diagrams
+
+## Sequence Diagram
+### Spawning Land Boss
+![ForestGameArea_spawnKangarooBoss](https://github.com/user-attachments/assets/6ac2a81e-5880-41af-91e5-844126d0d59f)
+
+### Spawning Water Boss
+![ForestGameArea_spawnWaterBoss](https://github.com/user-attachments/assets/75fe1ae7-16c3-4cb3-9e38-b4cd3d7161e6)
+
+### Spawning Air Boss
+![ForestGameArea_spawnAirBoss](https://github.com/user-attachments/assets/944adecf-f409-4313-8c09-11169f3add5a)
+
+## Class Diagram
 ![uml_boss_trigger](https://github.com/user-attachments/assets/fc5af559-5f01-4cec-ba77-b6ff69801484)
