@@ -1,7 +1,9 @@
 ## Overview ##
 The Green Macaw NPC is a new enemy inhabiting the Air Kingdom. It’s an agile and evasive opponent, designed to challenge players with its ability to fly swiftly and maneuver around obstacles. The macaw can be a tricky foe, requiring players to use precision and timing to capture it. Its attacks involve aerial strikes, making it a formidable adversary. However, it has moderate health, making it vulnerable once caught.
 
-![image](https://github.com/user-attachments/assets/1bc9bb67-163b-4d0a-96a6-8d5c98345eca)
+![macaw](https://github.com/user-attachments/assets/3f408e92-e8fb-4d23-a25b-ab1dd1d9802d)
+![worm](https://github.com/user-attachments/assets/b4d237d3-e355-4fb4-b38f-be57059a7363)
+
 
 ## Special Attack ##
 The Green Macaw NPC has a unique feature during general map exploration: it performs [throw worms](https://github.com/UQcsse3200/2024-studio-2/wiki/Banana-Attack-(Monkey-NPC)) from the air. This attack is challenging for the player to dodge, requiring quick reactions to keep the player entertained.
