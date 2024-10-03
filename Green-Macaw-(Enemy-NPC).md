@@ -2,7 +2,6 @@
 The Green Macaw NPC is a new enemy inhabiting the Air Kingdom. It’s an agile and evasive opponent, designed to challenge players with its ability to fly swiftly and maneuver around obstacles. The macaw can be a tricky foe, requiring players to use precision and timing to capture it. Its attacks involve aerial strikes, making it a formidable adversary. However, it has moderate health, making it vulnerable once caught.
 
 ![macaw](https://github.com/user-attachments/assets/3f408e92-e8fb-4d23-a25b-ab1dd1d9802d)
-![worm](https://github.com/user-attachments/assets/b4d237d3-e355-4fb4-b38f-be57059a7363)
 
 
 ## Special Attack ##
