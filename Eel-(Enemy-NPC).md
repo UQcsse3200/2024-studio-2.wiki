@@ -46,7 +46,7 @@ Creation of pigeon enemy NPC, with all the relevant movement animations, as well
 ```
 
 ## Eel Special Ability ## 
-The eel is overflowing with electricity and sometimes gets angry at the player and lashes out! WHen this happens, the eel sends a ball of electric energy at the player, and if hit, the player with be paralysed momentarily:
+The eel is overflowing with electricity and sometimes gets angry at the player and lashes out! WHen this happens, the eel sends a [ball of electric energy](https://github.com/UQcsse3200/2024-studio-2/wiki/Electric-Orb-(Projectile)) at the player, and if hit, the player with be paralysed momentarily:
 
 ```java
 case EnemyType.EEL -> {
@@ -55,3 +55,4 @@ case EnemyType.EEL -> {
     aiComponent.addTask(new ShootTask(5000, target, 10f));
 }
 ```
+ 
