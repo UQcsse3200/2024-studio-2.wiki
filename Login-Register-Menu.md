@@ -151,4 +151,6 @@ The UML includes LoginRegisterDisplay.java, PlayFab.java and NotifManager.
 
 # 6. Testing
 ## 6.1 Register Unit Testing
+
 ## 6.2 Login Unit Testing
+It could be implemented, but it will cause throttling, making other users unable to login.
