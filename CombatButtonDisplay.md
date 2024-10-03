@@ -11,7 +11,7 @@ The `CombatButtonDisplay` class is responsible for rendering and managing intera
 - **Dialogue Integration**: Monitors the visibility of the dialogue box and hides or re-displays buttons accordingly.
 - **End Combat Handling**: Displays dialogue at the end of combat and provides logic for transitioning after combat ends.
 - **Customizable Button Layout**: Buttons can be resized, positioned, and styled.
-- **Combat Hints On Hover**: When hovering over the buttons the user is provided with information in a Label in the same format as [DialogueBoxes](https://github.com/UQcsse3200/2024-studio-2/wiki/Implementing-a-Flexible-Popup-Dialog-System-for-Enhanced-User-Interaction) to provide continuity with the rest of the game.
+- **Combat Hints On Hover**: When hovering over the buttons the user is provided with information in a Label in the same format as [`DialogueBoxes`](https://github.com/UQcsse3200/2024-studio-2/wiki/Implementing-a-Flexible-Popup-Dialog-System-for-Enhanced-User-Interaction) to provide continuity with the rest of the game.
 
 ## Classes Used
 - **`UIComponent`**: Base class for UI components.
