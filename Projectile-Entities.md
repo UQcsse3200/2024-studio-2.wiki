@@ -95,25 +95,29 @@ Note that with this current implementation, projectiles do not track their targe
 This Component provides the logic for when a projectile entity collides with any other entity (Excluding other projectiles). This logic is to dispose of the projectile entity, and if the entity has the CombatStatsComponent, to deal damage (currently 2 health points for all projectiles).
 ### onCollisionStart()
 ```java
-private void onCollisionStart(Fixture me, Fixture other) {
-    if (hitboxComponent.getFixture() != me) {
-        // Not triggered by hitbox, ignore
-        return;
+    protected void onCollisionStart(Fixture me, Fixture other) {
+        if (checkHitboxAndLayer(me, other)) return;
+        
+        // does damage if player
+        if (((BodyUserData) other.getBody().getUserData()).entity.isPlayer()) { //dont do damage if not player
+            if (getEntity().getEnemyType() == ELECTRICORB) {
+                target.getComponent(KeyboardPlayerInputComponent.class).paralyze();
+            } else {
+                target.getComponent(CombatStatsComponent.class).addHealth(-damage);
+            }
+        }
+        
+        // disposes of projectile
+        Entity owner = getEntity();
+        if (owner.getEnemyType() == HIVE) {
+            HiveTask task = (HiveTask) owner.getComponent(AITaskComponent.class).getCurrentTask();
+            if (task != null) {
+                task.stop();
+            }
+        } else {
+            ProjectileMovementTask task = (ProjectileMovementTask) owner.getComponent(AITaskComponent.class).getCurrentTask();
+            if (task != null) task.getMovementTask().stop();
+        }
     }
-
-    if (!PhysicsLayer.contains(targetLayer, other.getFilterData().categoryBits)) {
-        // Doesn't match our target layer, ignore
-        return;
-    }
-
-    // does damage if player
-    Entity target = ((BodyUserData) other.getBody().getUserData()).entity;
-    target.getComponent(CombatStatsComponent.class).addHealth(-2); //placeholder value
-    
-    // disposes of projectile
-    Entity owner = getEntity();
-    ProjectileMovementTask task = (ProjectileMovementTask) owner.getComponent(AITaskComponent.class).getCurrentTask();
-    task.movementTask.stop();
-  }
 ```
-When a collision is detected, first it is checked if the collision was triggered by the hitbox of the entity, and was on the right physics layer. If one is false then the collision is ignored. Otherwise, the entity it collides with takes damage if it can, and the projectile entity is disposed of.
+When a collision is detected, first it is checked if the collision was triggered by the hitbox of the entity, and was on the right physics layer. If one is false then the collision is ignored. Otherwise, the entity it collides with takes damage if it can, and the projectile entity is disposed of. [Electric Orb](https://github.com/UQcsse3200/2024-studio-2/wiki/Electric-Orb-(Projectile)) and Hive projectiles have different behaviour.
