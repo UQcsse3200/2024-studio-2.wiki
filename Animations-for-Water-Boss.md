@@ -156,4 +156,9 @@ The automated testing results indicate that the **Boss Factory** has a **76.4% c
 
 # UML Diagram
 
+## Sequence Diagram
+![WaterBossAnimationController](https://github.com/user-attachments/assets/fe285c52-393a-4a43-83a1-e8490eaf652d)
+![WaterSpiralAnimationController_create](https://github.com/user-attachments/assets/a035907d-64e4-4d86-9183-4c56243cba91)
+
+## Class Diagram
 ![waterAnimation](https://github.com/user-attachments/assets/27748513-90a0-4f7e-8631-de394c75dc68)
