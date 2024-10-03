@@ -188,4 +188,8 @@ https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
 
 # UML Diagram
 
+## Sequence Diagram
+![KangaJoeyTask](https://github.com/user-attachments/assets/0b1eb6d8-88f6-4fce-b673-912e72e14fa9)
+
+## Class Diagram
 ![kanga joey task](https://github.com/user-attachments/assets/bcdf4394-4810-4e98-9338-6addb06246e6)
