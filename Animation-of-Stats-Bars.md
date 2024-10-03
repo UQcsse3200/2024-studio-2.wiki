@@ -126,12 +126,3 @@ public class CombatStatsDisplay extends UIComponent {
 
   }
 ```
-
-## Sequence Diagrams:
-### Addition of Status Effect UI:
-The following is a sequence diagram beginning after the player and enemy NPCs have made their moves, and the NPC has applied a status effect on the player entity.
-![image](https://github.com/user-attachments/assets/733d7bad-e43a-4ff4-8716-08a762dfd348)
-
-### Removal of Status Effect UI:
-The following is a sequence diagram that starts after the player has made a move, and the status effect has worn off. 
-![image](https://github.com/user-attachments/assets/4167e36b-47bc-4687-ae29-bc9f588ea84b)
