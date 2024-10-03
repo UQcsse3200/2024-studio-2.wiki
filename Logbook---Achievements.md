@@ -18,7 +18,9 @@ First time defeats, completion of mini-games to specific standards or pick ups o
 <img width="450" alt="Screenshot 2024-10-02 at 11 57 48 pm" src="https://github.com/user-attachments/assets/351ae596-0091-46c1-932b-20db0c8e631d">
 
 # Current achievements 
-The following are the current achievements and the contents of Assets/configs/achievements.json.
+Achievements currently exist for all: items, enemies and minigame medals in the game.
+These achievements are unlocked on the first collection, defeat of and awarding of their respective related object.
+The following are the current achievements and the contents of Assets/defaultsaves/achievementachievements.json
 ```json
 {
   achievements: [
