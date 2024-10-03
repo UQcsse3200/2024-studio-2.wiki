@@ -19,3 +19,8 @@ Our Testing Plan for Combat Visual Assets consists of a combination of Unit Test
 * [Verification of Dialogue Box in Combat, Disappear/Reappearance of Buttons, Prevention from Exit of Combat Screen Until Dialog is Complete](https://drive.google.com/file/d/1bH4ZMVbgLZ6ULEsXlHnThWX1e4C6LZPY/view?usp=sharing)
 
 * [Verification of Status Bar UI with Kanga Boss](https://drive.google.com/file/d/1OFzdwDFK1RW5QpFFb6Y9MicF4m_ZpG3m/view?usp=sharing)
+
+* [Visual Testing of Combat Button Hover Hints, Special Move Status Effects, and General Player
+Combat Animations](https://drive.google.com/file/d/1_6TfW4M6GET8LL0NFdIgj3nhzOTdZgc0/view?usp=drive_link)
+
+* [Visual Testing of Combat Animal Animations - Tested on the Frog Enemy](https://drive.google.com/file/d/1-NpkyGH5KSC7mT0JVqRv5ah-tRltjlW1/view?usp=drive_link)
