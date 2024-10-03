@@ -1,14 +1,36 @@
 # Overview
-The transition from regular game to boss functionality covers the event from triggering the spawn of the Final Boss (Kanga), the visual/audio effects during the boss chases, up to the point where both the player and enemy hitboxes collide triggering the boss cutscene which then go into combat with the boss.
+The transition from the regular game to boss functionality includes the implementation of transitions for three specific bosses: **Abyssdrake (Water Boss)**, **Skylash (Air Boss)**, and **Kanga (Land Boss)**. The event starts from triggering the spawn of the respective boss, visual/audio effects during boss chases, and ends with the cutscene-triggered combat. Each boss has a unique transition with thematic elements based on their environment.
+
+## **Abyssdrake (Water Boss):**
+- **Visuals**: Oceanic background with crashing waves and Abyssdrake rising from the depths.
+- **Audio**: Tension sound and heartbeats, matching the watery environment.
+
+![water_boss_idle](https://github.com/user-attachments/assets/009bb281-8f53-4b18-8a95-4843aec5553e)
+
+## **Skylash (Air Boss):**
+- **Visuals**: Sky-high scene with floating clouds and Skylash soaring majestically.
+- **Audio**: Airy soundscapes with the sound of flapping wings and heartbeats.
+
+![air_boss_idle](https://github.com/user-attachments/assets/d2a64e14-f579-4212-b46b-1a10175145b2)
+
+## **Kanga (Land Boss):**
+- **Visuals**: Outback scenery, grassy terrain, and a looming sunset with Kanga towering against the horizon.
+- **Audio**: Booming tension with heartbeats, reflecting the impending challenge.
+
+![final_boss_kangaroo_idle](https://github.com/user-attachments/assets/672ba2ba-5f23-456c-bfdd-8a86e2061f1b)
 
 # Implementation
 ## Triggering the spawn
-In class `ForestGameArea`, add a listener to detect the event triggering the spawn of Kanga Boss
+In class `ForestGameArea`, add a listener to detect the event triggering the spawn of a Boss
 ```java
-    // Add listener for event which will trigger the spawn of Kanga Boss
+    // Add listener for event which will trigger the spawn of a Boss
     player.getEvents().addListener("spawnKangaBoss", this::spawnKangarooBoss);
-    // Initialize the flag when creating the area
-    kangarooBossSpawned = false;
+    player.getEvents().addListener("spawnWaterBoss", this::spawnWaterBoss);
+    player.getEvents().addListener("spawnAirBoss", this::spawnAirBoss);
+    // Initialise the flag when creating the area
+    landBossSpawned = false;
+    airBossSpawned = false;
+    waterBossSpawned = false;
 ```
 which then calls the method to spawn the boss, with a flag to check whether it has spawned already to prevent multiple spawn of the boss
 ```java
@@ -189,7 +211,12 @@ public class BossCutsceneScreen extends ScreenAdapter {
 }
 ```
 ### The cutscene shows an animation of the Boss NPC sprite, with its name sliding from the sides of the screen.
-![image](https://github.com/user-attachments/assets/af8cde7c-9d14-4183-add8-50fe8256c60c)
+
+![kanga](https://github.com/user-attachments/assets/09d33d41-b792-483b-b5de-c593f00c1f14)
+
+![Abyss](https://github.com/user-attachments/assets/86c97de2-814a-47e8-8db1-9b7e31c29e5f)
+
+![Griph](https://github.com/user-attachments/assets/2c8ca1dd-935f-4c7f-a497-5681910649df)
 
 # Testing Plan
 Testing ensures that the functionalities being developed work as expected, which roughly includes:
@@ -197,11 +224,22 @@ Testing ensures that the functionalities being developed work as expected, which
 - Starting/Stopping audio/visual effects at the right time
 - Transitioning into cutscene and combat works correctly
 
-The approaches for testing are by using JUnit tests and also by inspection, which is done casually to manually review and debug the code. 
+## Code Coverage & Reliability Report
 
-Video testing: https://www.youtube.com/watch?v=9uUHNTqCTns
+### Code Coverage Summary:
+- **Line Coverage**: 76.0% - This measures how much of the executable code has been tested. Uncovered lines are mainly tied to graphical rendering, where visual confirmation is more reliable than automated testing.
+
+### Bugs and Vulnerabilities:
+- **Bugs**: 0 - No bugs have been identified in the code.
+- **Vulnerabilities**: 0 - No security vulnerabilities were detected, ensuring the system is secure.
+
+### Maintainability:
+- **Code Smells**: 7 - These refer to areas in the code that could be improved for readability, maintainability, or efficiency. However, they do not negatively impact the performance or functionality of the game.
+
+
+## Visual Testing - https://youtu.be/yU9CXT3zjS0
+
+https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
 
 # UML Diagram
 <img width="1102" alt="image" src="https://github.com/user-attachments/assets/475e2ff7-5a88-4e99-8070-990e96afec95">
-
-
