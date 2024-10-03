@@ -55,7 +55,7 @@ The update() will be called once per frame, so I used it to update the position 
 
 # 4. UML
 <p align="center">
-<img src="https://github.com/UQcsse3200/2024-studio-2/tree/main/assets/wiki/UML/gamearea/MiniMap.png" width="1000">
+<img src="https://github.com/UQcsse3200/2024-studio-2/blob/main/assets/wiki/UML/gamearea/MiniMap.png" width="1000">
 </p>
 
 # 5. Test Cases
