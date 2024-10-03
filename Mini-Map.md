@@ -59,3 +59,29 @@ The update() will be called once per frame, so I used it to update the position 
 </p>
 
 # 5. Test Cases
+## 5.1 Test Player Position In Mini Map
+```Java
+    @Test
+    public void testPlayerMiniMapPos() {
+        Vector2 playerMiniMapPos = miniMapDisplay.transferToMiniMapPos(player);
+        assertEquals(new Vector2(miniMapDisplay.miniMapSize/2, miniMapDisplay.miniMapSize/2), playerMiniMapPos);
+    }
+```
+
+## 5.2 Test Enemy1 Position In Mini Map
+``` Java
+    @Test
+    public void testEnemyOneMiniMapPos() {
+        Vector2 enemyOneMiniMapPos = miniMapDisplay.transferToMiniMapPos(enemy1);
+        assertEquals(new Vector2(-150, -150), enemyOneMiniMapPos);
+    }
+```
+
+## 5.3 Test Enemy2 Position In Mini Map
+```Java 
+    @Test
+    public void testEnemyTwoMiniMapPos() {
+        Vector2 enemyTwoMiniMapPos = miniMapDisplay.transferToMiniMapPos(enemy2);
+        assertEquals(new Vector2(250, 250), enemyTwoMiniMapPos);
+    }
+```
