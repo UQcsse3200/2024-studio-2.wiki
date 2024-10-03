@@ -216,7 +216,10 @@ class SpecialKangaMoveTest {
 }
 ```
 
-
 # UML Diagram
 
+## Sequence Diagram
+![SpecialKangaMove_new](https://github.com/user-attachments/assets/d221f2c1-6b6d-42ef-929f-0c4db7574847)
+
+## Class Diagram
 ![special kanga move](https://github.com/user-attachments/assets/8155d5fe-b89b-46dc-bec4-893fa2cec82a)
