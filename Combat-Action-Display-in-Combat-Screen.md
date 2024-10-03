@@ -275,11 +275,12 @@ This sequence diagram begins after the player has clicked the continue button on
 
 ### Removal of Buttons from Combat Screen:
 This sequence diagram begins after the player has clicked a button on the screen, and the assoicated action has been determined for it:
+![image](https://github.com/user-attachments/assets/65ab9c9c-6705-4608-9e57-91797f8300fd)
 
-### Addition of Buttons on Combat Screen:
+
+### Re-Addition of Buttons on Combat Screen after Completion of Dialogue Box:
 This sequence diagram begins after the player has clicked the continue button on the dialogue box:
-![image](https://github.com/user-attachments/assets/b93ee4d1-9f3e-40b7-9101-4085455b0825)
-
+![image](https://github.com/user-attachments/assets/639af9be-5005-4acf-9284-c59003bc077c)
 
 ## Testing Plan
 Testing plans were developed and completed for the three key functionalities involved with displaying the combat actions. These are:
