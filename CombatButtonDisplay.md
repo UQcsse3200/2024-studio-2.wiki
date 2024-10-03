@@ -39,6 +39,24 @@ combatButtonDisplay.hideButtons();
 // Display end-of-combat dialogue
 combatButtonDisplay.displayEndCombatDialogue(enemyEntity, winStatus);
 ```
+For changing the text to the combat hints for a button or adding a button to include the combat hints you would add a new input listener and set the combat hint text via `setTextForCombatHint` method.
+```java
+        GuardButton.addListener(
+                new InputListener() {
+            // Brings up the combat hint when the user hovers over guard button
+            @Override
+            public boolean mouseMoved(InputEvent event, float x, float y) {
+                setTextForCombatHint("Reduces damage of the next attack but drains stamina!");
+                return true;
+            }
+            // hides the combat hint when the user is no longer hovering over the guard button
+            @Override
+            public void exit(InputEvent event, float x, float y, int pointer, Actor fromActor) {
+                hoverTextTable.setVisible(false);  // Hide the hover text when not hovering
+                backgroundImage.setVisible(false);
+            }
+        });
+```
 
 ## Implementation Details
 
