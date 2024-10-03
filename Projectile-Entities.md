@@ -5,7 +5,36 @@ Projectiles are entities that have single purpose of moving towards a target ent
 Projectile entities consist of 3 parts: the `ProjectileFactory` class, which handles the creation of projectile entities; the `ProjectileMovementTask` class, which handles the entity AI; and the `ProjectileAttackComponent` class, which handles collisions. They are created in the `ProjectileFactory`.
 
 ## ProjectileFactory
-The `ProjectileFactory` class is responsible for creating projectile entities with predefined components and configurations. It provides methods for creating various types of projectiles, such as the banana projectile, by combining different components that define the behavior, physics, and rendering of the projectiles.
+The `ProjectileFactory` class is responsible for creating projectile entities with predefined components and configurations. It provides methods for creating various types of projectiles, such as the banana projectile, by combining different components that define the behavior, physics, and rendering of the projectiles. The main method for this which all projectiles must use is:
+
+```java
+private static Entity createBaseProjectile(Entity target, BaseEnemyEntityConfig config, float scale,
+                                             AnimationRenderComponent animator, Component controller) {
+    Entity projectile =
+        new Entity()
+            .addComponent(new PhysicsComponent())
+            .addComponent(new PhysicsMovementComponent())
+            .addComponent(new ColliderComponent())
+            .addComponent(new HitboxComponent().setLayer(PhysicsLayer.PROJECTILE))
+            .addComponent(new ProjectileAttackComponent((short)(PhysicsLayer.PLAYER + PhysicsLayer.OBSTACLE), config.getBaseAttack(), target));
+
+    PhysicsUtils.setScaledCollider(projectile, 0.9f, 0.4f);
+    
+    AITaskComponent aiTaskComponent = new AITaskComponent();
+    aiTaskComponent.addTask(new ProjectileMovementTask(target, 10));
+    
+    projectile.addComponent(aiTaskComponent);
+    
+    projectile
+            .addComponent(animator)
+            .addComponent(controller);
+    projectile.setScale(scale, scale);
+    
+    projectile.getComponent(PhysicsMovementComponent.class).changeMaxSpeed(new Vector2(config.getSpeed(), config.getSpeed()));
+    
+    return projectile;
+  }
+```
 
 ### Key Responsibilities:
 - **Centralised Creation of Projectiles**: The factory provides a method for each type of projectile (e.g., `createBanana`) that initialises the necessary components and sets up the properties and behaviour.
@@ -26,7 +55,7 @@ The `ProjectileFactory` class is responsible for creating projectile entities wi
     return banana;
   }
 ```
-This method creates a banana projectile entity that chases a specified target (such as a player), with the help of the createBaseProjectile() method. This method is used by all projectiles, and creates parts that every projectile will need, mainly physics and AI, and adding projectile type specific elements such as damage and animations.
+This method creates a banana projectile entity that chases a specified target (such as a player), with the help of the createBaseProjectile() method. 
 
 ## ProjectileMovementTask
 This task is the only task that projectile entities should have. It piggybacks on the MovementTask, which provides most of the implementation of moving the entity and updating its status (if it has reached its destination).
