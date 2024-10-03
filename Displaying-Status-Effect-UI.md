@@ -19,30 +19,16 @@ Each of the pixel arts below are handmade by Christian Almario of Team 10, drawi
 ## Usage
 The code below shows the additional methods and lines of code added to the [CombatStatsDisplay.java](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay) and CombatStatsComponent.java. Underneath is a step-by-step explanation of how the display and removal of the bars functions.
 
-###CombatStatsDisplay.java
+### CombatStatsDisplay.java
 ```Java
 ...
 /**
  * Displays the stats bars of both the player and the enemy on the CombatScreen.
  */
 public class CombatStatsDisplay extends UIComponent {
-    private CombatStatsComponent playerStats;
-    private CombatStatsComponent enemyStats;
-    private Image playerHealthImage;
-    private Image playerHungerImage;
-    private Image enemyHealthImage;
-    private Image xpImage;
-    private Image statusEffectImage;
-    private Label playerHealthLabel;
-    private Label playerHungerLabel;
-    private Label enemyHealthLabel;
-    private Label experienceLabel;
+    ...
     private Label statusEffectLabel;
-    private TextureAtlas[] textureAtlas;
-    private static Animation<TextureRegion> playerHealthBarAnimation;
-    private static Animation<TextureRegion> enemyHealthBarAnimation;
-    private static Animation<TextureRegion> playerHungerBarAnimation;
-    private static Animation<TextureRegion> xpBarAnimation;
+    ...
     private static Table statusTable;
     ...
 
@@ -175,7 +161,7 @@ public class CombatStatsDisplay extends UIComponent {
 }
 ```
 
-###CombatStatsComponent.java
+### CombatStatsComponent.java
 ```Java
 public class CombatStatsComponent extends Component {
    ...
@@ -208,6 +194,90 @@ public class CombatStatsComponent extends Component {
 
 ```
 
+### Step-by-Step Explanation of Usage:
+1. Whenever the boss NPC uses their special move, and a status effect is applied to the CombatStatsComponent of the player, a trigger is sent in that component within the addStatusEffect() method containing the StatusEffect enum that has just been applied to the player entity.
+```Java
+  /**
+   * Adds a status effect to the entity. Status effects can impact combat in different ways.
+   * For example, 'CONFUSED' may cause an entity to randomly attack, while 'BLEEDING' may
+   * cause gradual health loss over time.
+   * @param effect The status effect to add
+   */
+  public void addStatusEffect(StatusEffect effect) {
+    statusEffects.add(effect);
+    entity.getEvents().trigger("statusEffectAdded", effect);
+    logger.info("Added status effect: {}", effect);
+  }
+```
+
+2. This trigger is being listened for in the CombatStatsDisplay, and when picked up by listener, it uses the StatusEffect sent in the updateStatusEffectUI() method in CombatStatsDisplay.
+```Java
+    @Override
+    public void create() {
+        ...
+        entity.getEvents().addListener("statusEffectAdded", (CombatStatsComponent.StatusEffect statusEffect) -> {
+            updateStatusEffectUI(statusEffect);
+        });
+        entity.getEvents().addListener("statusEffectRemoved", this::removeStatusUI);
+
+        createBackgroundForHints();
+        createTextForHints();
+    }
+```
+
+
+3. Within this method, it uses the StatusEffect enum to dynamically construct the filepath to the relevant bar image. This image, and a label are initialised and added to the statusTable class variable. This Table is formatted and then added to the stage being used by the Combat Screen.
+```Java
+
+```
+
+
+4. When the status effect wears off, and the removeStatusEffect() method is called within the player's CombatStatsComponent, another trigger is sent with "statusEffectRemoved"
+```Java
+  /**
+   * Removes a status effect from the entity. This can be used to stop the negative
+   * impact of certain effects, such as stopping health loss from 'BLEEDING'.
+   *
+   * @param effect The status effect to remove
+   */
+  public void removeStatusEffect(StatusEffect effect) {
+    if (statusEffects.contains(effect)) {
+      statusEffects.remove(effect);
+      logger.info("Removed status effect: {}", effect);
+      entity.getEvents().trigger("statusEffectRemoved");
+    }
+  }
+}
+
+5. This is picked up by the listener in CombatStatsDisplay, executing the method to remove the statusTable class variable from the stage.
+```Java
+```Java
+    @Override
+    public void create() {
+        ...
+        entity.getEvents().addListener("statusEffectAdded", (CombatStatsComponent.StatusEffect statusEffect) -> {
+            updateStatusEffectUI(statusEffect);
+        });
+        entity.getEvents().addListener("statusEffectRemoved", this::removeStatusUI);
+
+        createBackgroundForHints();
+        createTextForHints();
+    }
+   ...
+  /**
+   * Removes a status effect from the entity. This can be used to stop the negative
+   * impact of certain effects, such as stopping health loss from 'BLEEDING'.
+   *
+   * @param effect The status effect to remove
+   */
+  public void removeStatusEffect(StatusEffect effect) {
+    if (statusEffects.contains(effect)) {
+      statusEffects.remove(effect);
+      logger.info("Removed status effect: {}", effect);
+      entity.getEvents().trigger("statusEffectRemoved");
+    }
+  }
+```
 ## Sequence Diagrams
 ### Updating Health Bar on Attack
 The following sequence diagram illustrates the interactions between the variables within the CombatStatsDisplay to update the health bar. Further sequence diagrams will be developed once the functionality of experience and hunger are clarified with other teams and the design committee.
