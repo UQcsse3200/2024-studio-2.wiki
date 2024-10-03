@@ -1,6 +1,6 @@
 # Implementation
 
-## In `ForestGameArea`:
+## In `ForestGameArea`, the listeners "defeat...Boss" is added to listen for event which spawns the boss:
 
 ```java
 @Override
