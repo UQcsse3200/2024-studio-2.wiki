@@ -2,3 +2,28 @@
 The Notification Manager will help you to create a pop-up notification on the top of the screen, including 3 types: Normal, Error and Success Notification.
 
 # 2. Implementation:
+## 2.1 Normal Notifcation: 
+```Java
+
+    public static void displayNotif(String contents, Boolean isSucceed) {
+        if (isSucceed) {
+            notifTable.setBackground(new TextureRegionDrawable(new TextureRegion(notifSuccessBackground)));
+        } else {
+            notifTable.setBackground(new TextureRegionDrawable(new TextureRegion(notifErrorBackground)));
+        }
+        notifTable.setVisible(true);
+        notifLabel.setText(contents);
+        notifTable.addAction(Actions.moveTo(
+                (Gdx.graphics.getWidth()- notifTable.getWidth())/2,
+                Gdx.graphics.getHeight() / 2 + 300,
+                dropDuration
+        ));
+        // Schedule the notification to disappear after 2 seconds
+        Timer.schedule(new Timer.Task() {
+            @Override
+            public void run() {
+                hideNotif();
+            }
+        }, dropDuration + 2);  // +2 seconds after the drop
+    }
+```
