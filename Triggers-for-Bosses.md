@@ -4,28 +4,29 @@ Handle the event triggers and event listeners which spawn the boss into the main
 
 # Implementation
 
-### In `QuestManager`, triggers for the events which spawns the boss "defeat...Boss", and also once the boss is defeated "...BossDefeated".
+### In `KeyboardPlayerInputComponent`, add temporary triggers key press for the events which spawns the boss "spawn...Boss".
 ```java
-    public QuestManager(Entity player) {
-        player.getEvents().addListener("landBossDefeated",
-              () ->  player.getEvents().trigger("defeatLandBoss"));
-        player.getEvents().addListener("waterBossDefeated",
-                () ->  player.getEvents().trigger("defeatWaterBoss"));
-        player.getEvents().addListener("airBossDefeated",
-                () ->  player.getEvents().trigger("defeatAirBoss"));
-    }
+      case Keys.NUM_1: // TEMPORARY: Press 1 to spawn the land boss
+        entity.getEvents().trigger("spawnLandBoss");
+        return true;
+      case Keys.NUM_2: // TEMPORARY: Press 2 to spawn the water boss
+        entity.getEvents().trigger("spawnWaterBoss");
+        return true;
+      case Keys.NUM_3: // TEMPORARY: Press 3 to spawn the air boss
+        entity.getEvents().trigger("spawnAirBoss");
+        return true;
 ```
 
-### In `ForestGameArea`, the listeners "defeat...Boss" is added to listen for event which spawns the boss:
+### In `ForestGameArea`, the listeners "spawn...Boss" is added to listen for event which spawns the boss:
 ```java
   @Override
   public void create() {
     .
     .
     .
-    player.getEvents().addListener("defeatLandBoss", this::spawnKangarooBoss);
-    player.getEvents().addListener("defeatWaterBoss", this::spawnWaterBoss);
-    player.getEvents().addListener("defeatAirBoss", this::spawnAirBoss);
+    player.getEvents().addListener("spawnLandBoss", this::spawnKangarooBoss);
+    player.getEvents().addListener("spawnWaterBoss", this::spawnWaterBoss);
+    player.getEvents().addListener("spawnAirBoss", this::spawnAirBoss);
     .
     .
     .
