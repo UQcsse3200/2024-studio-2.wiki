@@ -5,7 +5,9 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 - `TerrainFactory`: Where terrains get created, by choosing the orientation and filling in the tiles. When creating the factory, the desired tile orientation can be chosen. The `TerrainFactory` can then be used to create all the terrains in your game.
 - `TerrainLoaderComponent`: This component is responsible for dynamically loading and unloading terrain chunks based on the player's position, ensuring that only the relevant sections of the terrain are rendered as the player moves through the game world.
 - `TerrainTile`: Represents a single tile in the terrain. This can be modified to add features like walking speed, particle effects, and sound effects.
-- `GameAreaDisplay`: Represents the UI ascpect of map generation. This class sets up a Minimap frame in the top-right corner of the screen which will eventually house the minimap in later iterations of the game (a task reserved for future sprints). The minimap frame will change aesthetically based on what kingdome the player is in. 
+- `GameAreaDisplay`: Represents the UI ascpect of map generation. This class sets up a Minimap frame in the bottom left corner of the screen which will house the minimap. he minimap frame will change aesthetically based on what animal the player is.
+- `MinimapDisplay`: Responsible fot the generation of minimap representing the player and all hostile entities in the area.
+- 'MapHandler`: The `MapHandler` class manages the switching and retrieval of game maps, specifically `ForestGameArea` and `WaterGameArea`. It allows for transitioning between maps, optionally saving the current state, and provides methods to access the current map and specific map types.
 
 ## UML Diagram
 ![UML](https://github.com/user-attachments/assets/f1f55358-2bc5-45d8-8293-5f8638a63e23)
@@ -20,6 +22,14 @@ This UML diagram shows the relationship between the GameAreaDisplay and UICompon
 
 TerrainComponent class manages the game's tiled map, rendering it with a camera and loading or unloading terrain chunks as needed. It uses the TerrainResource class to handle the game's tiles. TerrainResource stores a collection of Tile objects, which represent individual terrain units. Each Tile has a texture and directional connections defined by BitSet attributes (up, right, down, left), which manage how tiles connect to each other. The orientation of each tile is determined by the TerrainOrientation enum, which specifies four possible directions: UP, RIGHT, DOWN, and LEFT.
 
+![UML - II](https://github.com/user-attachments/assets/e1487e10-8781-4e93-b703-3babf30166c2)
+
+The MiniMapDisplay class manages a minimap that shows the player's position (as a blue dot) and the positions of enemies (as red dots) within the game area. It initializes the visual components, converts entity coordinates to minimap positions, updates the visibility and locations of the dots based on proximity, and renders the minimap on the screen.
+
+![UML - III](https://github.com/user-attachments/assets/64b38231-ad1c-435e-af4e-7c3eb87447f3)
+
+The `MapHandler` class manages the switching and retrieval of different game maps, specifically `ForestGameArea` and `WaterGameArea`. It provides a method to switch maps, optionally saving the current map's state, while disposing of the previous map. The class also includes methods to retrieve the current map and access specific maps based on their type, defined by an inner enum (`MapType`). Overall, it centralizes the handling of game areas, enabling smooth transitions between them while allowing state management.
+
 ## Sequence Diagram
 ![Sequence Diagram](https://github.com/user-attachments/assets/11333092-89c9-4df1-bc92-192343f9945c)
 
@@ -33,17 +43,17 @@ TerrainComponent class manages the game's tiled map, rendering it with a camera 
 
 - Note: The appearence and positioning of the minimap frame assets are subject to change.
 
-![minimap 1](https://github.com/user-attachments/assets/e70ed2bf-d802-455b-82fd-c7aeff90a2e9)
+![minimap 1](https://github.com/user-attachments/assets/d576fe70-cec1-498f-8468-f9d7fc70f5f5)
 
-![minimap 2](https://github.com/user-attachments/assets/32565497-23f6-45c9-8852-9cb4fe22fe72)
+![minimap 2](https://github.com/user-attachments/assets/5b189512-b855-45c9-96b8-96397087ee4d)
 
-![minimap 3](https://github.com/user-attachments/assets/8752c940-053c-49b0-ba72-7c32dc72750a)
+![minimap 3](https://github.com/user-attachments/assets/39d5995e-621b-41c9-857c-2230dc27a60a)
 
-The minimap will be housed in a different frame depending on the player's location on the map (kingdoms).
+The minimap will be housed in a different frame depending on the player's animal of choice.
 
-- Since there isn't a seamless way to switch maps implemented as of sprint-2, the minimap frame changes with the animal the player chose for now.
-- This can easily be changed whenever proper progression mechanics to change kingdoms will be implemented given how `GameAreaDisplay` is set up.
-- The same applies to UI component positioning on the HUD.
+- The red dot represent all hostile entities on the map.
+- The blue dot represents the player.
+- The minimap's background texture will be made to represent the terrain.
 
 
 ## Orientations
