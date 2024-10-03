@@ -72,7 +72,7 @@
   }
 ```
 
-### In `CombatManager`, checking for combat ends triggers the appropriate event
+### In `CombatManager`, checking for combat ends to trigger the appropriate event
 ```java
     /**
      * Checks if combat has ended by evaluating the health of both the player and the enemy.
