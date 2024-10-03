@@ -182,4 +182,9 @@ The automated testing results show that the **Boss Factory** and related systems
 
 # UML Diagram
 
+## Sequence Diagram
+![KangaBossAnimationController](https://github.com/user-attachments/assets/ce94bc3a-90d3-41e1-8824-92a1c2693e2a)
+![JoeyAnimationController](https://github.com/user-attachments/assets/4cd3c4d2-9104-4ae7-8169-4b9b6f92c7be)
+
+## Class Diagram
 ![kangaAnimation](https://github.com/user-attachments/assets/003b1fbe-ee12-4bd6-8d0a-b3f843a1566c)
