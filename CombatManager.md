@@ -55,3 +55,68 @@ The diagram outlines the core mechanics of a combat encounter, including the int
 The CombatManager class serves as the central orchestrator, handling interactions between the Player and Enemy entities. It utilizes CombatStatsComponent to track the health, strength, defense, and other attributes of the combatants. The CombatMoveComponent class is responsible for executing combat actions based on the selected moves. Additionally, the CombatManager maintains a specialmoveStore to manage special moves that can be used during combat.
 ![image](https://github.com/user-attachments/assets/7bad628c-ec79-4c9b-bee1-d25e829f0955)
 
+## Track Enemy Movement
+
+### Overview
+The Track Enemy Movement feature enhances the combat system by introducing predictable patterns in enemy behavior. It allows enemies to execute special moves after completing specific action sequences, adding depth to combat strategy.
+
+### Implementation
+This feature is integrated into the `CombatManager` class, extending its functionality to track and respond to enemy move patterns.
+
+### Significant Methods
+
+#### `trackEnemyMove()`
+```java
+private void trackEnemyMove(Action enemyAction) {
+    enemyMoveSequence.add(enemyAction);
+    if (checkForSpecialMoveCombo()) {
+        enableEnemySpecialMove();
+    }
+}
+```
+This method adds the current enemy action to a sequence and checks if a special move combo has been completed.
+
+#### `checkForSpecialMoveCombo()`
+```java
+private boolean checkForSpecialMoveCombo() {
+    return enemyMoveSequence.equals(enemy.getSpecialMoveCombo());
+}
+```
+Verifies if the current enemy move sequence matches the predefined special move combo.
+
+#### `enableEnemySpecialMove()`
+```java
+private void enableEnemySpecialMove() {
+    enemy.setSpecialMoveAvailable(true);
+    enemyMoveSequence.clear();
+}
+```
+Enables the enemy's special move and resets the move sequence.
+
+#### `executeEnemySpecialMove()`
+```java
+private void executeEnemySpecialMove() {
+    enemy.executeSpecialMove();
+    disablePlayerAction();
+    enemy.setSpecialMoveAvailable(false);
+}
+```
+Executes the enemy's special move, disables a player action, and resets the special move availability.
+
+### Integration with CombatManager
+
+The `selectEnemyMove()` method in `CombatManager` is updated to incorporate this feature:
+
+```java
+private Action selectEnemyMove() {
+    if (enemy.isSpecialMoveAvailable()) {
+        return Action.SPECIAL;
+    }
+    
+    Action selectedMove = // existing move selection logic
+    trackEnemyMove(selectedMove);
+    return selectedMove;
+}
+```
+
+This feature enhances the combat system by introducing predictable patterns in enemy behavior, allowing for more strategic gameplay. It seamlessly integrates with the existing `CombatManager` class, extending its capabilities to track enemy moves and trigger special actions based on predefined sequences.
