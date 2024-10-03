@@ -1,0 +1,174 @@
+# Overview
+The combat has improved its difficulty of boss matches. Status effects can now be afflicted onto the player whenever a boss NPC uses their special move. To ensure that the player is aware of this, the relevant status bar for each status effect (poisoned, confused, shocked, bleeding) is displayed on the screen whilst the status effect has not worn off. An appropriate label is also displayed on screen with the status effect bar to further ensure the player is aware of the status effect. 
+ 
+
+## Pixel Arts:
+* **Health Bar:** The health bar used to describe the health of the player and/or enemy 
+
+## Usage
+The code below shows the additional methods and lines of code added to the [CombatStatsDisplay.java](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay) and CombatStatsComponent.java. Underneath is a step-by-step explanation of how the display and removal of the bars functions.
+
+***CombatStatsDisplay.java
+```Java
+...
+/**
+ * Displays the stats bars of both the player and the enemy on the CombatScreen.
+ */
+public class CombatStatsDisplay extends UIComponent {
+    private CombatStatsComponent playerStats;
+    private CombatStatsComponent enemyStats;
+    private Image playerHealthImage;
+    private Image playerHungerImage;
+    private Image enemyHealthImage;
+    private Image xpImage;
+    private Image statusEffectImage;
+    private Label playerHealthLabel;
+    private Label playerHungerLabel;
+    private Label enemyHealthLabel;
+    private Label experienceLabel;
+    private Label statusEffectLabel;
+    private TextureAtlas[] textureAtlas;
+    private static Animation<TextureRegion> playerHealthBarAnimation;
+    private static Animation<TextureRegion> enemyHealthBarAnimation;
+    private static Animation<TextureRegion> playerHungerBarAnimation;
+    private static Animation<TextureRegion> xpBarAnimation;
+    private static Table statusTable;
+    ...
+
+    @Override
+    public void create() {
+        ...
+        entity.getEvents().addListener("statusEffectAdded", (CombatStatsComponent.StatusEffect statusEffect) -> {
+            updateStatusEffectUI(statusEffect);
+        });
+        entity.getEvents().addListener("statusEffectRemoved", this::removeStatusUI);
+
+        createBackgroundForHints();
+        createTextForHints();
+    }
+
+    /**
+     * Method used to display the relevant status effect that the player is afflicted with
+     * @param statusEffect An ENUM that stores the type of status effect the player has been afflicted with
+     */
+    public void updateStatusEffectUI(CombatStatsComponent.StatusEffect statusEffect) {
+        logger.trace("Adding status effect label and bar in CombatStatsDisplay");
+        float tableTopPadding = 40f;
+        float tableLeftPadding = 750f;
+        String statusFilePath = String.format("images/statuses/%s_stat.png", statusEffect.name().toLowerCase());
+        statusEffectImage = new Image (ServiceLocator.getResourceService().getAsset(statusFilePath, Texture.class));
+        statusTable = new Table();
+        statusTable.add(statusEffectImage);
+        statusTable.top().left();
+        statusTable.row();
+
+        String statusMessage = String.format("You are currently %s", statusEffect.name().toLowerCase());
+        statusEffectLabel = new Label(statusMessage, skin, "large");
+        statusTable.add(statusEffectLabel);
+        statusTable.setFillParent(true);
+        statusTable.padTop(tableTopPadding).padLeft(tableLeftPadding);
+        statusTable.addListener(new InputListener() {
+            // Brings up the status effect description when the user hovers over the statusTable
+            @Override
+            public boolean mouseMoved(InputEvent event, float x, float y) {
+                setTextForStatusEffectHint();
+                return true;
+            }
+            // hides the combat hint when the user is no longer hovering over the attack button
+            @Override
+            public void exit(InputEvent event, float x, float y, int pointer, Actor fromActor) {
+                hoverTextTable.setVisible(false);  // Hide the hover text when not hovering
+                backgroundImage.setVisible(false);
+            }
+        });
+
+        stage.addActor(statusTable);
+    }
+
+    /**
+     * Method to remove the status effect bar and text from the combat screen
+     */
+    private void removeStatusUI() {
+        logger.trace("Removing status bar assest in CombatStatsDisplay");
+        statusTable.remove();
+    }
+
+    /**
+     * Create a text box pop up to provide the user with description of status effects when hovering over with mouse
+     */
+    private void createTextForHints() {
+        hoverTextLabel = new Label("", SKIN, "default-white");
+        hoverTextTable = new Table(SKIN);
+        hoverTextTable.clear();
+        hoverTextTable.setBackground("white");  // Set a white background (ensure you have this drawable in your skin)
+        hoverTextTable.add(hoverTextLabel).pad(10f);  // Add padding around the text
+        hoverTextTable.setVisible(false);  // Initially hidden
+        stage.addActor(hoverTextTable);
+    }
+
+    /**
+     * Create a background for the text hints
+     */
+    private void createBackgroundForHints() {
+        // Create a label and a table to display the hover text
+        backgroundImage = new Image(new TextureRegionDrawable(BACKGROUND_TEXTURE));
+        backgroundImage.setVisible(false);
+        stage.addActor(backgroundImage);
+    }
+
+    private void setTextForStatusEffectHint() {
+        String effectDescription = "";
+        if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.BLEEDING)) {
+            effectDescription = "While bleeding, your GUARDs are less effective.";
+        } else if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.SHOCKED)) {
+            effectDescription = "While shocked, Your ATTACKs are weakened.";
+        } else if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.POISONED)) {
+            effectDescription = "While poisoned, SLEEPing won't heal you.";
+        } else if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.CONFUSED)) {
+            effectDescription = "While confused, your animal might make a wrong move.";
+        }
+        hoverTextLabel.setText(effectDescription);  // Set hover text
+        // set the position of the status effect hint text
+        hoverTextTable.setPosition(Gdx.graphics.getWidth() * 0.5f,
+                Gdx.graphics.getHeight() * 0.70f);
+        // set the position of the background for the status effect hint text
+        float combatHintBackgroundHeight = Gdx.graphics.getHeight() * 0.1f;  // 7% of the screen height
+        // combat background is proportional to the combatHintTextLength
+        float combatHintBackgroundWidth = hoverTextLabel.getWidth() + Gdx.graphics.getWidth() * 0.1f;
+        backgroundImage.setSize(combatHintBackgroundWidth, combatHintBackgroundHeight);
+        backgroundImage.setPosition(Gdx.graphics.getWidth() * 0.5f - backgroundImage.getWidth() * 0.5f
+                , Gdx.graphics.getHeight() * 0.7f -
+                        combatHintBackgroundHeight * 0.5f);
+        backgroundImage.setVisible(true); // Show the background for status effect hints
+        hoverTextTable.setVisible(true);  // Show the status effect hint text
+    }
+    ...
+
+    @Override
+    public void dispose() {
+        logger.trace("Disposing assets in CombatStatsDisplay");
+        super.dispose();
+        playerHealthImage.remove();
+        enemyHealthImage.remove();
+        xpImage.remove();
+        playerHealthLabel.remove();
+        enemyHealthLabel.remove();
+        experienceLabel.remove();
+        if (statusEffectLabel != null) {
+            statusEffectLabel.remove();
+        }
+        if (statusEffectImage != null) {
+            statusEffectImage.remove();
+        }
+    }
+}
+```
+**CombatStatsComponent.java
+```Java
+
+```
+
+## Sequence Diagrams
+### Updating Health Bar on Attack
+The following sequence diagram illustrates the interactions between the variables within the CombatStatsDisplay to update the health bar. Further sequence diagrams will be developed once the functionality of experience and hunger are clarified with other teams and the design committee.
+![image](https://github.com/user-attachments/assets/8279bf6d-cb68-41bf-acf6-fb3eb44b18a0)
