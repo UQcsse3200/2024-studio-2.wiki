@@ -110,7 +110,7 @@ Welcome to the 2024-studio-2 wiki!
     * [Snake Renderers](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)
   * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
     * [BirdieDash Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-%E2%80%90-BirdieDash-Mini-Game)
-  * [UnderWater Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/MazeUnderwater-Mini%E2%80%90Game)
+  * [UnderWater Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game)
     * [UnderWater Mini-Game Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game)
   * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
     * [Snake Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plans)
