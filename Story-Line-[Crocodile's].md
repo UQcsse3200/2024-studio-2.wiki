@@ -21,3 +21,9 @@ In the Water Kingdom, there lived a lonely crocodile named Crunch, feared by all
 # Implementation
 
 Using the StoryScreen class loads the textures (images) above. You can find this class in com/csse3200/game/screens/StoryScreen.
+
+# Testing 
+Visual testing was used:
+
+https://github.com/user-attachments/assets/59913d79-af5a-453f-878c-fa177df7d403
+
