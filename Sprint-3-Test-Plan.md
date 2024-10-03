@@ -21,13 +21,12 @@ The following test styles were used during the testing process for Sprint 2
 - Pass/fail (JUnit assertions)
 - Visual Inspection
 
-# Test Areas: # 
+
+#Test Documentation #
 Test cases have been added to test new classes that have been created
 
-## Test Documentation ##
-- [New Enemy NPC Tests]()
-
-## Shoot Task Tests ##
+## Shoot Task ##
+[View Shoot Task Tests] (https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/tasks/ShootTaskTest.java)
 These tests ensure the proper functioning of the ShootTask for firing projectiles based on the target's range and elapsed wait time. The ShootTask fires projectiles at a designated target when the entity is within range, and the appropriate amount of time has passed.
 
 ## Methods ##
