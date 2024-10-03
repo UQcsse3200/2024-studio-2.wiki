@@ -24,6 +24,21 @@ The following test styles were used during the testing process for Sprint 2
 # Test Areas: # 
 Test cases have been added to test new classes that have been created
 
+## Test Documentation ##
+- [New Enemy NPC Tests]()
+
+## Shoot Task Tests ##
+These tests ensure the proper functioning of the ShootTask for firing projectiles based on the target's range and elapsed wait time. The ShootTask fires projectiles at a designated target when the entity is within range, and the appropriate amount of time has passed.
+
+## Methods ##
+- ```shouldShootWhenInRangeAndWaitTimeElapsed()```
+- This test verifies that the ShootTask fires a projectile when the target is within range and the wait time (e.g., 1 second) has elapsed. It mocks the game time and ensures that after enough time has passed, the event handler correctly triggers the "Shoot" event, simulating the firing action.
+- ```shouldShootOnlyWhenInDistance()```
+- This test ensures that the ShootTask only fires when the target is within a specific distance (range of 5 units). The test checks priority levels based on distance and verifies that no shooting occurs when the target is out of range.
+
+These tests confirm that the ShootTask behaves as expected under various conditions, ensuring that projectiles are fired only when appropriate (i.e., within range and after the wait time).
+
+
 
 
 
