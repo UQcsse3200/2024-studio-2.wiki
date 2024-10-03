@@ -22,7 +22,7 @@ The following test styles were used during the testing process for Sprint 2
 - Visual Inspection
 
 
-#Test Documentation #
+# Test Documentation #
 
 Test cases have been added to test new classes that have been created
 
