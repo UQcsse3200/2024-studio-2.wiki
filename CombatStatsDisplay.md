@@ -8,7 +8,7 @@ The CombatStatsDisplay extends UIComponent, and is added as a component to a UI 
 ### Key Changes:
 * **Stats Table:** The Stats Table is no longer present in the CombatScreen, being removed as the player and enemy entities (both enemy NPCs and boss NPCs) can now successfully be spawned on the Combat Screen
 * **Addition of Statistics Bars:** Statistics bars of the player and enemy are now displayed into the game screen, carefully adjusted to be positioned in spaces that are cohesive with the placements of the entities and buttons on the screen.
-* **Addition of Dialogue Boxes in Combat:** Using the Dialogue Box Service, combat is now illustrated, enhancing and clarifying the player combat experience. Further explored in [Combat Action Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Action-Display)
+* **Addition of Dialogue Boxes in Combat:** Using the Dialogue Box Service, combat is now illustrated, enhancing and clarifying the player combat experience. Further explored in [Combat Action Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Action-Display-in-Combat-Screen)
 * **Addition of Status Effects in Combat:** New UI components have been implemented to reflect the addition of status effects caused by boss NPCs. This is further explored in [Displaying Status Effect UI](https://github.com/UQcsse3200/2024-studio-2/wiki/Displaying-Status-Effect-UI). 
 
 ## Key Components
