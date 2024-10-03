@@ -140,12 +140,14 @@ public static Response loginUser(String username, String password) {
         }
     }
 ```
-## 4.5 Login Register Application
-## 4.6 Guest Login
+## 4.5 Guest Login
 Indevelopment.
 
 # 5. UML
 The UML includes LoginRegisterDisplay.java, PlayFab.java and NotifManager.
+<p align="center">
+<img src="https://github.com/UQcsse3200/2024-studio-2/blob/main/assets/wiki/UML/login/LoginUML.png" width="800">
+</p>
 
 # 6. Testing
 ## 6.1 Register Unit Testing
