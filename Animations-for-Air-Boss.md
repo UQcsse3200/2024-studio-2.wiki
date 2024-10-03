@@ -151,4 +151,10 @@ The automated testing results show that the **Boss Factory** and related systems
 
 
 # UML Diagram
+
+## Sequence Diagram
+![AirBossAnimationController_create](https://github.com/user-attachments/assets/a87ff2ed-5100-4c2d-8057-5eaafc154d9a)
+![WindGustAnimationController_create](https://github.com/user-attachments/assets/8b6ee1f2-3400-4d51-b77f-720c463c78ef)
+
+## Class Diagram
 ![airAnimation](https://github.com/user-attachments/assets/c7cf604c-acd8-494e-a210-ebecacae5f33)
