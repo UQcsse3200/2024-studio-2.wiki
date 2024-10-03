@@ -75,7 +75,7 @@
 
   * [Snake](Snake-Mini‐Game)
   * [Birdie Dash](BirdieDash-MiniGame)
-  * [Underwater Maze](MazeUnderwater-Mini‐Game)
+  * [Underwater Maze](Underwater-Maze-Mini‐Game)
 </details>
 
 ## Troubleshooting
