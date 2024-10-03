@@ -287,3 +287,6 @@ The following is a sequence diagram beginning after the player and enemy NPCs ha
 ### Removal of Status Effect UI:
 The following is a sequence diagram that starts after the player has made a move, and the status effect has worn off. 
 ![image](https://github.com/user-attachments/assets/4167e36b-47bc-4687-ae29-bc9f588ea84b)
+
+## Testing
+The testing for this feature was solely completed through visual testing due to the nature of the software being used not allowing for efficient and effective testing of UI components. The procedure for this visual testing is highlighted in the [Combat Visual Asset Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets). Testing was completed on all three bosses, however to keep the duration of the visual testing shorter, it only displays the kanga boss. However visual testing was also conducted for the gryffin boss of the sky area and of the water thing in the sea kingdom.
