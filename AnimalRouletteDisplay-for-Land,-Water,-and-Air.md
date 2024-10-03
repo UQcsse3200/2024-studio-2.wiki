@@ -7,9 +7,12 @@ public class LandAnimalSelectionDisplay extends AnimalRouletteDisplay
 ```
 ## Constructor
 
-```protected AnimalRouletteDisplay createDisplay(Stage stage, Skin skin) {
+```java 
+protected AnimalRouletteDisplay createDisplay(Stage stage, Skin skin) {
         return new LandAnimalSelectionDisplay(stage, skin);
-    }```
+}
+```
+
 This will initialize the land animal selection screen with the provided stage and skin.
 
 ### Parameters:
