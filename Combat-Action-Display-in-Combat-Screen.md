@@ -26,7 +26,7 @@ To make the screen less cluttered when Dialogue Boxes appear, the buttons are te
 ## Usage
 The display of Dialogue Box logic and removal buttons is contained within multiple different files. The first occurs within CombatButtonDisplay.java:
 ``` Java
-public class CombatScreen extends UIComponent {
+public class CombatButtonDisplay extends UIComponent {
    ...
     @Override
     public void create() {
