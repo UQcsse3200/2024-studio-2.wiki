@@ -38,8 +38,14 @@ These tests ensure the proper functioning of the ShootTask for firing projectile
 
 These tests confirm that the ShootTask behaves as expected under various conditions, ensuring that projectiles are fired only when appropriate (i.e., within range and after the wait time).
 
+## Hive Task ##
+[View Hive Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/tasks/HiveTaskTest.java) 
 
+These tests ensure the proper functioning of the HiveTask, which triggers the "float" event for the hive entity and verifies the task's priority.
 
+### Methods ###
+- ```shouldTriggerFloatEvent()```
+- This test verifies that the HiveTask triggers the "float" event when the task is started. The event simulates the hive's floating movement. The game time is mocked, and an event listener is added to check if the event is correctly fired when the HiveTask is initiated.
 
-
-
+- ```shouldReturnCorrectPriority()```
+- This test ensures that the HiveTask returns the correct priority level. In this case, the expected priority for the task is set to 11.
