@@ -146,7 +146,6 @@ The automated testing results indicate that the **Boss Factory** has a **76.4% c
 
 ### Code Coverage Summary:
 - **Line Coverage**: 76.0% - This measures the percentage of executable lines in the code that have been tested. The uncovered lines mostly involve rendering logic where automated tests are less effective.
-- **Condition Coverage**: 83.3% - This reflects how many conditional branches (e.g., `if` statements) have been tested to ensure the game logic reacts correctly under various scenarios.
 
 ### Bugs and Vulnerabilities:
 - **Bugs**: 0 - No bugs were identified in the code.
