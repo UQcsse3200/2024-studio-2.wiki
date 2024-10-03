@@ -264,6 +264,22 @@ public class CombatActions extends Component {
   }
 }
 ```
+## Sequence Diagrams
+### Addition of Dialogue Boxes to the Screen
+This sequence diagram begins after the player has selected a move, and the executeMoveCombination() has been called in the CombatManager.java:
+![image](https://github.com/user-attachments/assets/71ae51e5-a683-4fa5-a7d5-b60a33e17562)
+
+### Removal of Dialogue Boxes from Screen
+This sequence diagram begins after the player has clicked the continue button on the dialogue box:
+![image](https://github.com/user-attachments/assets/fd3ab702-593c-462c-a546-157d0a4a0fd3)
+
+### Removal of Buttons from Combat Screen:
+This sequence diagram begins after the player has clicked a button on the screen, and the assoicated action has been determined for it:
+
+### Addition of Buttons on Combat Screen:
+This sequence diagram begins after the player has clicked the continue button on the dialogue box:
+![image](https://github.com/user-attachments/assets/b93ee4d1-9f3e-40b7-9101-4085455b0825)
+
 
 ## Testing Plan
 Testing plans were developed and completed for the three key functionalities involved with displaying the combat actions. These are:
