@@ -30,7 +30,7 @@ Test cases have been added to test new classes that have been created
 
 These tests ensure the proper functioning of the ShootTask for firing projectiles based on the target's range and elapsed wait time. The ShootTask fires projectiles at a designated target when the entity is within range, and the appropriate amount of time has passed.
 
-## Methods ##
+### Methods ###
 - ```shouldShootWhenInRangeAndWaitTimeElapsed()```
 - This test verifies that the ShootTask fires a projectile when the target is within range and the wait time (e.g., 1 second) has elapsed. It mocks the game time and ensures that after enough time has passed, the event handler correctly triggers the "Shoot" event, simulating the firing action.
 - ```shouldShootOnlyWhenInDistance()```
