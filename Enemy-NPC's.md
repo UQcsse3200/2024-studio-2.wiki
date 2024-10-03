@@ -49,6 +49,7 @@ As mentioned earlier, each enemy has slightly different statistics, and as the g
 * **baseAttack**: an enemy deals more damage with each attack.
 * **baseDefense**: an enemy has a higher success rate when blocking an attack.
 * **Speed**: an enemy attacks faster and is more likely to parry attacks.
+* **Experience**: an enemy has an associated experience value that is transferred to the player upon defeat.
 
 On each enemy spawn, these statistics (except for speed) will be altered by around 10%. So for example, if an enemies baseAttack is 50 then the actual in game value will be between 45 and 55. Note that these values will always be a round integer. 
 
@@ -56,13 +57,10 @@ Generally, these statistics will be reflected in the type of enemy animal. For e
 
 As mentioned earlier the general strength of enemies is increased as the game progresses, but within each kingdom (forest, aquatic and aerial) there is also a gradient in animal strength. There will be 4-5 enemy types in each kingdom and there will be varying overall strength between them. In the forest, for example, the chicken is the weakest overall animal, then the monkey, frog and the bear is the strongest. Note that 'strength' here is defined as the sum of all the enemy base stats.
 
+The speed stat is implemented so that a speed of 0.5 is defined as 50 in the enemyNPCs.json file. This is because speed is defined as an int value, but we need to define some speed as a float value, such as 0.5.
+
 To see how these statistics will function in battle, refer to the [Combat Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat).  <br />
 To see the specific statistic for each enemy NPC, refer to the [Enemy NPC Statistics Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Statistics)
-
-### Effort Values (EVs) *Not Implemented Yet*
-Similar to Pokemon, the user player can train their statistics by defeating enemies of a certain type. Each enemy has an associated statistic, that when defeated, has a chance to increment the user's equivalent statistic. 
-
-For example, if a chicken's associated EV statistic is speed, and an EV increment is triggered, the user's speed will be incremented (likely by just 1). An enemy's associated EV statistic will likely reflect what they are disproportionately good at, so a chicken would be speed because it has a high speed relative to its total base stats. Within each location, there will be five different enemies to accommodate for the 5 different stats that can be boosted via EVs.
 
 ## Enemy NPC Implementation ##
 Types of enemies: 
