@@ -201,4 +201,8 @@ https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
 
 # UML Diagram
 
+## Sequence Diagram
+![GriffinTask](https://github.com/user-attachments/assets/7529cd35-ea8b-4d1d-aa89-42c9a6ede0d7)
+
+## Class Diagram
 ![griffin](https://github.com/user-attachments/assets/bd101b8e-8925-448a-9f34-991324eca209)
