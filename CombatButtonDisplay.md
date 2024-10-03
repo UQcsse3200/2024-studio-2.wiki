@@ -3,14 +3,15 @@
 # `CombatButtonDisplay` Class Documentation
 
 ## Overview
-The `CombatButtonDisplay` class is responsible for rendering and managing interactive combat buttons (`Attack`, `Guard`, `Sleep`, and `Items`) on the screen during combat in the game. It extends the `UIComponent` class and integrates buttons into the game stage, handles events associated with combat actions, and controls visibility based on the game’s dialogue box status. It also provides functionality to handle the end of combat and deactivating the buttons during dialogues.
+The `CombatButtonDisplay` class is responsible for rendering and managing interactive combat buttons (`Attack`, `Guard`, `Sleep`, and `Items`) on the screen during combat in the game as well as storing the hints to the user about combat action when hovering over buttons. It extends the `UIComponent` class and integrates buttons into the game stage, handles events associated with combat actions, and controls visibility based on the game’s dialogue box status. It also provides functionality to handle the end of combat and deactivating the buttons during dialogues.
 
 ## Key Features
 - **Button Display**: Renders and positions combat buttons on the screen (Attack, Guard, Sleep, Items).
-- **Event Listeners**: Triggers events for each button, allowing them to interact with other game systems (e.g., triggering combat actions).
+- **Event Listeners**: Triggers events for each button, allowing them to interact with other game systems (e.g., triggering combat actions and providing hint dialogue box when hovering over buttons).
 - **Dialogue Integration**: Monitors the visibility of the dialogue box and hides or re-displays buttons accordingly.
 - **End Combat Handling**: Displays dialogue at the end of combat and provides logic for transitioning after combat ends.
 - **Customizable Button Layout**: Buttons can be resized, positioned, and styled.
+- **Combat Hints On Hover**: When hovering over the buttons the user is provided with information in a Label in the same format as [DialogueBoxes](https://github.com/UQcsse3200/2024-studio-2/wiki/Implementing-a-Flexible-Popup-Dialog-System-for-Enhanced-User-Interaction) to provide continuity with the rest of the game.
 
 ## Classes Used
 - **`UIComponent`**: Base class for UI components.
