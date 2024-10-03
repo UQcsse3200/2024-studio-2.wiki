@@ -132,9 +132,7 @@ The test plan for Sprint 2 outlines the approach and scope for testing the lates
 <img width="1056" alt="image" src="https://github.com/user-attachments/assets/5c353cf1-dd14-4c55-9bd5-0f6f5b31d824">
 
 ## Sequence Diagram ## 
-![image](https://github.com/user-attachments/assets/a5d267b8-8136-4833-b069-94af8cbde570)
-![image](https://github.com/user-attachments/assets/6d04bc38-86ab-4297-9ae6-6d3de7c11d3a)
-![image](https://github.com/user-attachments/assets/99eaf0fa-1ed4-4260-8283-f01667426976)
-![image](https://github.com/user-attachments/assets/1bdfd535-9631-4e2b-88ec-a9b2f350ab44)
+![Sequence Diagram (EnemyNPCs)](https://github.com/user-attachments/assets/b367e2d6-709c-4fe8-b71c-8b7084a92ccd)
+
 
 
