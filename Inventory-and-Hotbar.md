@@ -28,21 +28,19 @@ Next, the `PlayerInventoryDisplay` handles the UI for the items. This is what us
 - `void sortByCode()`: Sorts the inventory by item code.
 - `void add(AbstractItem item)`: Adds an item to the inventory.
 - `void addAt(int index, AbstractItem item)`: Adds an item to a specific index in the inventory.
-
+- `void swap(int src, int target)`: swaps an items in 2 indexes (adds if null)
 **Package:** `com.csse3200.game.inventory`
 
 The `Inventory` class implements `InventoryInterface`, providing the core functionality for managing items within the player's inventory.
 
 The test plan for inventory is detailed in [Item and Inventory Test Plan](Item-and-Inventory-Test-Plan)
 
-# Inventory Hotbar:
-it is shortcut to first 5 items in inventory and is supposed to help the player in quick selection of items thoughout gameplay. It is executed in player inventory display and had access the inventory class passed as an arguement. 
 
-PLayerInventoryHotbarDisplay is the only class for Inventory Hotbar's functioning. It displays the hotbar to the main game screen and toggle is required to remove it when main inventory is opened.
+InventoryDisplay is the class for displaying hotbar and inventory. Both can be opened simultaniously by toggling the inventory as the drag and drop will be working between all the slots.
 the UML for this class
 
 ## Class locations
-**Package:** `com/csse3200/game/components/player/PlayerInventoryHotbarDisplay.java`
+**Package:** `source/core/src/main/com/csse3200/game/components/inventory/InventoryDisplay.java`
 ## Sequence Diagram
 ![image](https://github.com/user-attachments/assets/ae9d36d7-5302-44f8-b993-be7c75ddbb27)
  
