@@ -49,10 +49,14 @@ To test the functionality and UI of the inventory and items we have a planned pr
 
 
 ## Video Testing:
-### Testin picking up items and using items. Also tests items that cannot be used outside of combat
+### Testing the drag and drop feature 
+
+https://github.com/user-attachments/assets/1e716344-541e-433f-9959-2bc2211daf73
+
+
+### Testing picking up items and using items. Also tests items that cannot be used outside of combat
 
 https://github.com/user-attachments/assets/27e46ee2-02c7-4ffb-98b6-941a16308bf5
-
 
 ### Testing inventory in Combat 
 
