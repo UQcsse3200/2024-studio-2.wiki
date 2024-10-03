@@ -9,3 +9,43 @@ The Pigeon is the weakest enemy in the flying kingdom. Arguably one of the most 
 * **baseDefense:** 5
 * **speed:** 2
 
+## Pigeon NPC Implementation ## 
+The pigeon enemy NPC is spawned through the EnemyFactory class, which is responsible for creating non-playable character (NPC) entities.
+
+Create new pigeon enemy NPC:
+```java
+Entity pigeon = createBaseEnemy(playerEntity, EnemyType.PIGEON);
+```
+
+Creation of pigeon enemy NPC, along with texture and animation: 
+```java
+    public static Entity createPigeon(Entity target) {
+        BaseEnemyEntityConfig config = configs.pigeon;
+        Entity pigeon = createBaseEnemy(target, EnemyType.PIGEON, config);
+        pigeon.setEnemyType(Entity.EnemyType.PIGEON);
+        
+        TextureAtlas pigeonAtlas = ServiceLocator.getResourceService().getAsset(config.getSpritePath(), TextureAtlas.class);
+        
+        AnimationRenderComponent animator = new AnimationRenderComponent(pigeonAtlas);
+        
+        animator.addAnimation(FLOAT, 0.06f, Animation.PlayMode.LOOP);
+        animator.addAnimation(SPAWN, 1.0f, Animation.PlayMode.NORMAL);
+        
+        pigeon
+                .addComponent(animator)
+                .addComponent(new PigeonAnimationController());
+        
+        pigeon.setScale(0.842f,0.55f);
+        
+        return pigeon;
+    }
+```
+
+## Pigeon Special Ability ## 
+The pigeon has the special ability to steal items from the user. It will swoop in and steal an item from the users inventory. Here is how the task is implemented:
+
+```java
+case EnemyType.PIGEON -> {
+    aiComponent.addTask(new StealTask(((ForestGameArea)MapHandler.getCurrentMap()).getDynamicItems(), 2f));
+}
+```
