@@ -216,7 +216,11 @@ class SpecialWaterMoveTest {
 }
 ```
 
-
 # UML Diagram
+
+## Sequence Diagram
+![SpecialWaterMove_new](https://github.com/user-attachments/assets/e84c637e-0a44-4152-8c54-b99ed95386eb)
+
+## Class Diagram
 ![special water move](https://github.com/user-attachments/assets/a264fe7f-1012-4faf-9d4e-4e7e00bb0c1d)
 
