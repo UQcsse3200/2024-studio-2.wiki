@@ -46,7 +46,7 @@ public static Entity createMacaw(Entity target) {
 
 ```
 
-Enemy monkey NPCs are spawned in `ForestGameTerrain` class through randomisation based on the player's position:
+Enemy macau NPCs are spawned in `ForestGameTerrain` class through randomisation based on the player's position:
 ```java
  private void spawnRandomEnemy(Supplier<Entity> creator, int numItems, double proximityRange) {
     GridPoint2 minPos = new GridPoint2(PLAYER_SPAWN.x - 20, PLAYER_SPAWN.y - 20);
