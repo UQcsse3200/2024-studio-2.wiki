@@ -14,35 +14,19 @@ The `ProjectileFactory` class is responsible for creating projectile entities wi
 
 ### Example Method: `createBanana(Entity target)`
 ```java  
-public static Entity createBanana(Entity target) {
-    Entity banana = createBaseProjectile(target);
-    BaseEnemyEntityConfig config = configs.banana;
-
-    AITaskComponent aiTaskComponent = new AITaskComponent();
-    aiTaskComponent.addTask(new ProjectileMovementTask(target, 10));
-
-    banana.addComponent(aiTaskComponent);
-
-    TextureAtlas bananaAtlas = ServiceLocator.getResourceService().getAsset("images/banana.atlas", TextureAtlas.class);
-
-    AnimationRenderComponent animator = new AnimationRenderComponent(bananaAtlas);
+  public static Entity createBanana(Entity target) {
+    String path = configs.banana.getSpritePath();
+    TextureAtlas atlas = ServiceLocator.getResourceService().getAsset(path, TextureAtlas.class);
+    
+    AnimationRenderComponent animator = new AnimationRenderComponent(atlas);
     animator.addAnimation("fire", 0.25f, Animation.PlayMode.LOOP);
     
-    banana
-            .addComponent(animator)
-            .addComponent(new BananaAnimationController());
-    
-    //animator.scaleEntity();
-    banana.setScale(0.5f, 0.5f);
-    
-    //banana.getComponent(AnimationRenderComponent.class).scaleEntity();
-    banana.getComponent(PhysicsMovementComponent.class).changeMaxSpeed(new Vector2(config.getSpeed(), config.getSpeed()));
-
+    Entity banana = createBaseProjectile(target, configs.banana, 0.5f, animator, new BananaAnimationController());
+    banana.setEnemyType(Entity.EnemyType.BANANA);
     return banana;
   }
-}
 ```
-This method creates a banana projectile entity that chases a specified target (such as a player). It sets up the `ProjectileMovementTask` to handle movement logic, attaches necessary components for rendering and animation, and configures the projectile's physics and collision behaviour.
+This method creates a banana projectile entity that chases a specified target (such as a player), with the help of the createBaseProjectile() method. This method is used by all projectiles, and creates parts that every projectile will need, mainly physics and AI, and adding projectile type specific elements such as damage and animations.
 
 ## ProjectileMovementTask
 This task is the only task that projectile entities should have. It piggybacks on the MovementTask, which provides most of the implementation of moving the entity and updating its status (if it has reached its destination).
