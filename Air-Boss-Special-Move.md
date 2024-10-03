@@ -211,6 +211,10 @@ class SpecialAirMoveTest {
 }
 ```
 
-
 # UML Diagram
+
+## Sequence Diagram
+![SpecialAirMove_new](https://github.com/user-attachments/assets/2e1670f7-1c8d-4199-8409-05062b7196a9)
+
+## Class Diagram
 ![special air move](https://github.com/user-attachments/assets/6429bb1f-c1b3-4101-9778-ea45f27315c5)
