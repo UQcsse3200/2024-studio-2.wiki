@@ -140,3 +140,6 @@ Handle the event triggers and event listeners which spawn the boss into the main
     entity.getEvents().trigger("endOfBossCombatDialogue", enemy, false);
   }
 ```
+
+# UML Diagrams
+![uml_boss_trigger](https://github.com/user-attachments/assets/fc5af559-5f01-4cec-ba77-b6ff69801484)
