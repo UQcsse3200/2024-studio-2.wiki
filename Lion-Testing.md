@@ -30,4 +30,5 @@ This details the tests run for the creation of a [lion](https://github.com/UQcss
 2. **`TestLionSetPosition`**: Verifies that the lion entity is placed correctly at the specified position (0,0) and can be moved to that location.
 
 ## Visual Testing ##
-![lion test](https://github.com/user-attachments/assets/54db7766-c340-46a5-a230-5a92796ecc7a)
+<img width="640" alt="Screenshot 2024-10-03 at 2 49 14 pm" src="https://github.com/user-attachments/assets/02599265-5418-48be-8b9d-d7087b65fbaf">
+
