@@ -7,7 +7,7 @@
 ![image](https://github.com/user-attachments/assets/4a16dfc4-4a81-4e59-854b-007d5f295f21)
 
 # Usage 
-Achievements are loaded from Assets/configs/achievements.json and a save is loaded in Assets/saves/achievements.json by the AchievementsManager.
+Achievements are loaded from Assets/defaultsaves/achievementachievements.json and a save is loaded in Assets/saves/achievement/achievements.json by the AchievementsManager.
 Achievements are read from the AchievementsManager and supporting events and triggers are handled in QuestManager.
 When an achievement is completed it will show in the logbook.
 When an achievement is completed but not yet seen it will have a "new" effect placed on it.
