@@ -11,6 +11,8 @@ A list of enemy NPCs implemented in the game, as well as their respective stats,
  * [Pigeon (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Pigeon-(Enemy-NPC))
  * [Eel (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Eel-(Enemy-NPC))
  * [Macaw (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Macaw-(Enemy-NPC))
+ * [Bee (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Bee-(Enemy-NPC))
+ * [BigSawFish (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Big-Saw-Fish-(Enemy-NPC))
 
 Enemies are spawned into the [ForestGameArea](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/main/com/csse3200/game/areas/ForestGameArea.java), which consists of 3 different regions: Land, Water, and Air. Enemies only spawn in their appropriate region, meaning all land animals such as bears and monkeys only spawn in the land area, all water animals such as the eel and frog only spawn in the water area, and all air animals such as the pigeon and macaw only spawn in the air region. A supplier is used to generate entities of the selected enemy type and spawns them randomly within the specified area. The number of enemies spawned is determined in the configuration settings. This method of generation ensures that enemies are spawned in a way that is challenging for the player while keeping the game novel. 
 The amount of enemies are determined by the spawn configurations:
