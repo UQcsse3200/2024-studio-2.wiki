@@ -16,4 +16,4 @@ Our Testing Plan for Combat Visual Assets consists of a combination of Unit Test
 
 * [CombatInventoryDisplay visual components, rendering updates, and event trigger/listener validation](https://drive.google.com/file/d/1YTZI0kFwXRfdT-KSGZozRnHBMLW_Hg7I/view?usp=share_link)
 
-* [Verification of Dialogue Box in Combat, Disappear/Reappearance of Buttons, Prevention from Exit of Combat Screen Until Dialog is Complete](https://drive.google.com/file/d/1qPhrhZvseednl-7959NQaDFFWfQleTm5/view?usp=sharing)
+* [Verification of Dialogue Box in Combat, Disappear/Reappearance of Buttons, Prevention from Exit of Combat Screen Until Dialog is Complete](https://drive.google.com/file/d/1bH4ZMVbgLZ6ULEsXlHnThWX1e4C6LZPY/view?usp=sharing)
