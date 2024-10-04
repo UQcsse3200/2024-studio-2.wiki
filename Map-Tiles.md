@@ -1,6 +1,6 @@
 ### Placing Objects on Tiles
 
-In the game, the world is built from tiles that form different regions, like the Forest Kingdom, Sky Kingdom, or Ocean Kingdom. Each tile represents a small part of the map and can hold various objects, such as trees, obstacles, or characters.
+In the game, the world is built from tiles that form different regions, like the Forest Kingdom, Sky Kingdom, or Ocean Kingdom. Tiles are also used to indicate which regions have yet to be unlocked by covering the existing tiles of the areas with an overlaying tile, Fog. Each tile represents a small part of the map and can hold various objects, such as trees, obstacles, or characters.
 
 basic tiles as follow:
 
@@ -132,3 +132,6 @@ public void preloadLandmarks() {
     landmarks.add(new Vector2(500, 800));  // Example
     // ADD MORE
   }
+
+## Handling unlocked regions
+To check if players have met the requirements to unlock regions and lift the fog it is checked first whether the trigger of `landBossDefeated`, `waterBossDefeated` or `airBossDefeated`. 
