@@ -12,7 +12,9 @@ The **Custom Cursor** feature allows the game to replace the default system curs
 ## Feature Breakdown
 
 ### Custom Cursor Image
-The custom cursor feature revolves around replacing the system cursor with an image chosen or designed specifically for the game. This image could reflect the theme or mood of the game.
+The custom cursor feature revolves around replacing the system cursor with an image chosen or designed specifically for the game.
+
+![CustomCursor](https://github.com/user-attachments/assets/bd66a608-8c23-45c1-97ef-3b2590328cdc)
 
 ### Adjustable Hotspot
 The **hotspot** is the point within the custom image where the cursor's "click" is registered. It is crucial to align this point correctly within the cursor image for smooth interactions.
@@ -42,23 +44,3 @@ A frequent mistake when implementing custom cursors is setting the hotspot incor
 
 ### Loading and Performance
 Loading large or complex images as a custom cursor can lead to slowdowns, particularly in performance-sensitive games. It’s important to optimize the image used for the cursor, ensuring that it’s lightweight and fast to load, without sacrificing quality.
-
-## Future Enhancements
-
-### Dynamic Cursor Modes
-Different cursor modes could be implemented for various game states. For example, the cursor could change when the player is in attack mode, using an inventory system, or navigating a dialogue menu. This provides more immediate feedback and helps the player understand the context they are in.
-
-### Cross-Platform Customization
-In future implementations, custom cursors can be optimized for different platforms. The game could dynamically load different cursor images depending on whether it is running on Windows, macOS, or Linux, ensuring the best possible experience for each platform.
-
-### Cursor Customization Options for Players
-Allowing players to customize their cursors by selecting from different styles in the settings menu could enhance personalization. For example, players could choose between different cursor themes (e.g., minimalistic, detailed, playful) based on their preferences. 
-
-## Testing and Best Practices
-
-When implementing custom cursors, it’s essential to:
-1. **Test Across Platforms**: Ensure that the custom cursor functions properly on all supported platforms, including different operating systems and screen resolutions.
-2. **Optimize Image Size**: Use lightweight images that load quickly and don’t impact performance. A 32x32 or 64x64 pixel size is usually optimal for cursors.
-3. **Ensure Hotspot Alignment**: Properly align the hotspot within the cursor image to ensure accurate interactions with game elements.
-4. **Consider Visibility**: Make sure the cursor is easily visible against all backgrounds in the game. Adjust the contrast and size as necessary to ensure clarity.
-
