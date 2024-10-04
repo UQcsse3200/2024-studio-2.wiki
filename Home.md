@@ -67,6 +67,7 @@ Welcome to the 2024-studio-2 wiki!
 
   * [Map Tiles](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tiles)
   * [Map Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Testing)
+  * [Mini Map](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini Map)
 
 * [Concurrency & Threading](https://github.com/UQcsse3200/2024-studio-2/wiki/Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 
