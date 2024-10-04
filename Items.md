@@ -102,8 +102,7 @@ The expected interaction between the player and items is that when a user comes 
 ## Sequence Diagrams
 
 this is the Item sequence diagram
-![image](https://github.com/user-attachments/assets/9528cfa0-ce62-41dd-b911-15156fafd05b)
-
+![image](https://github.com/user-attachments/assets/ced98543-966c-41f2-92dc-f83b9ab2cbe9)
 
 ## UML Diagram
 
