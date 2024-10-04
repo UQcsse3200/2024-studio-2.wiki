@@ -77,6 +77,8 @@ _* water around sand:_
 
 ![sky wiki page 2](https://github.com/user-attachments/assets/4b7b1b16-0491-421b-a3ea-f800e6757fb4)
 
+_* fog gate:_
+![fog-gate](https://github.com/user-attachments/assets/af5942b4-9d5a-44de-8c9b-c846b693b9cf)
 
 
 #### How to Place Objects on Specific Tiles
