@@ -5,18 +5,20 @@ Enemy NPC strength varies within and between the different map settings. This pa
 ## Base Statistics ## 
 ### Forest Biome ###
 Chicken
-* Total Base Stats: 10
+* Total Base Stats: 221
 * Health: 5
 * Attack: 1
 * Defense: 2
-* Speed: 2
+* Speed: 200
+* Experience: 10
 
 Monkey
-* Total Base Stats: 25.5
+* Total Base Stats: 199
 * Health: 10
 * Attack: 5
 * Defense: 9
-* Speed: 1.5
+* Speed: 150
+* Experience: 25
 
 Bear
 * Total Base Stats: 25.5
@@ -28,10 +30,61 @@ Bear
 
 ### Underwater Biome ###
 Frog
-* Total Base Stats: 20.5
+* Total Base Stats: 90
 * Health: 4
 * Attack: 15
 * Defense: 1
-* Speed: 0.5
+* Speed: 50
+* Experience: 20
+
+Electric Eel
+* Total Base Stats: 217
+* Health: 4
+* Attack: 1
+* Defense: 2
+* Speed: 200
+* Experience: 10
+
+
+Big Sawfish
+* Total Base Stats: 210
+* Health: 10
+* Attack: 10
+* Defense: 15
+* Speed: 75
+* Experience: 100
+
+Octopus
+* Total Base Stats: 200
+* Health: 8
+* Attack: 2
+* Defense: 5
+* Speed: 170
+* Experience: 15
+
+### Sky Biome ###
+Bee
+* Total Base Stats: 300
+* Health: 10
+* Attack: 2
+* Defense: 3
+* Speed: 270
+* Experience: 15
+
+Pigeon
+* Total Base Stats: 255
+* Health: 10
+* Attack: 5
+* Defense: 5
+* Speed: 200
+* Experience: 25
+
+Macaw
+* Total Base Stats: 147
+* Health: 5
+* Attack: 30
+* Defense: 2
+* Speed: 100
+* Experience: 10
 
 
