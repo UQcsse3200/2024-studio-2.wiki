@@ -60,11 +60,6 @@ public class ChatbotService {
 
 
 ``` Java
-import com.csse3200.game.components.mainmenu.ChatbotService;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.*;
-
 public class ChatbotServiceTest {
 
     private ChatbotService chatbotService;
@@ -73,7 +68,9 @@ public class ChatbotServiceTest {
     public void setUp() {
         chatbotService = new ChatbotService();
     }
-
+```
+### Test Case for Matching Keyword
+``` Java
     @Test
     public void testResponseWithMatchingKeyword() {
         String userMessage = "Tell me about the objective of the game.";
@@ -82,7 +79,9 @@ public class ChatbotServiceTest {
 
         assertEquals(expectedResponse, actualResponse);
     }
-
+```
+### Test Case for Response with Different Keyword Casing
+``` Java
     @Test
     public void testResponseWithDifferentKeywordCasing() {
         String userMessage = "What are the CONTROLS?";
@@ -91,7 +90,9 @@ public class ChatbotServiceTest {
 
         assertEquals(expectedResponse, actualResponse);
     }
-
+```
+### With No Keyword that Matches in User Input
+``` Java
     @Test
     public void testResponseWithNoMatchingKeyword() {
         String userMessage = "Tell me more about the game.";
@@ -100,7 +101,9 @@ public class ChatbotServiceTest {
 
         assertEquals(expectedResponse, actualResponse);
     }
-
+```
+### Test Case with Null Input
+``` Java
     @Test
     public void testResponseWithNullInput() {
         String expectedResponse = "I didn't catch that. Can you say something?";
@@ -108,7 +111,10 @@ public class ChatbotServiceTest {
 
         assertEquals(expectedResponse, actualResponse);
     }
+```
 
+### Test Case with Empty Input
+``` Java
     @Test
     public void testResponseWithEmptyInput() {
         String userMessage = "";
@@ -117,7 +123,10 @@ public class ChatbotServiceTest {
 
         assertEquals(expectedResponse, actualResponse);
     }
+```
 
+### Test Case with Many Matching Keywords
+``` Java
     @Test
     public void testResponseWithMultipleMatchingKeywords() {
         String userMessage = "Can you explain the objective and the kingdoms?";
@@ -126,7 +135,9 @@ public class ChatbotServiceTest {
 
         assertEquals(expectedResponse, actualResponse);
     }
-
+```
+### Test Case with Partial Keyword Match
+``` Java
     @Test
     public void testResponseWithPartialKeywordMatch() {
         String userMessage = "How do I start the game?";
