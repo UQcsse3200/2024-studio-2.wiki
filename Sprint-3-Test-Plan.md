@@ -53,3 +53,6 @@ These tests ensure the proper functioning of the HiveTask, which triggers the "f
 
 - ```shouldReturnCorrectPriority()```
 - This test ensures that the HiveTask returns the correct priority level. In this case, the expected priority for the task is set to 11.
+
+## Enemy Animation in Combat Screen ##
+[Visual testing for Enemy Animation in Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
