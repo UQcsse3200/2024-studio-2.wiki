@@ -13,7 +13,7 @@ targetLayer: The physics layer of the target's collider.
 ## Event Triggers ##
 startCombat: Triggered when the entity attacks another entity.
 
-##Example Usage of TouchAttackComponent: ##
+### Example Usage of TouchAttackComponent
 ```java
 Entity enemyNPC = new Entity();
 TouchAttackComponent touchAttackComponent = new TouchAttackComponent(targetLayer);
