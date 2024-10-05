@@ -56,4 +56,5 @@ These tests ensure the proper functioning of the HiveTask, which triggers the "f
 
 ## Enemy Animation in Combat Screen ##
 The testing for this implementation focus on verifying that the `CombatAnimationController` correctly switches between the `combat_idle` and `combat_move` animations based on events, ensuring the animations face the appropriate direction for both the player and enemy. Tests also confirm that animals, like the Chicken NPC, are properly created in the `CombatAnimalFactory`, with their animations added and triggered when the entity is spawned in the combat area, ensuring smooth transitions between the idle and move states during combat.
-[Visual testing for Enemy Animation in Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
+
+[Enemy Animation in Combat and visual testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
