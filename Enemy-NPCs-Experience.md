@@ -1,6 +1,9 @@
 # Overview #
 
 Enemy NPC is assigned an experience value. This value is constant for each instance of that enemy type. When the user defeats an enemy, that experience value is added to the user total experience value. 
+<img width="1272" alt="image" src="https://github.com/user-attachments/assets/4c617e02-2c51-4b11-b904-00340c98c355">
+<img width="773" alt="image" src="https://github.com/user-attachments/assets/2991927b-81f5-4dd3-a6a5-fea507d0e82f">
+
  
 ## Implementation ## 
 
@@ -29,9 +32,39 @@ Experience is assigned to each enemy in the enemyNPCs.json file under "experienc
 
 ## XP Transfer ##
 
+# Example of Usage
 When the user defeats the enemy, experience will be transferred to the user. In CombatActions.java under onCombatWin, the following code achieves this:
 
 ```java
 int enemyExp = enemy.getComponent(CombatStatsComponent.class).getExperience();
 manager.getPlayer().getComponent(CombatStatsComponent.class).addExperience(enemyExp);
+```
+
+**gets value to display**
+```java
+int experience = entity.getComponent(CombatStatsComponent.class).getExperience();
+        CharSequence experienceText = String.format("EXP: %d", experience);
+        experienceLabel = new Label(experienceText, skin, "large");
+```
+
+**gets value after defeated enemies**
+```java
+    public void returnFromCombat (Screen screen, ServiceContainer container, Entity enemy) {
+        setOldScreen(screen, container);
+        ((MainGameScreen)screen).getGameArea().spawnConvertedNPCs(enemy);
+        List<Entity> enemies = ((MainGameScreen) screen).getGameArea().getEnemies();
+        for (Entity e : enemies) {
+            if (e.equals(enemy)) {
+                enemies.remove(e);
+                break;
+            }
+        }
+        AnimationRenderComponent animationRenderComponent = enemy.getComponent(AnimationRenderComponent.class);
+        animationRenderComponent.stopAnimation();
+        int enemyExp = enemy.getComponent(CombatStatsComponent.getExperience());
+        player.getComponent(CombatStatsComponent.addExperience())
+        enemy.getComponent(CombatStatsComponent.getExperience());
+
+        enemy.specialDispose();
+    }
 ```
