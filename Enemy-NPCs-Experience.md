@@ -3,7 +3,7 @@
 Enemy NPC is assigned an experience value. This value is constant for each instance of that enemy type. When the user defeats an enemy, that experience value is added to the user total experience value. 
 <img width="1272" alt="image" src="https://github.com/user-attachments/assets/4c617e02-2c51-4b11-b904-00340c98c355">
 
-**Yellow experience bar represents a visual indicator in games that tracks a player's progress**
+**Yellow experience bar**: represents a visual indicator in games that tracks a player's progress
 
 <img width="773" alt="image" src="https://github.com/user-attachments/assets/2991927b-81f5-4dd3-a6a5-fea507d0e82f">
 
