@@ -55,3 +55,5 @@ private void spawnRandomEnemy(Supplier<Entity> creator, int numItems, double pro
   }
 
 ```
+Bee NPCs spawn from the hive
+ * [Hive (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Hive-NPC)
