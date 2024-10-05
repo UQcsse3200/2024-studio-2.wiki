@@ -45,6 +45,7 @@ Details about each sub-feature functionality can be found below:
  * [Enemy NPC Player Detection](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Player-Detection)
  * [Initiating Combat with Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Combat-Initiation)
  * [Enemy Converting to Friendly Upon Defeat](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Converting-to-Friendly-Upon-Defeat)
+ * [Enemy Animation in Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
 
 ### Statistics
 As mentioned earlier, each enemy has slightly different statistics, and as the game progresses, the general strength of enemies will increase. Enemies have four base statistics:  
