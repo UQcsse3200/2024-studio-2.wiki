@@ -54,4 +54,4 @@ the UML for this class
 ## Class locations
 **Package:** `source/core/src/main/com/csse3200/game/components/inventory/InventoryDisplay.java`
 ## Sequence Diagram
-![ZPH1Rl8m48NtFiMegtR11IhngqNP8B6eH7i0aqo2LSSJsHCej__7DZ49PT6kwCmtR_oU3M-1jUUnjqhNJ1u-hBwWLuCKJMq6xHYUScthJkW4kLGc359v0XtWOrijsKAbjlotRByV0dlPj6NiCo4VbaZbTVVkcihJa8ZAtQtOep-P6dTKQrcKcFtkJiDeIzs86_h96XkbrclufAwp2EMCi](https://github.com/user-attachments/assets/d1395457-6fcc-4646-9a00-b68b545d312f)
+![image](https://github.com/user-attachments/assets/e271c295-25d9-4ca7-b013-4c72aee4f8b5)(https://github.com/user-attachments/assets/d1395457-6fcc-4646-9a00-b68b545d312f)
