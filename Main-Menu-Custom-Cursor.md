@@ -1,46 +1,45 @@
-# Custom Cursor Feature
+# Custom Cursor in LibGDX
 
-## Overview
-The **Custom Cursor** feature allows the game to replace the default system cursor with a customized image that fits the theme and aesthetic of the game. This feature significantly enhances the immersive experience for players, providing consistency across the game’s user interface. Whether it's a themed cursor for the main menu or a more interactive cursor for gameplay, this feature ensures a cohesive design across all aspects of the game.
+## Introduction
+LibGDX allows you to replace the default system cursor with a custom one, enhancing the game's UI and player experience. This guide explains how to set up a custom cursor using `Pixmap` and `Gdx.graphics.newCursor()`.
 
-## Key Benefits
+## Steps
 
-- **Improved Aesthetic Consistency**: Using a custom cursor that matches the game’s theme enhances the overall aesthetic and makes the game feel more polished.
-- **Enhanced Immersion**: A custom-designed cursor keeps the player in the game's universe by removing the distraction of a system default cursor.
-- **Interactive Feedback**: Dynamic cursors that change appearance based on player interactions (such as hovering over buttons) can provide immediate visual feedback, improving user experience.
+### 1. Prepare the Image
+Use a PNG image for the custom cursor, preferably around 32x32 or 64x64 pixels.
 
-## Feature Breakdown
+![image](https://github.com/user-attachments/assets/30393f9d-a548-42c1-8d58-5ea5cd6c0a40)
 
-### Custom Cursor Image
-The custom cursor feature revolves around replacing the system cursor with an image chosen or designed specifically for the game.
+### 2. Load the Image
+``` Java
+Pixmap pixmap = new Pixmap(Gdx.files.internal("images/CustomCursor.png"));
+```
 
-![CustomCursor](https://github.com/user-attachments/assets/bd66a608-8c23-45c1-97ef-3b2590328cdc)
+### 3. Create the Cursor
+``` Java
+customCursor = Gdx.graphics.newCursor(pixmap, pixmap.getWidth() / 4, pixmap.getHeight() / 4);
+```
 
-### Adjustable Hotspot
-The **hotspot** is the point within the custom image where the cursor's "click" is registered. It is crucial to align this point correctly within the cursor image for smooth interactions.
-Incorrect hotspot placement can lead to confusion, as clicks may not register where the player expects them to.
+### 4. Set the Custom Cursor
+``` Java
+Gdx.graphics.setCursor(customCursor);
+pixmap.dispose();  // Clean up resources
+``` 
 
-### Reapplication of Custom Cursor
-When interacting with UI elements like buttons, the system cursor might temporarily change (e.g., to a hand icon when hovering). The custom cursor feature ensures that after any such interaction, the custom cursor is reapplied, maintaining consistency. This reapplication prevents the default system cursor from reappearing unexpectedly, ensuring the player always sees the game’s intended cursor.
+### 5. Dispose Resources
+``` Java
+@Override
+public void dispose() {
+    customCursor.dispose();
+}
+```
 
-### Fallback Mechanism
-To ensure the game remains fully functional, the custom cursor feature can include a fallback mechanism. In case the custom cursor fails to load or is unavailable (for example, due to file corruption or platform incompatibility), the game reverts to the default system cursor. This provides a seamless user experience even if the custom cursor is temporarily unavailable.
+## Best Practices
+1. Use small, appropriately sized images.
+2. Set the hotspot correctly for intuitive clicking.
+3. Dispose of resources to avoid memory leaks.
 
-### Cursor Change on Hover
-Custom cursors can change appearance dynamically based on user interactions. For example:
-- When hovering over buttons or other interactive elements, the cursor can change to indicate interactivity, such as switching to a hand icon.
-- After exiting the interactive element, the cursor reverts to the default custom design, ensuring consistent behavior throughout the game.
+## UML Diagram
 
-### Performance Considerations
-While the custom cursor adds aesthetic value, it is important to ensure that the cursor image is lightweight and does not affect the game’s performance. High-resolution or complex images can lead to performance issues, particularly on lower-end systems. Recommended sizes for cursor images are typically between 32x32 and 64x64 pixels.
+![image](https://github.com/user-attachments/assets/95e55d4e-9db7-46ca-a335-e5567b6cf8b7)
 
-## Common Challenges
-
-### Cursor Image Size
-One common issue with custom cursors is selecting the correct image size. Images that are too large can obscure important game elements, while images that are too small might not be noticeable. A balance must be struck between visibility and unobtrusiveness.
-
-### Hotspot Misalignment
-A frequent mistake when implementing custom cursors is setting the hotspot incorrectly. If the hotspot is not aligned with the visible tip of the cursor, players may experience confusion when trying to interact with game elements, as clicks will not register where they expect.
-
-### Loading and Performance
-Loading large or complex images as a custom cursor can lead to slowdowns, particularly in performance-sensitive games. It’s important to optimize the image used for the cursor, ensuring that it’s lightweight and fast to load, without sacrificing quality.
