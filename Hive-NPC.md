@@ -12,8 +12,8 @@ The **Hive enemy** is a non-playable entity that spawns and releases swarms of b
 # Example of Usage
 
 ### Calling in ForestGameArea.java
-`generator = () -> ProjectileFactory.createHive(player);`
-        `spawnHive(generator, 5, 0.1, 1);`
+java```generator = () -> ProjectileFactory.createHive(player);
+       spawnHive(generator, 5, 0.1, 1);```
 
 ### Spawn Hive
 `public static Entity createHive(Entity target) {`
