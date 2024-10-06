@@ -15,7 +15,7 @@ All existing items are subclasses of the **[Abstract Item](Abstract-Item)** clas
 - [Candy](Candy)
 - [Chicken Leg](Chicken_Leg)
 
-**[Potions](Potions)** classes include:
+**[TimedUsedItems](TimedUsedItems)** classes include:
 - [Health Potion](Health_Potion)
 - [Defense Potion](Defense_Potion)
 - [Attack Potion](Attack_Potion)
