@@ -1,22 +1,25 @@
-A non-playable character (NPC) representing a cow. The cow originates from the land kingdom and may provide useful hints on storyline progression or serve as a quest giver to the player. Cows will roam freely around the map and will pause when the player is in close proximity.
+# Charlie the Cow
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/480fb2a6-c699-4533-9644-3462d7596bc5" alt="Cow" width="100">
+</div>
+Charlie the Cow is a resident of the land kingdom and offers quest-specific hints whenever available. As a standard Friendly NPC, Charlie exhibits typical behavior patterns, enriching the player's experience with helpful guidance during quests. When a player talks to the cow there is a 60% chance that the cow will drop the milk bucket. This probability is specific to each cow and is determined when the cow is created.
 
 # Base NPC Attributes
+```java
  - Health: 30
- - Base Attack: 0
- - baseHint: ["Welcome to Animal Kingdom!", "I am Charlie the Cow."]
+ - baseHint: [["Go complete your quest adventurer!"]]
  - animalName: "Cow"
  - soundPath: "sounds/mooing-cow.wav"
- - spritePath: "images/Cow.atlas"
+ - spritePath: "images/friendly_npcs/Cow.atlas"
  - AnimationSpeed: 0.2f
-
-## Key Components ## 
-
-### Message Box ### 
-This entity has an event listener that activates when it pauses near the player, triggering the `initiateDialogue` function. This function displays a dialogue box using the `DialogueChatService` and plays the NPC's designated sound bite. This interaction mechanism ensures that the NPC can communicate hints or quest information in an engaging manner.
+ - itemProbability: 0.4
+```
 
 ### Drawing Cow ###
 Details on Cow animation <br>
-![Cow copy](https://github.com/user-attachments/assets/65f0f57c-6f20-496d-91f9-77b2e29d1210)
- 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/65f0f57c-6f20-496d-91f9-77b2e29d1210" alt="Cow" width="200">
+</div>
+
 ### Testing Plan ###
-[Cow Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Cow-Testing)
+Specific testing for the cow can be found here: [Cow Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Cow-Testing)
