@@ -7,7 +7,10 @@ TimedUsedItems are the items with one timed use-only effect. For instance, if de
 
 ## Code Details
 ### update()
-The function `update()` is a function that updates the stats back to the original state after the TimedUsedItens have been used. This function will be called in the `InventoryInterface` and the items used before will be updated in previous used potion list to keep track of them. 
+The function `update()` is an abstract function that updates the stats back to the original state after the TimedUsedItens have been used. This function will be called in the `InventoryInterface` and the items used before will be updated in previous used potion list to keep track of them. 
+```java
+public abstract void update(ItemUsageContext context);
+```
 
 ## Example Usage
 
