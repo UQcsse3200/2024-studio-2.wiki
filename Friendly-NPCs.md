@@ -1,7 +1,18 @@
 # Overview #
-The game includes a variety of Friendly Non-Playable Characters (NPCs) designed to enhance the immersive experience and contribute to the game's dynamic environment. These NPCs — such as Cow, Lion, Turtle, Snake, Eagle, Fish and Magpie — provide atmosphere, interact with players by giving helpful hints, and may offer quests. NPCs do not have collision boxes, allowing them to move freely and interact naturally with the game world. 
+The game includes a variety of Friendly Non-Playable Characters (NPCs) designed to enhance the immersive experience and contribute to the game's dynamic environment. These NPCs — such as Cow, Lion, Turtle, Snake, Eagle, Fish and Magpie — provide atmosphere, interact with players by giving helpful hints, may offer quests and provide items. NPCs do not have collision boxes, allowing them to move freely and interact naturally with the game world. 
 
-The updated NPC spawning system in the game now utilises JSON configuration files to manage NPC attributes, behaviours, and assets. This approach allows for greater flexibility and ease of maintenance, as NPC properties are defined externally rather than hard-coded in the game.
+## Friendly NPC Behaviours 
+To simulate natural wild animal behavior, the animals in the game display various behaviors and transition between states based on the situation. These behaviors are implemented as tasks that can be assigned to the [AITaskComponent](https://github.com/UQcsse3200/2024-studio-2/wiki/AI). You can find more information on how to implement custom behaviors here. The behaviors are listed below in ascending order of priority (e.g., Interested takes precedence over Wandering).
+
+### Wandering
+Wandering is the most basic type of behaviour the friendly NPCs may exhibit, animals in a wandering state move around a certain position at their defined speed with no clear goal.
+
+### Pausing
+Pausing occurs when a player is within visible range of the entity, causing the NPC to move towards the player until they're in speaking range. When they are in speaking range of the player the entity will stop moving. 
+
+### Avoiding 
+
+
 
 ### Key Changes
 * **NPC Configuration:** NPCs are now configured using JSON files located in the configs/ directory. Each NPC type (e.g., Cow, Lion, Turtle) has specific configurations stored in NPCs.json.
