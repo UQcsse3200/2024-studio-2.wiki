@@ -14,7 +14,7 @@ Pausing occurs when a player is within visible range of the entity, causing the 
 When an enemy is in the visible range of a FNPC, they will do their best to avoid the enemy by running away.   
 
 ### Entity Conversion (Enemy NPC to Friendly NPC)
-Once an enemy NPC has been beat by the player, it is transformed into a friendly NPC which will accompany the player throughout the game, helping them with combat and game progression. This means that extra FNPCs will be added throughout gameplay. Details on the enemy conversion can be found here: [Enemy Converting to Friendly Upon Defeat](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Converting-to-Friendly-Upon-Defeat)
+Once an enemy NPC has been beat by the player, it is transformed into a friendly NPC which will accompany the player throughout the game, helping them with combat and game progression. This means that extra FNPCs will be added throughout gameplay. Details on the enemy conversion can be found here: [Enemy Conversion to Friendly Upon Defeat](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Converting-to-Friendly-Upon-Defeat)
 
 ### Dialogue Box
 Every friendly entity offers dialogue to the player, whether it's useful or not. This helps shape the characters' personalities and adds depth to their interactions, enhancing the overall dynamics of the game. When the dialogue box appears the retrospective NPC also speaks, playing a realistic noise. For more information about how the Dialogue Box works, refer to this link: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
