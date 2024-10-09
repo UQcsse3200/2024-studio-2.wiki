@@ -14,12 +14,10 @@ Pausing occurs when a player is within visible range of the entity, causing the 
 When an enemy is in the visible range of a FNPC, they will do their best to avoid the enemy by running away.   
 
 ### Entity Conversion (Enemy NPCs)
-Once an enemy NPC has been beat by the player, it is transformed into a friendly NPC which will accompany the player throughout the game, helping them with combat and game progression. This means that extra FNPCs will be added throughout gameplay. 
-
-Details on the enemy conversion can be found here: [Enemy Converting to Friendly Upon Defeat](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Converting-to-Friendly-Upon-Defeat)
+Once an enemy NPC has been beat by the player, it is transformed into a friendly NPC which will accompany the player throughout the game, helping them with combat and game progression. This means that extra FNPCs will be added throughout gameplay. Details on the enemy conversion can be found here: [Enemy Converting to Friendly Upon Defeat](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Converting-to-Friendly-Upon-Defeat)
 
 ### Dialogue Box
-Every friendly entity offers dialogue to the player, whether it's useful or not. This helps shape the characters' personalities and adds depth to their interactions, enhancing the overall dynamics of the game. For more information about how the Dialogue Box works, refer to this link:[Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
+Every friendly entity offers dialogue to the player, whether it's useful or not. This helps shape the characters' personalities and adds depth to their interactions, enhancing the overall dynamics of the game. For more information about how the Dialogue Box works, refer to this link: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
 
 ### Entity-Specific Documentation 
 Each entity has unique characteristics like whether they provide general game hints, quest specific hints, drop items that can prove fruitful later etc. Their details can be found below: 
