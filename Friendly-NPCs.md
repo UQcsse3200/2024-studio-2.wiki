@@ -40,6 +40,9 @@ NPCs do not initiate interaction with the player. Instead, they add to the overa
 ### Pixel-Art Design ### 
 The NPCs are designed with a pixel-art aesthetic that matches the game's visual style, making them visually cohesive with the rest of the world.
 
+## Programming Guide
+For specifics about how to develop and use FNPCs in game see [Friendly NPC Programming Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPC-Programming-Guide)
+
 ## JSON Configuration
 Each NPC type is defined in JSON format with specific attributes such as:
 
