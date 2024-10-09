@@ -1,5 +1,10 @@
 ## TODO FIX THIS UP
 
+### Key Changes
+* **NPC Configuration:** NPCs are now configured using JSON files located in the configs/ directory. Each NPC type (e.g., Cow, Lion, Turtle) has specific configurations stored in NPCs.json.
+* **Dynamic Creation:** NPC entities are dynamically created in the game using the NPCFactory class. This factory reads the JSON configurations and initialises NPC entities with the appropriate components and behaviours.
+
+
 ## JSON Configuration
 Each NPC type is defined in JSON format with specific attributes such as:
 
