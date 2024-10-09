@@ -24,15 +24,15 @@ Each entity has unique characteristics like whether they provide general game hi
 
 <div align="center">
 
-| NPC    | Image                | Documentation Link                                             |
-|--------|----------------------|----------------------------------------------------------------|
-| Cow    | ![Cow](https://github.com/user-attachments/assets/480fb2a6-c699-4533-9644-3462d7596bc5) | [Cow Documentation](Cow (NPC))                                   
-| Lion   | ![Lion](https://github.com/user-attachments/assets/5e7f3aa3-42cd-48d1-8831-a514d2adffe7) | [Lion Documentation](Lion (NPC))                                
-| Turtle | ![Turtle](https://github.com/user-attachments/assets/83441800-6146-41bd-a226-bd20efe10e03) | [Turtle Documentation](Turtle (NPC))                            
-| Snake  | ![Snake](https://github.com/user-attachments/assets/7382c37e-ed1b-422c-9d38-d7a9e61f3620) | [Snake Documentation](Snake (NPC))                              
-| Eagle  | ![Eagle](https://github.com/user-attachments/assets/01d907e7-69bd-441d-8a1c-7b754a9eefca) | [Eagle Documentation](Eagle (NPC))                             
-| Fish   | ![Fish](https://github.com/user-attachments/assets/9ce2f41d-8f48-4e6d-a2e7-a76998d2a09d) | [Fish Documentation](Fish (NPC))                               
-| Magpie | ![Magpie](https://github.com/user-attachments/assets/6ecadc9b-e79a-4e5c-aefc-71b3b40b30f4) | [Magpie Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Magpie) |
+| NPC    | Image                                                                 | Documentation Link                                             |
+|--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
+| Cow    | <img src="https://github.com/user-attachments/assets/480fb2a6-c699-4533-9644-3462d7596bc5" width="100">  | [Cow Documentation](Cow (NPC))                                  |
+| Lion   | <img src="https://github.com/user-attachments/assets/5e7f3aa3-42cd-48d1-8831-a514d2adffe7" width="100">  | [Lion Documentation](Lion (NPC))                                |
+| Turtle | <img src="https://github.com/user-attachments/assets/83441800-6146-41bd-a226-bd20efe10e03" width="100">  | [Turtle Documentation](Turtle (NPC))                            |
+| Snake  | <img src="https://github.com/user-attachments/assets/7382c37e-ed1b-422c-9d38-d7a9e61f3620" width="100">  | [Snake Documentation](Snake (NPC))                              |
+| Eagle  | <img src="https://github.com/user-attachments/assets/01d907e7-69bd-441d-8a1c-7b754a9eefca" width="100">  | [Eagle Documentation](Eagle (NPC))                              |
+| Fish   | <img src="https://github.com/user-attachments/assets/9ce2f41d-8f48-4e6d-a2e7-a76998d2a09d" width="100">  | [Fish Documentation](Fish (NPC))                                |
+| Magpie | <img src="https://github.com/user-attachments/assets/6ecadc9b-e79a-4e5c-aefc-71b3b40b30f4" width="100">  | [Magpie Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Magpie) |
 
 </div>
 
