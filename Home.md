@@ -4,7 +4,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
   * [Entity Component System (ECS)](https://github.com/UQcsse3200/2024-studio-2/wiki/Entity-Component-System-(ECS))
   * [Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Entities)
-  * [Friendly NPCs](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs)
+  * [Friendly NPC Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs)
   * [Enemy NPC's](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC's)
   * [Projectile Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Projectile-Entities)
   * [Components](https://github.com/UQcsse3200/2024-studio-2/wiki/Components)
