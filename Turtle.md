@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/83441800-6146-41bd-a226-bd20efe10e03" width="200">
 </div>
-Tilly the Turtle is a resident of the water kingdom and offers general game hints. There are 5 Tilly's scattered throughout the water kingdom. As a standard Friendly NPC, Tilly exhibits typical behavior patterns, enriching the player's experience with helpful guidance during quests.``
+Tilly the Turtle is a resident of the water kingdom and offers general game hints. There are 5 Tilly's scattered throughout the water kingdom. As a standard Friendly NPC, Tilly exhibits typical behavior patterns, enriching the player's experience with helpful guidance during quests.
 
 # Base NPC Attributes
 ```java
