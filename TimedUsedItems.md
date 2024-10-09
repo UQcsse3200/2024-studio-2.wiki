@@ -3,6 +3,13 @@ TimedUsedItems are the items with one timed use-only effect. For instance, if de
 **Expected Behaviour:**
 * To manage the effects of the function `useItem()` has been modified to apply the effects for each call. The effects for each consumable item will be later implemented in its subclasses. This 
 * To update and revert the effects changes from `useItem()` the function `update()` is called in **`InventoryInterface`**
+* Usage Tracking: The class tracks the number of uses left for the potion. Each use tracks the number of uses left for the potion. Each use decreases the available quantity, eventually rendering the potion useless once the quantity reaches zero.
+
+## Code Details
+### update()
+The function `update()` is a function that updates the stats back to the original state after the TimedUsedItens have been used. This function will be called in the `InventoryInterface` and the items used before will be updated in previous used potion list to keep track of them. 
+
+## Example Usage
 
 
 
