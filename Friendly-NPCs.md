@@ -13,7 +13,7 @@ Pausing occurs when a player is within visible range of the entity, causing the 
 ### Avoiding 
 When an enemy is in the visible range of a FNPC, they will do their best to avoid the enemy by running away.   
 
-### Entity Conversion (Enemy NPCs)
+### Entity Conversion (Enemy NPC to Friendly NPC)
 Once an enemy NPC has been beat by the player, it is transformed into a friendly NPC which will accompany the player throughout the game, helping them with combat and game progression. This means that extra FNPCs will be added throughout gameplay. Details on the enemy conversion can be found here: [Enemy Converting to Friendly Upon Defeat](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Converting-to-Friendly-Upon-Defeat)
 
 ### Dialogue Box
