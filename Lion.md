@@ -1,22 +1,80 @@
-A non-playable character (NPC) of a lion. The lion comes from the land kingdom and may provide useful hints on storyline progression or provide a way for quests to be given to the player. Lions will free-roam around the map and pause when in close proximity to the player.
+# Lenny the Lion
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/5e7f3aa3-42cd-48d1-8831-a514d2adffe7" width="200">
+</div>
+Lenny the Lion is a resident of the land kingdom and offers general game hints. There are 5 Lenny's scattered throughout the land kingdom. As a standard Friendly NPC, Lenny exhibits typical behavior patterns, enriching the player's experience with helpful guidance during quests. W
 
 # Base NPC Attributes
+```java
  - Health: 40
- - Base Attack: 0
- - baseHint: ["Welcome to Animal Kingdom!", "I am Lenny the Lion."]
+ - baseHint: 
+```
+<div align="center">
+  <table>
+    <tr>
+      <th>Dialogue Sequence</th>
+      <th>Response / Next Option</th>
+    </tr>
+    <tr>
+      <td><strong>Welcome to Animal Kingdom!</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>I am Lenny the Lion.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Which tip do you wanna hear about?</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>1. <strong>What do potions do???</strong></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>2. <strong>How to beat the final boss</strong></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>3. <strong>Nothing. Bye</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Option 1:</strong> What do potions do???</td>
+      <td>"Potions heal you by (n) HP!"</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>"I hope this helped."</td>
+    </tr>
+    <tr>
+      <td><strong>Option 2:</strong> How to beat the final boss</td>
+      <td>"Final boss?? That Kangaroo??"</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>"idk"</td>
+    </tr>
+    <tr>
+      <td><strong>Option 3:</strong> Nothing. Bye</td>
+      <td>"Good luck!"</td>
+    </tr>
+  </table>
+</div>
+
+```java
  - animalName: "Lion"
  - soundPath: "sounds/tiger-roar.wav"
- - spritePath: "images/lion.atlas"
+ - spritePath: "images/friendly_npcs/lion.atlas"
  - AnimationSpeed: 0.2f
-
-## Key Components ## 
-
-### Message Box ### 
-This entity has an event listener that activates when it pauses near the player, triggering the `initiateDialogue` function. This function displays a dialogue box using the `DialogueChatService` and plays the NPC's designated sound bite. This interaction mechanism ensures that the NPC can communicate hints or quest information in an engaging manner.
+ - itemProbability: 0.0
+```
 
 ### Drawing Lion ###
-Details on Lion animation <br>
-![Cow copy](https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/lion.png)
+Details on Lion animation <be>
+<div align="center">
+  <img src="https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/lion.png" width="200">
+</div>
 
 ### Testing Plan ###
-[Lion Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Lion-Testing)
+Specific testing for the lion can be found here: [Lion Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Lion-Testing)
