@@ -1,4 +1,4 @@
-The creation of each friendly NPC is handled by `NPCFactory.json` and follows the factory design pattern. Each specific entity follows Composite Pattern which allows components to be added to the entity. This allowed for flexibility in building complex objects from simple ones, i.e., an entity.
+The creation of each friendly NPC is handled by `NPCFactory.json` and follows the factory design pattern. Each specific entity follows Composite Pattern which allows components (essential components such as PhysicsComponent, AITaskComponent, AnimationRenderComponent, and specific AI tasks like WanderTask and AvoidTask) to be added to the entity. This allowed for flexibility in building complex objects from simple ones, i.e., an entity.
 
 ## JSON Configuration
 Each NPC type is defined in JSON format from `NPCs.json` file, with specific attributes such as:
@@ -62,6 +62,8 @@ Each friendly entity is equipped with an event listener that triggers the `updat
 
 When the event is triggered, it invokes `initiateDialogue`, which not only updates the dialogue box but also plays a corresponding sound to simulate the animal "talking." This creates a more immersive experience by synchronising dialogue and sound with the entity's behavior.
 
+Details on how the Entities access the dialogue box can be found here: [Service Locator (DialogueBoxService)](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
+
 # Example Entity Creation 
 Now the magpie's information is stored and registered in the system it is possible to create one and put it on the game map. An example of this is: 
 ```java
@@ -91,93 +93,7 @@ This adds an event listener to the specific entity that listens for the completi
 
 
 ## TODO FIX THIS UP
-Details on how the Entities access the Dialogue box can be found here: [Service Locator (DialogueBoxService)](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
 
-### Key Changes
-* **NPC Configuration:** NPCs are now configured using JSON files located in the configs/ directory. Each NPC type (e.g., Cow, Lion, Turtle) has specific configurations stored in NPCs.json.
-* **Dynamic Creation:** NPC entities are dynamically created in the game using the NPCFactory class. This factory reads the JSON configurations and initialises NPC entities with the appropriate components and behaviours.
-
-
-
-
-### Example JSON snippet for a lion NPC:
-```json
-
-"cow": {
-  "baseHint": [["Moo there, adventurer! Welcome to the kingdom.",
-    "We will be your guides",
-    "but before you can roam free...",
-    "you must complete the first steps and 2 step quests."]],
-  "spritePath": "images/Cow.atlas",
-  "animationSpeed": 0.2,
-  "soundPath": ["sounds/mooing-cow.wav"],
-  "animalName": "Cow"
-}
-```
-### Sound and Atlas Storage 
-**sounds.json**
-```json 
-{
-  "gameSounds" : [
-    "sounds/aus-magpie.wav",
-    "sounds/mooing-cow.wav", // sound for cow example
-    "sounds/tiger-roar.wav",
-    "sounds/turtle-hiss.wav",
-    "sounds/snake-hiss.wav",
-    "sounds/FishBubble.wav",
-    "sounds/eagle-scream.wav",
-    "sounds/QuestComplete.wav",
-    "sounds/Impact4.ogg"
-  ],
-  "gameMusic" : [
-    "sounds/BGM_03_mp3.mp3",
-    "sounds/heartbeat.mp3"
-  ],
-  "backgroundMusic" : "sounds/BGM_03_mp3.mp3"
-}
-```
-**textures.json**
-```json
-{ // ... rest of the textures for other components
-  "forestTextureAtlases" : [
-    "images/terrain_iso_grass.atlas",
-    "images/chicken.atlas",
-    "images/frog.atlas",
-    "images/monkey.atlas",
-    "images/Cow.atlas", // cow gif/atlas
-    "images/Fish.atlas",
-    "images/snake.atlas",
-    "images/lion.atlas",
-    "images/eagle.atlas",
-    "images/turtle.atlas",
-    "images/magpie.atlas",
-    "images/final_boss_kangaroo.atlas"
-  ]
-}
-```
-## Updated NPC Factory Methods
-* **Factory Structure:** NPCFactory contains methods like createCow, createFish, createLion, etc. Each method fetches the relevant configuration from the JSON file and passes it to a base creation method.
-* **Component Addition:** Each NPC is equipped with essential components such as PhysicsComponent, AITaskComponent, AnimationRenderComponent, and specific AI tasks like WanderTask and AvoidTask.
-
-### Example Creation of Cow NPC
-The FNPC is first set up in a base method called `createFriendlyNPC(Entity target, List<Entity> enemies, BaseFriendlyEntityConfig config)`. 
-```java
-private static final NPCConfigs configs =
-      FileLoader.readClass(NPCConfigs.class, "configs/NPCs.json");
-
-// ... createFriendlyNPC method 
-
-public static Entity createCow(Entity target, List<Entity> enemies) {
-    BaseFriendlyEntityConfig config = configs.cow;
-    return createFriendlyNPC(target, enemies, config);
-}
-```
-
-## Dialogue and Sound Integration
-* **Dialogue Handling:** Each friendly NPC can initiate dialogues through the DialogueBoxService, using predefined hint texts and sound effects from their configuration.
-* **Sound Effects:** The NPCs can play associated sound effects during specific events, enhancing the game's immersion.
-
-This is all done in the `initiateDialogue(String[] animalSoundPaths, String[][] hintText)` method, which plays the NPC's corresponding sound, and initiates the dialogue by updating the dialogue box with the given text. 
 
 ## Testing Plan ## 
 - **Creation:** Ensure NPCs are created properly with correct stats and components
