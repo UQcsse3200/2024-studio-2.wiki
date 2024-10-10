@@ -66,7 +66,7 @@ Now the magpie's information is stored and registered in the system it is possib
   }
 ```
 
-As previously mentioned in the [Friendly NPC Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs) some entities have the option to drop items. This is done by adding a function call to ``handleConditionalDrop` like in this example: 
+As previously mentioned in the [Friendly NPC Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs) some entities have the option to drop items. This is done by adding a function call to `handleConditionalDrop` like in this example: 
 
 ```java
   public static Entity createFish(Entity target, List<Entity> enemies) {
