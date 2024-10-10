@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/7382c37e-ed1b-422c-9d38-d7a9e61f3620" width="200">
 </div>
-Sally the Snake is a resident of the land kingdom and offers general game hints. There are 5 Sally's scattered throughout the land kingdom. As a standard Friendly NPC, Sally exhibits typical behavior patterns, enriching the player's experience with helpful guidance during quests.
+Sally the Snake is a resident of the land kingdom and offers fun dialogue. There are 5 Sally's scattered throughout the land kingdom. As a standard Friendly NPC, Sally exhibits typical behavior patterns, enriching the player's experience with helpful guidance during quests.
 
 # Base NPC Attributes
 ```java
