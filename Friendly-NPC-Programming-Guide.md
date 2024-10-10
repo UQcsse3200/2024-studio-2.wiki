@@ -1,5 +1,86 @@
-## TODO FIX THIS UP
+The creation of each friendly NPC is handled by `NPCFactory.json` and follows the factory design pattern. Each specific entity follows Composite Pattern which allows components to be added to the entity. This allowed for flexibility in building complex objects from simple ones, i.e., an entity.
 
+## JSON Configuration
+Each NPC type is defined in JSON format from `NPCs.json` file, with specific attributes such as:
+
+* **spritePath:** Defines the animation path for the entity.
+* **animationSpeed:** Specifies the speed in which to play the animation.
+* **soundPath:** The directory to the .wav file that plays when you speak to the entity.
+* **animalName:** Specifies the animal's name.
+* **itemProbability:** Specifies the probability in which to drop an item after speaking to the entity. It is important to note that `handleConditionalDrop` must be used when wanting an animal to drop an item. 
+
+An example for this json can be seen below:
+```json
+  "magpie": {
+    "baseHint": [["I LOVE GOLD!!"]],
+    "spritePath": "images/friendly_npcs/magpie.atlas",
+    "animationSpeed": 0.2,
+    "soundPath": ["sounds/aus-magpie.wav"],
+    "animalName": "Magpie",
+    "itemProbability": 0.0
+    }
+```
+
+# Sounds and Atlas registration
+In order to use sounds and atlas' in the game, they must first be registered with the ResourceService. The sounds for the main game screen are stored in `sounds.json` and the atlas' are stored in `textures.json` and read by the FileLoader. It is crucial to add the directories too here, for example:
+
+<div align="center">
+  <table>
+    <tr>
+      <th>textures.json Example</th>
+      <th>sounds.json Example</th>
+    </tr>
+    <tr>
+      <td>
+        <pre>
+{
+  "forestTextureAtlases": [
+    ...,
+    "images/magpie.atlas",
+    ...
+  ]
+}
+        </pre>
+      </td>
+      <td>
+        <pre>
+{
+  "gameSounds": [
+    ...,
+    "sounds/aus-magpie.wav",
+    ...
+  ]
+}
+        </pre>
+      </td>
+    </tr>
+  </table>
+</div>
+
+# Example Entity Creation 
+Now the magpie's information is stored and registered in the system it is possible to create one and put it on the game map. An example of this is: 
+```java
+  public static Entity createMagpie(Entity target, List<Entity> enemies) {
+    BaseFriendlyEntityConfig config = configs.magpie;
+    return createFriendlyNPC(target, enemies, config);
+  }
+```
+
+As previously mentioned in the [Friendly NPC Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs) some entities have the option to drop items. This is done by adding a function call to ``handleConditionalDrop` like in this example: 
+
+```java
+  public static Entity createFish(Entity target, List<Entity> enemies) {
+    BaseFriendlyEntityConfig config = configs.fish;
+    Entity fish = createFriendlyNPC(target, enemies, config);
+    handleConditionalDrop(fish, target);
+    return fish;
+  }
+```
+
+This adds an event listener to the specific entity that listens for the completion of a pause interaction, triggering the item drop once the interaction is finished.
+
+
+## TODO FIX THIS UP
 Details on how the Entities access the Dialogue box can be found here: [Service Locator (DialogueBoxService)](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
 
 ### Key Changes
@@ -7,12 +88,7 @@ Details on how the Entities access the Dialogue box can be found here: [Service 
 * **Dynamic Creation:** NPC entities are dynamically created in the game using the NPCFactory class. This factory reads the JSON configurations and initialises NPC entities with the appropriate components and behaviours.
 
 
-## JSON Configuration
-Each NPC type is defined in JSON format with specific attributes such as:
 
-* **Animation:** Defines the animation paths and speed.
-* **Sound Effects:** Specifies paths to sound assets that play during interactions.
-* **Behaviour:** Includes AI tasks such as wandering, avoiding enemies, or pausing.
 
 ### Example JSON snippet for a lion NPC:
 ```json
