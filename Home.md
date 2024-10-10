@@ -55,6 +55,8 @@ Welcome to the 2024-studio-2 wiki!
 
 * [AI](https://github.com/UQcsse3200/2024-studio-2/wiki/AI): Adding AI to entities.
 
+* [Custom Button](https://github.com/UQcsse3200/2024-studio-2/wiki/Custom-Buttons): Custom button used in the game
+
 * [Physics](https://github.com/UQcsse3200/2024-studio-2/wiki/Physics): The physics Engine.
 
 * [Game State Saves](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-State-Saves): The save handler for the state of the game between sessions.
