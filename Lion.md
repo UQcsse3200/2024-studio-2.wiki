@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/5e7f3aa3-42cd-48d1-8831-a514d2adffe7" width="200">
 </div>
-Lenny the Lion is a resident of the land kingdom and offers general game hints. There are 5 Lenny's scattered throughout the land kingdom. As a standard Friendly NPC, Lenny exhibits typical behavior patterns, enriching the player's experience with helpful guidance during quests.
+Lenny the Lion is a resident of the land kingdom and offers general game hints. There are 5 Lenny's scattered throughout the land kingdom. As a standard Friendly NPC, Lenny exhibits typical behavior patterns, enriching the player's experience with helpful guidance.
 
 # Base NPC Attributes
 ```java
