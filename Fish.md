@@ -27,8 +27,5 @@ Finny the Fish is a resident of the Water Kingdom and provides an entry point to
    <img src="https://github.com/user-attachments/assets/badde011-89a6-4d35-a05d-8d93adbb73e3" width="300"> 
 </div>
 
-The atlas divides the above png into 4 sections and plays it on repeat. 
-
-
 ### Testing Plan ###
 For specifics on the fish testing plan see the following page: [Fish Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Fish-Testing)
