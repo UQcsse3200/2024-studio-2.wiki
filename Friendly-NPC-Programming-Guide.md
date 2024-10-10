@@ -57,6 +57,11 @@ In order to use sounds and atlas' in the game, they must first be registered wit
   </table>
 </div>
 
+# Dialogue and Sound Integration
+Each friendly entity is equipped with an event listener that triggers the `updateText` function in `DialogueBoxService`, ensuring dialogue boxes appear at the right moments during gameplay. The event listener follows the format `PauseStart%s`, where `%s` is dynamically replaced by the animal's name, as specified in its respective configuration component.
+
+When the event is triggered, it invokes `initiateDialogue`, which not only updates the dialogue box but also plays a corresponding sound to simulate the animal "talking." This creates a more immersive experience by synchronising dialogue and sound with the entity's behavior.
+
 # Example Entity Creation 
 Now the magpie's information is stored and registered in the system it is possible to create one and put it on the game map. An example of this is: 
 ```java
@@ -455,7 +460,7 @@ This diagram provides a comprehensive view of the components involved in managin
   - `y`: The y-coordinate of the position.
 
 - **Methods:**
-  - `Vector2(float x, float y)`: Constructor to initialize a new `Vector2` with x and y coordinates.
+  - `Vector2(float x, float y)`: Constructor to initialise a new `Vector2` with x and y coordinates.
 
 ### Class `RandomUtils`:
 - **Methods:**
@@ -465,7 +470,7 @@ This diagram provides a comprehensive view of the components involved in managin
 - **`ForestGameArea`** calls **`NPCFactory`** to create new NPCs such as chickens, frogs, monkeys, and bears.
 - **`ForestGameArea`** uses **`Entity`** to interact with the entities in the game and obtain their position via `getPosition()`.
 - **`ForestGameArea`** uses **`Vector2`** to handle the positions of NPCs.
-- **`ForestGameArea`** utilizes **`RandomUtils`** to generate random spawn positions within a specific range.
+- **`ForestGameArea`** utilises **`RandomUtils`** to generate random spawn positions within a specific range.
 - **`Entity`** interacts with **`Vector2`** to retrieve its positional data.
 
 > **Note**: This diagram provides a partial view of the `ForestGameArea` class and its associated relationships. The full class contains additional attributes and methods not covered in this diagram.
