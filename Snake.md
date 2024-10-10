@@ -14,14 +14,10 @@ Sally the Snake is a resident of the land kingdom and offers general game hints.
 - spritePath: "images/snake.atlas"
 - AnimationSpeed: 0.2f
 ```
-## Key Components ## 
-
-### Message Box ### 
-This entity has an event listener that activates when it pauses near the player, triggering the `initiateDialogue` function. This function displays a dialogue box using the `DialogueChatService` and plays the NPC's designated sound bite. This interaction mechanism ensures that the NPC can communicate hints or quest information in an engaging manner.
 
 ### Drawing Snake ###
 Details on Snake animation <br>
 ![Cow copy](https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/snake.png)
 
 ### Testing Plan ###
-[Snake Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing)
+The snake's specific testing plan can be found here: [Snake Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing)
