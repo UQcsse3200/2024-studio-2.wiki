@@ -91,8 +91,18 @@ As previously mentioned in the [Friendly NPC Guide](https://github.com/UQcsse320
 
 This adds an event listener to the specific entity that listens for the completion of a pause interaction, triggering the item drop once the interaction is finished.
 
+# UML of Entity Creation 
+As there are so many dependencies in creating a friendly entity, a UML which can be seen below was developed: 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0eebabd8-55d7-41b3-a08b-44da65b8cbb3" alt="image" width="600">
+</p>
+All methods are well outlined in the JavaDocs, so if any clarification on what a method does is needed, it is recommended to look there.
 
-## TODO FIX THIS UP
+Additionally, as previously mentioned, entities are spawned from the file `ForestGameArea`. Entity Conversion also has some new methods in responsible for generating new friendly entities. These process' dependencies can be seen below: 
+
+##SHUBH PUT THE DIAGRAM HERE
+
+## TODO DELETE THIS 
 
 
 ## Testing Plan ## 
@@ -120,7 +130,6 @@ There were some additional non specific entity tests as seen below:
 
 ## UML Diagram ## 
 ![NPCConfig_and_Factory_Design](https://github.com/user-attachments/assets/88e86ebb-f3bf-4837-b43a-2b8cb6ee2d93)
-
 ***
 
 ### UML Diagram: NPC Configuration and Factory Design
