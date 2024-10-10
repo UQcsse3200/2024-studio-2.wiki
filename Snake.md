@@ -1,16 +1,19 @@
-A non-playable character (NPC) of a snake. The snake comes from the land kingdom and may provide useful hints on storyline progression, or provide a way for quests to be given to the player. A Snake will free roam around the map and pause when in close proximity to the player.
-
+# Sally the Snake
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/7382c37e-ed1b-422c-9d38-d7a9e61f3620" width="200">
+</div>
+Sally the Snake is a resident of the land kingdom and offers general game hints. There are 5 Sally's scattered throughout the land kingdom. As a standard Friendly NPC, Sally exhibits typical behavior patterns, enriching the player's experience with helpful guidance during quests.
 
 # Base NPC Attributes
+```java
 - Health: 30
 - Base Attack: 0
-- baseHint: ["HHIISSSSSSS, I am the mighty Snake of the Jungle!","You look very tasty and I am very hungry","Go play a game and collect me some apples...","/msOr I will eat you whole!"]
-
+- baseHint: [["HHIISSSSSSS", "I am the Sally the Snake", "The might snake of the Jungle!"]]
 - animalName: "Snake"
 - soundPath: "sounds/snake-hiss.wav"
 - spritePath: "images/snake.atlas"
 - AnimationSpeed: 0.2f
-
+```
 ## Key Components ## 
 
 ### Message Box ### 
