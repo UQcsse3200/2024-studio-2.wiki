@@ -1,3 +1,10 @@
+# Ethan the Eagle
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/9ce2f41d-8f48-4e6d-a2e7-a76998d2a09d" width="200">
+</div>
+Ethan the Eagle is a resident of the air kingdom and offers general game hints. There are 5 Ethan's scattered throughout the air kingdom. As a standard Friendly NPC, Ethan exhibits typical behavior patterns, enriching the player's experience with helpful guidance.
+
+
 A non-playable character (NPC) of an eagle. The eagle comes from the sky kingdom and may provide useful hints on storyline progression, or provide a way for quests to be given to the player. The Eagle will free roam and fly around the map, pausing when in close proximity to the player.
 
 # Base NPC Attributes
