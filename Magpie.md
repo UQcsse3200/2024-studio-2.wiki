@@ -1,24 +1,24 @@
-A non-playable character (NPC) representing a magpie. The magpie originates from the land kingdom and may provide useful hints on storyline progression or serve as a quest giver to the player. Magpie will roam freely and walk around the map, pausing when the player is nearby.
-
+# Maggie the Magpie
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/6ecadc9b-e79a-4e5c-aefc-71b3b40b30f4" width="200">
+</div>
+Maggie the Magpie is a resident of the Air Kingdom and offers fun dialogue. There are 5 Maggie's scattered throughout the Air Kingdom. As a standard Friendly NPC, Maggie exhibits typical behavior patterns, enriching the player's experience.
+        
 # Base NPC Attributes
+```java
  - Health: 30
  - Base Attack: 0
- - baseHint: ["Welcome to Animal Kingdom!", "I am Maggie the Magpie."]
+ - baseHint: [["I LOVE GOLD!!"]]
  - animalName: "Magpie"
  - soundPath: "sounds/aus-magpie.wav"
- - spritePath: "images/magpie.atlas"
+ - spritePath: "images/friendly_npcs/magpie.atlas"
  - AnimationSpeed: 0.2f
-
-## Key Components ## 
-
-### Message Box ### 
-This entity has an event listener that activates when it pauses near the player, triggering the `initiateDialogue` function. This function displays a dialogue box using the `DialogueChatService` and plays the NPC's designated sound bite. This interaction mechanism ensures that the NPC can communicate hints or quest information in an engaging manner.
+ - ItemProbability: 0.0
+```
 
 ### Drawing Magpie ###
 Details on Magpie animation <br> 
 ![magpie](https://github.com/user-attachments/assets/c7bf371b-d3e2-4660-b305-5f16ad5e75a5)
 
-The atlas divides the above png into 27 sections and plays it on repeat. 
-
 ### Testing Plan ###
-[Magpie Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Magpie-Testing)
+For specific magpie testing plans see the following page: [Magpie Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Magpie-Testing)
