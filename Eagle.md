@@ -72,7 +72,8 @@ Ethan the Eagle is a resident of the Air Kingdom and offers general game hints. 
 
 ### Drawing Eagle ###
 Details on Eagle animation <br>
-![Eagle](https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/eagle.png)
+
+![eagle-sprite-new](https://github.com/user-attachments/assets/986e69a2-270b-4739-b3c8-240d456efbb9)
 
 ### Testing Plan ###
 The eagle's specific testing plan may be found here: [Eagle Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Eagle-Testing)
