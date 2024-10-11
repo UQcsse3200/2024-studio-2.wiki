@@ -17,7 +17,7 @@ Sally the Snake is a resident of the land kingdom and offers fun dialogue. There
 
 ### Drawing Snake ###
 Details on Snake animation <br>
-![Snake](https://github.com/UQcsse3200/2024-studio-2/blob/4-friendly-animals-npcs/source/core/assets/images/snake.png)
+![snake-sprite-new](https://github.com/user-attachments/assets/2cbeb634-0bf9-49c5-8fb8-97443e47e604)
 
 ### Testing Plan ###
 The snake's specific testing plan can be found here: [Snake Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing)
