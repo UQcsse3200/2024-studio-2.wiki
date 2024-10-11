@@ -72,8 +72,10 @@ Lenny the Lion is a resident of the land kingdom and offers general game hints. 
 
 ### Drawing Lion ###
 Details on Lion animation <be>
+<div align="center">
+   <img src="https://github.com/user-attachments/assets/5197953d-fc0d-43e4-931c-4e9cf35fc9b8" width="1200"> 
+</div>
 
-![baby-lion-sprite cropped](https://github.com/user-attachments/assets/5197953d-fc0d-43e4-931c-4e9cf35fc9b8)
 
 ### Testing Plan ###
 Specific testing for the lion can be found here: [Lion Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Lion-Testing)
