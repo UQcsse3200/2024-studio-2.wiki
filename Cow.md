@@ -17,9 +17,8 @@ Charlie the Cow is a resident of the land kingdom and offers quest-specific hint
 
 ### Drawing Cow ###
 Details on Cow animation <br>
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/65f0f57c-6f20-496d-91f9-77b2e29d1210" alt="Cow" width="200">
-</div>
+
+![cow-new copy](https://github.com/user-attachments/assets/f3b8a697-28a0-4209-a818-a5ecf5f38b09)
 
 ### Testing Plan ###
 Specific testing for the cow can be found here: [Cow Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Cow-Testing)
