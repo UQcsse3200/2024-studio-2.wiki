@@ -16,7 +16,7 @@ We will read the following script to the user:
 Questions to ask after the first run through:
 For each game:
 1. How did you know the controls of the game?
-2. Was the snake game easy to understand?
+2. Was the game easy to understand?
 3. Did you enjoy playing the game?
 
 # Results
