@@ -72,8 +72,9 @@ Tilly the Turtle is a resident of the water kingdom and offers general game hint
 
 ### Drawing Turtle ###
 Details on Turtle animation <br>
-
-![sea-turtle-sprite cropped](https://github.com/user-attachments/assets/b17bf43d-7e20-4711-b77c-e213f3df16a2)
+<div align="center">
+   <img src="https://github.com/user-attachments/assets/b17bf43d-7e20-4711-b77c-e213f3df16a2" width="1200"> 
+</div>
 
 ### Testing Plan ###
 The turtle's testing plan can be found here: [Turtle Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Turtle-Testing)
