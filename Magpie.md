@@ -18,7 +18,9 @@ Maggie the Magpie is a resident of the Air Kingdom and offers fun dialogue. Ther
 
 ### Drawing Magpie ###
 Details on Magpie animation <br> 
-![magpie](https://github.com/user-attachments/assets/c7bf371b-d3e2-4660-b305-5f16ad5e75a5)
+<div align="center">
+   <img src="https://github.com/user-attachments/assets/c7bf371b-d3e2-4660-b305-5f16ad5e75a5" width="1500"> 
+</div>
 
 ### Testing Plan ###
 For specific magpie testing plans see the following page: [Magpie Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Magpie-Testing)
