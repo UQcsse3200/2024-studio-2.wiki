@@ -1,7 +1,8 @@
 # Maggie the Magpie
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/6ecadc9b-e79a-4e5c-aefc-71b3b40b30f4" width="200">
+  <img src="https://github.com/user-attachments/assets/05509880-f4df-4215-9bb4-1bf97695a758" width="200">
 </div>
+
 Maggie the Magpie is a resident of the Air Kingdom and offers fun dialogue. There are 5 Maggie's scattered throughout the Air Kingdom. As a standard Friendly NPC, Maggie exhibits typical behavior patterns, enriching the player's experience.
         
 # Base NPC Attributes
