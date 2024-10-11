@@ -156,3 +156,6 @@ Welcome to the 2024-studio-2 wiki!
   * [Lighting overview](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-Lighting)
   * [Components](https://github.com/UQcsse3200/2024-studio-2/wiki/Lighting-Components)
   * [Time Display in main game](https://github.com/UQcsse3200/2024-studio-2/wiki/Time-Display-UI-in-main-game)
+
+* ## UI
+  * [Custom Button](https://github.com/UQcsse3200/2024-studio-2/wiki/Custom-Buttons): Custom button used in the game
