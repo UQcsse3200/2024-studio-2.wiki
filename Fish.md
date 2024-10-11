@@ -24,7 +24,7 @@ Finny the Fish is a resident of the Water Kingdom and provides an entry point to
 ### Drawing Fish ###
 **Details on Fish animation** <be> 
 <div align="center">
-   <img src="https://github.com/user-attachments/assets/badde011-89a6-4d35-a05d-8d93adbb73e3" width="300"> 
+   <img src="https://github.com/user-attachments/assets/6bda11b2-e69a-4001-a25b-42f48d8df57a" width="500"> 
 </div>
 
 ### Testing Plan ###
