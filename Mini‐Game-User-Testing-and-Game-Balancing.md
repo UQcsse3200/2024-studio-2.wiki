@@ -10,8 +10,14 @@ Time-on-Task measures how long it takes a user to complete a specific task. Usua
 ![HirachyTaskAnalysis](https://github.com/user-attachments/assets/a6c3b5c5-2b16-4f37-9f8c-3d3c1e414bec)
 
 # Methodology
+We will read the following script to the user:
+`"I am going to time and record you as you play our game Attack on Animals. This is not testing you but rather the system. I want you to navigate to the Mini-Game's menu and play each minigame. I want you to think out loud your decision making process as you complete this task. I will record how long you play the game and your score. Once you have played each mini-game and navigated back to the Main Menu screen, I will ask you some questions about yhour experience. I will then get you to play each Mini-game twice more (not thinking out load) in which I will record your time and score for each mini-game play through"`
 
-
+Questions to ask after the first run through:
+For each game:
+1. How did you know the controls of the game?
+2. Was the snake game easy to understand?
+3. Did you enjoy playing the game?
 
 # Results
 blah blah
