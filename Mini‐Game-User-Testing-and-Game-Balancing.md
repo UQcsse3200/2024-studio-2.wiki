@@ -7,6 +7,7 @@ Think Out Loud is a user testing technique in which participants verbalise their
 
 Time-on-Task measures how long it takes a user to complete a specific task. Usually this is meant to help evaluate the learnability of a system. It can be hard to establish a baseline for Time on Task which is why we have choosen to use it in conjunction with think out loud. In our case we will use it to measure the learnability of the mini-game as well as track their score improvement which we will use to help with game balancing. 
 
+### Heirarchy Task Analysis
 ![HirachyTaskAnalysis](https://github.com/user-attachments/assets/a6c3b5c5-2b16-4f37-9f8c-3d3c1e414bec)
 
 # Methodology
