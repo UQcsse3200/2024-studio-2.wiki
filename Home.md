@@ -117,6 +117,7 @@ Welcome to the 2024-studio-2 wiki!
     * [UnderWater Mini-Game Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-for-MazeUnderwater-Mini%E2%80%90Game)
   * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
     * [Snake Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plans)
+  * [Mini-Game User Testing and Game Balancing](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-User-Testing-and-Game-Balancing)
 
 * ## Final Boss
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
