@@ -54,7 +54,7 @@ As mentioned earlier, each enemy has slightly different statistics, and as the g
 * **baseAttack**: an enemy deals more damage with each attack.
 * **baseDefense**: an enemy has a higher success rate when blocking an attack.
 * **Speed**: an enemy attacks faster and is more likely to parry attacks.
-* **Experience**(https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPCs-Experience): an enemy has an associated experience value that is transferred to the player upon defeat.
+* [**Experience**](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPCs-Experience): an enemy has an associated experience value that is transferred to the player upon defeat.
 
 On each enemy spawn, these statistics (except for speed) will be altered by around 10%. So for example, if an enemies baseAttack is 50 then the actual in game value will be between 45 and 55. Note that these values will always be a round integer. 
 
