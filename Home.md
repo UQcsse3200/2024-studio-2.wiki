@@ -151,10 +151,11 @@ Welcome to the 2024-studio-2 wiki!
   * [Stage 2 : Crocodiles Story](https://github.com/UQcsse3200/2024-studio-2/wiki/Story-Line-%5BCrocodile's%5D)
   * [Stage 3 : Bird's Story](https://github.com/UQcsse3200/2024-studio-2/wiki/Story-Line-%5BBird's%5D)
 
-* ## Lighting + Day/Night cycle
+* ## In Game Time + Lighting
   * [Lighting overview](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-Lighting)
   * [Components](https://github.com/UQcsse3200/2024-studio-2/wiki/Lighting-Components)
   * [Time Display in main game](https://github.com/UQcsse3200/2024-studio-2/wiki/Time-Display-UI-in-main-game)
+  * [In Game Time](https://github.com/UQcsse3200/2024-studio-2/wiki/In-Game-Time)
 
 * ## UI
   * [Custom Button](https://github.com/UQcsse3200/2024-studio-2/wiki/Custom-Buttons): Custom button used in the game
