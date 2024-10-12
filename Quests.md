@@ -50,29 +50,40 @@ Each quest consists of:
 # Example usage:
 
 ## Tasks
-Tasks are initialized like:  `Task talkToWaterSage = new Task(
+Tasks are initialized like: 
+
+```
+ Task talkToWaterSage = new Task(
                 "talkToWaterSage",
                 "Talk to the Water Sage",
                 "Speak with the Water Sage to gain their trust and begin your quest.",
                 1, 0, false, false
-        );`
+        );
+```
 
 
 ## DialogueKey
 To set up dialogue string arrays, e.g.: 
 
- `String[][] defeatWaterBossDialogue = {
+```
+ String[][] defeatWaterBossDialogue = {
                 {"When you’re prepared, confront the Sky Seraph in an epic battle!"}
-        };`
+        };
+```
 
 
 To map up NPC character dialogue for test tasks to the dialogue string arrays:
-`dialogues.add(new DialogueKey("Cow", cowInitialDialogue));`
+
+```
+dialogues.add(new DialogueKey("Cow", cowInitialDialogue));
+```
 
 ## Quest (extents AbstractQuest)
 To initialise a basic quest with the values of your choice:
 
-`quest = new QuestBasic("First Steps", "Take your first steps in this world!", List.of(stepsTask), false, null, null, true, false, 0, null);`
+```
+quest = new QuestBasic("First Steps", "Take your first steps in this world!", List.of(stepsTask), false, null, null, true, false, 0, null);
+```
 
 
 ## QuestManager (extends Component) 
