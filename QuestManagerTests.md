@@ -1,4 +1,4 @@
-This plan outlines the tests conducted to ensure the correct functionality of the QuestManager, including adding, retrieving, progressing, completing, and failing quests. 
+This plan outlines the tests conducted to ensure the correct functionality of the QuestManager, including adding, retrieving, progressing, completing, and failing quests. More information regarding QuestManager can be found in [Quests Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Quests).
 
 # Testing Plan #
 
