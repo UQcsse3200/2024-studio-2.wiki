@@ -7,6 +7,9 @@ Enemy NPC is assigned an experience value. This value is constant for each insta
 
 <img width="773" alt="image" src="https://github.com/user-attachments/assets/2991927b-81f5-4dd3-a6a5-fea507d0e82f">
 
+## Functionality ##
+
+
  
 ## Implementation ## 
 
