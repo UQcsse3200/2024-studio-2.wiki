@@ -92,9 +92,11 @@ quest = new QuestBasic("First Steps", "Take your first steps in this world!", Li
 
 **Managing dialogue:**
 
-`List<DialogueKey> dialogues = new ArrayList<>();`
-`dialogues.add(new DialogueKey("Cow", cowInitialDialogue));`
-`return dialogues;`
+```
+List<DialogueKey> dialogues = new ArrayList<>();
+dialogues.add(new DialogueKey("Cow", cowInitialDialogue));
+return dialogues;
+```
 
 **Completing and updating quests:**
 
