@@ -5,6 +5,7 @@ The game utilizes a sophisticated time management system to control various time
 - `GameTime`
 - `InGameTime`
 - `DayNightCycle`
+
 The following descriptions provide an in-depth overview of these classes, their responsibilities, and how they interact within the game.
 
 --- 
