@@ -13,6 +13,10 @@ Accessible services are:
 * **Resource Service**: Provides a way to load and access assets from anywhere, while ensuring that the same asset is not loaded more than once.
 * **Input Service**: Provides access to user input.
 * **Time Source**: The recommended way to get the current time or calculate how much time has passed. The time source can be mocked for unit tests to prevent tests being time-dependant.
+* **In-Game Time Service (InGameTime)**: Manages the in-game clock that can be paused and resumed independently of the real-world time. This service is crucial for in-game events and mechanics that need to be paused (e.g., when opening a menu).
+* **Day-Night Cycle Service**: Controls the ambient lighting and simulates the passage of day and night within the game world. It adjusts the lighting based on the in-game time to create a realistic day-night cycle.
+
+
 
 ## Adding new Services
 **Read this before you make changes to the service locator!** 
