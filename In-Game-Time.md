@@ -2,9 +2,9 @@
 ## Overview
 The game utilizes a sophisticated time management system to control various time-dependent features, such as the day-night cycle, event scheduling, and gameplay mechanics that rely on time progression. The primary classes involved in this system are:
 
-### `GameTime`
-### `InGameTime`
-### `DayNightCycle`
+- `GameTime`
+- `InGameTime`
+- `DayNightCycle`
 The following descriptions provide an in-depth overview of these classes, their responsibilities, and how they interact within the game.
 
 --- 
@@ -31,6 +31,9 @@ GameTime gameTime = new GameTime();
 float deltaTime = gameTime.getDeltaTime();
 // Use deltaTime for updating game logic
 ```
+
+--- 
+
 ## 2. InGameTime
 ### Purpose:
 `InGameTime `manages the in-game clock that can be paused and resumed independently of the real-world time. It is crucial for in-game events and mechanics that need to be paused (e.g., when opening a menu).
@@ -55,6 +58,8 @@ inGameTime.resume();
 // Game resumes
 long currentTime = inGameTime.getTime();
 ```
+
+--- 
 
 ## 3. DayNightCycle
 ### Purpose:
@@ -103,6 +108,8 @@ Upon resuming, `InGameTime.resume()` is called, and DayNightCycle continues upda
 `DayNightCycle.update()` is called regularly (e.g., every frame or at fixed intervals).
 It calculates the time of day using `getTimeOfDay()` and interpolates between predefined colors to simulate the changing sky.
 The interpolated color is applied to the ambient light via `RayHandler.setAmbientLight().`
+
+--- 
 
 # UML
 The following UML displays the relationships between the classes regarding Time.
