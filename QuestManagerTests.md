@@ -2,9 +2,11 @@ This plan outlines the tests conducted to ensure the correct functionality of th
 
 # Testing Plan #
 
-## Setup ##
+## Initialisation ##
 
-   @BeforeEach
+The setUp() method configures the mock objects for testing. Using @BeforeEach, it ensures that mocks like the EventHandler, ResourceService, and Entity (representing the player) are set up before each test. A mock Sound is returned for quest completion sounds, and the player's event handling is simulated. The ServiceLocator registers the resourceService, and the QuestManager is initialized with the player mock.
+
+  ``` @BeforeEach
     void setUp() {
         eventHandler = mock(EventHandler.class);
         ResourceService resourceService = mock(ResourceService.class);
@@ -20,10 +22,21 @@ This plan outlines the tests conducted to ensure the correct functionality of th
 
         questManager = new QuestManager(player);
     }
+```
 
 
+## Quest and Task Setup ##
 
+A Task is created with basic parameters like its name, description, and completion criteria. This task is added to a new Quest object, which is then passed to the QuestManager. The quest can be saved using the SaveHandler, ensuring the system can use quest data during testing.
 
+```Task task = new Task("testTask", "Test Task", "Description", 1, 0, false, false);
+
+Quest quest = new Quest("Test Quest",  "Description", List.of(task),  false, null, null, true, false, 0, new String[] {});
+
+questManager.addQuest(quest);
+
+SaveHandler.save(GameState.class, "test/saves/quests", FileLoader.Location.LOCAL);
+```
 
 
 ## Tests ##
