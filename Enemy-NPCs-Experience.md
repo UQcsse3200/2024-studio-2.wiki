@@ -9,7 +9,7 @@ Enemy NPC is assigned an experience value. This value is constant for each insta
 
 ## Functionality ##
 
-
+(insert player xp system)
  
 ## Implementation ## 
 
