@@ -11,9 +11,10 @@ Note: overlays are usually triggered through listeners (player Entity's EventSer
 ![Sequence diagram](https://www.planttext.com/api/plantuml/png/hPH1Ri8m44NtFiKimu8BH5L55wYhgfMerFKqcGGBPumyJghSldQSKA2bH2qBa70cxt_RJwp4e_DjOvIIdMPmLaWfO-qUi2p1TkGCzke9DJzYGvl24J7SBU4bB9DxABosB7aSVawpsVXE3kF2Qx-dHGwTrQL2uq5Nq5X74rl0Rv6X2GbGXmYG8UCySda_yN9m93uRaR0SVWeKhNF4Fc5xpVKXG8qlHiQQlVRzXbod2qgajwqrOqgs2BYK3xAdGbUwK6I4OcdBffzJytJbjEqFutzfn2MaEwgi0pG6A48qIIWvzZh1VkNa8EJNZE-6ogp2iBL5nCtQHgt5anEeTHT6njC55C1WGKU0eLRBvNJyO-lmN7EQ699ISKTD0CptAyrFYftfT339ClW0jzNtUvflNje34_hjGBlkumVkwAAF4N5qAZEaZBX_IPdoVYz_Vht7UxXkwQoADxBKk_OMaauINjRqIDBuMOMlyCVu2G00)
 
 # Other overlays
-## PauseOve
-<img width="735" alt="Screenshot 2024-10-03 at 12 07 06 am" src="https://github.com/user-attachments/assets/04381416-746e-4953-ae85-a76113d7c15f">
-rlay
+## PauseOverlay
+<img width="1211" alt="Screenshot 2024-10-12 at 1 30 30 pm" src="https://github.com/user-attachments/assets/1471e6cc-f82e-40e6-b026-77275f5b0a09">
+
+
 
 ## QuestOverlay
 <img width="624" alt="Screenshot 2024-10-03 at 12 07 31 am" src="https://github.com/user-attachments/assets/ce45c87e-b339-4aa4-9206-4c3ee01e58b5">
