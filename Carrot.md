@@ -14,4 +14,5 @@ public Carrot(Texture foodTexture) {
 
 # Image of Carrot
 ![image](https://github.com/user-attachments/assets/6b269f97-221a-46e0-9687-372a4519d5b8)
+
 from https://www.vecteezy.com/png/19527057-an-8-bit-retro-styled-pixel-art-illustration-of-a-carrot
