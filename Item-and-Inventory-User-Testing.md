@@ -9,3 +9,4 @@
 6. Run into one of the red animals
 7. Use a item from your inventory
 - `User Testing` will consist of 5-10 users testing out the game and providing feedback on `Item and Inventory` based on their user experience.
+
