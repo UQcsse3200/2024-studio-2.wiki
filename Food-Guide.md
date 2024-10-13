@@ -25,8 +25,8 @@ There are also certain special food items which have a chance of dropping upon i
 
 | Food   | Image                                                                 | Documentation Link                                             |
 |--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
-| Sushi  | <img src="https://github.com/user-attachments/assets/59c709d6-dd14-4a0b-8f82-e09c10a62c29" width="100">  | [Sushi Doc](Sushi (Food))                             |
-| Milk  | <img src="https://github.com/user-attachments/assets/da985c48-8625-4a87-bc66-09b1350e8e48" width="100">  | [Milk Doc](Milk (Food))                             |
+| Milk  | <img src="https://github.com/user-attachments/assets/59c709d6-dd14-4a0b-8f82-e09c10a62c29" width="100">  | [Milk Doc](Milk (Food))                             |
+| Sushi  | <img src="https://github.com/user-attachments/assets/da985c48-8625-4a87-bc66-09b1350e8e48" width="100">  | [Sushi Doc](Sushi (Food))                             |
 
 </div>
 
