@@ -24,7 +24,7 @@ You can retrieve this service from the service locator with `ServiceLocator.getP
 
 The ParticleService maintains object pools for each particle effect. These pools reduce garbage collector usage if particle effects were used heavily as described [here](https://libgdx.com/wiki/graphics/2d/2d-particleeffects#efficiency).
 
-To play a particle effect at a location, you can use the `playEffect` function. You will need to pass in the particle effect type along with world coordinates. This will play the particle effect at that location/entity position until it completes or until you call the `dispose()` or `allowCompletion()` methods of the returned ParticleEffectRenderer. 
+To play a particle effect at a location, you can use the `playEffect` function. You will need to pass in the particle effect type along with world coordinates. This will play the particle effect at that location until it completes or until you call the `dispose()` or `allowCompletion()` methods of the returned ParticleEffectRenderer. 
 
 #### Example
 To play the DAMAGE10 particle effect at the position (1.2, 1.5) in world coorindates, you can use the following:
