@@ -1,0 +1,1 @@
+The map is a visual aspect that allows the player to be immersed deeper in the game. It creates an environment that allows the user to link the story of the game with the visuals.
