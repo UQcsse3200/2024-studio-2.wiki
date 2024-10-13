@@ -14,7 +14,6 @@ Welcome to the 2024-studio-2 wiki!
   * [Pop Up Dialog Box Template](https://github.com/UQcsse3200/2024-studio-2/wiki/Implementing-a-Flexible-Popup-Dialog-System-for-Enhanced-User-Interaction)
 * ## Inventory and Items
 
-  * [UML](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-and-Items-UML) (Note - this contains the UML describing the interaction between all the below objects).
   * User Guides:
     * [Food Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/FoodGuide)
     * [Potions Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/PotionsGuide)
@@ -26,6 +25,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Loot Boxes](https://github.com/UQcsse3200/2024-studio-2/wiki/LootBoxes)
   * [Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Item-and-Inventory-Test-Plan)
     * [User Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Item-and-Inventory-User-Testing)
+  * [UML](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-and-Items-UML) (Note - this contains the UML describing the interaction between all the below objects).
 
 * [Service Locator](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
 
