@@ -14,9 +14,9 @@ The following test pan was used to collect the results for both time on task and
 8. Drag and drop items outside of inventory 
 9. close inventory then use a item from the side bar
 
-- `User Testing` will consist of 5-10 users testing out the game and providing feedback on `Item and Inventory` based on their user experience.
+## User testing Time on Task Results
+User Testing will consist of 5 users testing out the game and providing feedback on `Item and Inventory` based on their user experience.
 All results were measured in seconds 
-
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
