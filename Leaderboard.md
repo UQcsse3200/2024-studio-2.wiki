@@ -41,8 +41,5 @@ The leaderboard will refresh when you click to the refresh button. If the given 
 ```
 
 # 4. UML
-/*</p align="center">
-<img src="https://github.com/UQcsse3200/2024-studio-2/blob/main/assets/wiki/UML/gamearea/MiniMap.png" width="800">
-</p>*/
 
 # 5. Test Cases
