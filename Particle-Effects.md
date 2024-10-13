@@ -31,6 +31,18 @@ To play the DAMAGE10 particle effect at the position (1.2, 1.5) in world coorind
 ```java
 ServiceLocator.getParticleService().playEffect(ParticleService.ParticleType.DAMAGE10, new Vector2(1.2f, 1.5f));
 ```
+
+## ParticleEffectRenderer
+The ParticleEffectRenderer is a wrapper of ParticleEffect that facilitates drawing the particle effect to the screen.
+
+To check if the ParticleEffectRenderer is still valid, i.e. the underlying ParticleEffect hasn't completed yet, you can use the `isValid()` method.
+
+For further control, you can access the underlying LibGDX ParticleEffect using `getEffect()`. This will be null if `isValid()` returns false.
+
+To terminate the particle effect programmatically you can either call the `dispose()` method to immediately stop displaying all particles or you can call the `allowCompletion()` method which will stop the spawn of new particles but let the particles that are currently on the screen finish their movement.
+
+Note that if the `playEffect` method was used to track an entity, the `dispose()` method is called automatically if the entity no longer exists.
+
 ## ParticleEffectComponent
 If you want to make a particle effect to follow an entity, you can use the ParticleEffectComponnent.
 
@@ -47,14 +59,3 @@ You can also control this particle effect component with the following:
 - `stop()` causes the particle effect to stop emitting and removes all existing particles immediately.
 
 The particle effect is automatically stopped when the entity is disposed.
-
-## ParticleEffectRenderer
-The ParticleEffectRenderer is a wrapper of ParticleEffect that facilitates drawing the particle effect to the screen.
-
-To check if the ParticleEffectRenderer is still valid, i.e. the underlying ParticleEffect hasn't completed yet, you can use the `isValid()` method.
-
-For further control, you can access the underlying LibGDX ParticleEffect using `getEffect()`. This will be null if `isValid()` returns false.
-
-To terminate the particle effect programmatically you can either call the `dispose()` method to immediately stop displaying all particles or you can call the `allowCompletion()` method which will stop the spawn of new particles but let the particles that are currently on the screen finish their movement.
-
-Note that if the `playEffect` method was used to track an entity, the `dispose()` method is called automatically if the entity no longer exists.
