@@ -25,7 +25,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Loot Boxes](https://github.com/UQcsse3200/2024-studio-2/wiki/LootBoxes)
   * [Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Item-and-Inventory-Test-Plan)
     * [User Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Item-and-Inventory-User-Testing)
-  * [UML](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-and-Items-UML) (Note - this contains the UML describing the interaction between all the below objects).
+  * [UML](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-and-Items-UML) (Note - this contains the UML describing the interaction between all the above objects).
 
 * [Service Locator](https://github.com/UQcsse3200/2024-studio-2/wiki/Service-Locator)
 
