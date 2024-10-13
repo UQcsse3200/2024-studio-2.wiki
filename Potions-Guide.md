@@ -9,9 +9,9 @@ Consuming these items directly can have various effects on the player, both in a
 
 | Potion   | Image                                                                 | Documentation Link                                             |
 |--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
-| Speed  | <img src="https://github.com/user-attachments/assets/80e8d923-5a3c-4cbe-9079-cbe3f5a77c10" width="100">  | [Speed Doc](Speed (Potion))                             |
-| Attack  | <img src="https://github.com/user-attachments/assets/f7ecdfc6-68e9-4408-a2bc-93484fe908fc" width="100">  | [Attack Doc](Attack (Potion))                             |
-| Defence  | <img src="https://github.com/user-attachments/assets/1c0262a7-7890-4de6-8f69-a57dc363695b" width="100">  | [Defence Potion Doc](Defence (Potion))                          |
+| Speed  | <img src="https://github.com/user-attachments/assets/568752b7-886a-4b69-8e64-f3cffb61f64a" width="100">  | [Speed Doc](Speed (Potion))                             |
+| Attack  | <img src="https://github.com/user-attachments/assets/7de9aeb5-32b3-474d-bd9b-a163272b79f4" width="100">  | [Attack Doc](Attack (Potion))                             |
+| Defence  | <img src="https://github.com/user-attachments/assets/fb82c7dd-86f7-400f-aa63-27122aaa0db7" width="100">  | [Defence Doc](Defence (Potion))                          |
 
 </div>
 
