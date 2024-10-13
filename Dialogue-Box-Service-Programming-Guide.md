@@ -51,9 +51,11 @@ dialogueBoxService.updateText(hints, entity, priority);
 - `entity`: The `Entity` to highlight while displaying the dialogue.
 - `priority`: An integer that determines the priority of the dialogue.
 
-
 ### UML Diagram 
-
+In order to understand this class' dependencies a UML diagram can be seen below:
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/28aac9c0-45b4-4919-8ad4-487dec851128" alt="UML Diagram" width="500">
+</div>
 
 ### Testing  Guide
 In order to see the testing guide for this class see: [Dialogue Box Service & Dialogue Box Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box-Service-Testing). A minimum of 80% test coverage has been maintained and it is important to ensure > 80% coverage is maintained when changing this code. 
