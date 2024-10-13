@@ -74,7 +74,6 @@ Welcome to the 2024-studio-2 wiki!
 
   * [Map Overview](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Overview)
   * [Map Generation](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Generation)
-     * [Chunk Based Spawning](https://github.com/UQcsse3200/2024-studio-2/wiki/Chunk-Based-Spawning)
      * [Land Kingdom](https://github.com/UQcsse3200/2024-studio-2/wiki/Land-Kingdom)
      * [Ocean Kingdom](https://github.com/UQcsse3200/2024-studio-2/wiki/Ocean-Kingdom)
      * [Air Kingdom](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Kingdom)
