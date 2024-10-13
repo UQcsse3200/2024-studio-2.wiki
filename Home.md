@@ -15,7 +15,7 @@ Welcome to the 2024-studio-2 wiki!
 * ## Inventory and Items
 
   * User Guides:
-    * [Food Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/FoodGuide)
+    * [Food Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Food-Guide)
     * [Potions Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/PotionsGuide)
   * [Inventory and hotbar](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-and-Hotbar)
     * [InventoryDisplay](InventoryDisplay)
