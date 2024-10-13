@@ -1,64 +1,15 @@
-IMPORTANT NODE: It is ideal to use the Dialogue Box Service in order to interact with the DialogueBox. This ensures less lag and that only 1 Dialogue Box may be present on the screen. 
+## Dialogue Box
 
-# Overview
-The `DialogueBox` class is used to create a chat overlay in the game, allowing for quest hints and messages to be displayed to the player. This class leverages LibGDX's Scene2D UI framework to create and manage the overlay, including text labels and navigation buttons. This is triggered when the player stops near a paused friendly NPC, the buttons allowing the player to switch back and forth between the contents of the message box at their own pace. The DialogueBox automatically resizes with the screen to ensure visually appealing and functional gameplay.
+The DialogueBox is designed to display important text to the player during gameplay. This can include interactions with friendly NPCs, quest hints, or messages during combat. It serves as an essential communication tool, ensuring the player is informed and engaged in the game world.
 
-Keyboard inputs have also been designed to flick through messages, this is the left and right arrow keys. These have been implemented as InputComponents as documented in ([../wiki/Using-the-Input-System](https://github.com/UQcsse3200/2024-studio-2/wiki/Using-the-Input-System)). 
+### Key Features of the Dialogue Box:
 
-## Key Components 
+- **Interactive Chat**: Players can interact with the messages at their own pace, using forward and backward buttons or **keyboard shortcuts** (left and right arrow keys) to scroll through the dialogue.
+- **Dynamic Resizing**: The Dialogue Box automatically adjusts its size to fit the screen resolution, ensuring it remains visually appealing and easy to read, regardless of the device or screen size.
+- **Triggerable Events**: Dialogue boxes can be triggered by specific in-game events, like interacting with an NPC, entering a new area, or receiving mission updates.
+- **Supports Mini-Games**: In some cases, dialogue boxes may include buttons to launch mini-games, adding an interactive layer to the story and gameplay.
 
-- **Stage:** The `stage` object from LibGDX's Scene2D framework where all UI elements are added and rendered.
-- **Skin:** A `Skin` object that provides the visual style for UI components like labels and buttons.
-- **Background Image:** A customizable image used as the background for the chat overlay. It is centered and scaled according to the specified dimensions.
-- **Label:** A `Label` widget used to display the current hint or message. It is positioned dynamically based on the background image.
-- **Forward and Backward Buttons:** Navigation buttons that allow the player to cycle through the available hints. These buttons are styled using custom images and are positioned relative to the label and background.
-- **Option Buttons:** Navigation buttons that allow the player to choose the hint they wish to view. These buttons are styled using custom images and are positioned relative to the label and background.
-- **Play Button:** Button that allows player to launch the minigame in certain situations. These buttons are styled using custom images and are positioned relative to the label and background.
+Whether the player is navigating complex quests, receiving combat instructions, or engaging with NPCs, the DialogueBox ensures the information is presented clearly and intuitively, enhancing the overall gameplay experience.
 
-**Package:** `com.csse3200.game.ui`
-### Methods
-- `void dialogueBoxInitialisation(boolean hide)`
-- `Image createBackgroundImage()`
-- `Label createLabel()`
-- `void updateLabelPosition()`
-- `TextButton createForwardButton()`
-- `TextButton createBackwardButton()`
-- `TextButton createPlayButton()`
-- `TextButton createOptionButton(int index)`
-- `TextButton.TextButtonStyle createButtonStyle()`
-- `void addButtonListeners()`
-- `String[][] getHints()`
-- `int getCurrentHint()`
-- `int getCurrentHintLine()`
-- `Label getLabel()`
-- `void handleForwardButtonClick()`
-- `void handleBackwardButtonClick()`
-- `void handleOptionButtonClick(int index)`
-- `String minigameCheck(String text)`
-- `String optionsCheck(String text)`
-- `void hideDialogueBox()`
-- `void showDialogueBox(String[][] hints)`
-- `void dispose()`
-- `TextButton getForwardButton()`
-- `TextButton getBackwardButton()`
-- `public void resizeElements()`
+### Programming guide 
 
-## Example Usage:
-The ChatEntityService directly utilises the ChatOverlay class as multiple entities are sharing the class and will need to be required over multiple screens and places. A ChatOverlay is created with the specific hint you want to show broken up into parts stored as a String[][].
-
-In the ChatEntityService a String[][] hint text is parsed through on its creation and to utilise the ChatOverlay all that is required is" 
-```java
-ChatOverlay currentOverlay = new ChatOverlay(hintText);
-```
-
-## Drawing Dialogue Boxes
-### Buttons  
-There are two states for a dialogue box button. The default state (left) and state when the player hovers their mouse over the button (right). 
-![blue-button](https://raw.githubusercontent.com/UQcsse3200/2024-studio-2/dialogue-options-main/source/core/assets/images/blue-button.png)
-![blue-b-hover](https://raw.githubusercontent.com/UQcsse3200/2024-studio-2/dialogue-options-main/source/core/assets/images/blue-b-hover.png)
-
-The following is the default art style for a message box.
-![blue-bar](https://raw.githubusercontent.com/UQcsse3200/2024-studio-2/dialogue-options-main/source/core/assets/images/blue-bar.png)
-
-### Testing 
-[Dialogue Box Service & Dialogue Box Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box-Service-Testing)
