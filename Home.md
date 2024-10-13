@@ -79,8 +79,7 @@ Welcome to the 2024-studio-2 wiki!
      * [Air Kingdom](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Kingdom)
   * [Additional Map Features](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Kingdom)
      * [Mini Map](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini-Map)
-
-
+     * [Map Tab](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tab)
   * [Map Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Testing)
 
 * [Concurrency & Threading](https://github.com/UQcsse3200/2024-studio-2/wiki/Concurrency-&-Threading): General-purpose multi-threading through the Job System.
