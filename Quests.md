@@ -1,3 +1,24 @@
+# Table of Contents:
+
+> * Overview
+
+> * Quest List
+
+> * Quest Structure
+
+> * Sequence Diagrams
+
+> * Example Usage
+
+> * Test Plans 
+
+> * UML Diagrams
+
+> * Class Descriptions
+
+> * References
+
+
 # Overview:
 The quest system in the game is designed to provide the players with engaging quests and tasks in order to progress through the game. The quests are integrated into the gameplay, offering a dynamic and immersive experience. Here’s an overview of how the quest system is structured:
 * **Tasks:** the list of actions that must be undertaken to progress in a quest.
