@@ -9,7 +9,7 @@ Consuming these items directly can have various effects on the player, both in a
 
 | Food   | Image                                                                 | Documentation Link                                             |
 |--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
-| Apple  | <img src="https://github.com/user-attachments/assets/80e8d923-5a3c-4cbe-9079-cbe3f5a77c10" width="100">  | [Apple Doc](Apple (Food))                             |
+| Speed Potion  | <img src="https://github.com/user-attachments/assets/80e8d923-5a3c-4cbe-9079-cbe3f5a77c10" width="100">  | [Apple Doc](Apple (Food))                             |
 | Candy  | <img src="https://github.com/user-attachments/assets/f7ecdfc6-68e9-4408-a2bc-93484fe908fc" width="100">  | [Candy Doc](Candy (Food))                             |
 | Carrot  | <img src="https://github.com/user-attachments/assets/1c0262a7-7890-4de6-8f69-a57dc363695b" width="100">  | [Carrot Doc](Carrot (Food))                          |
 | Chicken  | <img src="https://github.com/user-attachments/assets/e804acaa-322a-443e-9436-b8c787e7e9dd" width="100">  | [Chicken Doc](Chicken (Food))                       |
