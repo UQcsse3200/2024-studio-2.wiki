@@ -86,14 +86,19 @@ dialogueBox.showDialogueBox(dialogueText);
 
 Here, the `/c` flag indicates the presence of options. The player sees "You see two paths. Which do you take?" along with two buttons to choose "Left Path" or "Right Path."
 
+## Keyboard Control 
+The Left and Right arrow keys are used for navigation and are set up through the Input Factory. For more details on how these controls are implemented, refer to the UML diagram below.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/db8ffbdb-6068-40e6-b778-61bacff93e1e" alt="UML Diagram" style="max-height: 150px; width: auto;">
+</div>
+
 ## UML Diagram 
 The UML diagram below illustrates the relevant dependencies for the Dialogue Box. It includes the Dialogue Box Service to help determine whether using the service is suitable for your implementation.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/f3d49106-98ff-499c-9d13-fcfc2b54adcd" alt="UML Diagram" style="max-height: 150px; width: auto;">
 </div>
-
-
 
 ## Dialogue Box Testing Guide
 
