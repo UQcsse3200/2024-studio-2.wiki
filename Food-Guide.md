@@ -1,5 +1,9 @@
 # User Guide #
-[Attack on Animals](https://github.com/UQcsse3200/2024-studio-2/wiki) contains a range of food items which spawn randomly on the map and can be picked up by the user. Consuming these items replenishes the users hunger bar (losing all your hunger will result in your health slowly decreasing, and the inability to use certain moves in (combat)[https://github.com/UQcsse3200/2024-studio-2/wiki/Combat]). There are also certain special food items which have a chance of dropping upon interaction with certain friendly NPC's.
+[Attack on Animals](https://github.com/UQcsse3200/2024-studio-2/wiki) contains a range of food items which spawn randomly on the map and can be picked up by the user. 
+
+Consuming these items directly replenishes the users hunger bar. Losing all your hunger will result in your health slowly decreasing, and the inability to use certain moves in (combat)[https://github.com/UQcsse3200/2024-studio-2/wiki/Combat]). 
+
+There are also certain special food items which have a chance of dropping upon interaction with certain friendly NPC's.
 
 <div align="center">
 
