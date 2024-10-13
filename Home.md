@@ -22,7 +22,6 @@ Welcome to the 2024-studio-2 wiki!
   * [Items](https://github.com/UQcsse3200/2024-studio-2/wiki/Items)
     * [TimedUsedItems](https://github.com/UQcsse3200/2024-studio-2/wiki/TimedUsedItems)
     * [Food](Food)
-      * [Food Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/FoodGuide)
   * [Loot Boxes](https://github.com/UQcsse3200/2024-studio-2/wiki/LootBoxes)
   * [Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Item-and-Inventory-Test-Plan)
     * [User Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Item-and-Inventory-User-Testing)
