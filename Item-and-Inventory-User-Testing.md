@@ -15,6 +15,8 @@ The following test pan was used to collect the results for both time on task and
 9. close inventory then use a item from the side bar
 
 - `User Testing` will consist of 5-10 users testing out the game and providing feedback on `Item and Inventory` based on their user experience.
+All results were measured in seconds 
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -70,21 +72,22 @@ td
 <body link="#467886" vlink="#96607D">
 
 
-Tasks | Tester 1 | Tester 2 | Tester 3 | Tester 4 | Tester 5
--- | -- | -- | -- | -- | --
-Task 1 | 6 | 10 | 8 | 8 | 7
-Task   2 | 30 | 25 | 27 | 35 | 33
-Task 3 | 1 | 1 | 1 | 1 | 1
-Task   4 | 33 | 33 | 33 | 33 | 33
-Task 5 | 22 | 18 | 17 | 25 | 21
-Task   6 | 11 | 9 | 9 | 13 | 8
-Task 7 | 15 | 7 | 8 | 11 | 12
-Task   8 | 9 | 8 | 8 | 11 | 9
-Task 9 | 5 | 5 | 4 | 6 | 4
+Tasks | Tester 1 | Tester 2 | Tester 3 | Tester 4 | Tester 5 | Average time
+-- | -- | -- | -- | -- | -- | --
+Task 1 | 6 | 10 | 8 | 8 | 7 | 7.8
+Task   2 | 30 | 25 | 27 | 35 | 33 | 30
+Task 3 | 1 | 1 | 1 | 1 | 1 | 1
+Task   4 | 10 | 17 | 12 | 11 | 11 | 12.2
+Task 5 | 22 | 18 | 17 | 17 | 21 | 19
+Task   6 | 11 | 9 | 9 | 13 | 8 | 10
+Task 7 | 15 | 7 | 8 | 11 | 12 | 10.6
+Task   8 | 6 | 8 | 5 | 5 | 3 | 5.4
+Task 9 | 5 | 5 | 4 | 6 | 4 | 4.8
 
 
 
 </body>
 
 </html>
+
 
