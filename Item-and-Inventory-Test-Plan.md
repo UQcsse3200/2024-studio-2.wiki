@@ -1,4 +1,5 @@
 The documentation details the test plan for both items ([Abstract Item](Abstract-Item)) and [Inventory](Inventory)
+For the results and iterations based on user testing, please refer to [User Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Item-and-Inventory-User-Testing)
 
 # Unit Testing
 - The base `AbstractItem` class is extensively unit tested for each method.
