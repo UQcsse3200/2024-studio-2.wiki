@@ -41,8 +41,6 @@ For further control, you can access the underlying LibGDX ParticleEffect using `
 
 To terminate the particle effect programmatically you can either call the `dispose()` method to immediately stop displaying all particles or you can call the `allowCompletion()` method which will stop the spawn of new particles but let the particles that are currently on the screen finish their movement.
 
-Note that if the `playEffect` method was used to track an entity, the `dispose()` method is called automatically if the entity no longer exists.
-
 ## ParticleEffectComponent
 If you want to make a particle effect to follow an entity, you can use the ParticleEffectComponnent.
 
