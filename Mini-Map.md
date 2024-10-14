@@ -1,6 +1,16 @@
 # 1. Overview/Description 
 The Mini Map feature provides players with a visual representation of their current location and surrounding entities in the game world. This feature enhances the player’s navigation by displaying player positions, and enemy locations in a simplified, top-down view.
 
+![minimap 2](https://github.com/user-attachments/assets/5b189512-b855-45c9-96b8-96397087ee4d)
+
+![minimap 3](https://github.com/user-attachments/assets/39d5995e-621b-41c9-857c-2230dc27a60a)
+
+The minimap will be housed in a different frame depending on the player's animal of choice.
+
+- The red dot represent all hostile entities on the map.
+- The blue dot represents the player.
+- The minimap's background texture will be made to represent the terrain.
+
 # 2. Features:
 There are some features of mini map, including:
 * Dynamic Updating: Both player and enemy positions are displayed as dot point (green dot point and red dot point) in real-time as the game progresses.
