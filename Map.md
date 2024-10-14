@@ -41,19 +41,10 @@ The `MapHandler` class manages the switching and retrieval of different game map
 
 ## Minimap
 
-- Note: The appearence and positioning of the minimap frame assets are subject to change.
-
 ![minimap 1](https://github.com/user-attachments/assets/d576fe70-cec1-498f-8468-f9d7fc70f5f5)
 
-![minimap 2](https://github.com/user-attachments/assets/5b189512-b855-45c9-96b8-96397087ee4d)
+For more information, find [Mini Map Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini-Map)
 
-![minimap 3](https://github.com/user-attachments/assets/39d5995e-621b-41c9-857c-2230dc27a60a)
-
-The minimap will be housed in a different frame depending on the player's animal of choice.
-
-- The red dot represent all hostile entities on the map.
-- The blue dot represents the player.
-- The minimap's background texture will be made to represent the terrain.
 
 
 ## Orientations
