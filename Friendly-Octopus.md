@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/7bd038b5-b011-484b-98c7-a91285663d99" width="200">
 </div>
-Oswald the Octopus is a resident of the water kingdom and offers general in-game player interaction. There are multiple Oswald's scattered throughout the water kingdom. As a standard Friendly NPC, Oswald exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
+Oswald the Octopus is a resident of the water kingdom and offers general in-game player interaction. There are multiple Oswald's scattered throughout the water kingdom. As a standard Converted Friendly NPC, Oswald exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
 
 # Base NPC Attributes
 ```java
