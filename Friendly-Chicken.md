@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/c5e54335-a6e5-4415-a53d-ea59305a3cc7" width="200">
 </div>
-Charles the Chicken is a resident of the land kingdom and offers general in-game player interaction. There are multiple Charles scattered throughout the land kingdom. As a standard Friendly NPC, Charles exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
+Charles the Chicken is a resident of the land kingdom and offers general in-game player interaction. There are multiple Charles scattered throughout the land kingdom. As a standard Converted Friendly NPC, Charles exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
 
 # Base NPC Attributes
 ```java
