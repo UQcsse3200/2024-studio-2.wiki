@@ -11,7 +11,57 @@ There are some features of mini map, including:
 
 # 3. Implementation:
 ## 3.1 PlayFab Leaderboard set up
-In order to save and load players' scores to the leaderboard, we will create 2 functions in the PlayFab class. Check it here: 
+In order to save and load players' scores to the leaderboard, we will create 2 functions in the PlayFab class. WE need to get the leaderboard firstly, and update the minigame usernames and highscores: 
+```Java
+public static void getLeaderboard(String gameName){
+        GetLeaderboardRequest request = new GetLeaderboardRequest();
+        request.StatisticName = gameName;
+        request.MaxResultsCount = 10;
+        PlayFabResult<GetLeaderboardResult> result = PlayFabClientAPI.GetLeaderboard(request);
+        // Clean the arrays before updating them
+        minigameUsernames.clear();
+        minigameHighscores.clear();
+
+        if (result.Result != null) {
+            // Update UI with leaderboard data
+            List<PlayerLeaderboardEntry> leaderboard = result.Result.Leaderboard;
+            for (int i = 0; i < leaderboard.size(); i++) {
+                minigameUsernames.add(leaderboard.get(i).DisplayName);
+                minigameHighscores.add(String.valueOf(leaderboard.get(i).StatValue));
+                System.out.println("User " + i + ": " + minigameUsernames.get(i) + " - " + minigameHighscores.get(i));
+            }
+        } else {
+            logger.error("Failed to retrieve leaderboard: " + result.Error.errorMessage);
+        }
+    }
+```
+Then, there is a function to submit the score to PlayFab Leaderboard service, which will be automatically updated with the highest scores.
+```Java
+public static void submitScore(String gameName, int score) {
+        if (!isLogin) {
+            logger.info("You need to login to put your score to the leaderboard.");
+            return;
+        }
+        UpdatePlayerStatisticsRequest request = new UpdatePlayerStatisticsRequest();
+
+        StatisticUpdate statUpdate = new StatisticUpdate();
+        statUpdate.StatisticName = gameName;
+        statUpdate.Value = score;
+
+        ArrayList<StatisticUpdate> statisticUpdates = new ArrayList<>();
+        statisticUpdates.add(statUpdate);
+
+        request.Statistics = statisticUpdates;
+
+        PlayFabResult<UpdatePlayerStatisticsResult> result = PlayFabClientAPI.UpdatePlayerStatistics(request);
+
+        if (result.Result != null) {
+            logger.info("Player score submitted successfully.");
+        } else {
+            logger.error("Failed to submit score: " + result.Error.errorMessage);
+        }
+    }
+```
 
 ## 3.2 Initialize the minigame leaderboard
 We need to instantiate playFab with the titleId then set the current index of the leaderboard to 0.
