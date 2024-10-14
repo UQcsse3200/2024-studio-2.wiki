@@ -9,26 +9,19 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 - `MinimapDisplay`: Responsible fot the generation of minimap representing the player and all hostile entities in the area.
 - 'MapHandler`: The `MapHandler` class manages the switching and retrieval of game maps, specifically `ForestGameArea` and `WaterGameArea`. It allows for transitioning between maps, optionally saving the current state, and provides methods to access the current map and specific map types.
 
+## Map Design
+Map Tile and Graphic information can be found [here](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Design)
+
+## Minimap
+
+![minimap 1](https://github.com/user-attachments/assets/d576fe70-cec1-498f-8468-f9d7fc70f5f5)
+
+For more information, find [Mini Map Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini-Map)
+
 ## UML Diagram
 ![UML](https://github.com/user-attachments/assets/f1f55358-2bc5-45d8-8293-5f8638a63e23)
 
 This UML class diagram presents four main classes along with their attributes, methods, and relationships: `ForestGameArea`, `GameArea`, `TerrainLoaderComponent`, `Component`, and `TerrainFactory`. The UML class diagram provides a detailed description of the collaboration between `ForestGameArea` and `TerrainFactory`, showcasing how `TerrainLoaderComponent` is used to load terrain chunks, thereby illustrating a hierarchical system for creating and managing game areas.
-
-![UML - I](https://github.com/user-attachments/assets/31952267-a562-499a-b1ab-7e31cc104b14)
-
-This UML diagram shows the relationship between the GameAreaDisplay and UIComponent classes. GameAreaDisplay is a concrete class responsible for displaying game area information, such as the title, player icon, and minimap frame. It has attributes like gameAreaName, title, playerIconTexture, and minimapFrameTexture, and methods for creating the display, drawing it, and disposing of resources.
-
-![UML - II](https://github.com/user-attachments/assets/896fbfa7-904c-4e73-82d2-e954bbfc6e0c)
-
-TerrainComponent class manages the game's tiled map, rendering it with a camera and loading or unloading terrain chunks as needed. It uses the TerrainResource class to handle the game's tiles. TerrainResource stores a collection of Tile objects, which represent individual terrain units. Each Tile has a texture and directional connections defined by BitSet attributes (up, right, down, left), which manage how tiles connect to each other. The orientation of each tile is determined by the TerrainOrientation enum, which specifies four possible directions: UP, RIGHT, DOWN, and LEFT.
-
-![UML - II](https://github.com/user-attachments/assets/e1487e10-8781-4e93-b703-3babf30166c2)
-
-The MiniMapDisplay class manages a minimap that shows the player's position (as a blue dot) and the positions of enemies (as red dots) within the game area. It initializes the visual components, converts entity coordinates to minimap positions, updates the visibility and locations of the dots based on proximity, and renders the minimap on the screen.
-
-![UML - III](https://github.com/user-attachments/assets/64b38231-ad1c-435e-af4e-7c3eb87447f3)
-
-The `MapHandler` class manages the switching and retrieval of different game maps, specifically `ForestGameArea` and `WaterGameArea`. It provides a method to switch maps, optionally saving the current map's state, while disposing of the previous map. The class also includes methods to retrieve the current map and access specific maps based on their type, defined by an inner enum (`MapType`). Overall, it centralizes the handling of game areas, enabling smooth transitions between them while allowing state management.
 
 ## Sequence Diagram
 ![Sequence Diagram](https://github.com/user-attachments/assets/11333092-89c9-4df1-bc92-192343f9945c)
@@ -38,13 +31,6 @@ The `MapHandler` class manages the switching and retrieval of different game map
 - TerrainLoaderComponent: Handles terrain loading and updates.
 - TerrainFactory: Creates terrain and renderer.
 - TerrainChunk: Represents terrain chunks, managing tiles and grids.
-
-## Minimap
-
-![minimap 1](https://github.com/user-attachments/assets/d576fe70-cec1-498f-8468-f9d7fc70f5f5)
-
-For more information, find [Mini Map Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini-Map)
-
 
 
 ## Orientations
