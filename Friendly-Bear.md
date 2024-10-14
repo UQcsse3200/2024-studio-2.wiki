@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/62726eaa-802e-4b04-a23b-1edf0ebbf562" width="200">
 </div>
-Benny the Bear is a resident of the land kingdom and offers general in-game player interaction. There are multiple Ben's scattered throughout the land kingdom. As a standard Friendly NPC, Max exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
+Benny the Bear is a resident of the land kingdom and offers general in-game player interaction. There are multiple Ben's scattered throughout the land kingdom. As a standard Friendly NPC, Benny exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
 
 # Base NPC Attributes
 ```java
