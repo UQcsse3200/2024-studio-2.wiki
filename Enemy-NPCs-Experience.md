@@ -24,7 +24,7 @@ Experience required per level:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100 | 118 | 140 | 167 | 200 | 239 | 287 | 345 | 415 | 500 |
 
-
+For information on how much experience is gained from each enemy, refer to the [Enemy NPC Statistic Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Statistics).
  
 ## Implementation ## 
 
