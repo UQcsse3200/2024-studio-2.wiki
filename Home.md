@@ -77,7 +77,7 @@ Welcome to the 2024-studio-2 wiki!
      * [Land Kingdom](https://github.com/UQcsse3200/2024-studio-2/wiki/Land-Kingdom)
      * [Ocean Kingdom](https://github.com/UQcsse3200/2024-studio-2/wiki/Ocean-Kingdom)
      * [Air Kingdom](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Kingdom)
-  * [Additional Map Features](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Kingdom)
+  * Additional Map Features
      * [Mini Map](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini-Map)
      * [Map Tab](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tab)
   * [Map Testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Testing)
