@@ -64,7 +64,7 @@ Ethan the Eagle is a resident of the Air Kingdom and offers general game hints. 
 ```java
  - animalName: "Eagle"
  - soundPath: "sounds/eagle-scream.wav"
- - spritePath: "images/eagle.atlas"
+ - spritePath: "images/friendly_npcs/eagle.atlas"
  - itemProbability: 0.0
 ```
 
