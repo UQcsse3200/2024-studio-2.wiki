@@ -1,6 +1,6 @@
 # Overview #
 
-Enemy NPC is assigned an experience value. This value is constant for each instance of that enemy type. When the user defeats an enemy, that experience value is added to the user total experience value. 
+The user has a value for accumulated experience, denoting how much experience is needed to level up, which results in user perks. Experience is also assigned to Enemy NPC's and is constant for each instance of that enemy type. When the user defeats an enemy, that experience value is added to the user total experience value. 
 <img width="1272" alt="image" src="https://github.com/user-attachments/assets/4c617e02-2c51-4b11-b904-00340c98c355">
 
 **Yellow experience bar**: represents a visual indicator in games that tracks a player's progress
@@ -23,6 +23,8 @@ Experience required per level:
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100 | 118 | 140 | 167 | 200 | 239 | 287 | 345 | 415 | 500 |
+
+The maximum level that the user can be is 10. For each level up, each user attribute is incremented by 3.
 
 For information on how much experience is gained from each enemy, refer to the [Enemy NPC Statistic Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Statistics).
  
