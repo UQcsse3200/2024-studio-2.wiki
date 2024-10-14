@@ -21,10 +21,10 @@ Unit testing for each file and function created. The following tests include:
 # QA Testing
 To test the Map generation the following steps are to be actioned:
 1. Run game.
-2. Can walk around game smoothly - NPC's, item, enemies spawn successfully.
-3. Press L to change kingdoms (subject to change)
-4. Press K to switch back to old kingdom (subject to change)
-
-This test plan is susceptible to changes as more functionality is introduced to the branch.
+2. Can walk around game smoothly - NPC's, items, and enemies spawn successfully.
+3. Collision when walking into a Map Obstacle (trees, starfish, seaweed, and cloud)
+4. Defeat final boss and traverse to new kingdom 
+5. Can return to previous kingdom at anytime
+6. Press 'M' to display Map Tab
 
 ***
