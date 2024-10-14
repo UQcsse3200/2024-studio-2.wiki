@@ -1,6 +1,6 @@
 # Overview #
 
-The user has a value for accumulated experience, denoting how much experience is needed to level up, which results in user perks. Experience is also assigned to Enemy NPC's and is constant for each instance of that enemy type. When the user defeats an enemy, that experience value is added to the user total experience value. 
+The user has a value for accumulated experience, certain amounts of experience is needed to level up, which results in user perks. Experience is also assigned to Enemy NPC's and is constant for each instance of that enemy type. When the user defeats an enemy, that experience value is added to the user total experience value. 
 <img width="1272" alt="image" src="https://github.com/user-attachments/assets/4c617e02-2c51-4b11-b904-00340c98c355">
 
 **Yellow experience bar**: represents a visual indicator in games that tracks a player's progress
