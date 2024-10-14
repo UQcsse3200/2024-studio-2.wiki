@@ -13,6 +13,26 @@ On the game win screen, `spawnConvertedNPCs(defeatedEnemy)` is called. This meth
 
 * **Enhance Interaction:** Event triggers are added to facilitate interactions with the player.
 
+### Entity-Specific Documentation 
+Each entity has unique characteristics like whether they provide general game hints, quest specific hints, drop items that can prove fruitful later etc. Their details can be found below: 
+
+<div align="center">
+
+| NPC    | Image                                                                 | Documentation Link                                             |
+|--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
+| Chicken    | <img src="https://github.com/user-attachments/assets/c5e54335-a6e5-4415-a53d-ea59305a3cc7" width="100">  | [Chicken Documentation](Chicken (NPC))                                  |
+| Frog   | <img src="https://github.com/user-attachments/assets/83cdeb91-744b-4e99-859f-c6277f206c84" width="100">  | [Frog Documentation](Frog (NPC))                                |
+| Monkey | <img src="https://github.com/user-attachments/assets/e5ddd4f4-09eb-469e-aae9-b415f08f172b" width="100">  | [Monkey Documentation](Monkey (NPC))                            |
+| Bear  | <img src="https://github.com/user-attachments/assets/37b8b48e-dc0e-403f-be8e-bed91fdcf58d" width="100">  | [Bear Documentation](Bear (NPC))                              |
+| Eel  | <img src="https://github.com/user-attachments/assets/235cf4ac-4c5d-4a43-8642-375cb9c830e4" width="100">  | [Eel Documentation](Eel (NPC))                              |
+| Octopus   | <img src="https://github.com/user-attachments/assets/0b186df0-67c0-487b-8898-f035496ab8ff" width="100">  | [Octopus Documentation](Octopus (NPC))                                |
+| Bee | <img src="https://github.com/user-attachments/assets/75eddd83-6ab9-42fe-ac0d-218574d4b609" width="100">  | [Bee Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Bee) |
+| Pigeon   | <img src="https://github.com/user-attachments/assets/add0272f-547e-431c-ba68-ad5e33eac8e7" width="100">  | [Pigeon Documentation](Pigeon (NPC))                                |
+| Bigsawfish | <img src="https://github.com/user-attachments/assets/b0e50e9f-0998-44f8-acec-95fe37f3efdd" width="100">  | [Bigsawfish Documentation](Bigsawfish (NPC))                            |
+| Macaw  | <img src="https://github.com/user-attachments/assets/bc95b333-39c2-4680-9305-2b14f8793023" width="100">  | [Macaw Documentation](Macaw (NPC))                              |
+
+</div>
+
 ## Event Triggers ##
 Triggered upon game win in combat.
 
