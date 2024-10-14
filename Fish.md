@@ -6,7 +6,6 @@ Finny the Fish is a resident of the Water Kingdom and provides an entry point to
 
 # Base NPC Attributes
 ```java
- - Health: 30
  - Base Attack: 0
  - baseHint: [
       ["Help me please!",
