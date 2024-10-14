@@ -6,7 +6,6 @@ Ethan the Eagle is a resident of the Air Kingdom and offers general game hints. 
         
 # Base NPC Attributes
 ```java
- - Health: 25
  - baseHint: 
 ```
 <div align="center">
