@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/12454cd9-5681-4abe-a72a-dadcfa23e906" width="200">
 </div>
-Fred the Frog is a resident of the water kingdom and offers general in-game player interaction. There are multiple Freds scattered throughout the water kingdom. As a standard Friendly NPC, Fred exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
+Fred the Frog is a resident of the water kingdom and offers general in-game player interaction. There are multiple Freds scattered throughout the water kingdom. As a standard Converted Friendly NPC, Fred exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
 
 # Base NPC Attributes
 ```java
