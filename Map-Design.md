@@ -69,3 +69,5 @@ As seen in the sketch, the Map is composed of three sections with entities, mini
 
 ## UML
 In the image below, the UML diagram for the feature/map branch shows all the classes that the team members of the map team modified. The UML diagram also shows the new functions that were added in their respective classes.
+![image](https://github.com/user-attachments/assets/d220a15b-c906-4073-8db9-b875028ef3e3)
+
