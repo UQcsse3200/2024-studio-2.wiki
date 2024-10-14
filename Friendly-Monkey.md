@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/b8f1aa89-6951-467e-9bc7-748c8922a3ce" width="200">
 </div>
-Max the Monkey is a resident of the land kingdom and offers general in-game player interaction. There are multiple Max's scattered throughout the land kingdom. As a standard Friendly NPC, Max exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
+Max the Monkey is a resident of the land kingdom and offers general in-game player interaction. There are multiple Max's scattered throughout the land kingdom. As a standard Converted Friendly NPC, Max exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
 
 # Base NPC Attributes
 ```java
