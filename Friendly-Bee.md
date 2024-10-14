@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/b8c030d7-70f3-40a5-8655-eb34f0dcbca8" width="200">
 </div>
-Beatrice the Bee is a resident of the land and air kingdom and offers general in-game player interaction. There are multiple Beatrice's scattered throughout the land and air kingdom. As a standard Friendly NPC, Beatrice exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
+Beatrice the Bee is a resident of the land and air kingdom and offers general in-game player interaction. There are multiple Beatrice's scattered throughout the land and air kingdom. As a standard Converted Friendly NPC, Beatrice exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
 
 # Base NPC Attributes
 ```java
