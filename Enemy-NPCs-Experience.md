@@ -21,6 +21,7 @@ The following is what the function looks like as a curve:
 
 Experience required per level:
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100 | 118 | 140 | 167 | 200 | 239 | 287 | 345 | 415 | 500 |
  
 ## Implementation ## 
