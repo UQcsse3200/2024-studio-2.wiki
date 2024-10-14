@@ -20,13 +20,49 @@ Similar to the Map Tiles, these are also created on [Piskel](https://www.piskela
 <img width="467" alt="image" src="https://github.com/user-attachments/assets/0a77bcea-ea7f-4805-a01a-df859e061704">
 
 ### Adding Obstacles/Items on Map
+1. Add image to textures.json file
+2. Specify number of spawns in entitySpawn.json file and initialise in EntitySpawnConfig.java
 ```java
-public void preloadLandmarks() {
-    landmarks = new ArrayList<>();
-    landmarks.add(new Vector2(500, 800));  // Example
-    // ADD MORE
+public int NUM_SEAWEED;
+```
+3. Create Function to create Entity, adjust Collider function if needed.
+```java
+  public static Entity createSeaweed() {
+    Entity seaweed =
+            new Entity()
+                    .addComponent(new TextureRenderComponent("images/seaweed.png"))
+                    .addComponent(new PhysicsComponent())
+                    .addComponent(new ColliderComponent().setLayer(PhysicsLayer.OBSTACLE));
+    seaweed.getComponent(PhysicsComponent.class).setBodyType(BodyType.StaticBody);
+    seaweed.getComponent(TextureRenderComponent.class).scaleEntity();
+    seaweed.scaleHeight(2.5f);
+    PhysicsUtils.setScaledCollider(seaweed, 0.5f, 0.2f);
+    return seaweed;
   }
 ```
+
+4. Create the function to Spawn the Entity in ForestGameArea.java and add function to create()
+```java
+    public void create() {
+
+        spawnSeaweed(2); // Specify zone in parameter: 1 - Land, 2 - Water, 3 - Air
+} 
+
+private void spawnSeaweed(int zone) {
+        GridPoint2 minPos = new GridPoint2(0, AREA_SIZE.y * 16 * (zone - 1));
+        GridPoint2 maxPos = new GridPoint2(AREA_SIZE.x * 16, AREA_SIZE.y * 16 * zone);
+
+        for (int i = 0; i < ForestSpawnConfig.NUM_SEAWEED; i++) {
+            GridPoint2 randomPos = RandomUtils.random(minPos, maxPos);
+            Entity seaweed = ObstacleFactory.createSeaweed(); // Calling on the function created in step 3.
+            spawnEntityAt(seaweed, randomPos, true, false);
+        }
+    }
+
+```
+
+
+
 
 ## Sketch
 As seen in the sketch, the Map is composed of three sections with entities, minigames, and the games features spawned at specific areas. Initially, each section is separated by a door/gate but the final game, Kingdom's are separated by 'fog' which will disappear after the Final Boss is defeated. 
