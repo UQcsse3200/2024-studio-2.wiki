@@ -6,7 +6,6 @@ Finny the Fish is a resident of the Water Kingdom and provides an entry point to
 
 # Base NPC Attributes
 ```java
- - Base Attack: 0
  - baseHint: [
       ["Help me please!",
         "A strong current just scattered all my eggs and now I am lost",
@@ -16,7 +15,7 @@ Finny the Fish is a resident of the Water Kingdom and provides an entry point to
     ]
  - animalName: "Fish"
  - soundPath: "sounds/FishBubble.wav"
- - spritePath: "images/Fish.atlas"
+ - spritePath: "images/friendly_npcs/Fish.atlas"
  - AnimationSpeed: 0.2f
 ```
 
