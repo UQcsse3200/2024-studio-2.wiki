@@ -15,6 +15,8 @@ $`y=71.7125e^{0.191529x}+13.1489`$
 
 Where y is the amount of experience needed per level and x is the level, each integer resulting in a level up.
 
+The following is what the function looks like as a curve:
+
 ![image](https://github.com/user-attachments/assets/01ae1541-7e78-4587-99c6-f1d3b309b010)
  
 ## Implementation ## 
