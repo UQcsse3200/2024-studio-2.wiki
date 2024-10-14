@@ -15,8 +15,8 @@ Max the Monkey is a resident of the land kingdom and offers general in-game play
 ```
 
 
-### Drawing Frog ###
-Details on Frog animation <br>
+### Drawing Monkey ###
+Details on Monkey animation <br>
 <div align="center">
    <img src="https://github.com/user-attachments/assets/facf7e84-35d6-4aa3-9054-78aad7ec850a" width="800"> 
 </div>
