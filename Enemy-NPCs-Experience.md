@@ -9,7 +9,10 @@ Enemy NPC is assigned an experience value. This value is constant for each insta
 
 ## Functionality ##
 
-(insert player xp system)
+The player has a level up system, requiring a certain amount of experience points per level. The number of experience points required per level is specified by the following formula:
+
+$'y=71.7125e^{0.191529x}+13.1489'$
+![image](https://github.com/user-attachments/assets/01ae1541-7e78-4587-99c6-f1d3b309b010)
  
 ## Implementation ## 
 
