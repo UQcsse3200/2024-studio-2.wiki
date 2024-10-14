@@ -9,14 +9,15 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 - `MinimapDisplay`: Responsible fot the generation of minimap representing the player and all hostile entities in the area.
 - 'MapHandler`: The `MapHandler` class manages the switching and retrieval of game maps, specifically `ForestGameArea` and `WaterGameArea`. It allows for transitioning between maps, optionally saving the current state, and provides methods to access the current map and specific map types.
 
-## Map Design
-Map Tile and Graphic information can be found [here](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Design)
+## [Map Design](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Design)
+Map tiles are created for the three Kingdoms (Land, Water, and Air). Additionally, kingdom specific items have been spawned as Obstacles for the player as well as increase aesthetic appeal.
 
-## Minimap
+## [Minimap](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini-Map)
 
 ![minimap 1](https://github.com/user-attachments/assets/d576fe70-cec1-498f-8468-f9d7fc70f5f5)
 
-For more information, find [Mini Map Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini-Map)
+## [Map Tab](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tab)
+
 
 ## UML Diagram
 ![UML](https://github.com/user-attachments/assets/f1f55358-2bc5-45d8-8293-5f8638a63e23)
