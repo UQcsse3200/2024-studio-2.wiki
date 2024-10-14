@@ -5,7 +5,7 @@ The map was created tile by tile using the following website https://www.piskela
 
 ## Birds Eye view of the Map
 The image below shows all 3 sections of the Map
-![c6b5caae2dca5708f6df894149cf74b](https://github.com/user-attachments/assets/a99d599e-7ed3-4070-989d-dcdf8631c0da)
+<img width="224" alt="Screenshot 2024-10-14 at 5 44 57 PM" src="https://github.com/user-attachments/assets/fa3e2765-9f26-4fdb-ad9b-d4c25a3ea9e5">
 
 
 For more information on each tile, see https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tiles
