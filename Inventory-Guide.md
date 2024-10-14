@@ -11,4 +11,4 @@ The Inventory UI is designed to be consistent with the overall style of the game
 Skins designed by (PRATUL - PUT YOUR @ HERE TO GET CREDIT!)
 
 # Programming Guide #
-Please go to [Inventory & Hotbar](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-and-Hotbar) and [InventoryDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/InventoryDisplay) for the programming guide for the Inventory and it's UI.
+Please go to [Inventory & Hotbar](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-and-Hotbar) and [InventoryDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-Display) for the programming guide for the Inventory and it's UI.
