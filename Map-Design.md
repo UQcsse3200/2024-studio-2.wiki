@@ -71,3 +71,50 @@ As seen in the sketch, the Map is composed of three sections with entities, mini
 In the image below, the UML diagram for the feature/map branch shows all the classes that the team members of the map team modified. The UML diagram also shows the new functions that were added in their respective classes.
 ![image](https://github.com/user-attachments/assets/d220a15b-c906-4073-8db9-b875028ef3e3)
 
+## Sequence Diagram
+![image](https://github.com/user-attachments/assets/d3c5a13b-7910-470f-a486-c29a8dcea972)
+
+## Test Cases
+```java
+ @Test
+    void testSeaweedCreation() {
+        assertNotNull(seaweed, "Seaweed should not be null");
+    }
+    
+ @Test
+    void testSeaweedEntityType() {
+        assert(seaweed.getClass() == Entity.class);
+    }
+
+ @Test
+    void testStarfishCreation() {
+        assertNotNull(starfish, "Starfish should not be null");
+    }
+    
+  @Test
+    void testStarfishEntityType() {
+        assert(starfish.getClass() == Entity.class);
+    }
+
+  @Test
+    void testCloudCreation() {
+        assertNotNull(cloud, "Cloud should not be null");
+    }
+
+  @Test
+    void testCloudEntityType() {
+        assert(cloud.getClass() == Entity.class);
+    }
+
+  @Test
+    void testTreeCreation() {
+        assertNotNull(tree, "Tree should not be null");
+    }
+  
+  @Test
+    void testTreeEntityType() {
+        assert(tree.getClass() == Entity.class);
+    }
+```
+
+
