@@ -21,7 +21,7 @@ Each entity has unique characteristics like whether they provide general game hi
 | NPC    | Image                                                                 | Documentation Link                                             |
 |--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
 | Chicken    | <img src="https://github.com/user-attachments/assets/c5e54335-a6e5-4415-a53d-ea59305a3cc7" width="100">  | [Chicken Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-Chicken)                                  |
-| Frog   | <img src="https://github.com/user-attachments/assets/83cdeb91-744b-4e99-859f-c6277f206c84" width="100">  | [Frog Documentation](Friendly Frog (NPC))                                |
+| Frog   | <img src="https://github.com/user-attachments/assets/83cdeb91-744b-4e99-859f-c6277f206c84" width="100">  | [Frog Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-Frog)                                |
 | Monkey | <img src="https://github.com/user-attachments/assets/e5ddd4f4-09eb-469e-aae9-b415f08f172b" width="100">  | [Monkey Documentation](Monkey (NPC))                            |
 | Bear  | <img src="https://github.com/user-attachments/assets/37b8b48e-dc0e-403f-be8e-bed91fdcf58d" width="100">  | [Bear Documentation](Bear (NPC))                              |
 | Eel  | <img src="https://github.com/user-attachments/assets/235cf4ac-4c5d-4a43-8642-375cb9c830e4" width="100">  | [Eel Documentation](Eel (NPC))                              |
