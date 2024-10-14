@@ -6,11 +6,10 @@ Sally the Snake is a resident of the land kingdom and offers fun dialogue. There
 
 # Base NPC Attributes
 ```java
-- Base Attack: 0
 - baseHint: [["HHIISSSSSSS", "I am the Sally the Snake", "The might snake of the Jungle!"]]
 - animalName: "Snake"
 - soundPath: "sounds/snake-hiss.wav"
-- spritePath: "images/snake.atlas"
+- spritePath: "images/friendly_npcs/snake.atlas"
 - AnimationSpeed: 0.2f
 ```
 
