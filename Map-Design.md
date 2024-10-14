@@ -1,5 +1,3 @@
-The map creates an environment for the player to explore and interact with the game's features. The map is divided into 3 sections, namely Land Kingdom, Ocean Kingdom, and Air Kingdom. 
-
 ## How The Map Was Designed
 The map was created tile by tile using the following website https://www.piskelapp.com/. This allows the generation of .png files to create a custom map that suits the different kingdoms. 
 
