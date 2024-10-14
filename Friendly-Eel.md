@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/0c6e95b8-3208-4b2b-a84c-673e15ed66ef" width="200">
 </div>
-Eric the Eel is a resident of the water kingdom and offers general in-game player interaction. There are multiple Eric's scattered throughout the water kingdom. As a standard Friendly NPC, Eric exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
+Eric the Eel is a resident of the water kingdom and offers general in-game player interaction. There are multiple Eric's scattered throughout the water kingdom. As a standard Converted Friendly NPC, Eric exhibits typical behaviour patterns, enriching the player's experience with helpful guidance.
 
 # Base NPC Attributes
 ```java
