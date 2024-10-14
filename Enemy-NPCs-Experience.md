@@ -17,12 +17,12 @@ Where y is the amount of experience needed per level and x is the level, each in
 
 The following is what the function looks like as a curve:
 
-![desmos small](https://github.com/user-attachments/assets/eb051b10-891d-456e-9344-756864494243)
-
-Experience required per level:
+![desmos small](https://github.com/user-attachments/assets/eb051b10-891d-456e-9344-756864494243) Experience required per level:
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100 | 118 | 140 | 167 | 200 | 239 | 287 | 345 | 415 | 500 |
+
+
  
 ## Implementation ## 
 
