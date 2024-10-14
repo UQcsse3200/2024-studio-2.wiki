@@ -6,7 +6,6 @@ Charlie the Cow is a resident of the land kingdom and offers quest-specific hint
 
 # Base NPC Attributes
 ```java
- - Health: 30
  - baseHint: [["Go complete your quest adventurer!"]]
  - animalName: "Cow"
  - soundPath: "sounds/mooing-cow.wav"
