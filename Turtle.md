@@ -6,7 +6,6 @@ Tilly the Turtle is a resident of the water kingdom and offers general game hint
 
 # Base NPC Attributes
 ```java
- - Health: 20
  - baseHint: 
 ```
 <div align="center">
