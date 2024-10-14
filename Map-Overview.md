@@ -17,7 +17,7 @@ Several non-interactive items are strategically placed on the map to enhance the
 
 Similar to the Map Tiles, these are also created on [Piskel](https://www.piskelapp.com/)
 
-<img width="455" alt="Screenshot 2024-10-14 at 6 26 36 PM" src="https://github.com/user-attachments/assets/cfbc048d-e223-47b2-81e8-376529b3e9bf">
+<img width="467" alt="image" src="https://github.com/user-attachments/assets/0a77bcea-ea7f-4805-a01a-df859e061704">
 
 ### Adding Obstacles/Items on Map
 ```java
@@ -26,6 +26,7 @@ public void preloadLandmarks() {
     landmarks.add(new Vector2(500, 800));  // Example
     // ADD MORE
   }
+```
 
 ## Sketch
 As seen in the sketch, the Map is composed of three sections with entities, minigames, and the games features spawned at specific areas. Initially, each section is separated by a door/gate but the final game, Kingdom's are separated by 'fog' which will disappear after the Final Boss is defeated. 
