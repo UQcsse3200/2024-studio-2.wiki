@@ -7,7 +7,6 @@ Maggie the Magpie is a resident of the Air Kingdom and offers fun dialogue. Ther
         
 # Base NPC Attributes
 ```java
- - Base Attack: 0
  - baseHint: [["I LOVE GOLD!!"]]
  - animalName: "Magpie"
  - soundPath: "sounds/aus-magpie.wav"
