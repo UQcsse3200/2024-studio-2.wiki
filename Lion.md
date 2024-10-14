@@ -6,7 +6,6 @@ Lenny the Lion is a resident of the land kingdom and offers general game hints. 
 
 # Base NPC Attributes
 ```java
- - Health: 40
  - baseHint: 
 ```
 <div align="center">
