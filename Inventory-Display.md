@@ -31,7 +31,7 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 
 ### Constructor
 
-## `InventoryDisplay(Inventory inventory, int numCols, int hotBarCapacity, boolean displayHotBar)`
+`InventoryDisplay(Inventory inventory, int numCols, int hotBarCapacity, boolean displayHotBar)`
 
 - **Parameters**:
   - `inventory`: The inventory to display.
