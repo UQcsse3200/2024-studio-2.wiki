@@ -12,6 +12,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Events](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System)
   * [Quests](https://github.com/UQcsse3200/2024-studio-2/wiki/Quests)
   * [Pop Up Dialog Box Template](https://github.com/UQcsse3200/2024-studio-2/wiki/Implementing-a-Flexible-Popup-Dialog-System-for-Enhanced-User-Interaction)
+  * [Particle Effects](https://github.com/UQcsse3200/2024-studio-2/wiki/Particle-Effects)
 * ## Inventory and Items
 
   * User Guides:
@@ -127,7 +128,6 @@ Welcome to the 2024-studio-2 wiki!
   * [UnderWater Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game)
   * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
   * [Mini-Game User Testing and Game Balancing](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-User-Testing-and-Game-Balancing)
-  * [Particle Effects](https://github.com/UQcsse3200/2024-studio-2/wiki/Particle-Effects)
 
 * ## Final Boss
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
