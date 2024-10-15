@@ -117,7 +117,7 @@ The jellyfish add another layer of difficulty for the player.
 
 <img width="971" alt="Screenshot 2024-10-15 at 8 00 26 PM" src="https://github.com/user-attachments/assets/0b0bb271-b581-413c-89e1-9cfcd8cf122a">
 
-** Friendly Turtle **: 
+## Friendly Turtle: 
    - The turtle will be a friendly creature, not an enemy. 
    - It won’t harm the fish, but instead, it will carry fish eggs on its back.
 
