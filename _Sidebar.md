@@ -71,7 +71,7 @@
 [Settings](Settings)
 
 <details>
-  <summary>[Mini-Games](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Games)</summary>
+  <summary>[Mini-Games](Mini-Games)</summary>
 
   * [Snake](Snake-Mini‐Game)
   * [Birdie Dash](BirdieDash-MiniGame)
