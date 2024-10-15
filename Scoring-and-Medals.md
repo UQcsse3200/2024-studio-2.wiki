@@ -26,10 +26,48 @@ Each game will have its own scoring system and thresholds for medals. These are 
 This is in source/core/src/main/com/csse3200/game/components/minigame/MiniGameConstants.java
 Note that the medal thresholds are not final and may change throughout development of the game.
 
-## High Score/Medal
+## Medal
 The class MiniGamesScores has been implemented to keep track of the highest score and medal for each minigame so far. Each minigame have associated methods of getHighScore (to get the highest score so far), getMedal (to get the highest medal so far) and checkAndSetScoreMedal (set the highest medal and score so far, this will be called from within each Mini-Game). Note that this class implements the MiniGameConstants and MiniGameMedals discussed above.
 An example of these methods for the Snake Mini-Game are provided. 
 
 ![image](https://github.com/user-attachments/assets/8f4540ae-a10a-48a9-9620-85c5a4610fef)
 
 source/core/src/main/com/csse3200/game/components/minigame/MiniGamesScores.java
+
+# High Score Saving
+The high score system ensures that the player’s best performance in each minigame is tracked and saved. The MinigameHighscore class manages these scores.
+
+High Score Logic
+At the end of each minigame, the current score is compared to the saved high score, and if it's higher, the new score is saved. This process is handled by the addHighScore() method:
+
+```
+public void addHighScore(String minigameName, int score) {
+    if (!highscores.containsKey(minigameName) || highscores.get(minigameName) < score) {
+        highscores.put(minigameName, score);
+    }
+}
+```
+
+This method is called when the minigame ends, ensuring the high score is updated and saved. For example, in the snake minigame:
+
+```
+if (snakeGame.getIsGameOver()) {
+    GameState.minigame.addHighScore("snake", snakeGame.getScore());
+    SaveHandler.save(GameState.class, "saves", FileLoader.Location.LOCAL);
+}
+```
+
+## High Score Persistence
+High scores are stored and saved using the GameState system, which persists them to a JSON file:
+
+```
+{
+  "highScores": {
+    "snake": 300,
+    "maze": 200,
+    "bird": 150
+  }
+}
+```
+
+For further implementation details, you can refer to the save wiki [here](https://github.com/UQcsse3200/2024-studio-2/wiki/Game-State-Saves).
