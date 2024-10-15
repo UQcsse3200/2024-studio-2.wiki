@@ -70,17 +70,16 @@ The `Spikes` class represents additional obstacles that appear randomly and pose
 
 ### Coins
 
+<img width="65" alt="Screenshot 2024-10-15 at 12 43 36 PM" src="https://github.com/user-attachments/assets/6c776952-9fcf-47d2-83e3-d7e1ee98eddd">
+
 The `Coins` class represents collectible items that increase the player's score.
 
 - Coins appear randomly within the game and are positioned to reward skilled play.
 - Collecting coins adds points to the player's score.
 
-These images also shows how the coins animates.
+This image shows how the coins animates.
 
-<img width="34" alt="Screenshot 2024-10-15 at 12 42 39 PM" src="https://github.com/user-attachments/assets/8278c2cf-df5e-4295-a10f-97b3a4559d0f">
-<img width="51" alt="Screenshot 2024-10-15 at 12 42 47 PM" src="https://github.com/user-attachments/assets/06e6002d-f85f-40e4-9ee6-c7f56aaa3aac">
-<img width="57" alt="Screenshot 2024-10-15 at 12 42 57 PM" src="https://github.com/user-attachments/assets/95d81caa-9a92-4f51-bc34-04a2c10278ac">
-<img width="65" alt="Screenshot 2024-10-15 at 12 43 36 PM" src="https://github.com/user-attachments/assets/6c776952-9fcf-47d2-83e3-d7e1ee98eddd">
+<img width="598" alt="Screenshot 2024-10-15 at 7 58 34 PM" src="https://github.com/user-attachments/assets/59393695-6370-40c6-8003-46d3eda234ab">
 
 ### Game Grid
 
