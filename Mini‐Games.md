@@ -10,7 +10,7 @@ Each mini-game features its own unique [medal and scoring](https://github.com/UQ
 
 We conducted thorough [user testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-User-Testing-and-Game-Balancing) to ensure that our medal system and scoring criteria are fair and balanced, rather than based on random guesses. This approach allows us to create a system that reflects real player experiences and ensures that all users have a fair and accurate way to measure their performance. The result is a scoring system that provides consistency and fairness, giving every player an equal chance to succeed and earn rewards.
 
-user testing wiki link
+Each mini-game in our collection is tied to a unique NPC character, each with its own story and reason for why they need your help. In the **Snake** mini-game, you’re helping the **Snake NPC** who is very hungry and needs you to collect apples for it to eat. In **Birdie Dash**, you’ll be working with the mischievous **Magpie NPC**, who loves shiny things and needs you to gather as many coins as possible. Lastly, in the **Underwater Maze**, the **Clown Fish NPC** has lost its precious fish eggs after a big tide swept them away, and now it's getting dark. Your mission is to navigate through the maze and recover the lost eggs. Refer to this [wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-Integration) to have a further read. Each NPC has a compelling reason for you to complete their mini-game, adding depth and fun to your experience!
 
 # [Snake](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
 
