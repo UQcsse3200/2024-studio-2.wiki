@@ -105,6 +105,8 @@ The `EndBirdieDashScreen` class displays the player's final score, saves the hig
 
 - Gold: For scores of 35 or above, the end screen colour will be gold.
 
+<img width="1279" alt="Screenshot 2024-10-15 at 1 22 23 PM" src="https://github.com/user-attachments/assets/23eb7a65-b7bd-4045-a2f9-e25051997235">
+
 ## Game Flow
 
 1. **Initialisation**: The game starts with the bird and a set of pipes, spikes, and coins randomly placed on the screen.
