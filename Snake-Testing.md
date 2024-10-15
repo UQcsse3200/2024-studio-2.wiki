@@ -1,6 +1,6 @@
-This details the tests run for the creation of a [snake](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` and have the name snake in them.
+This details the tests run for the creation of a [snake](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` and can be found form lines 910 to 986.
 
-# Testing Plan #
+# Testing  #
 
 1. **`testSnakeInitialisation`** Checks the initialisation of the NPC by verifying its creation, name, type, and the presence of necessary components. This includes:
 
