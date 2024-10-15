@@ -95,7 +95,7 @@ Class: PlayerFactory
 
 Function: createPlayer
 ```java
-// Add inventory from player (in future this will provide shared interface for memory
+// Add inventory from player
 InventoryComponent inventoryComponent = new InventoryComponent(50);
 player.addComponent(inventoryComponent)
         .addComponent(new PlayerInventoryDisplay(inventoryComponent.getInventory(), 9, 5))
