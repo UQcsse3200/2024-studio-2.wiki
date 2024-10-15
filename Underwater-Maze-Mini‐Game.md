@@ -111,6 +111,30 @@ Enemies (Angler Fish, Electric Eel, Jelly Fish and the Octopus):
 
 <img width="348" alt="Screenshot 2024-09-29 at 10 27 11 PM" src="https://github.com/user-attachments/assets/43da79da-888e-436b-bcfb-df8335128d7b">
 
+Also, in the this game, indicators display the amount of health lost when the fish collides with enemies, showing how much is subtracted from 100, while collecting fish eggs shows how much score is added. Here are some images below for reference: 
+
+In the image below, the fish collects a fish egg, which increases the score by 1.
+
+<img width="219" alt="Screenshot 2024-10-15 at 7 36 34 PM" src="https://github.com/user-attachments/assets/4f894403-5d80-431d-afc5-c4515b37d21d">
+
+In these images below, the fish collides with enemies, showing how much health is subtracted from 100. **Note: The turtle does not indicate anything as it does not harm the fish.
+
+Fish colliding with the enemy Angler Fish: 
+
+<img width="265" alt="Screenshot 2024-10-15 at 7 39 11 PM" src="https://github.com/user-attachments/assets/627eec87-387f-4299-a525-88481ab340c7">
+
+Fish colliding with the enemy Electric Eel: 
+
+<img width="212" alt="Screenshot 2024-10-15 at 7 41 24 PM" src="https://github.com/user-attachments/assets/6d2fbfd5-832e-4105-b5da-b5ab3ef151f6">
+
+Fish colliding with the enemy Jelly Fish: 
+
+<img width="192" alt="Screenshot 2024-10-15 at 7 28 45 PM" src="https://github.com/user-attachments/assets/629e298c-0d56-45c4-af4c-3d369505e57b">
+
+Fish colliding with the enemy Octopus: 
+
+<img width="296" alt="Screenshot 2024-10-15 at 7 42 32 PM" src="https://github.com/user-attachments/assets/4a94cef6-1ad8-496b-909d-3498d1ff9526">
+
 ### Maze/ Path finding
 The MazeUnderwater game features a dynamic pathfinding system used primarily by the Angler Fish to chase the fish through the maze. The path finding algorithm allows the Angler Fish to navigate around walls and obstacles, following the fish's movements without getting stuck. This adds a level of difficulty, as the player must constantly avoid being cornered by the Angler Fish while searching for the lost fish eggs. The maze's complexity and the limited sight radius of the player make the pathfinding a crucial aspect of the game, forcing players to think strategically while exploring.
 
