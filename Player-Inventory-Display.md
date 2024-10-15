@@ -91,13 +91,14 @@ The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/
 
 ## Example Usage
 
+class PlayerFactory
+function createPlayer
 ```java
-PlayerInventoryDisplay inventoryDisplay = new PlayerInventoryDisplay(playerInventory, 5, 3);
-
-// Using an item in the inventory
-inventoryDisplay.useItem(somePotion, 2);
-
-// Regenerating the display
-inventoryDisplay.regenerateDisplay();
+// Add inventory from player (in future this will provide shared interface for memory
+InventoryComponent inventoryComponent = new InventoryComponent(50);
+player.addComponent(inventoryComponent)
+        .addComponent(new PlayerInventoryDisplay(inventoryComponent.getInventory(), 9, 5))
+        .addComponent(new LootBoxOverlayComponent());
+player.addComponent(new AchievementPopup());
 
 
