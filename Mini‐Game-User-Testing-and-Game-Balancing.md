@@ -21,25 +21,8 @@ For each game:
 3. Did you enjoy playing the game?
 
 # Results
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-  |   | Person 1 |   | Person 2 |   | Person 3 |   | Person 4 |   | Person 5 |   | Person 6 |   | Person 7 |   |  
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-  |   | Time (s) | Score | Time (s) | Score | Time (s) | Score | Time (s) | Score | Time | Score | Time | Score | Time | Score |  
-Snake | Trial 1 | 38 | 14 | 24 | 4 | 1:13 | 25 | 1:15 | 25 | 54 | 17 | 22 | 4 | 42 | 13 |  
-  | Trial 2 | 1:30 | 33 | 2:13 | 35 | 44 | 16 | 1:32 | 30 | 1:00 | 17 | 1:10 | 19 | 1:23 | 29 |  
-  | Trial 3 | 1:30 | 33 | 1:35 | 32 | 1:18 | 25 | 1:40 | 33 | 1:13 | 16 | 1:23 | 23 | 1:30 | 35 | Max score: 35
-Birdie Dash | Trial 1 | 49 | 12 | 1:24 | 33 | 13 | 3 | 0:01 | 0 | 39 | 10 | 0:01 | 0 | 1 | 0 |  
-  | Trial 2 | 1:30 | 32 | 1:16 | 35 | 29 | 8 | 0:33 | 5 | 41 | 5 | 0:02 | 1 | 44 | 10 |  
-  | Trial 3 | 2:40 | 29 | 1:57 | 30 | 1:01 | 11 | 1:22 | 40 | 1:03 | 22 | 0:13 | 4 | 2:38 | 28 | Max score: 40
-Maze | Trial 1 | 1:41 | 5 | 2:13 | 8 | 1:57 | 4 | 1:22 | 5 | 1:05 | 4 | 1:10 | 4 | 1:00 | 3 |  
-  | Trial 2 | 59 | 5 | 2:15 | 9 | 1:08 | 8 | 1:48 | 7 | 1:48 | 9 | 1:32 | 6 | 2:16 | 11 |  
-  | Trial 3 | 1:02 | 6 | 1:15 | 5 | 1:33 | 6 | 2:38 | 10 | 1:39 | 7 | 2:15 | 11 | 2:17 | 13 | Max score: 13
+![image](https://github.com/user-attachments/assets/7b767263-64e0-46c4-b903-65e0afde6209)
 
-<!--EndFragment-->
-</body>
-</html>
 
 # Code Improvements
 blah blah
