@@ -83,7 +83,7 @@ This section explains the logic added to multiple combat classes to make Dialogu
 ---
 
 ### [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
-This section explains the overall logic related to the actual combat that is occuring. ** It does not contain any code **, rather it highlights:
+This section explains the overall logic related to the actual combat that is occuring. **It does not contain any code **, rather it highlights:
 - **Calculations for each of the different moves, and their relations to different entity statistics.**
 - **Priority System Explanation in Combat**
 - **Status Effect Explanation**
