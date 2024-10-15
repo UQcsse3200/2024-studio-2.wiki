@@ -63,9 +63,9 @@ High scores are stored and saved using the GameState system, which persists them
 ```
 {
   "highScores": {
-    "snake": 300,
-    "maze": 200,
-    "bird": 150
+    "snake": 40,
+    "maze": 10,
+    "bird": 30
   }
 }
 ```
