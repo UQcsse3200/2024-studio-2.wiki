@@ -35,6 +35,7 @@ The fish and it's particle effects are shown in the image below:
 
 <img width="188" alt="Screenshot 2024-10-15 at 1 58 00 PM" src="https://github.com/user-attachments/assets/cdbfca94-c66a-447b-bf64-d37e8e98be17">
 
+More information about the [particle effect](https://github.com/UQcsse3200/2024-studio-2/wiki/Particle-Effects)
 ### Fish Eggs: 
 
 <img width="325" alt="Screenshot 2024-09-29 at 9 59 57 PM" src="https://github.com/user-attachments/assets/be82545c-9a71-4f17-91fb-34b960c0c183">
