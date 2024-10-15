@@ -24,3 +24,7 @@ Our Testing Plan for Combat Visual Assets consists of a combination of Unit Test
 Combat Animations](https://drive.google.com/file/d/1_6TfW4M6GET8LL0NFdIgj3nhzOTdZgc0/view?usp=drive_link)
 
 * [Visual Testing of Combat Animal Animations - Tested on the Frog Enemy](https://drive.google.com/file/d/1-NpkyGH5KSC7mT0JVqRv5ah-tRltjlW1/view?usp=drive_link)
+
+* [Visual Testing for Loss Condition Against Enemy NPCs (Bug Fix)](https://drive.google.com/file/d/1P7NCxysqF7dAjSL1maOb3Jzm2KqHB4an/view?usp=sharing)  
+
+* [Visual Testing for Updating Stats Bars Correctly in Combat (Bug Fix)](https://drive.google.com/file/d/16z0dmg0ZCa2pT2h5DdYDVNQ5SXNfvPmt/view?usp=sharing)  
