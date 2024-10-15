@@ -20,6 +20,6 @@ snake speeds up and general basic game mechanic stuff
 
 # Maze Game
 
-# minigmaes menu
+# Minigames Menu
 game should be played from the main game for rewards, however, we also have a menu if you just want to play the minigame by themselves
 link to minigame wiki
