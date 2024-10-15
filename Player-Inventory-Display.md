@@ -1,4 +1,4 @@
-### Package: `com.csse3200.game.components.inventory`
+### Package: com.csse3200.game.components.inventory
 
 ## Overview
 
