@@ -34,15 +34,13 @@ This `Snake` class handles the movement, growth, and directional control of the 
 - The snake is composed of segments, with the head being the leading part and the body following.
 - As the snake consumes apples, it grows by adding new segments.
 
+The Snake UI has been enhanced to give it a more polished and appealing look. Refer to the Images below: 
+
 Snake before consuming any apples 
 
-<img width="120" alt="Screenshot 2024-08-28 at 11 38 41 PM" src="https://github.com/user-attachments/assets/6ce9c92c-63bd-4a13-bb2b-cc28a5d449b9">
+<img width="73" alt="Screenshot 2024-10-15 at 12 16 32 PM" src="https://github.com/user-attachments/assets/3a99cabc-3813-4554-a602-20e65c501910">
 
 Snake after consuming some apples 
-
-<img width="131" alt="Screenshot 2024-08-28 at 11 38 31 PM" src="https://github.com/user-attachments/assets/70c79c2e-ceb7-4242-a6bb-fafc7acd9fe2">
-
-The Snake UI has been enhanced to give it a more polished and appealing look. Refer to the Image below: 
 
 <img width="178" alt="Screenshot 2024-10-15 at 11 42 31 AM" src="https://github.com/user-attachments/assets/92f543bc-7e32-4727-a7b2-070dabf1ec8f">
 
