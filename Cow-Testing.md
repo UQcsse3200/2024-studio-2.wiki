@@ -1,8 +1,8 @@
 This details the tests run for the creation of a [cow](https://github.com/UQcsse3200/2024-studio-2/wiki/Cow) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` and can be located from lines 596 to 674.
 
-# Testing Plan #
+# Testing #
 
-## Testing Plan for Cow Entity
+## Testing for Cow Entity
 
 1. **`testCowInitialisation`** Checks the initialisation of the NPC by verifying its creation, name, type, and the presence of necessary components. This includes:
 
