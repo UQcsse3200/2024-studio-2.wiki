@@ -21,7 +21,7 @@ For each game:
 3. Did you enjoy playing the game?
 
 # Results
-![image](https://github.com/user-attachments/assets/7b767263-64e0-46c4-b903-65e0afde6209)
+![image](https://github.com/user-attachments/assets/f339fbb3-e8f1-499d-bf21-216a91579b7a)
 
 
 # Code Improvements
