@@ -10,7 +10,7 @@ link to the medal scoting wiki
 
 user testing wiki link
 
-# Snake
+# [Snake](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
 
 <img width="1002" alt="Screenshot 2024-10-15 at 10 26 30 PM" src="https://github.com/user-attachments/assets/5af4a788-a7fe-497a-9c87-682e94c62fa9">
 
@@ -26,7 +26,7 @@ In the snake mini game, the player will take control of a hungry snake that must
 
 For more detailed information about the snake mini game check out the [Snake Game Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game). It includes everything from controls to scoring, boundary detection, and more!
 
-# Birdie Dash
+# [Birdie Dash](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
 
 <img width="970" alt="Screenshot 2024-10-15 at 10 26 52 PM" src="https://github.com/user-attachments/assets/e5663556-1356-4d5a-ae5c-b684f5cbf318">
 
@@ -45,7 +45,7 @@ But your flight won’t be easy—pipes will appear in your path as obstacles. I
 
 For more detailed information about the bird mini game check out the [Birdie Dash Game Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame). It includes everything from controls to scoring, avoiding obstacles, and more!
 
-# Under Water Maze Game
+# [Under Water Maze Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game)
 
 <img width="1274" alt="Screenshot 2024-10-15 at 10 27 39 PM" src="https://github.com/user-attachments/assets/3efac318-43ae-4003-96a1-1cb700e30b33">
 
