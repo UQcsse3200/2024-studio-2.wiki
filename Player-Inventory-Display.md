@@ -1,12 +1,8 @@
 ### Package: `com.csse3200.game.components.inventory`
 
----
-
 ## Overview
 
 The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Player-Inventory-Display) class is an extension of the [Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-Display) class, specifically designed to add extra functionality such as a hotbar and drag-and-drop features. It manages the display of items in a player's inventory and provides enhanced functionality for potion usage and combat-specific inventory management.
-
----
 
 ## Features
 
@@ -16,7 +12,6 @@ The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/
 - **Contextual Item Descriptions**: Displays detailed information about items when hovered over.
 - **Combat Item Restrictions**: Prevents the use of combat-restricted items outside of combat.
 
----
 
 ## Key Components
 
@@ -24,7 +19,6 @@ The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/
 
 - `ArrayList<TimedUseItem> potions`: Stores active potions with timed effects. These items are updated or removed based on the player's context (combat or non-combat).
 
----
 
 ### Constructor
 
@@ -37,7 +31,6 @@ The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/
   
 - **Description**: Initializes the `PlayerInventoryDisplay` with an inventory, setting up the hotbar and basic inventory display configuration.
 
----
 
 ## Methods
 
