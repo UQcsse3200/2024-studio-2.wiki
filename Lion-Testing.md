@@ -1,4 +1,4 @@
-This details the tests run for the creation of a [lion](https://github.com/UQcsse3200/2024-studio-2/wiki/Lion) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` and have the name lion in them.
+This details the tests run for the creation of a [lion](https://github.com/UQcsse3200/2024-studio-2/wiki/Lion) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` and can be found from lines 676 to 757.
 
 # Testing Plan #
 
