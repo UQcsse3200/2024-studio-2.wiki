@@ -6,7 +6,7 @@
 
 ## Overview
 
-The `PlayerInventoryDisplay` class is an extension of the `InventoryDisplay` class, specifically designed to add extra functionality such as a hotbar and drag-and-drop features. It manages the display of items in a player's inventory and provides enhanced functionality for potion usage and combat-specific inventory management.
+The `[Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Player-Inventory-Display)` class is an extension of the `[Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-Display)` class, specifically designed to add extra functionality such as a hotbar and drag-and-drop features. It manages the display of items in a player's inventory and provides enhanced functionality for potion usage and combat-specific inventory management.
 
 ---
 
