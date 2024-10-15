@@ -34,8 +34,8 @@ When a player is in combat with Boss NPCs, they should be aware that Bosses have
 
 | Status Effect    | Image                                                                                               | Description                                                                                                 |
 |------------------|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
-| Bleeding         | <img src="https://github.com/user-attachments/assets/78ff2cea-1f64-44f1-bdc3-ddaddea4f4a3" width="150" height="30"> | For three turns, you lose health and stamina each turn, as well as your guard move not being as effective    |
-| Shocked          | <img src="https://github.com/user-attachments/assets/d4949700-deae-4d8b-a389-a53fbd3ce212" width="150" height="30"> | For three turns, you lose health and your attacks are weaker                                                 |
+| Bleeding         | <div align="center"><img src="https://github.com/user-attachments/assets/78ff2cea-1f64-44f1-bdc3-ddaddea4f4a3" width="150" height="30"></div> | For three turns, you lose health and stamina each turn, as well as your guard move not being as effective    |
+| Shocked          | <div align="center"><img src="https://github.com/user-attachments/assets/d4949700-deae-4d8b-a389-a53fbd3ce212" width="150" height="30"></div> | For three turns, you lose health and your attacks are weaker                                                 |
 | Poisoned         | <img src="https://github.com/user-attachments/assets/2e3f513a-28f0-466b-9c82-af95f4497809" width="250" height="50"> | For two turns, you lose stamina and sleeping only heals stamina, not health                                  |
 | Confused         | <img src="https://github.com/user-attachments/assets/c8af0b46-658a-4fa0-aedf-893fd63c7af4" width="250" height="50"> | For one turn, no matter what move button you click, the player's move is randomized                          |
 
