@@ -91,9 +91,13 @@ Task 9 | 5 | 5 | 4 | 6 | 4 | 4.8
 </html>
 
 To resolve our dilemma of deciding whether to include a hotbar in combat we decided to ask the user testers as an additional question to anticipate their response:
-Tester 3: "It is nice to have easy access to the map but in combat, I'd rather focus on the combat itself than the Hotbar"
-Tester 5: "Combat seems so simple and has an easy flow. I think adding the Hotbar there would have too much going on in one screen"
+- Tester 3: "It is nice to have easy access to the map but in combat, I'd rather focus on the combat itself than the Hotbar"
+- Tester 5: "Combat seems so simple and has an easy flow. I think adding the Hotbar there would have too much going on in one screen"
 With this feedback, we decided not to include hotbar.
+
+Testers were pleasantly surprised by the description detail of items effects have they have been described as:
+- Tester 1: "The description of the item and its effects were useful to understand which item would be useful for the current context"
+
 
 Result Conclusion:
 Based on the results of the user testing most user feedback has indicated the tasks required to perform were simple as no interaction with the collected items and inventory would last more than 2-10 seconds on average. From the bonus question of deciding whether a hotbar would be convenient in combat, our most common response was how they appreciated the simpleness of using only inventory in combat through the access of the item button and thus did not see the need to use a hotbar as it would overcomplicate the combat scenario. 
