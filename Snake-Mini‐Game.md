@@ -11,6 +11,10 @@ The `Direction` enum is an essential component for the Snake mini-game which def
 - **Arrow Keys**: Navigate the snake in four directions (Up, Down, Left, Right)
 - **W, A, S, D**: Alternative keys for directional movement
 
+### Snake Screen 
+
+The [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen) ensures that the Snake mini-game is presented to the player, providing them a smooth and engaging gameplay experience.
+
 ### Snake Pop-Up Screen 
 
 Before the Snake Game begins, a pop-up screen will appear, providing detailed instructions on how to play. It will explain the game controls, including how to move the snake, how to interact with various game elements. The pop-up will also introduce the characters, describing their roles and significance in the game. Additionally, it will outline the winning conditions, explaining how to earn points, achieve goals, and win the game. The screen will include additional information such as how to pause/ restart or exit the game. 
