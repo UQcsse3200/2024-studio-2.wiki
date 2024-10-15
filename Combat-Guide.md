@@ -1,5 +1,7 @@
 # Overview #
-A key feature of this game is its turn-based combat, which the player will encounter whenever they interact with an Enemy or Boss NPC. In these combat scenarios, the player will either fight enemy NPCs or boss NPCs. The combat screen is comprised of many components, with the top corners of the screen comprising of statistics bars that represent stats of both the player and enemy that are relevant to the overall game play.
+A key feature of this game is its turn-based combat, which the player will encounter whenever they interact with an Enemy or Boss NPC. When I say interact, this means directly colliding your player with the enemy NPC in the overworld will trigger the combat scenario.
+
+In these combat scenarios, the player will either fight enemy NPCs or boss NPCs. The combat screen is comprised of many components, with the top corners of the screen comprising of statistics bars that represent stats of both the player and enemy that are relevant to the overall game play, and the bottom of the screen comprising of buttons of all the different moves a player could make in a turn.
 
 ## Combat Screen Design 
 The design of the overall combat screen was inspired from pre-existing pixel turned-based RPGs such as Pokémon, however the team wanted to divert from this design and make it somewhat original, resulting in the design below. The screen shows the stats of both the player and enemies, as well as buttons to do four different actions, attacking, guarding, sleeping and the use of items.
