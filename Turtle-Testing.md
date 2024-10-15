@@ -1,6 +1,6 @@
-This details the tests run for the creation of a [turtle](https://github.com/UQcsse3200/2024-studio-2/wiki/Turtle) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` and have the name turtle in them.
+This details the tests run for the creation of a [turtle](https://github.com/UQcsse3200/2024-studio-2/wiki/Turtle) entity. It tests various features and ensures the correct creation of that NPC. These tests can be located in `NPCFactoryTest.java` and can be found from lines 842 to 908.
 
-# Testing Plan 
+# Testing
 
 1. **`testTurtleInitialisation`** Checks the initialisation of the NPC by verifying its creation, name, type, and the presence of necessary components. This includes:
 
