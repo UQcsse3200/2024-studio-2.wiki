@@ -9,8 +9,15 @@ A play game button has been implemented into the DialogueBox Class. This button 
 
 ![image](https://github.com/user-attachments/assets/32a3c57e-b0dd-427d-8aae-704a549a9f5f)
 
-The play game button then boots up the associated mini-game screen. Note that we have used preserving screens so when the player returns to the main game it is as if nothing has changed. To be able to boot up the screen, access to the gdxgame instance is needed. Passing it through the various classas was inpractical. So, a GdxGameManager was implemented to access the game instance. 
+The play game button then boots up the associated mini-game screen. Note that we have used preserving screens so when the player returns to the main game it is as if nothing has changed. To be able to boot up the screen, access to the gdxgame instance is needed. Passing it through the various classas was inpractical. So, a singleton was implemented in the ServiceLocator. 
 
-![image](https://github.com/user-attachments/assets/aae8c81d-f8fc-4c0e-ab66-1ba7a293965e)
-![image](https://github.com/user-attachments/assets/a73e7ecd-e67c-44b1-9c58-efcb1d1718bc)
+In dialogue box:
+
+![image](https://github.com/user-attachments/assets/8ce9d0cc-b3c4-4355-a6bc-6a68c08be9f5)
+![image](https://github.com/user-attachments/assets/3832ff4f-c652-4ad6-95fd-c5a81b835cdd)
+
+In GdxGame:
+
+![image](https://github.com/user-attachments/assets/391195ce-6bc3-4929-9070-cdbc05156c84)
+
 
