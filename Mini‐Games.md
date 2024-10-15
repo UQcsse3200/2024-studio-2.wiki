@@ -1,16 +1,21 @@
 # Mini-Games
-why do we have mini-games, to complete quests to unlock the boss, lootboxes, link that wiki
-how many do we have
-each represents land sea sky
-integration into main game (link that wiki here)
+### Mini-Games Overview
+
+Our mini-games are designed to enhance your gaming experience by providing fun and engaging quests that contribute to your journey in the main game. By completing these mini-games, you can unlock boss battles, earn loot boxes, and gather valuable rewards that will aid you in your adventure.
+
+Currently, we offer three mini-games, each representing different realms: **land**, **sea**, and **sky**. Each mini-game is associated with a unique NPC character, each with its own story and reason for needing your help. 
+
+- In the **Snake** mini-game, you’re assisting the **Snake NPC**, who is very hungry and relies on you to collect apples for it to eat.
+- In **Birdie Dash**, you'll encounter the mischievous **Magpie NPC**, who adores shiny things and needs you to gather as many coins as possible to keep it happy.
+- Finally, in the **Underwater Maze**, the **Clown Fish NPC** is in distress after a big tide swept away its precious fish eggs. Your mission is to navigate through the dark maze and recover the lost eggs before it gets too dark.
+
+These mini-games not only add depth to the main game but also make your journey more rewarding. To explore how these mini-games integrate into the main game, check out this [wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-Integration). Each NPC has a compelling reason for you to complete their mini-game, enriching your gaming experience while providing fun challenges along the way!
 
 # Medals and Scoring 
 
 Each mini-game features its own unique [medal and scoring](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals) system, whether it's based on the number of apples eaten, distance traveled, or time survived. To create consistency across all games, we've implemented a medal system. This ensures that the win conditions for all Mini-Games are clear and consistent, making it easier to reward players fairly. Unlike a simple pass/fail system, the medal system motivates players to aim higher. The better you perform, the higher the medal you earn—bronze, silver, or gold - leading to bigger and better rewards!
 
 We conducted thorough [user testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-User-Testing-and-Game-Balancing) to ensure that our medal system and scoring criteria are fair and balanced, rather than based on random guesses. This approach allows us to create a system that reflects real player experiences and ensures that all users have a fair and accurate way to measure their performance. The result is a scoring system that provides consistency and fairness, giving every player an equal chance to succeed and earn rewards.
-
-Each mini-game in our collection is tied to a unique NPC character, each with its own story and reason for why they need your help. In the **Snake** mini-game, you’re helping the **Snake NPC** who is very hungry and needs you to collect apples for it to eat. In **Birdie Dash**, you’ll be working with the mischievous **Magpie NPC**, who loves shiny things and needs you to gather as many coins as possible. Lastly, in the **Underwater Maze**, the **Clown Fish NPC** has lost its precious fish eggs after a big tide swept them away, and now it's getting dark. Your mission is to navigate through the maze and recover the lost eggs. Refer to this [wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-Integration) to have a further read. Each NPC has a compelling reason for you to complete their mini-game, adding depth and fun to your experience!
 
 # [Snake](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
 
