@@ -84,30 +84,26 @@ The `GameGrid` class provides the background and management of the game area whe
 
 The `BirdieDashScreen` class manages the game's various states, including starting the game, updating the game, and displaying the end-of-game screen.
 
+Image of the BirdieDash Screen.
+<img width="1033" alt="Screenshot 2024-10-15 at 12 53 00 PM" src="https://github.com/user-attachments/assets/76abbe62-f503-4346-adaf-ddd1062331aa">
+
 ### End Screen
 
-The `EndBirdieDashScreen` class displays the player's final score, awards medals based on performance, and offers options to restart or return to the mini-game menu.
+The `EndBirdieDashScreen` class displays the player's final score, saves the high scores and awards medals based on performance, and offers options to restart or return to the mini-game menu.
 
-### End Screen Color Changes Based on Medal
-The colour of the end screen changes depending on the medal earned based on the final score:
+- Fail: If the score is less than 10, the end screen will indicate a fail, without any medal. 
 
-- Fail: If the score is less than 2, the end screen colour will be green, indicating a fail.
+<img width="1281" alt="Screenshot 2024-10-15 at 1 01 36 PM" src="https://github.com/user-attachments/assets/de91e2da-0f5d-456e-85b4-aa59f69fa860">
 
-![Screenshot 2024-09-11 at 8 24 44 PM](https://github.com/user-attachments/assets/0bb77fa7-ccea-41b0-b30c-218c357aac09)
+- Bronze: For scores of 10 or greater but less than , the end screen will turn bronze.
 
-- Bronze: For scores of 2 or greater but less than 4, the end screen will turn bronze.
+<img width="1266" alt="Screenshot 2024-10-15 at 1 00 01 PM" src="https://github.com/user-attachments/assets/79e71a0b-fac3-4728-9a59-211d6112722a">
 
-![Screenshot 2024-09-11 at 8 23 41 PM](https://github.com/user-attachments/assets/8f5e46f6-a0e4-407e-9fee-e1d88f681a0f)
+- Silver: If the score is 20 or greater but less than 10, the end screen will be silver.
 
-- Silver: If the score is 4 or greater but less than 6, the end screen will be silver.
+<img width="1267" alt="Screenshot 2024-10-15 at 12 59 24 PM" src="https://github.com/user-attachments/assets/476881cc-0c1a-41d3-a4a4-c557c04487c8">
 
-![Screenshot 2024-09-11 at 8 24 03 PM](https://github.com/user-attachments/assets/5e7d020c-1668-422b-b5ed-e15bff8a8485)
-
-- Gold: For scores of 6 or above, the end screen colour will be gold.
-
-![Screenshot 2024-09-11 at 8 24 33 PM](https://github.com/user-attachments/assets/c48bf388-1264-4161-9ba6-e9e6fd19e3f3)
-
-This colour-coding helps players visually identify their performance level at the end of the game.
+- Gold: For scores of 35 or above, the end screen colour will be gold.
 
 ## Game Flow
 
