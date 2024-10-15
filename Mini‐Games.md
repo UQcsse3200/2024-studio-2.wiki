@@ -46,15 +46,14 @@ For more detailed information about the bird mini game check out the [Birdie Das
 
 This is an exciting underwater mini-game where you take on the role of a lost fish, navigating through a dark and mysterious maze in search of scattered fish eggs. After a powerful tide swept away the precious eggs, it’s up to you to recover as many as possible while avoiding dangerous sea creatures hiding in the depths. 
 
-As the fish, your goal is to safely find the lost fish eggs hidden throughout the maze and make your way back home. The more eggs you collect, the higher your score and the better your medal will be, with each egg bringing you closer to achieving a gold, silver or gold. 
-But beware—this underwater world is full of threats, and you’ll need to carefully navigate around obstacles and enemies to complete your mission!
+As the fish, your goal is to safely find the lost fish eggs hidden throughout the maze and make your way back home. The more eggs you collect, the higher your score will be. But beware—this underwater world is full of threats, and you’ll need to carefully navigate around obstacles and enemies to complete your mission!
 
 **How to Play:**
 - Control the lost fish as you move through the maze, searching for hidden fish eggs.
 - Avoid sea creatures and dangerous obstacles along the way, as they can slow you down or stop you from finding the eggs.
-- The number of fish eggs you collect determines the medal and score you earn at the end of the game.
+- The number of fish eggs you collect determines the score you earn at the end of the game.
 
-For more detailed information about the Underwater maze mini game check out the [UnderWater Maze Mini Game Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game). It includes everything everything you need to maximize your score and earn the best medals possible.
+For more detailed information about the Underwater maze mini game check out the [UnderWater Maze Mini Game Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game). It includes everything everything you need to maximise your score and earn the best medals possible.
 
 # Minigames Menu
 game should be played from the main game for rewards, however, we also have a menu if you just want to play the minigame by themselves
