@@ -48,7 +48,7 @@ This is an exciting underwater mini-game where you take on the role of a lost fi
 
 As the fish, your goal is to safely find the lost fish eggs hidden throughout the maze and make your way back home. The more eggs you collect, the higher your score will be. But beware—this underwater world is full of threats, and you’ll need to carefully navigate around obstacles and enemies to complete your mission!
 
-**How to Play:**
+## How to Play:
 - Control the lost fish as you move through the maze, searching for hidden fish eggs.
 - Avoid sea creatures and dangerous obstacles along the way, as they can slow you down or stop you from finding the eggs.
 - The number of fish eggs you collect determines the score you earn at the end of the game.
@@ -56,5 +56,4 @@ As the fish, your goal is to safely find the lost fish eggs hidden throughout th
 For more detailed information about the Underwater maze mini game check out the [UnderWater Maze Mini Game Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game). It includes everything everything you need to maximise your score and earn the best medals possible.
 
 # Minigames Menu
-game should be played from the main game for rewards, however, we also have a menu if you just want to play the minigame by themselves
-link to minigame wiki
+This game can be played as part of the main game to earn rewards and unlock achievements. However, if you just want to dive into the fun and challenge of the mini-game itself, there's also a separate [mini game menu](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGame-Menu-Screen) where you can play it independently. 
