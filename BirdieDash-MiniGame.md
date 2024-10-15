@@ -17,20 +17,28 @@ The `BirdieDash` mini-game features simple yet challenging controls:
 
 The score is displayed prominently on the game screen and updates in real-time as the player progresses, collecting the coins.
 
-<img width="196" alt="Screenshot 2024-09-10 at 8 28 38 PM" src="https://github.com/user-attachments/assets/d3466618-98e1-482a-af09-92540c67d23f">
+<img width="136" alt="Screenshot 2024-10-15 at 12 36 19 PM" src="https://github.com/user-attachments/assets/4ca44f14-e920-4b06-b904-9bfcd308c152">
+
+The High Score is now saved and carried over for the next gameplay session. Refer to the images below: 
+
+<img width="139" alt="Screenshot 2024-10-15 at 12 36 52 PM" src="https://github.com/user-attachments/assets/c95f6a8c-0c3c-422c-b509-84f371ffcc7a">
+
+<img width="137" alt="Screenshot 2024-10-15 at 12 37 03 PM" src="https://github.com/user-attachments/assets/18dc740e-3b9e-48f1-9f6d-5899e8b84fd8">
 
 ## Game Elements
 
-### Bird Character (** NOTE: The Bird Image will be updated)
+### Bird 
 
 The `Bird` class represents the player's character, which is controlled to fly through the game. The `Bird` class handles the bird's flapping and gravity effects, as well as its collision with game elements.
 
 - The bird's position and velocity are controlled based on player input and gravity.
 - The bird can collect coins and must avoid spikes and pipes.
 
-### Bird
+These images also shows how the birds animate.
 
-<img width="59" alt="Screenshot 2024-09-10 at 6 14 52 PM" src="https://github.com/user-attachments/assets/cb6beefb-c5e2-4d5f-96bb-46e316ebe703">
+<img width="69" alt="Screenshot 2024-10-15 at 12 38 57 PM" src="https://github.com/user-attachments/assets/38d89773-ebec-49e2-8699-e4a9050c18db">
+<img width="64" alt="Screenshot 2024-10-15 at 12 39 06 PM" src="https://github.com/user-attachments/assets/c0255acf-665b-4783-9f0a-5f20c1f45e30">
+<img width="52" alt="Screenshot 2024-10-15 at 12 39 18 PM" src="https://github.com/user-attachments/assets/4e3fc2b1-706f-4f22-84ee-4ac8143adf8e">
 
 ### Pipes
 
@@ -39,9 +47,11 @@ The `Pipes` class manages the obstacles the bird must navigate through. Pipes ar
 - Each pipe pair consists of an upper and lower pipe with a gap for the bird to pass through.
 - Pipes are positioned randomly within a certain range to increase difficulty.
 
-<img width="363" alt="Screenshot 2024-09-10 at 4 43 46 PM" src="https://github.com/user-attachments/assets/bcb04cfb-5b07-4f7d-bac9-ea3f6f881754">
+<img width="116" alt="Screenshot 2024-10-15 at 12 40 09 PM" src="https://github.com/user-attachments/assets/8b8dfc21-173f-426f-b294-be026fd8c7cb">
 
-<img width="371" alt="Screenshot 2024-09-10 at 4 43 53 PM" src="https://github.com/user-attachments/assets/58b6fba3-8a9b-455f-816e-3c18420d78bf">
+<img width="124" alt="Screenshot 2024-10-15 at 12 40 20 PM" src="https://github.com/user-attachments/assets/a5047a2c-00ce-42e8-97d6-f76eb7aa166d">
+
+<img width="133" alt="Screenshot 2024-10-15 at 12 40 31 PM" src="https://github.com/user-attachments/assets/e609b32a-150e-4e76-853b-6e68b5733f96">
 
 ### Spikes
 
@@ -50,7 +60,7 @@ The `Spikes` class represents additional obstacles that appear randomly and pose
 - Spikes are placed at the side of the screen, increasing the difficulty of the game.
 - Colliding with a spike results in an immediate game over.
 
-<img width="162" alt="Screenshot 2024-09-10 at 4 45 23 PM" src="https://github.com/user-attachments/assets/7eaf90f0-8e16-48cd-bcf0-6744ed44d08b">
+<img width="91" alt="Screenshot 2024-10-15 at 12 42 02 PM" src="https://github.com/user-attachments/assets/095bdde5-d356-403c-aade-7dc615384b66">
 
 ### Coins
 
@@ -59,7 +69,12 @@ The `Coins` class represents collectible items that increase the player's score.
 - Coins appear randomly within the game and are positioned to reward skilled play.
 - Collecting coins adds points to the player's score.
 
-<img width="126" alt="Screenshot 2024-09-10 at 4 42 17 PM" src="https://github.com/user-attachments/assets/a7ec4914-bdbd-4981-87ef-842671eb2d13">
+These images also shows how the coins animates.
+
+<img width="34" alt="Screenshot 2024-10-15 at 12 42 39 PM" src="https://github.com/user-attachments/assets/8278c2cf-df5e-4295-a10f-97b3a4559d0f">
+<img width="51" alt="Screenshot 2024-10-15 at 12 42 47 PM" src="https://github.com/user-attachments/assets/06e6002d-f85f-40e4-9ee6-c7f56aaa3aac">
+<img width="57" alt="Screenshot 2024-10-15 at 12 42 57 PM" src="https://github.com/user-attachments/assets/95d81caa-9a92-4f51-bc34-04a2c10278ac">
+<img width="65" alt="Screenshot 2024-10-15 at 12 43 36 PM" src="https://github.com/user-attachments/assets/6c776952-9fcf-47d2-83e3-d7e1ee98eddd">
 
 ### Game Grid
 
