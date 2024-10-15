@@ -83,7 +83,7 @@ This section explains the logic added to multiple combat classes to make Dialogu
 ---
 
 ### [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
-This section explains the overall logic related to the actual combat that is occuring. It highlights:
+This section explains the overall logic related to the actual combat that is occuring. ** It does not contain any code **, rather it highlights:
 - **Calculations for each of the different moves, and their relations to different entity statistics.**
 - **Priority System Explanation in Combat**
 - **Status Effect Explanation**
@@ -91,14 +91,14 @@ This section explains the overall logic related to the actual combat that is occ
 
 
 ### [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
-This section explains the logic of the CombatManager class, responsible for controlling the turn-based combat system between two entities: the player and the enemy. It highlights:
+This section explains the logic of the `CombatManager` class, responsible for controlling the turn-based combat system between two entities: the player and the enemy. It highlights:
 - **The initialisation and construction of the class**
 - **Significant Methods**
 - **Logic of Tracking Enemy Movements**
 
 
 ### [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
-
+This section explains the `Combat Moves` class, responsible for implementing the main moves in combat. It highlights:
 - **Key Components of CombatMoves**
 - **Explanation of Implementations of Each Move**
 - **Testing Plan**
