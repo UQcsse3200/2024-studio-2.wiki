@@ -1,14 +1,10 @@
-# InventoryDisplay
-
 ### Package: `com.csse3200.game.components.inventory`
 
----
 
 ## Overview
 
 The `InventoryDisplay` class is an abstract class for managing the display of inventories. Subclasses can extend it to implement specific types of inventory displays, such as player inventories, which may include features like hotbars and drag-and-drop functionality. It interacts with an inventory system and provides a customizable user interface to manage items.
 
----
 
 ## Features
 
@@ -17,7 +13,6 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 - **Event-Driven Inventory Updates**: Handles events such as adding items, using items, and toggling inventory display.
 - **Customizable Slot Display**: Subclasses can extend and customize how items are displayed and interacted with in slots.
 
----
 
 ## Key Components
 
@@ -33,7 +28,6 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 - `int numRows`: The number of rows in the inventory display.
 - `int hotBarCapacity`: Maximum number of items that can be displayed in the hotbar.
 
----
 
 ### Constructor
 
@@ -48,7 +42,6 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 - **Throws**:
   - `IllegalArgumentException`: If `numCols` is less than 1 or the capacity is not divisible by `numCols`.
 
----
 
 ## Methods
 
@@ -56,25 +49,21 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 
 - **Description**: Initializes the component, setting up event listeners and generating the inventory and hotbar displays (if enabled).
 
----
 
 ### `void draw(SpriteBatch batch)`
 
 - **Description**: This method is responsible for drawing the inventory. Rendering is handled by the stage.
 
----
 
 ### `void toggleDisplay()`
 
 - **Description**: Toggles the visibility of the inventory display on or off.
 
----
 
 ### `boolean getToggle()`
 
 - **Description**: Returns the current toggle state of the inventory display (on or off).
 
----
 
 ### `void setupDragAndDrop(ImageButton slot, int targetIndex, AbstractItem item)`
 
@@ -90,13 +79,11 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 
 - **Description**: Populates the inventory display window with inventory slots.
 
----
 
 ### `void generateHotBar()`
 
 - **Description**: Generates the UI for the hotbar, positioning it on the screen and populating it with slots.
 
----
 
 ### `void createSlot(int index)`
 
@@ -104,7 +91,6 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 - **Parameters**:
   - `index`: The index of the slot in the inventory.
 
----
 
 ### `void addSlotListeners(ImageButton slot, AbstractItem item, int index)`
 
@@ -114,7 +100,6 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
   - `item`: The item in the slot.
   - `index`: The index of the slot in the inventory.
 
----
 
 ### `void addItem(AbstractItem item)`
 
@@ -122,37 +107,31 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 - **Parameters**:
   - `item`: The item to be added.
 
----
 
 ### `void updateDisplay()`
 
 - **Description**: Updates the inventory and hotbar displays without regenerating the images.
 
----
 
 ### `void regenerateDisplay()`
 
 - **Description**: Regenerates the entire inventory and hotbar display, recreating all images.
 
----
 
 ### `void dispose()`
 
 - **Description**: Disposes of resources used by the component (e.g., UI elements like windows, tables, and slots).
 
----
 
 ### `float getZIndex()`
 
 - **Description**: Returns the Z-index of the component, which determines its drawing order.
 
----
 
 ### `int getNumCols()`
 
 - **Description**: Returns the number of columns in the inventory display.
 
----
 
 ### `void consumeItem(AbstractItem item, ItemUsageContext context, int index)`
 
@@ -162,7 +141,6 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
   - `context`: The context in which the item is being used.
   - `index`: The index of the item in the inventory.
 
----
 
 ## Abstract Methods
 
@@ -182,7 +160,6 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 
 - **Description**: Subclasses implement this method to define how an item is used when clicked.
 
----
 
 ## Example Usage
 
