@@ -2,8 +2,6 @@ This details the tests run for the creation of a [cow](https://github.com/UQcsse
 
 # Testing #
 
-## Testing for Cow Entity
-
 1. **`testCowInitialisation`** Checks the initialisation of the NPC by verifying its creation, name, type, and the presence of necessary components. This includes:
 
 * Verifying that the `cow` object is not null, ensuring it was created successfully.
