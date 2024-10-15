@@ -29,6 +29,12 @@ The goal is to collect as many fish eggs as possible while avoiding enemies such
    - The fish eggs are scattered throughout the maze. Collecting them is the main task of the game.
    - Each egg has a hit box, which allows the player to pick it up when they come into contact with it.
 
+### UnderWater Maze Pop-Up###
+
+Before the Underwater Maze mini-game starts, a pop-up screen will appear, providing players with important instructions. It will explain how to control the fish as it navigates through the maze, detailing the key actions and movements required to avoid obstacles and enemies. The pop-up will also introduce the main character, the fish, and any special items or challenges it will encounter along the way. The game's objective will be outlined, including how to successfully complete the maze, earn points, and avoid losing health. Additional information such as how to pause/ restart and exit the game will be there.
+
+<img width="701" alt="Screenshot 2024-10-15 at 8 00 03 PM" src="https://github.com/user-attachments/assets/a2d49cb6-b828-4cec-9736-f1232677ea05">
+
 ### Fish 
 
 The fish and it's particle effects are shown in the image below: 
