@@ -45,27 +45,27 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 
 ## Methods
 
-### `void create()`
+#### `void create()`
 
 - **Description**: Initializes the component, setting up event listeners and generating the inventory and hotbar displays (if enabled).
 
 
-### `void draw(SpriteBatch batch)`
+#### `void draw(SpriteBatch batch)`
 
 - **Description**: This method is responsible for drawing the inventory. Rendering is handled by the stage.
 
 
-### `void toggleDisplay()`
+#### `void toggleDisplay()`
 
 - **Description**: Toggles the visibility of the inventory display on or off.
 
 
-### `boolean getToggle()`
+#### `boolean getToggle()`
 
 - **Description**: Returns the current toggle state of the inventory display (on or off).
 
 
-### `void setupDragAndDrop(ImageButton slot, int targetIndex, AbstractItem item)`
+#### `void setupDragAndDrop(ImageButton slot, int targetIndex, AbstractItem item)`
 
 - **Description**: Configures drag-and-drop functionality for inventory slots, enabling items to be dragged between different slots.
 - **Parameters**:
@@ -73,26 +73,26 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
   - `targetIndex`: The target index of the slot.
   - `item`: The item to be dragged.
 
----
 
-### `void generateInventory()`
+
+#### `void generateInventory()`
 
 - **Description**: Populates the inventory display window with inventory slots.
 
 
-### `void generateHotBar()`
+#### `void generateHotBar()`
 
 - **Description**: Generates the UI for the hotbar, positioning it on the screen and populating it with slots.
 
 
-### `void createSlot(int index)`
+#### `void createSlot(int index)`
 
 - **Description**: Creates an individual inventory slot at the specified index.
 - **Parameters**:
   - `index`: The index of the slot in the inventory.
 
 
-### `void addSlotListeners(ImageButton slot, AbstractItem item, int index)`
+#### `void addSlotListeners(ImageButton slot, AbstractItem item, int index)`
 
 - **Description**: Adds listeners to the slot for hover and click events, allowing item use and display updates.
 - **Parameters**:
@@ -101,39 +101,39 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
   - `index`: The index of the slot in the inventory.
 
 
-### `void addItem(AbstractItem item)`
+#### `void addItem(AbstractItem item)`
 
 - **Description**: Adds an item to the inventory and updates the display.
 - **Parameters**:
   - `item`: The item to be added.
 
 
-### `void updateDisplay()`
+#### `void updateDisplay()`
 
 - **Description**: Updates the inventory and hotbar displays without regenerating the images.
 
 
-### `void regenerateDisplay()`
+#### `void regenerateDisplay()`
 
 - **Description**: Regenerates the entire inventory and hotbar display, recreating all images.
 
 
-### `void dispose()`
+#### `void dispose()`
 
 - **Description**: Disposes of resources used by the component (e.g., UI elements like windows, tables, and slots).
 
 
-### `float getZIndex()`
+#### `float getZIndex()`
 
 - **Description**: Returns the Z-index of the component, which determines its drawing order.
 
 
-### `int getNumCols()`
+#### `int getNumCols()`
 
 - **Description**: Returns the number of columns in the inventory display.
 
 
-### `void consumeItem(AbstractItem item, ItemUsageContext context, int index)`
+#### `void consumeItem(AbstractItem item, ItemUsageContext context, int index)`
 
 - **Description**: Consumes an item from the inventory and triggers an event upon successful usage.
 - **Parameters**:
@@ -144,19 +144,19 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 
 ## Abstract Methods
 
-### `String toggleMsg()`
+#### `String toggleMsg()`
 
 - **Description**: Subclasses implement this method to define the event to listen for to toggle the inventory display.
 
-### `void enterSlot(AbstractItem item)`
+#### `void enterSlot(AbstractItem item)`
 
 - **Description**: Subclasses implement this method to define what happens when an item is hovered over.
 
-### `void exitSlot(AbstractItem item)`
+#### `void exitSlot(AbstractItem item)`
 
 - **Description**: Subclasses implement this method to define what happens when the cursor leaves an item slot.
 
-### `void useItem(AbstractItem item, int index)`
+#### `void useItem(AbstractItem item, int index)`
 
 - **Description**: Subclasses implement this method to define how an item is used when clicked.
 
