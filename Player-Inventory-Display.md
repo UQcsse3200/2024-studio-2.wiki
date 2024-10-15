@@ -92,6 +92,7 @@ The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/
 ## Example Usage
 
 Class: PlayerFactory
+
 Function: createPlayer
 ```java
 // Add inventory from player (in future this will provide shared interface for memory
