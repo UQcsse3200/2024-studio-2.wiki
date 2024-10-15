@@ -5,8 +5,10 @@ each represents land sea sky
 integration into main game (link that wiki here)
 
 # Medals and Scoring 
-breif explination
-link to the medal scoting wiki
+
+Each mini-game features its own unique [medal and scoring](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals) system, whether it's based on the number of apples eaten, distance traveled, or time survived. To create consistency across all games, we've implemented a medal system. This ensures that the win conditions for all Mini-Games are clear and consistent, making it easier to reward players fairly. Unlike a simple pass/fail system, the medal system motivates players to aim higher. The better you perform, the higher the medal you earn—bronze, silver, or gold - leading to bigger and better rewards!
+
+We conducted thorough [user testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-User-Testing-and-Game-Balancing) to ensure that our medal system and scoring criteria are fair and balanced, rather than based on random guesses. This approach allows us to create a system that reflects real player experiences and ensures that all users have a fair and accurate way to measure their performance. The result is a scoring system that provides consistency and fairness, giving every player an equal chance to succeed and earn rewards.
 
 user testing wiki link
 
