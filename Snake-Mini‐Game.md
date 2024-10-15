@@ -132,5 +132,7 @@ The `EndSnakeScreen` class in the game handles the end-of-game state for the Sna
 
 <img width="793" alt="Screenshot 2024-10-16 at 12 39 19 AM" src="https://github.com/user-attachments/assets/16e03016-fa1c-4f77-85d5-9e4808f2be69">
 
+<img width="1308" alt="Screenshot 2024-10-16 at 12 42 24 AM" src="https://github.com/user-attachments/assets/308c980f-36f6-4a0a-91a5-952c3fc7a198">
+
 ### Testing Plans
 For a comprehensive overview of the testing approach, including details on the classes that have been tested as well as those that remain to be tested, please refer to the [Snake Testing Plan Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plans)
