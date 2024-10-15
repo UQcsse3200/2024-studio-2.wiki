@@ -1,5 +1,3 @@
-# PlayerInventoryDisplay
-
 ### Package: `com.csse3200.game.components.inventory`
 
 ---
