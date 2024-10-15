@@ -11,14 +11,50 @@ link to the medal scoting wiki
 user testing wiki link
 
 # Snake
-talk about snake, storyline hungry eat the apples etc
-intro into the game how to play 
-link to more detailed wiki 
-snake speeds up and general basic game mechanic stuff
+## Storyline:
+
+In the snake mini game, the player will take control of a hungry snake that must navigate the game grid in search of apples. The goal is simple: eat as many apples as possible to grow your snake and increase your score. But beware, as the snake grows longer, the game becomes more challenging, and the snake's speed increases, making it harder to avoid collisions.
+
+## How to Play:
+- Use the arrow keys (or assigned controls WSAD) to move the snake in four directions: up, down, left, or right.
+- Your goal is to eat apples, which appear randomly on the grid. Each apple consumed adds one point to your score and makes the snake grow longer.
+- As you progress, the snake will move faster, increasing the difficulty.
+- Avoid running into the edges of the grid or the snake’s own body, as this will result in game over. There are no levels or stages—just pure survival for as long as you can last!
+
+For more detailed information about the snake mini game check out the [Snake Game Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game). It includes everything from controls to scoring, boundary detection, and more!
 
 # Birdie Dash
 
-# Maze Game
+## Storyline:
+
+In Birdie Dash, you control a bird that's being chased by a mischievous magpie obsessed with shiny things. To keep the magpie happy and stay ahead, you need to collect as many coins as possible while soaring through the sky. The farther you fly, the faster the game becomes, making it even more challenging to stay in control!
+
+But your flight won’t be easy—pipes will appear in your path as obstacles. If you hit one, the bird will be delayed, putting you at risk of falling behind and running into dangerous spikes! Keep flying, avoid obstacles, and collect those shiny coins to stay ahead!
+
+## How to Play:
+- Use the space bar to make the bird flap and fly higher.
+- Collect coins as you fly to increase your score. The more coins you collect, the higher your score and the more satisfied the magpie becomes.
+- As the bird flies further, its speed increases, making it harder to dodge obstacles.
+- Pipes serve as obstacles you must avoid. If you hit them, the bird doesn't die immediately but gets delayed, increasing the chance of getting hit by the spikes.
+- Watch out for the spikes! Hitting them will end the game.
+
+For more detailed information about the bird mini game check out the [Birdie Dash Game Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame). It includes everything from controls to scoring, avoiding obstacles, and more!
+
+# Under Water Maze Game
+
+## Storyline
+
+This is an exciting underwater mini-game where you take on the role of a lost fish, navigating through a dark and mysterious maze in search of scattered fish eggs. After a powerful tide swept away the precious eggs, it’s up to you to recover as many as possible while avoiding dangerous sea creatures hiding in the depths. 
+
+As the fish, your goal is to safely find the lost fish eggs hidden throughout the maze and make your way back home. The more eggs you collect, the higher your score and the better your medal will be, with each egg bringing you closer to achieving a gold, silver or gold. 
+But beware—this underwater world is full of threats, and you’ll need to carefully navigate around obstacles and enemies to complete your mission!
+
+**How to Play:**
+- Control the lost fish as you move through the maze, searching for hidden fish eggs.
+- Avoid sea creatures and dangerous obstacles along the way, as they can slow you down or stop you from finding the eggs.
+- The number of fish eggs you collect determines the medal and score you earn at the end of the game.
+
+For more detailed information about the Underwater maze mini game check out the [UnderWater Maze Mini Game Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game). It includes everything everything you need to maximize your score and earn the best medals possible.
 
 # Minigames Menu
 game should be played from the main game for rewards, however, we also have a menu if you just want to play the minigame by themselves
