@@ -83,7 +83,7 @@ The [GridCell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell) class
 
 The [SnakeGrid](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid) class is a designed specifically for the Snake mini-game. This extends the general `Grid` class and provides additional functionality such as checking for collisions and having grid positions for rendering.
 
-Refer to the Renderers Wiki for a more detailed explanation of how each of the apple, snake, grid and SnakeGame renderers works. Here's the link: [Renderers Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)
+The Snake Game uses the [MiniGame Renderer](https://github.com/UQcsse3200/2024-studio-2/wiki/MinigameRenderer). Refer to the Renderers Wiki for a more detailed explanation of how each of the apple, snake, grid and SnakeGame renderers works. Here's the link: [Renderers Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)
 
 ### Current Game Screenshot
 
