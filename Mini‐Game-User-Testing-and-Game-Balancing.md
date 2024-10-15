@@ -61,7 +61,6 @@ For each game:
   * All participants said that they enjoyed playing all of the games
 
 # Discussion of Results
-This section discusses general results and code improvements. 
 
 ## Positives
 We will start out by listing some positives. All participants said the games were fun to play and easy to understand after 3 trials. Each participant generally improved theur game scores over each trial suggesting that the games are easy to learn. Each mini-game trial did not exceed 3 minutes which is an adequate time for a mini-game (not too long that the player is bored and not too short that there is not more to do). All participants easily navigated the system and were able to find out how to play each of the mini-games through the mini-games menu easily. 
