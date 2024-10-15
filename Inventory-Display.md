@@ -28,10 +28,10 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 - `int numRows`: The number of rows in the inventory display.
 - `int hotBarCapacity`: Maximum number of items that can be displayed in the hotbar.
 
-
+ 
 ### Constructor
 
-`InventoryDisplay(Inventory inventory, int numCols, int hotBarCapacity, boolean displayHotBar)`
+# `InventoryDisplay(Inventory inventory, int numCols, int hotBarCapacity, boolean displayHotBar)`
 
 - **Parameters**:
   - `inventory`: The inventory to display.
