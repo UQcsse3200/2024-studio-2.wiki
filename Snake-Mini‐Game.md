@@ -16,9 +16,13 @@ The `Direction` enum is an essential component for the Snake mini-game which def
 - Each apple consumed adds one point to the score.
 - The current score is displayed on the game screen.
 
-In this example, the snake character consumed 5 apples, resulting in a score of 5
+In this example, the snake character consumed 8 apples, resulting in a score of 8
 
-<img width="191" alt="Screenshot 2024-08-28 at 11 28 25 PM" src="https://github.com/user-attachments/assets/b7de04d2-1cab-4e4a-a175-067eeb33e406">
+<img width="230" alt="Screenshot 2024-10-15 at 11 40 20 AM" src="https://github.com/user-attachments/assets/9f74ecfe-511d-4c40-bc01-27b777819581">
+
+The High Score is now saved and carried over for the next gameplay session.
+
+<img width="241" alt="Screenshot 2024-10-15 at 11 55 31 AM" src="https://github.com/user-attachments/assets/7dcf0fdc-141c-48a5-94bc-6e0cc8434ee0">
 
 ## Game Elements
 
@@ -38,9 +42,15 @@ Snake after consuming some apples
 
 <img width="131" alt="Screenshot 2024-08-28 at 11 38 31 PM" src="https://github.com/user-attachments/assets/70c79c2e-ceb7-4242-a6bb-fafc7acd9fe2">
 
+The Snake UI has been enhanced to give it a more polished and appealing look. Refer to the Image below: 
+
+<img width="178" alt="Screenshot 2024-10-15 at 11 42 31 AM" src="https://github.com/user-attachments/assets/92f543bc-7e32-4727-a7b2-070dabf1ec8f">
+
 Refer to the Score and Medals Wiki for a more detailed explanation of how it works. Here's the link: [Medals and Scoring Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
 
 ### Apple Component
+
+<img width="54" alt="Screenshot 2024-10-15 at 11 43 09 AM" src="https://github.com/user-attachments/assets/f5073994-3a91-421d-94f7-2671f65b6a55">
 
 The snake mini-game has an `Apple` class which represents the food item that the snake consumes to increase it's size and grow longer. 
 This `Apple` class plays a crucial role in handling the spawning of the apple on the game grid, ensuring it appears in a random, unoccupied cell each time. The player's goal in this mini-game is to guide the snake character to this apple to score points and increase the snake's length.
@@ -51,6 +61,8 @@ The `Apple` class is responsible for:
 - Checking if the snake's head is in the same position as the apple (this will trigger the snake to consume the apple)
 
 ### Grid
+
+<img width="517" alt="Screenshot 2024-10-15 at 11 43 45 AM" src="https://github.com/user-attachments/assets/2ef78bd9-15e7-4ab1-965d-bf12d010d638">
 
 The `Grid` class in the Snake mini-game represents the game board where the snake moves and the apples spawn. The grid is composed of individual cells, each of which can either be occupied or unoccupied. This class provides the functionality to manage and interact with the grid, such as checking occupancy and setting cell states.
 The `Grid` class is responsible for creating and managing a two-dimensional grid. It tracks the occupancy status of each cell, ensuring that the game's logic (snake movement and apple spawning).
@@ -65,40 +77,27 @@ The `SnakeGrid` class is a designed specifically for the Snake mini-game. This e
 
 Refer to the Renderers Wiki for a more detailed explanation of how each of the apple, snake, grid and SnakeGame renderers works. Here's the link: [Renderers Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)
 
-## Visuals
+### Current Game Screenshot
 
-The `SnakeScreen` class in the Snake mini-game manages the transitions between various game states, such as restarting the game or exiting to the menu. The `SnakeScreen` ensures that the Snake mini-game is presented to the player, providing them a smooth and engaging gameplay experience. Look at the images for references:
+<img width="1019" alt="Screenshot 2024-10-15 at 11 52 45 AM" src="https://github.com/user-attachments/assets/d269d141-ad34-41ec-b6fd-824d94c59d65">
 
-![Screenshot 2024-08-28 at 11 02 56 PM](https://github.com/user-attachments/assets/9194a8d1-973f-4b92-9279-74c73112bfe3)
+### End Screen
 
 The `EndSnakeScreen` class in the game handles the end-of-game state for the Snake mini-game. It displays the player's final score, awards a medal based on the score, and provides options to restart the game or return to the mini-game menu.
 
-![Screenshot 2024-08-28 at 11 03 33 PM](https://github.com/user-attachments/assets/add70b48-c481-40ad-8f37-2d3798b40b76)
+- Fail: If the score is less than 15, the player has failed the snake mini-game.
 
-### Current Game Screenshot
+<img width="1022" alt="Screenshot 2024-10-15 at 11 50 53 AM" src="https://github.com/user-attachments/assets/9bafcc30-6419-4838-a1e6-9200b378b51d">
 
-![Screenshot 2024-08-28 at 11 03 27 PM](https://github.com/user-attachments/assets/5c852d8d-714c-447b-8551-d2a1b0ed3778)
+- Bronze: For scores of 15 or greater but less than 35, the bronze medal will be achieved.
 
-### End Screen Color Changes Based on Medal
-The color of the end screen changes depending on the medal earned based on the final score:
+<img width="1276" alt="Screenshot 2024-10-15 at 11 58 11 AM" src="https://github.com/user-attachments/assets/d64405ad-955c-4ebd-be39-d54aa79445c9">
 
-- Fail: If the score is less than 5, the end screen colour will be green, indicating a fail.
+- Silver: For scores of 35 or greater but less than 45, the silver medal will be achieved.
 
-![Screenshot 2024-08-29 at 1 01 36 AM](https://github.com/user-attachments/assets/f4a3bc43-f995-4a36-9448-49df871da3b9)
+<img width="1280" alt="Screenshot 2024-10-15 at 12 11 52 PM" src="https://github.com/user-attachments/assets/d19a7c78-685f-498f-a455-30c0b1eeaf1d">
 
-- Bronze: For scores of 5 or greater but less than 15, the end screen will turn bronze.
-
-![Screenshot 2024-08-29 at 1 01 59 AM](https://github.com/user-attachments/assets/cdfeddab-5cbe-493c-8385-ab71298869ad)
-
-- Silver: If the score is 15 or greater but less than 30, the end screen will be silver.
-
-![Screenshot 2024-08-29 at 1 01 14 AM](https://github.com/user-attachments/assets/694e9044-2e43-43ac-b65c-eace70313bd9)
-
-- Gold: For scores of 30 or above, the end screen colour will be gold.
-
-![Screenshot 2024-08-29 at 1 04 38 AM](https://github.com/user-attachments/assets/c2e72677-6089-47b0-8a24-6d5e14bf4d9a)
-
-This colour-coding helps players visually identify their performance level at the end of the game.
+- Gold: For scores of 45 or greater, the gold medal will be achieved.
 
 ## Game Flow
 
