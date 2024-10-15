@@ -36,6 +36,16 @@ Each entity has unique characteristics like whether they provide general game hi
 
 </div>
 
+As the player defeats enemies, more friendly NPC's are at one's disposal as in the [Enemy Conversion to Friendly Upon Defeat](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Converting-to-Friendly-Upon-Defeat). An example of this is: 
+
+<div align="center">
+
+| Enemy NPC | Friendly NPC | Documentation Link |
+|-----------|--------------|--------------------|
+| <img src="https://github.com/user-attachments/assets/7e9a59ef-2956-4eec-a68b-ff9f06573e3f" width="100"> | <img src="https://github.com/user-attachments/assets/e5ddd4f4-09eb-469e-aae9-b415f08f172b" width="100"> | [Monkey Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-Monkey) |
+
+</div>
+
 ### Pixel-Art Design ### 
 The NPCs are designed with a pixel-art aesthetic that matches the game's visual style, making them visually cohesive with the rest of the world.
 
