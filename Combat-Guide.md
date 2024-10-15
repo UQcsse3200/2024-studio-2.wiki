@@ -21,9 +21,6 @@ On screen, three statistics bars to the left display the players experience prog
 </div>
 
 
-
-
-
 ### Experience Gain
 Combat is the only way to gain experience in the game, with the defeat of each enemy increasing the players total experience count until they level up. Each level up will give a stat bonus increase to the player which help throughout the game as the enemies and bosses become progressively stronger and more difficult to defeat.
 
@@ -42,6 +39,26 @@ As mentioned, the player can choose to do one of four moves during each turn in 
 | Items   | Items will allow you to use certain items picked up in the main game world in combat, to improve some of your stats and hopefully help you turn the tide of a battle. |
 
 </div>
+
+
+### Move Animations ###
+For each of the moves a player and enemy can make, come different animations to enhance the user experience of a player in combat. Each move has a unique animation that is made to match the overall aesthetic of the game, as described and seen below:
+
+<div align="center">
+
+| Move       | Animation Image                    | Description                                                                                 |
+|------------|------------------------------------|---------------------------------------------------------------------------------------------|
+| Attack     |                                    | The attack animation is a rock being thrown, as rocks can be seen anywhere in the world and can be easily utilised by animals to fight each other. |
+| Sleep      |                                    | The Z's animation is used as it is universal when related to sleep, and matches the brighter aesthetic of the game, calming down the potentially dark nature of combat. |
+| Guard      |                                    | The shield animation is used for guarding as a shield is usually what is associated when protecting one's self. |
+
+</div>
+
+### Player and Enemy Sprites Animations ###
+Players and enemies (for the most part) are not stagnant and still in combat, rather having sprites that make them more entertaining to watch whilst combat moves are and are not occuring. There is a multitude of enemy and player sprites and movements that can be located in [Friendly NPCs](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs), [Enemy NPCs](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC's) and each of the boss pages linked at the bottom of the [Home Page](https://github.com/UQcsse3200/2024-studio-2/wiki).
+
+### Move Audio ###
+For each of the moves as well as different combinations of moves. different sounds will be made. For example, the attack animation is a rock throw, and the guard animation is a shield. Hence in combat if one player attacks, and the enemy guards, the audio that will be played is that of rock hitting metal. Having audio like this improves the overall quality of the game, adding another sensory experience whilst playing the game.
 
 
 ### Hunger in Combat ###
@@ -69,6 +86,19 @@ Once an enemy NPC has been beat by the player, it is transformed into a friendly
 
 ### Loss in Combat ###
 In this game, there are multiple different consequences when losing all of your health, with some of them more severe than others. Be prepared and very careful when you fight against a boss as if you lose, you will have to restart the game from the beginning as your save file will be **_deleted_**. If you lose against a regular enemy NPC, the consequences are less severe, with you losing your inventory and experience progress to the next level, respawning on the main map with 50% health and hunger so that you have a chance to start again and become stronger.
+
+### Environment Inspired Combat Backdrop ### 
+In the game, there are three different kingdoms animals can come from, the land, sea and sky kingdoms. To match this overall game design, depending on the enemy that players encounter, the background of the combat screen will change. This is dependent on if the enemy is a land, sea or sky creature. Below are images of the different backgrounds:
+
+<div align="center">
+
+| Kingdom Type | Image                |
+|--------------|----------------------|
+| Land         |                      |
+| Sea          |                      |
+| Sky          |                      |
+
+</div>
 
 ### Dialogue Box
 After each turn in combat, dialogue boxes are displayed on screen illustrating the moves done by both the player and enemy, and the relevant stat changes associated with this. In combat against the boss, dialogue boxes will also describe the consequences of being under a status effect. Using these improves the user experience of players as it makes them more informed about what has happened and what could happen in combat depending on the moves they select. This improves the overall strategic aspect of combat. For more information about how the Dialogue Box works, refer to this link: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
