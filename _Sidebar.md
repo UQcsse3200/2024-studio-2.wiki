@@ -71,7 +71,7 @@
 [Settings](Settings)
 
 <details>
-  <summary>Mini-Games</summary>
+  <summary>[Mini-Games](Mini%E2%80%90Games)</summary>
 
   * [Snake](Snake-Mini‐Game)
   * [Birdie Dash](BirdieDash-MiniGame)
