@@ -85,7 +85,12 @@ In the maze game, we have added particle effects for when the player takes damag
 From user testing results we have decided to update the medal thresholds as follows:
 
 
-![image](https://github.com/user-attachments/assets/cd6fc867-226e-4d94-b761-e1fd297969d9)
+![image](https://github.com/user-attachments/assets/66d5eda6-130e-4e4e-90fd-7be424f3bef0)
 
 
 We believe these thresholds make the aquirement of a bronze medal very achieveable (but not just a given) but also leaves the gold medal quite a challenge for players who want those better in game rewards. At least one participate was able to get a bronze medal for each game as per the new medal thresholds. Accounting for a small learning curve, (the participants have only played the game 3 times), we believe that the new gold medal threshold is difficult but achieveable. 
+
+# Evaluation and Future Testing
+This usetr testing effectlively helped us identify some potential issues and usability flaws in our system which we have fixed. We were able to identify how users interact with our system and adjust our controls and game mechanics accordingly. 
+
+Ideally we would like to have some more user testing to effectively evaluate if the pop ups can help both understand the game and anticipate the game starting. Furthermore, more trials for user testing may be helpful to evaluate the achievability of a gold medal with the new threshold as none of the participants from these trials were able to get a gold medal. 
