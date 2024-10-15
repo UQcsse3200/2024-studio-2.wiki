@@ -27,9 +27,15 @@ The goal is to collect as many fish eggs as possible while avoiding enemies such
 
 3. **Fish-Egg Collection:**
    - The fish eggs are scattered throughout the maze. Collecting them is the main task of the game.
-   - Each egg has a hitbox, which allows the player to pick it up when they come into contact with it.
+   - Each egg has a hit box, which allows the player to pick it up when they come into contact with it.
 
-Fish Eggs: 
+### Fish 
+
+The fish and it's particle effects are shown in the image below: 
+
+<img width="188" alt="Screenshot 2024-10-15 at 1 58 00 PM" src="https://github.com/user-attachments/assets/cdbfca94-c66a-447b-bf64-d37e8e98be17">
+
+### Fish Eggs: 
 
 <img width="325" alt="Screenshot 2024-09-29 at 9 59 57 PM" src="https://github.com/user-attachments/assets/be82545c-9a71-4f17-91fb-34b960c0c183">
 
@@ -71,7 +77,24 @@ The electricity from the Eel:
    - The green jellyfish continually patrol between two points and are faster.
 The jellyfish add another layer of difficulty for the player.
 
-Enemies (Angler Fish, Electric Eel and the Jelly Fish):
+<img width="175" alt="Screenshot 2024-10-15 at 1 49 29 PM" src="https://github.com/user-attachments/assets/8a0147a2-74c2-4328-a602-3b68ba71a7cf">
+
+4. **Octopus:**
+   - The octopus will be harmful, affecting the fish. 
+
+<img width="256" alt="Screenshot 2024-10-15 at 1 46 53 PM" src="https://github.com/user-attachments/assets/5bde86c1-9d80-4ecc-916b-dcd0e8368cf8">
+
+   - When the fish collides with the octopus, it will release a splash of ink on the screen.
+
+<img width="981" alt="Screenshot 2024-10-15 at 1 48 12 PM" src="https://github.com/user-attachments/assets/7b480e1c-93a5-492e-bc91-5015cfcfc8ca">
+
+** Friendly Turtle **: 
+   - The turtle will be a friendly creature, not an enemy. 
+   - It won’t harm the fish, but instead, it will carry fish eggs on its back.
+
+<img width="162" alt="Screenshot 2024-10-15 at 1 47 34 PM" src="https://github.com/user-attachments/assets/bc730661-fc64-4cf1-bfe0-f30b06e58177">
+
+Enemies (Angler Fish, Electric Eel, Jelly Fish and the Octopus):
 
 <img width="642" alt="Screenshot 2024-09-29 at 10 00 04 PM" src="https://github.com/user-attachments/assets/df76195b-e4e6-4ce3-903d-ac20525826c3">
 
@@ -82,6 +105,7 @@ Enemies (Angler Fish, Electric Eel and the Jelly Fish):
   - Angler fish: 20 damage.
   - Jellyfish: 10 damage.
   - Electric Eel: 5 damage.
+  - Octopus: 15 damage
 - If the fish's health reaches zero, the game ends, and the player is taken to the end-game screen.
 
 <img width="348" alt="Screenshot 2024-09-29 at 10 27 11 PM" src="https://github.com/user-attachments/assets/43da79da-888e-436b-bcfb-df8335128d7b">
@@ -102,6 +126,10 @@ In MazeUnderwater, the scoring and medal system is based on the number of fish e
 - A score is calculated based on the number of eggs collected.
 - A scoreboard displays the player’s performance and awards a medal based on the number of eggs collected.
 
+The High Score is now saved and carried over for the next gameplay session.
+
+<img width="210" alt="Screenshot 2024-10-15 at 1 50 20 PM" src="https://github.com/user-attachments/assets/ddbf41b6-8258-456e-b965-983d064ed72a">
+
 Medal Criteria:
 
 Bronze Medal: Collect 8 fish eggs.
@@ -112,23 +140,23 @@ Gold Medal: Collect 16 or more fish eggs.
 
 ### End Game Screen and the change of Screen Colour:
 
-After the fish successfully exits the maze, the game will display an end-game screen showing the player’s score, collected medals, and the two options to retry or exit to the Main game screen, also the game's screen colour will change to reflect the player's performance:
+After the fish successfully exits the maze, the game will display an end-game screen showing the player’s score, collected medals, and the two options to retry or exit to the Main game screen, also the game's medals will change to reflect the player's performance:
 
-Green Screen: If the player collects fewer than 8 fish eggs (no medal earned).
+Screen without medals: If the player collects fewer than 8 fish eggs (no medal earned).
 
-<img width="1272" alt="Screenshot 2024-10-01 at 2 32 04 PM" src="https://github.com/user-attachments/assets/c1e037cf-661e-4951-9348-b845285f0d07">
+<img width="1279" alt="Screenshot 2024-10-15 at 1 54 59 PM" src="https://github.com/user-attachments/assets/d2216062-2a3a-47aa-8a66-a6be0e114ae4">
 
 Bronze Screen: If the player collects 8 or more but fewer than 12 fish eggs, corresponding to a Bronze Medal.
 
-<img width="1283" alt="Screenshot 2024-10-01 at 2 37 24 PM" src="https://github.com/user-attachments/assets/d2916626-cb00-4d4c-9e9c-79a1c05da684">
+<img width="1280" alt="Screenshot 2024-10-15 at 1 53 00 PM" src="https://github.com/user-attachments/assets/3f0318c5-4a68-4e62-b6cd-89ff99f98191">
 
 Silver Screen: If the player collects 12 or more fish eggs, corresponding to a Silver Medal.
 
-<img width="1281" alt="Screenshot 2024-10-01 at 3 05 24 PM" src="https://github.com/user-attachments/assets/51bb9d89-37be-4291-8bde-8e709fd744c2">
+<img width="1281" alt="Screenshot 2024-10-15 at 1 53 47 PM" src="https://github.com/user-attachments/assets/b58015cd-06a9-49be-934a-7128797e6fd9">
 
 Gold Screen: If the player collects 16 or more fish eggs, corresponding to a Gold Medal.
 
-<img width="1275" alt="Screenshot 2024-10-01 at 3 04 04 PM" src="https://github.com/user-attachments/assets/b09995ce-da22-4915-90d9-a4165584006f">
+<img width="1282" alt="Screenshot 2024-10-15 at 1 54 20 PM" src="https://github.com/user-attachments/assets/39a67a95-3673-4d7a-bed4-ef0790317a45">
 
 ### Lighting Design Decisions
 - A limited sight radius was chosen as it fit the theme of a dark underwater labyrinth while also leading to more tense gameplay.
@@ -171,8 +199,8 @@ To fine-tune the rate of difficulty increase, user-testing was conducted to get 
 
 ![PHOTO-2024-10-02-02-31-21](https://github.com/user-attachments/assets/998bfc1d-0699-4c00-b142-2de385b1500e)
 
-
-
-
 ### Sequence Diagram 
 <img width="1341" alt="Screenshot 2024-09-30 at 12 36 06 PM" src="https://github.com/user-attachments/assets/01a3a9bc-6a4a-485b-8ec4-f7757cf5a927">
+
+### Testing Plans
+For a comprehensive overview of the testing approach, including details on the classes that have been tested as well as those that remain to be tested, please refer to the [UnderWater Maze Testing Plan Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-for-MazeUnderwater-Mini%E2%80%90Game)
