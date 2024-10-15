@@ -10,6 +10,12 @@ The `BirdieDash` mini-game features simple yet challenging controls:
 - **Spacebar / Tap Screen**: Flap the bird to ascend.
 - **Gravity**: The bird falls automatically, requiring precise timing to stay airborne and navigate through obstacles.
 
+### Birdie Dash Pop-Ups ###
+
+Before the Birdie Dash game begins, a pop-up screen will appear with all the essential instructions. It will guide players on how to control the bird, explaining the key movements, actions, and how to navigate through obstacles. The pop-up will introduce the main character, the bird, along with any other key elements or objects the player will encounter. It will also clearly state the objective of the game, such as how to earn points by flying as far as possible and dodging obstacles, as well as how to win. Additionally, how to pause/ restart or exit the game. 
+
+<img width="702" alt="Screenshot 2024-10-15 at 7 58 21 PM" src="https://github.com/user-attachments/assets/8cd17261-8930-46ac-abaf-58e7b3f10db5">
+
 ### Scoring
 
 - **Pipes** and **Spikes**: Colliding with the pipes and spikes results in a game over.
