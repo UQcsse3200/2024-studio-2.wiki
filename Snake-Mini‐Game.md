@@ -97,6 +97,8 @@ The `EndSnakeScreen` class in the game handles the end-of-game state for the Sna
 
 - Gold: For scores of 45 or greater, the gold medal will be achieved.
 
+<img width="1273" alt="Screenshot 2024-10-15 at 1 20 49 PM" src="https://github.com/user-attachments/assets/666523d7-0071-4bb5-9225-53163d8a4069">
+
 ## Game Flow
 
 1. **Initialisation**: The game starts with a snake and a single apple randomly placed on the grid.
