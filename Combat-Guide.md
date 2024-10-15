@@ -34,10 +34,10 @@ When a player is in combat with Boss NPCs, they should be aware that Bosses have
 
 | Status Effect    | Image                                                                                               | Description                                                                                                 |
 |------------------|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
-| Bleeding         | <img src="https://github.com/user-attachments/assets/7c57692d-c799-4fa9-aec4-60561c68d726" width="50"> | For three turns, you lose health and stamina each turn, as well as your guard move not being as effective    |
-| Shocked          | <img src="https://github.com/user-attachments/assets/ebae0a3c-6c44-4cda-a246-690fb025e101" width="50"> | For three turns, you lose health and your attacks are weaker                                                 |
-| Poisoned         | <img src="https://github.com/user-attachments/assets/0c8bbfa5-7d14-4da2-ab95-d3f7c898b92f" width="50"> | For two turns, you lose stamina and sleeping only heals stamina, not health                                  |
-| Confused         | <img src="https://github.com/user-attachments/assets/7d53fd0d-799d-48fe-980f-5ec2da828976" width="50"> | For one turn, no matter what move button you click, the player's move is randomized                          |
+| Bleeding         | <img src="https://github.com/user-attachments/assets/7c57692d-c799-4fa9-aec4-60561c68d726"> | For three turns, you lose health and stamina each turn, as well as your guard move not being as effective    |
+| Shocked          | <img src="https://github.com/user-attachments/assets/ebae0a3c-6c44-4cda-a246-690fb025e101"> | For three turns, you lose health and your attacks are weaker                                                 |
+| Poisoned         | <img src="https://github.com/user-attachments/assets/0c8bbfa5-7d14-4da2-ab95-d3f7c898b92f"> | For two turns, you lose stamina and sleeping only heals stamina, not health                                  |
+| Confused         | <img src="https://github.com/user-attachments/assets/7d53fd0d-799d-48fe-980f-5ec2da828976"> | For one turn, no matter what move button you click, the player's move is randomized                          |
 
 </div>
 
