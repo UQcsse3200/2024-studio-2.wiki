@@ -4,6 +4,14 @@ The `MiniGameMenuScreen` class provides players with a menu to select among vari
 
 ![Mini-Game Menu Screen](https://github.com/user-attachments/assets/e48a34ca-7dd8-4878-ad71-4c5a8a113d14)
 
+More information about specific mini-games are below.
+
+[Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
+
+[BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
+
+[UnderWater Maze Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game)
+
 ## Class Definition
 
 ```java
