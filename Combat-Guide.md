@@ -27,6 +27,7 @@ On screen, three statistics bars to the left display the players experience prog
 ### Experience Gain
 Combat is the only way to gain experience in the game, with the defeat of each enemy increasing the players total experience count until they level up. Each level up will give a stat bonus increase to the player which help throughout the game as the enemies and bosses become progressively stronger and more difficult to defeat.
 
+
 ### Different Moves in Combat
 As mentioned, the player can choose to do one of four moves during each turn in combat. Once the player selects a move, the enemy will also complete either an attack, guard, sleep or special move (only if they are a Boss NPC). More specific details regarding the exact calculations for stat changes can be found in [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System). The moves are described below:
 
@@ -42,8 +43,10 @@ As mentioned, the player can choose to do one of four moves during each turn in 
 
 </div>
 
+
 ### Hunger in Combat ###
 Similar to the main game world where you can free-roam, hunger is also important in combat. Every move other than items and sleeping use hunger. The less hunger you have the weaker both your attacks and guards become. Hence you must strategize when to sleep in order to balance your stamina as well as the potential risk of being dealt big damage.
+
 
 ### Status Effects in Boss Fights
 When a player is in combat with Boss NPCs, they should be aware that Bosses have a special type of move that can inflict status effects on users. This special move does not inflict damage directly, but instead applies one of the four status effects (depending on the boss):  
@@ -63,14 +66,17 @@ When a player is in combat with Boss NPCs, they should be aware that Bosses have
 ### Entity Conversion (Enemy NPC to Friendly NPC) (From Team 4 Wiki Pages)
 Once an enemy NPC has been beat by the player, it is transformed into a friendly NPC which will accompany the player throughout the game, helping them with combat and game progression. This means that extra FNPCs will be added throughout gameplay. Details on the enemy conversion can be found here: [Enemy Conversion to Friendly Upon Defeat](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Converting-to-Friendly-Upon-Defeat)
 
+
 ### Loss in Combat ###
 In this game, there are multiple different consequences when losing all of your health, with some of them more severe than others. Be prepared and very careful when you fight against a boss as if you lose, you will have to restart the game from the beginning as your save file will be **_deleted_**. If you lose against a regular enemy NPC, the consequences are less severe, with you losing your inventory and experience progress to the next level, respawning on the main map with 50% health and hunger so that you have a chance to start again and become stronger.
 
 ### Dialogue Box
 After each turn in combat, dialogue boxes are displayed on screen illustrating the moves done by both the player and enemy, and the relevant stat changes associated with this. In combat against the boss, dialogue boxes will also describe the consequences of being under a status effect. Using these improves the user experience of players as it makes them more informed about what has happened and what could happen in combat depending on the moves they select. This improves the overall strategic aspect of combat. For more information about how the Dialogue Box works, refer to this link: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
 
+
 ### Pixel-Art Design ### 
 The statistic bars, status effect bars and animations are designed with a brighter pixel-art aesthetic that matches the game's visual style, making them visually cohesive with the overall game.
+
 
 ## Programming Guide
 For specifics about how to develop and use combat and its components in game see [Combat Programming Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Programming-Guide)
