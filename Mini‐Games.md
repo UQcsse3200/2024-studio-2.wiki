@@ -1,5 +1,4 @@
 # Mini-Games
-### Mini-Games Overview
 
 Our mini-games are designed to enhance your gaming experience by providing fun and engaging quests that contribute to your journey in the main game. By completing these mini-games, you can unlock boss battles, earn loot boxes, and gather valuable rewards that will aid you in your adventure.
 
