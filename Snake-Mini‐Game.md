@@ -60,7 +60,7 @@ Refer to the Score and Medals Wiki for a more detailed explanation of how it wor
 
 <img width="54" alt="Screenshot 2024-10-15 at 11 43 09 AM" src="https://github.com/user-attachments/assets/f5073994-3a91-421d-94f7-2671f65b6a55">
 
-The snake mini-game has an `Apple` class which represents the food item that the snake consumes to increase it's size and grow longer. 
+The snake mini-game has an [Apple](https://github.com/UQcsse3200/2024-studio-2/wiki/Apple-Component-(Snakes's-Food)) class which represents the food item that the snake consumes to increase it's size and grow longer. 
 This `Apple` class plays a crucial role in handling the spawning of the apple on the game grid, ensuring it appears in a random, unoccupied cell each time. The player's goal in this mini-game is to guide the snake character to this apple to score points and increase the snake's length.
 
 The `Apple` class is responsible for:
