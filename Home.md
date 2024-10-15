@@ -21,7 +21,7 @@ Welcome to the 2024-studio-2 wiki!
     * [Potions Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Potions-Guide)
   * [Inventory and hotbar](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-and-Hotbar)
     * [Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Inventory-Display)
-    * [Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Player-Inventory-Display)
+    * [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Player-Inventory-Display)
   * [Items](https://github.com/UQcsse3200/2024-studio-2/wiki/Items)
     * [TimedUsedItems](https://github.com/UQcsse3200/2024-studio-2/wiki/TimedUsedItems)
     * [Food](Food)
