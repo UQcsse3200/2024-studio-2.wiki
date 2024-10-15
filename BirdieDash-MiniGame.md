@@ -92,6 +92,8 @@ The `BirdieDashScreen` class manages the game's various states, including starti
 Image of the BirdieDash Screen.
 <img width="1033" alt="Screenshot 2024-10-15 at 12 53 00 PM" src="https://github.com/user-attachments/assets/76abbe62-f503-4346-adaf-ddd1062331aa">
 
+The Birdie-Dash Game uses the [MiniGame Renderer](https://github.com/UQcsse3200/2024-studio-2/wiki/MinigameRenderer).
+
 ### End Screen
 
 The `EndBirdieDashScreen` class displays the player's final score, saves the high scores and awards medals based on performance, and offers options to restart or return to the mini-game menu.
