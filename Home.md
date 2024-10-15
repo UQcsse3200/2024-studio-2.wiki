@@ -121,13 +121,9 @@ Welcome to the 2024-studio-2 wiki!
     * [Quick-Time Events](https://github.com/UQcsse3200/2024-studio-2/wiki/Quick%E2%80%90Time-Events)
 
 * ## [Mini-Games](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Games)
-  * [Mini-Game Menu Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGame-Menu-Screen)
-  * [Scoring and Medals](https://github.com/UQcsse3200/2024-studio-2/wiki/Scoring-and-Medals)
-  * [Mini-game Integration](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-Integration)
   * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
   * [UnderWater Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game)
   * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
-  * [Mini-Game User Testing and Game Balancing](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Game-User-Testing-and-Game-Balancing)
 
 * ## Final Boss
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
