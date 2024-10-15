@@ -135,3 +135,6 @@ UML Diagram for the main Classes (Bird, Coin, Pipe and Spike)
 UML Diagram for Rendering (Background, Bird, Coin, Pipe and Spike)
 
 <img width="1476" alt="Screenshot 2024-09-10 at 9 00 25 PM" src="https://github.com/user-attachments/assets/8e8d453d-7189-4742-87ef-db3355892424">
+
+### Testing Plans
+For a comprehensive overview of the testing approach, including details on the classes that have been tested as well as those that remain to be tested, please refer to the [Birdie-Dash Testing Plan Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-%E2%80%90-BirdieDash-Mini-Game)
