@@ -159,11 +159,3 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
 #### `void useItem(AbstractItem item, int index)`
 
 - **Description**: Subclasses implement this method to define how an item is used when clicked.
-
-
-## Example Usage
-
-```java
-InventoryDisplay inventoryDisplay = new PlayerInventoryDisplay(playerInventory, 5, 3, true);
-inventoryDisplay.toggleDisplay();
-inventoryDisplay.createSlot(0);
