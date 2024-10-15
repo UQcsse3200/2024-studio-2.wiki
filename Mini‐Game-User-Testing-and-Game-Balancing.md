@@ -1,21 +1,28 @@
 # Introduction
-We will be using Think Out Loud and Time-on-Task methods to evaluate both the usability of our system and more importantly establish a baseline for game balancing. 
-TODO 
-why user testing, benefits, medals and game balancing etc, what do the medals mean, what is the expectation for each meal etc
+We will be using Think Out Loud and Time-on-Task methods to evaluate both the usability of our system and more importantly, establish a baseline for game balancing. 
+
+User testing is important because it helps identify usability issues and improves overall user satisfaction. By testing with real people, we can see how people interact with the system and catch potential design errors and bugs. This process ultimately leads to a better, more efficient user experience.
+
+All three Mini-Games use a medal based system that correspond to in game rewards. A player must also get a bronze medal to make progress in the main game and unlock new quests to defeat the boss. As such, we need the bronze medal to be achievable, without being trivial. As Silver and Gold medals are only for extra benefit to the player in the main game, we have decided to make these much more challenging. 
+
 
 # Methodology
 We will trial 7 people to play each of our mini-games 3 times, all three trials will be used for a time-on-task analysis with the first trial also being used for a think out loud analysis.
 
-Think Out Loud is a user testing technique in which participants verbalise their thoughts (or 'think out loud'). This is a good method to highlight the usability of an interface and observe how a user interacts with it. Specifically, it highlights how users navigate the system and highlights potenital issues that users face when they first use a system. This is valuable to make the system more user friendly. 
+Think Out Loud is a user testing technique in which participants verbalise their thoughts (or 'think out loud'). This is a good method to highlight the usability of an interface and observe how a user interacts with it. Specifically, it highlights how users navigate the system and highlights potenital issues that users face when they first use a system. This is valuable to make the system more user friendly. We have decided to use think out loud along with general observation the first time a participant plays each of the Mini-Game's. 
 
-Time-on-Task measures how long it takes a user to complete a specific task. Usually this is meant to help evaluate the learnability of a system. It can be hard to establish a baseline for Time on Task which is why we have choosen to use it in conjunction with think out loud. In our case we will use it to measure the learnability of the mini-game as well as track their score improvement which we will use to help with game balancing. 
+Time-on-Task measures how long it takes a user to complete a specific task. Usually this is meant to help evaluate the learnability of a system. It can be hard to establish a baseline for Time on Task which is why we have choosen to use it in conjunction with think out loud. In our case we will use it to measure the learnability of the mini-game as well as track their score improvement which we will use to help with game balancing. We have decided to use a variation of time on task to time the duration of each mini-game played by the participant and record the score. As games generally has a small learning curve, we will ask the participants to play each game 3 times in total. 
 
-User Breakdown
-* None had played the games before
+We have also decided to ask a few questions to the participants just for some extra feedback. 
+
+### User Breakdown
+* None had played any of the mini-games before
 * age range of 20-21 years old
 * mix of genders (3 women and 4 men)
 
 ### Heirarchy Task Analysis
+Thisdiagram shows the ideal flow of each of the user test cases.
+
 ![HirachyTaskAnalysis](https://github.com/user-attachments/assets/a6c3b5c5-2b16-4f37-9f8c-3d3c1e414bec)
 
 We will read the following script to the user:
@@ -57,20 +64,15 @@ For each game:
 This section discusses general results and code improvements. 
 
 ## Positives
-- games were easy to understand, can see that generally everyones scores got better the more they played the game.
-- everyone enjoyed them
-- all of them took no longer than 3 minutes each to complete
+We will start out by listing some positives. All participants said the games were fun to play and easy to understand after 3 trials. Each participant generally improved theur game scores over each trial suggesting that the games are easy to learn. Each mini-game trial did not exceed 3 minutes which is an adequate time for a mini-game (not too long that the player is bored and not too short that there is not more to do). All participants easily navigated the system and were able to find out how to play each of the mini-games through the mini-games menu easily. 
 
 ## Potential Issues
+One of the biggest issues highlighted through user testing included the immediate start to a mini-game. When the participants would load the game, they did not expect it to start as fast as it did. This is especially evident with the first user test of birdie dash where all but 1 participant immediately died (all highlighted in purple in the table). This is most evident in Birdie Dash over the other games as in this game, the player dies faster than they would the other games wihtout any input. 
 
-The biggest issues that was highlighted through user testing included that the games started immediately and took the participants by surprise. This is especially highlighted with the first user test of birdie dash where all but 1 participant immediately died (all highlighted in purple in the table). This is most evident in Birdie Dash over the other games as in this game, the player dies faster than they would the other games. 
-
-### Birdie Dash
-Despite almost all participants saying it was easy to understand how to play birdie dash, there was some confusion through the think out loud results. Many participants were confused when they did not die touching the pipes and that their score only increased when they collected coins. This is due to similarity with a well known game flappy bird. In saying this, all the participants quickly learnt from their expierience and were easily able to adapt in future trials.
+Despite almost all participants saying it was easy to understand how to play birdie dash, there was some confusion through the think out loud results. Many participants were confused when they did not die touching the pipes and that their score only increased when they collected coins. This is due to similarity with a well known game flappy bird. In saying this, all the participants quickly learnt from their expierience and were easily able to adapt in future trials. Furthermore, one of the users first intinct to play the game was to use trackpad input which had not been implemented. 
 
 It was also highlighted by two of the participants that the button to enter birdie dash from the Minigames Menu said "flappy bird" which is incorrect/outdated.
 
-### Maze
 Issues related to the maze game highlighted through observation and think out loud methods included issues with key input and lack of attention to the players health. FOur participant intially tried to play the game with arrow keys which was consistent with birdie dash and snake, almost none of the participants payed any attention to the health of the player with one participant noting that being hit by the angler fish did not feel dramatic for losing 20 health. 
 
 # Code Improvments
@@ -79,7 +81,7 @@ Immediately after user testing, the 'flappy bird' button on the Minigame menu sc
 
 The biggest improvement we made to all the mini-games was the implementation of a pre game pop up, each pop up now outlines the rules and controls for each minigame reducing any confusion on how to play the game. Furthermore, this also gives the game a bit more of a buffer from loading in and the game actually starting which should give the participants a bit more anticipation before the game actually starts reducing the results seen in birdie dash trials. Furthermore, we have also added functionality with the left click to play birdie dash which may be more intuitive to some players. 
 
-In the maze game, we have added particle effects for when the player takes damage from an enemy fish. This makes it more dramatic when the players health decreases and acts as a small reminder for the player to pay attention to their health status. We have also added funcitonality for the arrow keys to play the game which may be more intuitive for some players. 
+In the maze game, we have added particle effects for when the player takes damage from an enemy fish. This makes it more dramatic when the players health decreases and acts as a small reminder for the player to pay attention to their health status. We have also added functionality for the arrow keys to play the game which may be more intuitive for some players. 
 
 From user testing results we have decided to update the medal thresholds as follows:
 
@@ -87,4 +89,4 @@ From user testing results we have decided to update the medal thresholds as foll
 ![image](https://github.com/user-attachments/assets/cd6fc867-226e-4d94-b761-e1fd297969d9)
 
 
-We believe these thresholds make the aquirement of a bronze medal very achieveable (but not a given) but also leaves the gold medal quite a challenge for players who want those better in game rewards.
+We believe these thresholds make the aquirement of a bronze medal very achieveable (but not just a given) but also leaves the gold medal quite a challenge for players who want those better in game rewards. At least one participate was able to get a bronze medal for each game as per the new medal thresholds. Accounting for a small learning curve, (the participants have only played the game 3 times), we believe that the new gold medal threshold is difficult but achieveable. 
