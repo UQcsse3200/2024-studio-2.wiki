@@ -34,7 +34,7 @@ The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/
 
 ## Methods
 
-### `updatePotions(ItemUsageContext context)`
+#### `updatePotions(ItemUsageContext context)`
 
 - **Description**: Updates the status of all active potions, applying their effects or removing them when necessary.
 - **Parameters**: 
@@ -44,7 +44,7 @@ The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/
   - Removes potions that are no longer active or are restricted to combat.
   - Ensures potion effects are updated every time the inventory display is regenerated.
 
-### `useItem(AbstractItem item, int index)`
+#### `useItem(AbstractItem item, int index)`
 
 - **Description**: Attempts to use an item and trigger its effects. If the item is a `TimedUseItem`, it is added to the list of active potions.
 - **Parameters**: 
@@ -53,7 +53,7 @@ The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/
   
 - **Notes**: This method is triggered whenever an item is used, and it ensures that the item's effects are applied and the necessary events are fired.
 
-### `enterSlot(AbstractItem item)`
+#### `enterSlot(AbstractItem item)`
 
 - **Description**: Displays the description or warning of an item when the user hovers over it.
 - **Parameters**: 
@@ -63,18 +63,18 @@ The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/
   - Handles special cases for specific items like `DefensePotion` and `AttackPotion` by displaying their warnings.
   - Uses the `DialogueBoxService` to update the item description overlay.
 
-### `exitSlot(AbstractItem item)`
+#### `exitSlot(AbstractItem item)`
 
 - **Description**: Hides the item description when the cursor leaves the inventory slot.
 - **Parameters**: 
   - `item`: The item that was being hovered over.
   
-### `regenerateDisplay()`
+#### `regenerateDisplay()`
 
 - **Description**: Regenerates the entire inventory display. Also updates the status of active potions.
 - **Notes**: This method is useful when a refresh of the UI is required (e.g., when new items are added to the inventory).
 
-### `tryUseItem(AbstractItem item, ItemUsageContext context, int index)`
+#### `tryUseItem(AbstractItem item, ItemUsageContext context, int index)`
 
 - **Description**: Attempts to use a combat-specific item. If the player is not in combat, the item usage is prevented.
 - **Parameters**: 
@@ -84,13 +84,10 @@ The [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/
 
 - **Notes**: If the item is flagged as a "combat-only" item, it will log a warning and prevent usage outside of combat.
 
----
-
-## Events
+# Events
 
 - **itemUsed**: Triggered whenever an item is used by the player.
 
----
 
 ## Example Usage
 
