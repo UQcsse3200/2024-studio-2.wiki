@@ -14,7 +14,7 @@ The `CombatScreen` class is the entry point for the combat functionality. When a
 
 ### [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
 The `CombatArea` class handles the loading of terrain and entities into the combat screen. It plays a critical role in setting the environment for combat. This section covers:
-- **How the terrain factory is invoked.**
+- **How the terrain factory is invoked and its uses.**
 - **How entities such as players and enemies are spawned on the terrain.**
 - **Its dependencies on other components like `CombatTerrainFactory`.**
 
@@ -84,7 +84,7 @@ This section explains the logic added to multiple combat classes to make Dialogu
 
 ### [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
 This section explains the overall logic related to the actual combat that is occuring. **It does not contain any code**, rather it highlights:
-- **Calculations for each of the different moves, and their relations to different entity statistics.**
+- **Calculations for stats changes for each of the different moves, and their relations to different entity statistics.**
 - **Priority System Explanation in Combat**
 - **Status Effect Explanation**
 - **Statistics Explanation**
@@ -101,6 +101,6 @@ This section explains the logic of the `CombatManager` class, responsible for co
 This section explains the `Combat Moves` class, responsible for implementing the main moves in combat. It highlights:
 - **Key Components of CombatMoves**
 - **Explanation of Implementations of Each Move**
-- **Testing Plan**
+- **In-Depth Testing Plan for the `CombatMoves`**
 
 #### If you would like to see Visual Recordings of the Features, they are accessible at [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets) ####
