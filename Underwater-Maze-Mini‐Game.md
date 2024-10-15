@@ -48,6 +48,10 @@ More information about the [particle effect](https://github.com/UQcsse3200/2024-
 
 <img width="1269" alt="Screenshot 2024-09-29 at 10 26 34 PM" src="https://github.com/user-attachments/assets/0e83ff0f-5e49-4096-84f4-121c5fdcedc5">
 
+#### Fish Animation ####
+
+<img width="970" alt="Screenshot 2024-10-15 at 7 59 10 PM" src="https://github.com/user-attachments/assets/ae359f0a-7cc5-4c9f-a50e-695ab48d646c">
+
 4. **Medal System:**
    - The number of eggs collected determines the medal the player receives at the end of the game:
      - Bronze for a small number of eggs.
@@ -66,6 +70,10 @@ The angler Fish turns red showing danger as the game difficulty increases:
 
 <img width="565" alt="Screenshot 2024-09-29 at 10 32 41 PM" src="https://github.com/user-attachments/assets/dbab251f-fe44-4975-b180-5532f38c60a8">
 
+#### Angler Fish Animation ####
+
+<img width="971" alt="Screenshot 2024-10-15 at 7 57 40 PM" src="https://github.com/user-attachments/assets/b04108d8-f4e4-4a04-9a33-fd5a23f4c571">
+
 2. **Electric Eel:**
    - The eels have no light source when they are not charged and can appear to pop out at the player.
    - If the player is hit by an eel, the fish is stunned for a short time.
@@ -77,6 +85,10 @@ The electricity from the Eel:
 
 <img width="657" alt="Screenshot 2024-09-29 at 10 01 53 PM" src="https://github.com/user-attachments/assets/b630fb32-279d-4985-803b-65a548303cd4">
 
+#### Electric Eel Animation ####
+
+<img width="968" alt="Screenshot 2024-10-15 at 7 58 56 PM" src="https://github.com/user-attachments/assets/ec554d85-0144-4c6b-9024-0ecb3de3b6be">
+
 3. **Jellyfish:**
    - Jellyfish float through the maze and can deal 10 damage when they come into contact with the fish.
    - There are green and blue jellyfish.
@@ -85,6 +97,12 @@ The electricity from the Eel:
 The jellyfish add another layer of difficulty for the player.
 
 <img width="175" alt="Screenshot 2024-10-15 at 1 49 29 PM" src="https://github.com/user-attachments/assets/8a0147a2-74c2-4328-a602-3b68ba71a7cf">
+
+#### Jelly Fish Animation ####
+
+<img width="974" alt="Screenshot 2024-10-15 at 7 59 32 PM" src="https://github.com/user-attachments/assets/3a8d5d76-d8bd-4d2d-a5c7-17d6be77deea">
+
+<img width="971" alt="Screenshot 2024-10-15 at 7 59 51 PM" src="https://github.com/user-attachments/assets/b89035df-a055-40f4-b0ca-4b5f4bada26a">
 
 4. **Octopus:**
    - The octopus will be harmful, affecting the fish. 
@@ -95,11 +113,18 @@ The jellyfish add another layer of difficulty for the player.
 
 <img width="981" alt="Screenshot 2024-10-15 at 1 48 12 PM" src="https://github.com/user-attachments/assets/7b480e1c-93a5-492e-bc91-5015cfcfc8ca">
 
+#### Octopus Animation ####
+
+<img width="971" alt="Screenshot 2024-10-15 at 8 00 26 PM" src="https://github.com/user-attachments/assets/0b0bb271-b581-413c-89e1-9cfcd8cf122a">
+
 ** Friendly Turtle **: 
    - The turtle will be a friendly creature, not an enemy. 
    - It won’t harm the fish, but instead, it will carry fish eggs on its back.
 
 <img width="162" alt="Screenshot 2024-10-15 at 1 47 34 PM" src="https://github.com/user-attachments/assets/bc730661-fc64-4cf1-bfe0-f30b06e58177">
+
+#### Turtle Animation ####
+<img width="973" alt="Screenshot 2024-10-15 at 8 01 16 PM" src="https://github.com/user-attachments/assets/1ab006e6-a657-4564-b4ba-572277ca6bec">
 
 Enemies (Angler Fish, Electric Eel, Jelly Fish and the Octopus):
 
