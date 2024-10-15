@@ -3,7 +3,7 @@
 
 ## Overview
 
-The `InventoryDisplay` class is an abstract class for managing the display of inventories. Subclasses can extend it to implement specific types of inventory displays, such as player inventories, which may include features like hotbars and drag-and-drop functionality. It interacts with an inventory system and provides a customizable user interface to manage items.
+The `InventoryDisplay` class is an abstract class for managing the display of inventories. Subclasses can extend it to implement specific types of inventory displays, such as [Player Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Player-Inventory-Display), which may include features like hotbars and drag-and-drop functionality. It interacts with an inventory system and provides a customizable user interface to manage items.
 
 
 ## Features
