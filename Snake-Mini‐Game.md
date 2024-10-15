@@ -6,7 +6,7 @@ The Snake Mini-Game is one of the mini-games featured within the main game. In t
 
 ### Controls
 
-The `Direction` enum is an essential component for the Snake mini-game which defines the possible directions in which the snake can move within the game grid. The `Direction` enum defines four directions (right, left, up, and down) in which the snake can move in, and a `ZERO` state, which represents a stationary or an initial state.
+The [Direction enum](https://github.com/UQcsse3200/2024-studio-2/wiki/Direction-Enum) is an essential component for the Snake mini-game which defines the possible directions in which the snake can move within the game grid. The `Direction` enum defines four directions (right, left, up, and down) in which the snake can move in, and a `ZERO` state, which represents a stationary or an initial state.
 
 - **Arrow Keys**: Navigate the snake in four directions (Up, Down, Left, Right)
 - **W, A, S, D**: Alternative keys for directional movement
@@ -17,7 +17,7 @@ The [SnakeScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/SnakeScreen) 
 
 ### Snake Pop-Up Screen 
 
-Before the Snake Game begins, a pop-up screen will appear, providing detailed instructions on how to play. It will explain the game controls, including how to move the snake, how to interact with various game elements. The pop-up will also introduce the characters, describing their roles and significance in the game. Additionally, it will outline the winning conditions, explaining how to earn points, achieve goals, and win the game. The screen will include additional information such as how to pause/ restart or exit the game. 
+Before the [Snake Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Game) begins, a pop-up screen will appear, providing detailed instructions on how to play. It will explain the game controls, including how to move the snake, how to interact with various game elements. The pop-up will also introduce the characters, describing their roles and significance in the game. Additionally, it will outline the winning conditions, explaining how to earn points, achieve goals, and win the game. The screen will include additional information such as how to pause/ restart or exit the game. 
 
 <img width="701" alt="Screenshot 2024-10-15 at 8 00 48 PM" src="https://github.com/user-attachments/assets/c0ef9f5d-f533-4ee4-b5a4-7af83f02bc32">
 
@@ -38,7 +38,7 @@ The High Score is now saved and carried over for the next gameplay session.
 
 ### Snake Character
 
-The `Snake` class in the snake mini-game is the central component which defines the structure and the behaviour of the snake. 
+The [Snake](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Component) class in the snake mini-game is the central component which defines the structure and the behaviour of the snake. 
 This `Snake` class handles the movement, growth, and directional control of the snake on the grid while interacting with the other game components, such as the apple.
 
 - The snake is composed of segments, with the head being the leading part and the body following.
@@ -72,16 +72,16 @@ The `Apple` class is responsible for:
 
 <img width="517" alt="Screenshot 2024-10-15 at 11 43 45 AM" src="https://github.com/user-attachments/assets/2ef78bd9-15e7-4ab1-965d-bf12d010d638">
 
-The `Grid` class in the Snake mini-game represents the game board where the snake moves and the apples spawn. The grid is composed of individual cells, each of which can either be occupied or unoccupied. This class provides the functionality to manage and interact with the grid, such as checking occupancy and setting cell states.
+The [Grid](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid) class in the Snake mini-game represents the game board where the snake moves and the apples spawn. The grid is composed of individual cells, each of which can either be occupied or unoccupied. This class provides the functionality to manage and interact with the grid, such as checking occupancy and setting cell states.
 The `Grid` class is responsible for creating and managing a two-dimensional grid. It tracks the occupancy status of each cell, ensuring that the game's logic (snake movement and apple spawning).
 
 ### Grid Cell
 
-The `GridCell` class is an important component of the Snake mini-game, representing a single cell within the game's grid. Each `GridCell` has a fixed position on the grid and can be either occupied or unoccupied, which is essential for managing the game's logic, such as detecting collisions and determining valid spawn locations for the snake or apples.
+The [GridCell](https://github.com/UQcsse3200/2024-studio-2/wiki/Grid-Cell) class is an important component of the Snake mini-game, representing a single cell within the game's grid. Each `GridCell` has a fixed position on the grid and can be either occupied or unoccupied, which is essential for managing the game's logic, such as detecting collisions and determining valid spawn locations for the snake or apples.
 
 ### Snake Grid
 
-The `SnakeGrid` class is a designed specifically for the Snake mini-game. This extends the general `Grid` class and provides additional functionality such as checking for collisions and having grid positions for rendering.
+The [SnakeGrid](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Grid) class is a designed specifically for the Snake mini-game. This extends the general `Grid` class and provides additional functionality such as checking for collisions and having grid positions for rendering.
 
 Refer to the Renderers Wiki for a more detailed explanation of how each of the apple, snake, grid and SnakeGame renderers works. Here's the link: [Renderers Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Renderer-Components)
 
