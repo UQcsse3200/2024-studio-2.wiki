@@ -73,7 +73,7 @@
 <details>
   <summary>Minigame</summary>
 
-  * [Mini-Games](Mini-Games)
+  * [Mini-Games](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Games)
   * [Snake](Snake-Mini-Game)
   * [Birdie Dash](BirdieDash-MiniGame)
   * [Underwater Maze](Underwater-Maze-Mini‐Game)
