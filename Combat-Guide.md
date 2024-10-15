@@ -7,6 +7,22 @@ In these combat scenarios, the player will either fight enemy NPCs or boss NPCs.
 The design of the overall combat screen was inspired from pre-existing pixel turned-based RPGs such as Pokémon, however the team wanted to divert from this design and make it somewhat original, resulting in the design below. The screen shows the stats of both the player and enemies, as well as buttons to do four different actions, attacking, guarding, sleeping and the use of items.
 ![image](https://github.com/user-attachments/assets/30f4a02f-3628-4a29-9982-6f3ee93cf024)
 
+### Statistics Bars
+On screen, three statistics bars to the left display the players experience progress, current health and current hunger. The experience progress will show you either how much experience you gain upon defeating an enemy, or how much experience you will need to regain when you lose it all against a regular NPC. The health and hunger bars will be crucial in your combat strategy. For the enemy, only their health is shown, adding a new level of difficulty and an element of surprise and randomness in the moves an enemy can make, ensuring that you carefully calculate your moves. Next to each bar is a label of their current stat value / the max stat value (in the player's current level). The statistics bars are:
+
+<div align="center">
+
+| Statistic Bar | Image                            | Description                                      | 
+|---------------|----------------------------------|--------------------------------------------------|
+| Health Points | ![health_bar_x1](https://github.com/user-attachments/assets/bd8a12a5-953f-40b5-97c2-9cfc8266fb4e) | The player's health. Next to the bar is a label of current health / maximum health. |
+| Hunger Points | ![hunger_bar](https://github.com/user-attachments/assets/0b5d9d9d-5074-4626-828f-1241c01bdb4f) | The player's hunger. Next to the bar is a label of current hunger / maximum hunger. |
+| Experience Points | ![xp_bar](https://github.com/user-attachments/assets/3ade4a5d-c01b-48cf-816f-ae3eddb59431) | The player's experience. Next to the bar is a label of current experience / maximum experience. Upon meeting the maximum experience, the player will level up, and their stats will improve, resetting the current experience back to 0 with a new max experience cap. |
+
+</div>
+
+
+
+
 
 ### Experience Gain
 Combat is the only way to gain experience in the game, with the defeat of each enemy increasing the players total experience count until they level up. Each level up will give a stat bonus increase to the player which help throughout the game as the enemies and bosses become progressively stronger and more difficult to defeat.
