@@ -107,17 +107,20 @@ Welcome to the 2024-studio-2 wiki!
 
   * Combat Screen:
     * [CombatScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
+        * [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
+        * [Combat Terrain Factory](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Terrain-Factory)
     * [CombatActions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
     * [CombatButtonDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatButtonDisplay)
     * [CombatInventoryDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatInventoryDisplay)
-    * [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
     * [CombatStatsDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay)
-    * [CombatAnimationDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animations)
-    * [Combat Animal Animations](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
     * [ComatMoveAudio](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatMoveAudio)
     * [Combat Status Effect Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Displaying-Status-Effect-UI)
     * [Combat Action Illustration](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Action-Display-in-Combat-Screen)
-    * [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets)
+  * Animations in Combat:
+    * [CombatAnimationDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animations)
+    * [Combat Animal Animations](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
+  * Testing
+    * * [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets)
   * Combat Logic:
     * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
     * [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
