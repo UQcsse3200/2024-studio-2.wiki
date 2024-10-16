@@ -1,24 +1,20 @@
-## **Overview**
-The `PopupDialogBox` is a customizable dialog box designed to display animal information, including images and stats, with options for users to navigate through multiple pages of content. Recently, formatting changes were made to improve the layout and alignment of UI elements, particularly focusing on button positioning and dialog box presentation.
-
----
 ## **Changes to Button Alignment**
 
-The two main buttons—**Confirm** (`nextButton`) and **Back** (`backButton`)—have been modified for better alignment and consistent user interaction.
+The buttons for each animal have been customized to enhance user interaction based on the selected animal.
 
-- **Back Button**: Positioned on the left-hand side of the dialog.
-- **Confirm Button**: Positioned on the right-hand side, beside the back button.
-  
+- **Animal-Specific Buttons**: Each animal now features a specific button to enter their respective kingdom:
+  - **Dog**: Land Kingdom
+  - **Crocodile**: Water Kingdom
+  - **Bird**: Air Kingdom
+- **Back Button**: Positioned on the bottom right-hand side of the dialog.
+
 A new `buttonTable` has been introduced to horizontally align these buttons within the dialog.
 
-- **Original Button Layout**: Buttons were stacked vertically and misaligned with other elements.
-  
-- **Updated Button Layout**: Buttons are now arranged horizontally in the `buttonTable` and aligned at the bottom of the dialog.
 
 ```java
 Table buttonTable = new Table();
 buttonTable.add(backButton).width(200).height(50).padRight(10);  // Add back button first
-buttonTable.add(nextButton).width(200).height(50);  // Add next button
+buttonTable.add(enterKingdomButton).width(200).height(50);  // Add animal-specific button
 ```
 
 The `padRight(10)` on the back button ensures a gap between the two buttons for a cleaner appearance.
@@ -29,11 +25,11 @@ The `padRight(10)` on the back button ensures a gap between the two buttons for 
 
 The dialog box itself has been adjusted to ensure a more balanced and centered layout.
 
-- **Dialog Size**: The width and height have been slightly increased by **200px** and **150px** respectively, providing additional space for content and making the dialog less cramped.
+- **Dialog Size**: The width and height are now dynamically calculated based on the content, providing additional space for a less cramped appearance.
   
   ```java
-  this.dialogWidth = dialogWidth + 200;
-  this.dialogHeight = dialogHeight + 150;
+  this.dialogWidth = calculateDynamicWidth();  // New dynamic width calculation
+  this.dialogHeight = calculateDynamicHeight();  // New dynamic height calculation
   ```
 
 - **Content Layout**: A new `innerTable` structure has been introduced to separate the image and text/stats sections. The left side contains the animal image, and the right side holds the text and stats in a two-column layout.
@@ -57,8 +53,7 @@ setPosition((Gdx.graphics.getWidth() - getWidth()) / 2f, (Gdx.graphics.getHeight
 
 This centers the dialog both horizontally and vertically on any screen size, improving the user experience.
 
----
 
 ## New Formatted Dialog Box
-<img width="1512" alt="Screenshot 2024-10-15 at 12 16 38 AM" src="https://github.com/user-attachments/assets/4d323779-cf52-44df-b06d-7d76c81b1d95">
+<img width="1512" alt="Screenshot 2024-10-15 at 12 16 38 AM" src="https://github.com/user-attachments/assets/4d323779-cf52-44df-b06d-7d76c81b1d95"> 
 
