@@ -7,17 +7,22 @@ The Mini Map feature provides players with a visual representation of their curr
 
 The minimap will be housed in a different frame depending on the player's animal of choice.
 
+
+# 2. Features:
+There are some features of mini map, including:
+* Dynamic Entity Representation: The Mini Map visually represents entities in the game world using colorful dots:
 - The green dot represents the player.
 - The red dot represents the small enemies in the map.
 - The large red dot represents the bosses.
 - The purple dot represents the minigame NPCs.
 - The blue dot represents the friendly NPCs.
 - The minimap's background texture will be made to represent the terrain.
-
-# 2. Features:
-There are some features of mini map, including:
-* Dynamic Updating: Both player and enemy positions are displayed as dot point (green dot point and red dot point) in real-time as the game progresses.
-
+* Real-Time Updates
+The Mini Map updates in real-time, displaying the movement of the player and other entities:
+- Player and Entity Movement: As the player and other entities move, their positions are updated once per 15 frames on the map. This helps players avoid enemies, locate allies, or navigate towards objectives.
+- Entity Addition/Removal: When entities are added or removed from the game world (e.g., an enemy is defeated, or a new NPC appears), the Mini Map dynamically adjusts to reflect these changes.
+* Terrain Visualization (future development)
+The background of the Mini Map represents the terrain and environment surrounding the player. When player moves from forest to water area, the terrains will be updated from green to blue texture.
 
 # 3. Implementation:
 ## 3.1 Transfer real-world position to mini map's position
