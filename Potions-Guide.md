@@ -10,8 +10,8 @@ Consuming these items directly can have various effects on the player, both in a
 | Potion   | Image                                                                 | Documentation Link                                             |
 |--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
 | Speed  | <img src="https://github.com/user-attachments/assets/568752b7-886a-4b69-8e64-f3cffb61f64a" width="100">  | [Speed Doc](Speed (Potion))                             |
-| Attack  | <img src="https://github.com/user-attachments/assets/7de9aeb5-32b3-474d-bd9b-a163272b79f4" width="100">  | [Attack Doc](https://github.com/UQcsse3200/2024-studio-2/wiki/Attack_Potion)                             |
-| Defence  | <img src="https://github.com/user-attachments/assets/fb82c7dd-86f7-400f-aa63-27122aaa0db7" width="100">  | [Defence Doc](https://github.com/UQcsse3200/2024-studio-2/wiki/Defense_Potion)                          |
+| Attack  | <img src="https://github.com/user-attachments/assets/7de9aeb5-32b3-474d-bd9b-a163272b79f4" width="100">  | [Attack Potion](https://github.com/UQcsse3200/2024-studio-2/wiki/Attack_Potion)                             |
+| Defence  | <img src="https://github.com/user-attachments/assets/fb82c7dd-86f7-400f-aa63-27122aaa0db7" width="100">  | [Defense Potion](https://github.com/UQcsse3200/2024-studio-2/wiki/Defense_Potion)                          |
 
 </div>
 
