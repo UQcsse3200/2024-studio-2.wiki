@@ -220,11 +220,15 @@ Speed: The dog's movement speed is controlled by the speed variable.
 **Boundary Check:**
 Ensures the dog remains within the help menu's viewable area by clamping its position.
 
-## UML DIAGRAM (Slides class)
+## UML DIAGRAM (Slides)
 ![image](https://github.com/user-attachments/assets/aa1872d4-d46d-4f2d-bc7f-69172b302722)
 
 ## Sequence Diagram (HelpWindow) 
 ![image](https://github.com/user-attachments/assets/e9984303-89b7-44ac-96d5-b2bb956b916c)
+
+## Sequence Diagram (Slides)
+![image](https://github.com/user-attachments/assets/15fd810e-5b23-4d98-8d5d-44aeedc745c4)
+
 
 
 
