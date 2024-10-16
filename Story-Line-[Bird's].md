@@ -13,7 +13,11 @@ In the sky kingdom where clouds danced like cotton candy, a young sparrow idolis
 # Dialogue
 The dialogue in order of the screens.
 
-
+1. "In the sky, Sparky the sparrow lived. He idolized his brother."
+2. "Hawky helped everyone, and he liked collecting shiny coins."
+3. "All the ladies loved Hawky. They could not get enough of him."
+4. "Hawky protected the realm from dark evil creatures"
+5. "Sparky saw this and was inspired..."
 
 # Implementation
 Refer to Dogs story as it has an example of how the screens are added.
