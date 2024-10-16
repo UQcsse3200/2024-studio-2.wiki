@@ -71,7 +71,8 @@ The numbers for each enemy type are defined in the `entitySpawn` json file:
   "NUM_MONKEYS" : 5,
   "NUM_BEARS" : 4, ... 
 ```
-
+## Programming Guide
+For specifics about how to develop and use Enemy NPCs in game see [Enemy NPCs Programming Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPCs-Programming-Guide)
 
 ## Feature Components ##
 ### NPC Design ###
