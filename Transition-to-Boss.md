@@ -52,18 +52,18 @@ public class BossFactory {
 
 ### Then in the `...Task` component, methods are called to `playTensionMusic()` and trigger health bar beat
 
-### For example, for Kanga in `ChaseTask`
+### Implementations is quite similar for all three bosses in `ChaseTask`, `LeviathanTask`, and `GriffinTask`.
+The only notable difference is in line `AudioManager.playMusic("sounds/tension-land-boss.mp3", true);` where the audio path need to be change
+
 ```java
-public ChaseTask(Entity target, int priority, float viewDistance, float maxChaseDistance, Vector2 speed, boolean isBoss) {
     @Override
     public void start() {
         super.start();
         .
         .
-        if (this.isBoss) {
-            playTensionMusic();
-            this.target.getEvents().trigger("startHealthBarBeating");
-        }
+        .
+        playTensionMusic();
+        this.target.getEvents().trigger("startHealthBarBeating");
         .
         .
     }
@@ -99,11 +99,9 @@ public ChaseTask(Entity target, int priority, float viewDistance, float maxChase
     public void stop() {
         super.stop();
         movementTask.stop();
-        
-        if (this.isBoss) {
-            stopTensionMusic();
-            this.target.getEvents().trigger("stopHealthBarBeating");
-        }
+
+        stopTensionMusic();
+        this.target.getEvents().trigger("stopHealthBarBeating");
     }
 ```
 
