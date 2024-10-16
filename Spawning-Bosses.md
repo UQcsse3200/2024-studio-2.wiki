@@ -100,6 +100,10 @@ Handle the event triggers and event listeners which spawn the boss into the main
     }
 ```
 
+# Testing Plan
+
+Visual testing, with captioning to explain: https://youtu.be/Ny-1nAlynto
+
 # UML Diagrams
 
 ## Sequence Diagram
