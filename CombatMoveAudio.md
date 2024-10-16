@@ -26,7 +26,7 @@ The last 3 rows are speed independent combination (The speed stats of the player
 * `raiseGuard()` consist of the [`guard.wav`](https://github.com/user-attachments/assets/d5694143-ca33-44f2-a3c3-9765cbab3a01) that indicates an entity has used guard when it isn't attacked.
 * `sleep()` consist of the [`sleep.wav`](https://github.com/user-attachments/assets/4a1d8784-0d75-4ec4-913e-39c45c51f270) that indicates an entity is sleeping.
 
-# Sounds #
+# Sounds Used #
 **Audio warning** recommend turning down volume prior to playing
 * [`attack start.wav`](https://github.com/user-attachments/assets/fa8da53b-95d9-42db-9ddf-fbe5dad8187d): Swoosh sound of a rock flying through the air to indicate the start of an attack.
 * [`attack blocked.wav`](https://github.com/user-attachments/assets/b434bb60-540a-4d7e-81c7-4f2a6b4604bc): Sound of a rock hitting a metal object to indicate the attack hitting an entity using guard.
@@ -35,7 +35,13 @@ The last 3 rows are speed independent combination (The speed stats of the player
 * [`sleep.wav`](https://github.com/user-attachments/assets/4a1d8784-0d75-4ec4-913e-39c45c51f270): Sound of snoring to indicate an entity is using sleep.
 
 # Sound Controller #
-This class is instantiated in `CombatManager` and the method `playCombatSound` is called in `executeMoveCombination` in order to play sounds. `playCombatSound(CombatManager.Action playerMove, CombatManager.Action enemyMove)` takes in an Enum that represents the move the player chose and take in an Enum that represents the move that the enemy chose and plays the corresponding audio given the move combination.
+This class is instantiated in `CombatManager` and the method `playCombatSound` is called in `executeMoveCombination` in order to play sounds. `playCombatSound(CombatManager.Action playerMove, CombatManager.Action enemyMove)` takes in an Enum that represents the move the player chose and take in an Enum that represents the move that the enemy chose and plays the corresponding audio given the move combination. 
+The flow of code can be seen in the sequence diagram below:
+![tLJBJiCm4BpxAwoU4YcqTmwe0Qu52Se7REDLOiMnAtiTrB_7Zw0YH7W8wA4-hEruFEFCE5ax0aj-K0mQCfO_ERICnSelhlYD6NP06pDYxOKq_9Bl5HpoqqVZjIZY76r4L1mr3eSuB1a3HVmE9NM128YWwHtZeRrd329fi04DRS1cXSozSB5pgoRjMJc5k5y-mxWeUJZfBAxrO4N6pKbkvP](https://github.com/user-attachments/assets/2ebaa9a6-01e6-4529-b122-d81cd47ee1a2)
+
+
+# Adding Sounds and Moves #
+Once a new move has been added (adding to as an Acton enum in `CombatManager`, adding buttons for it etc,.) the logic for what audio to play and when to play it needs to be added in to the sound controller method `playCombatSound`
 
 
 
