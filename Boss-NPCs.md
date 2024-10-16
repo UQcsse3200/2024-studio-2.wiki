@@ -20,7 +20,7 @@ Once each boss is defeated, the gate to the new area in unlocked, with an except
 The NPCs are designed with a pixel-art aesthetic that matches the game's visual style, making them visually cohesive with the rest of the world.
 
 ## Programming Guide
-For specifics about how to develop and use the Bosses NPCs in game see [Boss Programming Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Boss-Programming-Guide)
+For specifics about how to develop and use the Bosses NPCs in game see:
 
 * Spawning of the bosses
   * [Triggers for Bosses](https://github.com/UQcsse3200/2024-studio-2/wiki/Triggers-for-Bosses)
