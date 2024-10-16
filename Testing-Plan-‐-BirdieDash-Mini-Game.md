@@ -33,7 +33,7 @@ Key files for unit testing the BirdieDash mini-game components include:
    [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/Minigame/source/core/src/test/com/csse3200/game/components/minigames/birdieDash/entities/SpikeTest.java)
 
 5. **CollisionHandlerTest.java**
-   - Confirm if collisions between the bird and pipes, coins, or spikes trigger appropriate game events, such as increasing the score or ending the game. [View Source] (https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/birdiedash/collision/CollisionHandlerTest.java)
+   - Confirm if collisions between the bird and pipes, coins, or spikes trigger appropriate game events, such as increasing the score or ending the game. [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/birdiedash/collision/CollisionHandlerTest.java)
 
 ### Classes Unable to Be Tested
 
