@@ -1,30 +1,38 @@
 ## Description
 OceanKingdom is a 2D ocean exploration game. Players explore different areas of the ocean, interact with sea creatures, and collect items. The main goal is to complete missions and gather resources while exploring seamlessly connected ocean regions.
 
-APIs, code, feature & design used
-APIs
-LibGDX: Game framework used for graphics, input handling, and sound.
+## APIs, code, feature & design used
+* APIs
 
-JSON: Used to load and configure levels such as terrain types and spawn points.
+**LibGDX:** Game framework used for graphics, input handling, and sound.
 
-Code
-Game Logic: Written in Java using object-oriented principles.
+**JSON:** Used to load and configure levels such as terrain types and spawn points.
 
-Modular Architecture: Terrain, player, and item components are managed using independent classes to improve scalability.
+* Code
 
-MapHandler： responsible for map switching and map state management, decoupling the dependencies between different maps.
+**Game Logic:** Written in Java using object-oriented principles.
 
-Feature
+**Modular Architecture:** Terrain, player, and item components are managed using independent classes to improve scalability.
+
+**MapHandler：** responsible for map switching and map state management, decoupling the dependencies between different maps.
+
+* Feature
+
 Map switching: Support for free switching between multiple maps, such as forest, sea and sky areas.
 
-*Entity Management: The GameArea supports generating entities by tile and absolute coordinates (Vector2).
+*Entity Management: 
+The GameArea supports generating entities by tile and absolute coordinates (Vector2).
 
-Map status saving: Use the switchMapTo() method to determine whether to save the current map status for future restoration. The resetMapHandler() method resets all map states.
+Map status saving: 
+Use the switchMapTo() method to determine whether to save the current map status for future restoration.
+The resetMapHandler() method resets all map states.
 
-Design Principles
-Pixel Art Design: Custom-made tiles that fit 3x3 grids to create visually consistent maps.
+* Design Principles
 
-Seamless Map Transitions: Ensures smooth movement between different terrain types.
+**Pixel Art Design:** Custom-made tiles that fit 3x3 grids to create visually consistent maps.
+
+**Seamless Map Transitions:** Ensures smooth movement between different terrain types.
+
 
 ## UML
 
