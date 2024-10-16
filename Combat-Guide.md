@@ -8,7 +8,7 @@ The design of the overall combat screen was inspired from pre-existing pixel tur
 ![image](https://github.com/user-attachments/assets/30f4a02f-3628-4a29-9982-6f3ee93cf024)
 
 ### Statistics Bars
-On screen, three statistics bars to the left display the players experience progress, current health and current hunger. The experience progress will show you either how much experience you gain upon defeating an enemy, or how much experience you will need to regain when you lose it all against a regular NPC. The health and hunger bars will be crucial in your combat strategy. For the enemy, only their health is shown, adding a new level of difficulty and an element of surprise and randomness in the moves an enemy can make, ensuring that you carefully calculate your moves. Next to each bar is a label of their current stat value / the max stat value (in the player's current level). The statistics bars are:
+On screen, three statistics bars to the left display the players experience progress, current health and current hunger. The experience progress will show you either how much experience you gain upon defeating an enemy, or how much experience you will need to regain when you lose it all against a regular NPC. The health and hunger bars will be crucial in your combat strategy. For the enemy, their health and hunger are shown, ensuring that you can carefully calculate your moves based on the status of the enemy. Next to each bar is a label of their current stat value / the max stat value (in the player's current level). The statistics bars are:
 
 <div align="center">
 
@@ -53,6 +53,11 @@ For each of the moves a player and enemy can make, come different animations to 
 | Guard      |                                    | The shield animation is used for guarding as a shield is usually what is associated when protecting one's self. |
 
 </div>
+
+
+### Stat Change Animations ###
+After players have selected their moves, the change in stats for both the player and enemy are shown on screen by the appearance of text (like -10, -5) on top of the player and enemy entities, with each colour of the text matching what stat has decreased. Orange text is a change in the hunger stat, and red text is a change in the health sat. 
+
 
 ### Player and Enemy Sprites Animations ###
 Players and enemies (for the most part) are not stagnant and still in combat, rather having sprites that make them more entertaining to watch whilst combat moves are and are not occuring. There is a multitude of enemy and player sprites and movements that can be located in [Friendly NPCs](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs), [Enemy NPCs](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC's) and each of the boss pages linked at the bottom of the [Home Page](https://github.com/UQcsse3200/2024-studio-2/wiki).
