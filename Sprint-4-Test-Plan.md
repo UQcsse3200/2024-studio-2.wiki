@@ -62,5 +62,19 @@ The Pull Task Tests validate the functionality of the PullTask, which is respons
 - ```testPullToPlayerWithinRange()```
 - This test checks the behavior of the `PullTas`k when the enemy NPC is within the designated pull range of the player. It ensures that, while the `PullTask` is active, the player is successfully pulled toward the Frog NPC if they fall within the specified range. This test verifies that the correct calculations for distance are performed accurately to determine the player's proximity to the enemy. Additionally, it ensures that the appropriate animations and effects are triggered to signify the pulling action, thereby enhancing the visual feedback for the player and providing a more engaging gameplay experience.
 
+## Steal Task ##
+[View Steal Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/StealTaskTest.java) 
+
+These tests ensure the proper functionality of the `ProjectileMovementTask`, which manages the movement of projectiles within the game. The `ProjectileMovementTask` facilitates the targeting and movement of projectiles towards specified entities.
+### Methods ###
+- ```testTriggerEvent()```
+- This test verifies that the various movement events related to projectile direction are triggered correctly. It ensures that when specific directional events (up, right, down, left, and their combinations) are invoked, the projectile responds as intended. The test checks if all relevant callbacks for the movement events are executed successfully, validating that the projectile can change its direction appropriately based on player input or game conditions.
+
+- ```testReturnCorrectPriority()```
+This test checks that the `ProjectileMovementTask` returns the correct priority level. It verifies that the task prioritization is set correctly based on the input parameters. The test involves mocking a target entity and asserting that the priority value matches the expected value, confirming that the task's importance within the AI task queue is accurately reflected.
+
+These tests confirm that the `ProjectileMovementTask` behaves as expected, ensuring that projectiles can effectively target and move towards entities in the game while maintaining the proper event handling and prioritization.
+
+
 ## Precombat Cutscene ##
 The [Precombat Cutscene Visual Test](https://github.com/UQcsse3200/2024-studio-2/wiki/Precombat-Cutscene-Testing) ensures that the precombat cutscene runs smoothly, displaying all intended animations, transitions, and visual effects. This test verifies that the cutscene triggers correctly when the player enters a combat area, with animations for both enemy NPCs and the player character playing fluidly. Key elements include checking the timing and synchronization of animations with audio cues, assessing camera angles, and ensuring that visual effects enhance immersion. Finally, the test confirms that the cutscene transitions back into gameplay without glitches, positioning the player character correctly for the ensuing combat. This validation is crucial for maintaining the game's overall quality and narrative flow.
