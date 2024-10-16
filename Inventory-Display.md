@@ -31,13 +31,14 @@ The `InventoryDisplay` class is an abstract class for managing the display of in
  
 ### Constructor
 
-#### `InventoryDisplay(Inventory inventory, int numCols, int hotBarCapacity, boolean displayHotBar)`
+#### `InventoryDisplay(Inventory inventory, int numCols, int hotBarCapacity, boolean displayHotBar, GdxGame game)`
 
 - **Parameters**:
   - `inventory`: The inventory to display.
   - `numCols`: Number of columns in the inventory display.
   - `hotBarCapacity`: Maximum number of items allowed in the hotbar.
   - `displayHotBar`: Boolean indicating whether to display a hotbar.
+  - `game`: An instance of the game.
 
 - **Throws**:
   - `IllegalArgumentException`: If `numCols` is less than 1 or the capacity is not divisible by `numCols`.
