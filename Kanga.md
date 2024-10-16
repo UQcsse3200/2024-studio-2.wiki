@@ -1,6 +1,7 @@
 # Kanga
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/2919fa44-b369-4a42-b37f-43f8faf0d135" alt="Kanga" width="150">
+  <img src="https://github.com/user-attachments/assets/2919fa44-b369-4a42-b37f-43f8faf0d135" alt="WanderKanga" width="150">
+  <img src="https://github.com/user-attachments/assets/055fc293-d0ab-433f-b641-558a6f7671e3" alt="ChaseKanga" width="150">
 </div>
 
 Kanga is the boss of the Land Area and presents a significant challenge to players. As a powerful and strategic enemy, Kanga is equipped with several devastating abilities, such as the SpecialKangaMove, which inflicts debuffs like CONFUSION and BLEEDING on the player, while also buffing its own strength and defense. Players must prepare wisely, as this boss guards the gate necessary for advancement. Defeating Kanga is essential for unlocking the Water area of the game and progressing further into the story. 
