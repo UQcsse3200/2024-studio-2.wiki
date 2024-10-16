@@ -52,4 +52,4 @@ This section outlines the tests performed on the creation of the [Griffin](https
 These tests ensure that the Air Boss entity is correctly initialized with essential components, proper animations, and air-specific attack capabilities.
 
 ## Visual Testing
-https://youtu.be/Ny-1nAlynto?si=YHTMeVGWBflDFPY8&t=67
+https://youtu.be/Ny-1nAlynto?si=A2-ldcIplzNz6FhD&t=102
