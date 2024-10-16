@@ -15,7 +15,8 @@ First time defeats, completion of mini-games to specific standards or pick ups o
 
 # UML diagram
 
-<img width="450" alt="Screenshot 2024-10-02 at 11 57 48 pm" src="https://github.com/user-attachments/assets/351ae596-0091-46c1-932b-20db0c8e631d">
+![TabButton](https://github.com/user-attachments/assets/6deda444-191b-49d1-a923-ba49e7be626c)
+
 
 # Current achievements 
 Achievements currently exist for all: items, enemies and minigame medals in the game.
