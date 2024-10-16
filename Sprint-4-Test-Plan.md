@@ -42,13 +42,13 @@ These tests ensure the proper functioning of the StealTask for collecting items 
 
 ### Methods ###
 - ```testStartStealTask()```
-- Test to verify that the StealTask correctly returns to its original position after stealing item.
+- This test verifies that the StealTask initiates the stealing behavior correctly when an NPC approaches an item. It checks whether the task correctly identifies the target item and whether the NPC moves toward it to execute the steal action. Additionally, the test confirms that after the steal action is completed, the NPC resumes its previous state or behavior as intended. Assertions will be made to ensure that the item's state is updated (i.e., removed from the game or inventory) and that the NPC returns to its original position.
 
 - ```testReturnToOriginalPosition()```
-- Test to verify that the StealTask correctly returns to its original position after stealing item.
+- This test ensures that the StealTask accurately returns the NPC to its original position after successfully stealing an item. It verifies that the NPC tracks its initial position before engaging in the stealing action. After the steal action is performed, the test checks if the NPC moves back to this recorded position without deviations. This test is crucial for maintaining consistent NPC behavior and ensuring that movement mechanics work as expected.
 
 - ```testStealingMultipleItems()```
-- Test to verify that the StealTask can handle stealing multiple items.
+- This test assesses the capability of the StealTask to handle scenarios where multiple items are available for stealing. It verifies that the NPC can successfully steal items in succession without failure or erroneous behavior. The test checks whether the NPC correctly identifies each item, approaches, and executes the steal action, then returns to its original position after each item is taken. Assertions will also ensure that the game state reflects the removal of each stolen item from the environment or player's inventory, confirming that the task can effectively manage multiple interactions in a single session.
 
 These tests confirm that the StealTask behaves as expected under various conditions, ensuring that pigeon steal item only when appropriate (i.e., within range and after the wait time).
 
