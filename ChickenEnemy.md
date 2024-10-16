@@ -1,0 +1,12 @@
+## Overview ##
+
+The Chicken NPC is a swift enemy NPC that inhabits the Land Kingdom. With a speed of 2 units, it excels at rapidly closing the distance to its target, catching them off guard with its quick movements. Although its health and attack power are relatively modest, its speed and agility compensate, makes it a force to be reckoned with in the kingdom.
+
+![image](https://github.com/user-attachments/assets/72450852-e097-4d31-832b-d9f426fee1cd)
+
+## Enemy Stats ##
+Enemy chicken NPC stats are defined in an NPC.json file which are loaded into the game using the FileLoader class.
+* Health: 10
+* Base Attack: 1
+* Base Defense: 1
+* Speed: 2
