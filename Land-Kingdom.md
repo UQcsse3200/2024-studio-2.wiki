@@ -22,12 +22,13 @@ In Land Kingdom, Gameareas represent areas in the game, such as levels or differ
 **MapHandler：** responsible for map switching and map state management, decoupling the dependencies between different maps.
 
 * Feature
-**Map switching: ** Support for free switching between multiple maps, such as forest, sea and sky areas.
 
-**Entity Management: **
+** Map switching: ** Support for free switching between multiple maps, such as forest, sea and sky areas.
+
+** Entity Management: **
 The GameArea supports generating entities by tile and absolute coordinates (Vector2).
 
-**Map status saving: **
+** Map status saving: **
 Use the switchMapTo() method to determine whether to save the current map status for future restoration.
 The resetMapHandler() method resets all map states.
 
