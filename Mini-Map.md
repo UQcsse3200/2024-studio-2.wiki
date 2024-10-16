@@ -7,8 +7,11 @@ The Mini Map feature provides players with a visual representation of their curr
 
 The minimap will be housed in a different frame depending on the player's animal of choice.
 
-- The red dot represent all hostile entities on the map.
-- The blue dot represents the player.
+- The green dot represents the player.
+- The red dot represents the small enemies in the map.
+- The large red dot represents the bosses.
+- The purple dot represents the minigame NPCs.
+- The blue dot represents the friendly NPCs.
 - The minimap's background texture will be made to represent the terrain.
 
 # 2. Features:
@@ -17,49 +20,83 @@ There are some features of mini map, including:
 
 
 # 3. Implementation:
-Firstly, we need to transfer real-world position to mini map's position. Player will have the coordination of (0,0), which is center of the mini map.
+## 3.1 Transfer real-world position to mini map's position
+When mapping an entity's position to the mini map, the player's coordinates are treated as (0,0), which is the center of the mini map. Therefore, the entity's coordinates are adjusted relative to the player's position. 
+The scaleFactor determines the representation of distance on the mini map: a higher value results in entities appearing farther from the player.
 ```Java
-private Vector2 transferToMiniMapPos(Entity entity) {
+public Vector2 transferToMiniMapPos(Entity entity) {
         Vector2 playerPos = player.getPosition();
         Vector2 entityPos = entity.getPosition();
 
-        Vector2 enityMiniMapPos = new Vector2(
-                (entityPos.x - playerPos.x) / scaleFactor * miniMapSize,
-                (entityPos.y - playerPos.y) / scaleFactor * miniMapSize
+        Vector2 entityMiniMapPos = new Vector2(
+                (entityPos.x - playerPos.x) / scaleFactor * miniMapDiameter,
+                (entityPos.y - playerPos.y) / scaleFactor * miniMapDiameter
         );
-        enityMiniMapPos.add(miniMapX + miniMapSize/2, miniMapY + miniMapSize/2);
+        entityMiniMapPos.add(miniMapX + (float)  miniMapDiameter / 2,
+                miniMapY + (float) miniMapDiameter / 2);
 
-        return enityMiniMapPos;
+        return entityMiniMapPos;
     }
 ```
-The update() will be called once per frame, so I used it to update the position of player and enemies in the mini map.
+## 3.2 Initialize points based on type of entities.
+There are five different point types on the mini map, representing different entities: player, enemies, bosses, friendly NPCs, and mini-game NPCs. Each type of point will correspond to the number of entities of that type in the game.
 ``` Java
-@Override
-    public void update() {
-        float centerX = miniMapX + miniMapSize / 2;
-        float centerY = miniMapY + miniMapSize / 2;
-        float minimapRadius = miniMapSize / 2;
+    // Initialize green dots to match the number of player
+    public void initializeGreenDotImages() {
+        greenDotPointImage = new Image(new Texture("images/minimap/greenDotPoint.png"));
+        greenDotPointImage.setSize(15, 15);
+        stage.addActor(greenDotPointImage);
+    }
 
-        //Update green point position (player in minimap)
+    // Initialize red dots to match the number of enemies
+    public void initializeRedDotImages() {
+        for (int i = 0; i < enemies.size(); i++) {
+            Image redDotImage = new Image(new Texture("images/minimap/redDotPoint.png"));
+            redDotImage.setSize(10, 10);
+            redDotPointImages.add(redDotImage);
+            stage.addActor(redDotImage);  // Add the red dot actor to the stage
+        }
+    }
+    /**
+     * Initializes blue dot points for the friendly NPCs.
+     */
+    public void initializeBlueDotImages() {
+        for (int i = 0; i < friendlyNPCs.size(); i++) {
+            Image blueDotImage = new Image(new Texture("images/minimap/blueDotPoint.png"));
+            blueDotImage.setSize(10, 10);
+            blueDotPointImages.add(blueDotImage);
+            stage.addActor(blueDotImage);  // Add the red dot actor to the stage
+        }
+    }
+
+    /**
+     * Initializes large red dot points for the friendly NPCs.
+     */
+    public void initializeLargeRedPointImages() {
+        for (int i = 0; i < bosses.size(); i++) {
+            Image largeRedDotImage = new Image(new Texture("images/minimap/redDotPoint.png"));
+            largeRedDotImage.setSize(30, 30);
+            largeRedPointImages.add(largeRedDotImage);
+            stage.addActor(largeRedDotImage);  // Add the red dot actor to the stage
+        }
+    }
+```
+## 3.3 Update Points' Position
+When the number of entities changes (e.g., an enemy is defeated or a new friendly NPC is added), the mini map will reinitialize the points accordingly. 
+Additionally, the mini map will update the positions of the points relative to the entities and hide any points representing entities that are outside the mini map's range based on their distance from the player. 
+
+## 3.4 Update once per frame
+Updating the positions of the points every frame can cause a drop in FPS. To address this, an additional frame counter is used. The points on the mini map are updated once every 15 frames, which results in 4 updates per second if the FPS is 60.
+```Java
+    @Override
+    public void update() {
+        // Update blue point position (player on the minimap)
         Vector2 playerMiniMapPos = transferToMiniMapPos(player);
         greenDotPointImage.setPosition(playerMiniMapPos.x, playerMiniMapPos.y);
-
-        //Update red points position (enemies in minimap)
-        for (int i = 0; i < enemies.size(); i++) {
-            Entity enemy = enemies.get(i);
-            Vector2 enemyMiniMapPos = transferToMiniMapPos(enemy);
-
-            //Hide enemyDotPoints if these are outside the minimap
-            float distanceFromCenter = Vector2.dst(centerX, centerY, enemyMiniMapPos.x, enemyMiniMapPos.y);
-            if (distanceFromCenter <= minimapRadius) {
-                redDotPointImages.get(i).setVisible(true);
-                redDotPointImages.get(i).setPosition(enemyMiniMapPos.x, enemyMiniMapPos.y);
-            } else {
-                redDotPointImages.get(i).setVisible(false);
-            }
-            System.out.println(enemyMiniMapPos);
+        frameCount++;
+        if (frameCount % 15 == 0) {
+            updateAllPoints();
         }
-        // Try to take check enemies and put to the minimap
     }
 ```
 
