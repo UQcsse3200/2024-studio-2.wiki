@@ -34,3 +34,7 @@ the use item function is overridden to include the effects of defense and access
     }
 ```
 
+## Defense potion image 
+![Defence potion](https://github.com/user-attachments/assets/0ddcf3ad-11b9-4cf9-bf6b-7f1bdc371cbc)
+created by @PHONGNGUYEN1
+
