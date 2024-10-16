@@ -2,7 +2,7 @@
 The SpecialWaterMove is a special move used in combat by the Water Boss (Leviathan), extending from the SpecialMove abstract class (as described in [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)).
 
 This move applies at random one of the two status effects to the player:
-- **CONFUSION**: The player executes a random move.
+- **CONFUSED**: The player executes a random move.
 - **POISONED**: Lasts 2 turns. Sleep will restore stamina but not health. The Player's stamina is also decreased by 30% before each affected turn.
 
 In addition to debuffing the player, the move also buffs Leviathan's strength and defense.
@@ -10,12 +10,6 @@ In addition to debuffing the player, the move also buffs Leviathan's strength an
 # Implementation
 ## `SpecialWaterMove` - special move unique to Leviathan
 ```java
-package com.csse3200.game.components.combat.move;
-
-import com.csse3200.game.components.CombatStatsComponent;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-
 /**
  * The SpecialWaterMove class represents Water boss's special combat move, which inflicts debuffs
  * on the player and buffs Water boss's own stats. This move is unique to Water boss and impacts both
@@ -25,18 +19,17 @@ public class SpecialWaterMove extends SpecialMove {
     private static final Logger logger = LoggerFactory.getLogger(SpecialWaterMove.class);
 
     /**
-     * Constructs the SpecialWaterMove with the given move name and stamina cost.
+     * Constructs the SpecialWaterMove with the given move name and hunger cost.
      *
      * @param moveName    the name of the special move.
-     * @param staminaCost the stamina cost required to perform the special move.
+     * @param hungerCost the hunger cost required to perform the special move.
      */
-    public SpecialWaterMove(String moveName, int staminaCost) {
-        super(moveName, staminaCost);
+    public SpecialWaterMove(String moveName, int hungerCost) {
+        super(moveName, hungerCost);
     }
 
     /**
      * Applies a random status effect to the target player after the move is executed
-     *
      * Also apply debuff which decreases Player's strength by 20 and defense by 10.
      *
      * @param targetStats combat stats of the target (player) that will be affected by the debuffs.
@@ -47,9 +40,9 @@ public class SpecialWaterMove extends SpecialMove {
         targetStats.addStrength(-20);
         targetStats.addDefense(-10);
 
-        int rand = (int) (Math.random() * 2);
+        int rand = (int) (MathUtils.random() * 2);
         CombatStatsComponent.StatusEffect statusEffect = switch (rand) {
-            case 0 -> CombatStatsComponent.StatusEffect.CONFUSION;
+            case 0 -> CombatStatsComponent.StatusEffect.CONFUSED;
             case 1 -> CombatStatsComponent.StatusEffect.POISONED;
             default -> throw new IllegalStateException("Unexpected value: " + rand);
         };
@@ -59,7 +52,6 @@ public class SpecialWaterMove extends SpecialMove {
 
     /**
      * Buffs Water Boss's strength and defense stats after the special move.
-     *
      * This method increases Water Boss's strength by 10 and defense by 25.
      *
      * @param attackerStats combat stats of Kanga, who is performing the special move.
@@ -82,9 +74,13 @@ public class SpecialWaterMove extends SpecialMove {
     .
     .
 
-    public void onPlayerActionSelected(String playerActionStr)
-    {
-        // Map the string input to the corresponding enum value
+    /**
+     * Sets the player's action based on input and triggers enemy action selection.
+     * The move combination is then executed, and status effects are processed at the end of the turn.
+     *
+     * @param playerActionStr the action chosen by the player as a string.
+     */
+    public void onPlayerActionSelected(String playerActionStr) {
         try {
             playerAction = Action.valueOf(playerActionStr.toUpperCase());
         } catch (IllegalArgumentException e) {
@@ -92,18 +88,69 @@ public class SpecialWaterMove extends SpecialMove {
             return;
         }
 
-        // The effect of confusion is applied at the start of the round after the player has selected their move.
-        checkForConfusion(playerStats);
-
         enemyAction = selectEnemyMove();
 
-        logger.info("Player action = {}, enemy action = {}", playerAction, enemyAction);
+        handlePlayerConfusion();
 
+        logger.info("(BEFORE) PLAYER {}: health {}, hunger {}", playerAction, playerStats.getHealth(), playerStats.getHunger());
+        logger.info("(BEFORE) ENEMY {}: health {}, hunger {}", enemyAction, enemyStats.getHealth(), enemyStats.getHunger());
+
+        // Execute the selected moves for both player and enemy.
         executeMoveCombination(playerAction, enemyAction);
 
-        // The effect of any status ailments that afflict the player/enemy are applied at the end of each round.
-        processStatusEffects(playerStats);
-        processStatusEffects(enemyStats);
+        handleStatusEffects();
+
+        checkCombatEnd();
+    }
+
+    /**
+     * Randomly select a move to replace the player's selected move if the player has the Confusion status effect
+     */
+    public void handlePlayerConfusion() {
+        if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.CONFUSED)) {
+            logger.info("PLAYER is CONFUSED");
+            ArrayList<Action> actions = new ArrayList<>(List.of(Action.ATTACK, Action.GUARD, Action.SLEEP));
+            actions.remove(playerAction);
+            playerAction = actions.get((int) (MathUtils.random() * actions.size()));
+            moveChangedByConfusion = true;
+        }
+    }
+
+    /**
+     * Process Special Move status effects on the Player by reducing Player health and/or hunger.
+     * Updates the statusEffectDuration and removes expired effects. Confusion only lasts 1 round and is always removed.
+     */
+    public void handleStatusEffects() {
+        // Don't have a status effect, can skip the rest
+        if (!playerStats.hasStatusEffect()) return;
+        
+        //Player has been confused
+        if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.CONFUSED) && moveChangedByConfusion) {
+                playerStats.removeStatusEffect(CombatStatsComponent.StatusEffect.CONFUSED);
+                moveChangedByConfusion = false;
+            }
+        
+        //check if player has been affected by other status effects, handle appropriately
+        //note current implementation means if a player is both poisoned and bleeding, they will only be affected by bleed
+        if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.BLEEDING)) {
+            handleBleed();
+        } else if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.POISONED)) {
+            handlePoisoned();
+        } else if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.SHOCKED)) {
+            handleShocked();
+        }
+    }
+    
+    private void handlePoisoned() {
+        if (statusEffectDuration == 0) {
+            statusEffectDuration = playerStats.getStatusEffectDuration(CombatStatsComponent.StatusEffect.POISONED);
+        } else {
+            // Poison reduces hunger by 30% each round.
+            playerStats.addHunger((int) (-0.3 * playerStats.getMaxHunger()));
+            if (--statusEffectDuration <= 0) {
+                playerStats.removeStatusEffect(CombatStatsComponent.StatusEffect.POISONED);
+            }
+        }
     }
 
     .
@@ -124,6 +171,7 @@ public class SpecialWaterMove extends SpecialMove {
  * Unit tests for the SpecialWaterMove class.
  * These tests use Mockito to mock the behaviour of dependent components (e.g., CombatStatsComponent).
  */
+@ExtendWith(GameExtension.class)
 class SpecialWaterMoveTest {
 
     private SpecialWaterMove specialWaterMove;
@@ -136,7 +184,7 @@ class SpecialWaterMoveTest {
      */
     @BeforeEach
     void setUp() {
-        // Create an instance of SpecialWaterMove with a mock move name and stamina cost.
+        // Create an instance of SpecialWaterMove with a mock move name and hunger cost.
         specialWaterMove = new SpecialWaterMove("Water Fury", 30);
 
         // Mock the target and attacker stats (CombatStatsComponent).
@@ -157,14 +205,14 @@ class SpecialWaterMoveTest {
         verify(mockTargetStats).addStrength(-20);
         verify(mockTargetStats).addDefense(-10);
 
-        // Capture the added status effect (CONFUSION or POISONED).
+        // Capture the added status effect (CONFUSED or POISONED).
         ArgumentCaptor<CombatStatsComponent.StatusEffect> statusCaptor = ArgumentCaptor.forClass(CombatStatsComponent.StatusEffect.class);
         verify(mockTargetStats).addStatusEffect(statusCaptor.capture());
 
         CombatStatsComponent.StatusEffect appliedEffect = statusCaptor.getValue();
-        assertTrue(appliedEffect == CombatStatsComponent.StatusEffect.CONFUSION ||
+        assertTrue(appliedEffect == CombatStatsComponent.StatusEffect.CONFUSED ||
                         appliedEffect == CombatStatsComponent.StatusEffect.POISONED,
-                "Random status effect should be CONFUSION or POISONED.");
+                "Random status effect should be CONFUSED or POISONED.");
     }
 
     /**
