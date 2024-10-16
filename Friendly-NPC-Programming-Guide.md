@@ -99,3 +99,20 @@ As there are so many dependencies in creating a friendly entity, a UML which can
 All methods are well outlined in the JavaDocs, so if any clarification on what a method does is needed, it is recommended to look there.
 
 Additionally, as previously mentioned, entities are spawned from the file `ForestGameArea`. Entity Conversion also has some new methods in responsible for generating new friendly entities. These process' dependencies can be seen below: 
+
+# Testing
+Each entity's testing guide, which is focused in NPC Factory and the classes and file that it uses, may be seen below:
+
+<div align="center">
+
+| NPC    | Testing Guide Link                                                |
+|--------|-------------------------------------------------------------------|
+| Cow    | [Cow Testing Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Cow-Testing)      |
+| Lion   | [Lion Testing Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Lion-Testing)    |
+| Turtle | [Turtle Testing Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Turtle-Testing)|
+| Snake  | [Snake Testing Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Testing)  |
+| Eagle  | [Eagle Testing Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Eagle-Testing)  |
+| Fish   | [Fish Testing Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Fish-Testing)    |
+| Magpie | [Magpie Testing Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Magpie-Testing)|
+
+</div>
