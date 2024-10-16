@@ -18,12 +18,39 @@ In the Water Kingdom, there lived a lonely crocodile named Crunch, feared by all
 
 ![CrocStory7](https://github.com/user-attachments/assets/7773cbb6-7934-462c-8771-66032e52d422)
 
+# Dialogue
+The dialogue in order of the screens.
+
+1. "In the Water Kingdom, a lonely crocodile named Crunch lived."
+2. "He was a nice croc, always looking out for others"
+3. "One day, he met Shellby the Turtle. Shellby was a braveheart."
+4. "They became close friends."
+5. "One day, Shellby was attacked by a piranha"
+6. "Crunch was angry. He wanted revenge."
+7. "Crunch was ready to give it his all."
+
 # Implementation
 
-Using the StoryScreen class loads the textures (images) above. You can find this class in com/csse3200/game/screens/StoryScreen.
+Using the StoryScreen class loads the textures (images) above. 
+You can find this class in com/csse3200/game/screens/StoryScreen.
 
 # Testing 
-Visual testing was used:
+Visual Testing was undertaken for the Bird Story. This tests included:
 
-https://github.com/user-attachments/assets/59913d79-af5a-453f-878c-fa177df7d403
+ - Backsplashes follows the order of above photos.
+ - Dialogue follows the order and links with splash.
+ - Buttons on screen work as intended (i.e next, back and skip).
+
+
+https://github.com/user-attachments/assets/79e05798-f351-4a8a-9560-197a62401b34
+
+
+https://github.com/user-attachments/assets/0de303e9-fe1a-4d18-82ea-2f8df3d8f805
+
+
+https://github.com/user-attachments/assets/5f4d4d4c-b3cf-441d-8dd2-cbc5876a153d
+
+
+
+
 
