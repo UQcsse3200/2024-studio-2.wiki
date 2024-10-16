@@ -87,8 +87,8 @@ We implement functions to retrieve the leaderboard. There are 3 types of leaderb
     }
 ```
 
-## 3.4 Update leaderboard
-We implement functions for logged users to submit score to the leaderboard.
+## 3.4 Submit Score
+We implement functions for logged users to submit score to the leaderboard. 
 ```Java
     public static void submitScore(String gameName, int score) {
         if (!isLogin) {
