@@ -5,18 +5,26 @@ The combat functionality in this game is a complex system composed of multiple i
 ---
 
 ### [CombatScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
-The `CombatScreen` class is the entry point for the combat functionality. When a player collides with an enemy or boss NPC, the `CombatScreen` is triggered, replacing the main screen. This section explains:
+The `CombatScreen` class is the entry point for the combat functionality. When a player collides with an enemy or boss NPC, a new instance of the `CombatScreen` class is generated and switched to as the current screen. This section explains:
 - **How the CombatScreen class is generated.**
 - **Methods and attributes within CombatScreen.**
 - **Relationships and dependencies with other classes.**
 
 ---
 
-### [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
-The `CombatArea` class handles the loading of terrain and entities into the combat screen. It plays a critical role in setting the environment for combat. This section covers:
-- **How the terrain factory is invoked and its uses.**
-- **How entities such as players and enemies are spawned on the terrain.**
-- **Its dependencies on other components like `CombatTerrainFactory`.**
+### [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
+This section explains the logic of the `CombatManager` class, responsible for controlling the turn-based combat system between two entities: the player and the enemy. It highlights:
+- **Initialisation and Construction**
+- **Significant Methods**
+- **Interactions with Other Classes**
+
+---
+
+### [CombatStatsDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay)
+This component of the combat screen UI shows and updates the health, stamina, and other stats of both the player and enemies. This section explains:
+- **How different stats are animated and updated.**
+- **Listener and trigger logic for updating these stats.**
+- **Interactions with other classes like `CombatActions`.**
 
 ---
 
@@ -25,6 +33,14 @@ The `CombatActions` class serves as the link between the combat screen UI (`Comb
 - **How combat actions are triggered and managed.**
 - **Event handling and listener logic in the context of combat.**
 - **Interactions with other key classes like `CombatManager`.**
+
+---
+
+### [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
+The `CombatArea` class handles the loading of terrain and entities into the combat screen. It plays a critical role in setting the environment for combat. This section covers:
+- **How the terrain factory is invoked and its uses.**
+- **How entities such as players and enemies are spawned on the terrain.**
+- **Its dependencies on other components like `CombatTerrainFactory`.**
 
 ---
 
@@ -41,14 +57,6 @@ The `CombatInventoryDisplay` class is responsible for the full player inventory 
 - **How the inventory is displayed and updated during combat.**
 - **Logic for using items in combat scenarios.**
 - **Trigger events related to item usage and their effects on gameplay.**
-
----
-
-### [CombatStatsDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay)
-This component of the combat screen UI shows and updates the health, stamina, and other stats of both the player and enemies. This section explains:
-- **How different stats are animated and updated.**
-- **Listener and trigger logic for updating these stats.**
-- **Interactions with other classes like `CombatActions`.**
 
 ---
 
@@ -89,18 +97,14 @@ This section explains the overall logic related to the actual combat that is occ
 - **Status Effect Explanation**
 - **Statistics Explanation**
 
-
-### [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
-This section explains the logic of the `CombatManager` class, responsible for controlling the turn-based combat system between two entities: the player and the enemy. It highlights:
-- **The initialisation and construction of the class**
-- **Significant Methods**
-- **Logic of Tracking Enemy Movements**
-
+---
 
 ### [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
 This section explains the `Combat Moves` class, responsible for implementing the main moves in combat. It highlights:
 - **Key Components of CombatMoves**
 - **Explanation of Implementations of Each Move**
 - **In-Depth Testing Plan for the `CombatMoves`**
+
+---
 
 #### If you would like to see Visual Recordings of the Features, they are accessible at [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets) ####
