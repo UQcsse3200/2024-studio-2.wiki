@@ -4,7 +4,7 @@
 
 The `CombatStatsDisplay` is a crucial component of the game's combat system. It extends `UIComponent` and is responsible for displaying and updating the stats of both the player and enemy during one-on-one battles on the Combat Screen.
 
-Key features:
+### Key Features:
 - Displays player stats: health, hunger, and experience
 - Displays enemy stats: health
 - Updates stats bars based on combat actions
