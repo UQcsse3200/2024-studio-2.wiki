@@ -1,7 +1,3 @@
----
-
-# Dog Kingdom Wiki
-
 ## Overview
 
 The **Dog Kingdom** is represented by the land animal in the Animal Roulette Screen. It embodies attributes of loyalty, strength, and adaptability, making it a popular choice for players.
