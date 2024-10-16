@@ -3,7 +3,7 @@
 
 Consuming these items directly can have various effects on the player, both in and out of combat. Certain items can only be used in combat (combat)[https://github.com/UQcsse3200/2024-studio-2/wiki/Combat]
 
-## Loot Boxes##
+## Loot Boxes ##
 
 <div align="center">
 
