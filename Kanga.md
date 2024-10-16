@@ -4,7 +4,13 @@
   <img src="https://github.com/user-attachments/assets/055fc293-d0ab-433f-b641-558a6f7671e3" alt="ChaseKanga" width="150">
 </div>
 
-Kanga is the boss of the Land Area and presents a significant challenge to players. As a powerful and strategic enemy, Kanga is equipped with several devastating abilities, such as the [SpecialKangaMove](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move) in combat, which inflicts debuffs like CONFUSION and BLEEDING on the player, while also buffing its own strength and defense. The Kanga also came with a [special behaviours](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Land-Boss), which spawns two little joey enemies which will swiftly run to attack the player. Players must prepare wisely, as this boss guards the gate necessary for advancement. Defeating Kanga is essential for unlocking the Water area of the game and progressing further into the story. 
+Kanga is the boss of the Land Area and presents a significant challenge to the player. As a powerful and strategic enemy, Kanga is equipped with several devastating abilities. 
+
+Outside of combat, the Kanga came with a [special ability](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Land-Boss), to spawns two little joey enemies which will swiftly run to attack the player.
+
+Inside the combat, Kanga uses [SpecialKangaMove](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move), which inflicts debuffs like CONFUSED and BLEEDING on the player, while also buffing its own strength and defense.
+
+Players must prepare wisely, as this boss guards the gate necessary for advancement. Defeating Kanga is essential for unlocking the Water area of the game and progressing further into the story. 
 
 # Base NPC Attributes
 ```java
