@@ -75,6 +75,44 @@ This test checks that the `ProjectileMovementTask` returns the correct priority 
 
 These tests confirm that the `ProjectileMovementTask` behaves as expected, ensuring that projectiles can effectively target and move towards entities in the game while maintaining the proper event handling and prioritization.
 
+## Entity Configuration ##
+[View Entity Configuration Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/StealTaskTest.java) 
+
+These tests ensure the proper functionality of the `BaseEntityConfig` and `BaseEnemyEntityConfig` classes, which define the configuration for entities and enemy entities within the game. The tests validate various properties such as sprite paths, health, hunger, attack, defense, speed, and experience.
+
+### Methods ###
+- ```testGetSpritePath()```
+- This test verifies that the `getSpritePath` method of `BaseEntityConfig` correctly returns the expected sprite path. It ensures that the entity's graphical representation is accurately specified in the configuration.
+
+- ```testFriendly()```
+- This test checks the behavior of the `isFriendly` and `setFriendly` methods in the `BaseEntityConfig`. It confirms that the entity's friendly status can be set and retrieved correctly, ensuring the proper classification of entities as friendly or not.
+
+- ```testGetAnimationSpeed()```
+- This test assesses the `getAnimationSpeed` method, verifying that it returns the correct animation speed for the entity. It ensures that animations are played at the specified speed during gameplay.
+
+- ```testGetSoundPath()```
+- This test evaluates the `getSoundPath` method to ensure that it returns the correct array of sound paths. It verifies that the associated sound effects are correctly defined in the entity configuration.
+
+- ```testHealth()```
+- This test checks the health-related methods of `BaseEnemyEntityConfig`. It verifies that the default health is set correctly and that the health can be updated and retrieved accurately after modification.
+
+- ```testHunger()```
+- This test verifies the hunger-related methods, ensuring that the default hunger value is correct and that changes to the hunger value can be set and retrieved accurately.
+
+- ```testAttack()```
+- This test assesses the `setBaseAttack` method, verifying that the base attack value can be updated correctly. It ensures that the enemy entity's attacking capability is represented accurately in the configuration.
+
+- ```testDefence()```
+- This test evaluates the defense-related methods of `BaseEnemyEntityConfig`. It checks that the default defense value is correct and that it can be modified and retrieved accurately.
+
+- ```testSpeed()```
+- This test checks the speed-related methods, verifying that the default speed value is set correctly and that modifications to the speed can be accurately retrieved.
+
+- ```testExperience()```
+- This test assesses the experience-related methods, ensuring that the default experience value is accurate and that it can be updated and retrieved correctly.
+
+These tests confirm that the entity configuration classes function as intended, providing the necessary attributes for entities and enemy entities in the game.
+
 
 ## Precombat Cutscene ##
 The [Precombat Cutscene Visual Test](https://github.com/UQcsse3200/2024-studio-2/wiki/Precombat-Cutscene-Testing) ensures that the precombat cutscene runs smoothly, displaying all intended animations, transitions, and visual effects. This test verifies that the cutscene triggers correctly when the player enters a combat area, with animations for both enemy NPCs and the player character playing fluidly. Key elements include checking the timing and synchronization of animations with audio cues, assessing camera angles, and ensuring that visual effects enhance immersion. Finally, the test confirms that the cutscene transitions back into gameplay without glitches, positioning the player character correctly for the ensuing combat. This validation is crucial for maintaining the game's overall quality and narrative flow.
