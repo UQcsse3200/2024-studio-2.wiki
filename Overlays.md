@@ -12,12 +12,12 @@ Note: overlays are usually triggered through listeners (player Entity's EventSer
 
 # Other overlays
 ## PauseOverlay
-<img width="1211" alt="Screenshot 2024-10-12 at 1 30 30 pm" src="https://github.com/user-attachments/assets/1471e6cc-f82e-40e6-b026-77275f5b0a09">
+<img width="842" alt="Screenshot 2024-10-16 at 10 21 26 pm" src="https://github.com/user-attachments/assets/18d31f07-f2ce-482c-90ec-ae4fbdba9bdc">
 
 
 
 ## QuestOverlay
-<img width="624" alt="Screenshot 2024-10-03 at 12 07 31 am" src="https://github.com/user-attachments/assets/ce45c87e-b339-4aa4-9206-4c3ee01e58b5">
+<img width="650" alt="Screenshot 2024-10-16 at 10 21 31 pm" src="https://github.com/user-attachments/assets/7282aae4-3ad3-47bd-ad3b-965f93e34427">
 
 
 # Usage
