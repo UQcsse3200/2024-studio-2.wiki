@@ -124,6 +124,11 @@ Tiles can also affect gameplay depending on the terrain type. For example, movin
         playerEntity.getComponent(MovementComponent.class).setSpeed(WATER_SLOW_SPEED);
     }
 
+
+## Testing
+![image](https://github.com/user-attachments/assets/a77e4b35-98ea-4ca4-b671-a39c0fda2e90)
+
+
 ### Populating Landmarks for the Map
 Landmarks, such as buildings or points of interest, can be placed on the map to mark important locations. These are stored as coordinates using the Vector2 class. To add a landmark, populate the landmarks list with Vector2 positions that represent world coordinates. 
 ```java
@@ -137,5 +142,4 @@ public void preloadLandmarks() {
 To check if players have met the requirements to unlock regions and lift the fog it is checked first whether the trigger of `landBossDefeated`, `waterBossDefeated` or `airBossDefeated`. 
 
 
-## Testing
-![image](https://github.com/user-attachments/assets/a77e4b35-98ea-4ca4-b671-a39c0fda2e90)
+
