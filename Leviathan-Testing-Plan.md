@@ -1,6 +1,6 @@
 # Testing Leviathan Entity
 
-This section outlines the tests performed on the creation of the [Leviathan](https://github.com/UQcsse3200/2024-studio-2/wiki/Leviathan) entity. It verifies the functionality and components of the Leviathan NPC. These tests are located in `BossFactoryTest.java` between lines 140 to 226.
+This section outlines the tests performed on the creation of the [Leviathan](https://github.com/UQcsse3200/2024-studio-2/wiki/Leviathan) entity. It verifies the functionality and components of the Leviathan NPC. These tests are located in `BossFactoryTest.java` between lines 121 to 175.
 
 ## Test Breakdown
 
