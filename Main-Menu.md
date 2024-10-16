@@ -88,7 +88,6 @@ Each button has sound feedback when clicked, and most buttons trigger animations
 ![Screenshot 2024-10-16 182000](https://github.com/user-attachments/assets/0a807e54-3eaf-4715-8c07-6f8bfcc9b3c9)
 ![Screenshot 2024-10-16 182011](https://github.com/user-attachments/assets/433da6bd-49b2-4fe5-94a5-b85d346ac439)
 ![Screenshot 2024-10-16 182021](https://github.com/user-attachments/assets/27d58725-ea7a-4ec3-ad2b-9acb93762134)
-
 ![Screenshot 2024-10-16 182030](https://github.com/user-attachments/assets/262a06a9-9d7e-47ee-a844-30d0517e361a)
 ![Screenshot 2024-10-16 182040](https://github.com/user-attachments/assets/514dee51-b2eb-4bcc-abee-68cb9bbd8ae5)
 ![Screenshot 2024-10-16 182048](https://github.com/user-attachments/assets/127b88c1-1a1b-491b-9abe-0768e6032662)
