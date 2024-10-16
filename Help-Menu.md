@@ -223,5 +223,9 @@ Ensures the dog remains within the help menu's viewable area by clamping its pos
 ## UML DIAGRAM (Slides class)
 ![image](https://github.com/user-attachments/assets/aa1872d4-d46d-4f2d-bc7f-69172b302722)
 
+## Sequence Diagram (HelpWindow) 
+![image](https://github.com/user-attachments/assets/e9984303-89b7-44ac-96d5-b2bb956b916c)
+
+
 
 
