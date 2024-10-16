@@ -164,7 +164,7 @@ Testing ensures that the functionalities being developed work as expected, which
 
 
 ## Testing Plan
-Visual testing, with captioning to explain: https://youtu.be/Ny-1nAlynto
+Visual testing, with captioning to explain: https://youtu.be/Ny-1nAlynto?si=SvrpFAjzTigmaW_O&t=25
 
 # UML Diagram
 <img width="1102" alt="image" src="https://github.com/user-attachments/assets/475e2ff7-5a88-4e99-8070-990e96afec95">
