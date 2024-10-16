@@ -2,7 +2,7 @@
 ### 1.1 Overview
 The combat system is turn-based and follows a 1v1, single-turn system where the player faces off against an opposing enemy. There are three main moves used in battle: attack, guard and sleep. These moves work the same for every animal, but their efficacy depend on the user's stats and the stats of their opponent. The player can also choose to use an item instead of performing a move for their turn.
 
-There is a fourth move that is used in combat by high-level enemies and bosses: special moves. These are moves which inflict the player with a negative status effect, and buffs an enemy/boss. Bosses can have multiple special moves.
+There is a fourth move that is used in combat by bosses: special moves. These are moves which inflict the player with a negative status effect, and buffs the boss. Bosses can have multiple special moves.
 
 ### 1.2 Terminology
 * **Enemy**: used interchangeably to refer to both standard enemies and bosses
