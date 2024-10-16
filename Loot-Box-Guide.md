@@ -1,7 +1,5 @@
 # User Guide #
-[Attack on Animals](https://github.com/UQcsse3200/2024-studio-2/wiki) contains a range of potions which spawn randomly on the map and can be picked up by the user. 
-
-Consuming these items directly can have various effects on the player, both in and out of combat. Certain items can only be used in combat (combat)[https://github.com/UQcsse3200/2024-studio-2/wiki/Combat]
+[Attack on Animals](https://github.com/UQcsse3200/2024-studio-2/wiki) contains a range of potions of minigames that can deliver multiple Lootboxes for the user to have.
 
 ## Loot Boxes ##
 
@@ -14,9 +12,11 @@ Consuming these items directly can have various effects on the player, both in a
 | Ordinary    | <img src="https://github.com/user-attachments/assets/5b46f278-0387-48d6-a699-7695e8de6b7c" width="100">  |
 </div>
 
+### Expected Behaviour ###
+When you get a Lootbox depending on the rarity, you will get a certain amount of Loot. You will be made aware of Loot you received when you click on the Lootbox from your Inventory or Hotbar.
 
 ### Design ### 
-The Loot Boxes are designed to be consistent with the overall style of the game, with pixel-art designs for each one.
+The Loot Boxes are designed to be consistent with the overall style of the game, with pixel-art designs for each one. 
 
 # Programming Guide #
 Please go to [Items](https://github.com/UQcsse3200/2024-studio-2/wiki/Items) and [Loot Boxes](https://github.com/UQcsse3200/2024-studio-2/wiki/LootBoxes) for the programming guide for items and Loot Boxes respectively.
