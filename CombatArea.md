@@ -1,6 +1,6 @@
 The `CombatArea` class represents the combat arena in the game where battles between the player and enemies take place. It is responsible for creating the combat environment, spawning entities, and managing the overall combat experience.
 
-![Capture](https://github.com/user-attachments/assets/49b6bbfe-123c-450d-aa06-23dcd13afa68)
+![image](https://github.com/user-attachments/assets/ad985398-ad7b-47fd-a0e0-f24dce2d410c)
 
 ## Class Diagram
 
