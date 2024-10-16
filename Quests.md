@@ -38,7 +38,7 @@ The quest system in the game is designed to provide the players with engaging qu
 
 
 # Quest list (at the end of sprint 3)
-The quests at the end of sprint 3 are are finalised and work in the form of triggers and integration with other teams. Throughout the project, these quests will be developed in accordance with the design document found at: [Quest Design Principles](https://docs.google.com/document/d/1wU8tCjtxcwhCAz9ChNnB_ZTt52dNG77u0xnt-aH6nrA/edit#heading=h.kep2koeo5cvc). There are an overall amount of 15 quests however due to the biomes not being in place only 5 works fully. The 5 quests that are playable in the game at the end of the  sprint are:
+The quests at the end of sprint 3 are are finalised and work in the form of triggers and integration with other teams. Throughout the project, these quests will be developed in accordance with the design document found at: [Quest Design Principles](https://docs.google.com/document/d/1wU8tCjtxcwhCAz9ChNnB_ZTt52dNG77u0xnt-aH6nrA/edit#heading=h.kep2koeo5cvc). There are an overall amount of 15 quests however due to the biomes not being in place only 5 works fully. The 15 quests that are playable in the game at the end of the  sprint are:
 
 1. **Guide's Intro:** The player begins by talking to the Guide (a cow character), which introduces them to the game world.
 2. **Guide's Request:** After the intro, the player must collect potions scattered across the kingdom for the Guide.
@@ -231,8 +231,7 @@ The display, overlays and achievements were visually tested in the form of YouTu
 
 This UML diagram represents an overview of the Quests system in the game, detailing their structure and interactions within the project. 
 
-![Doc1-1](https://github.com/user-attachments/assets/d490e4e8-4799-4dd9-beaa-d962ed8387f7)
-
+![quests](https://github.com/user-attachments/assets/675d08cd-60a7-47b9-b8a5-a5a49b42aee9)
 
 
 Note: the green unlock symbol means public, the orange key means protected and the red lock means private.
@@ -472,7 +471,8 @@ These diagrams help to visualise the design and interactions between the quest m
 
 This UML diagram represents an overview of the Overlays classes in the game, detailing their structure and interactions within the project.
 
-<img width="543" alt="Screenshot 2024-09-10 at 3 15 32 pm" src="https://github.com/user-attachments/assets/ce9a85e2-e6e7-4096-85f0-88726d66a5dc">
+
+![Overlay](https://github.com/user-attachments/assets/ee5479d7-524d-4466-bbd5-d2e5c5943e2c)
 
 
 Note: the green unlock symbol means public, the orange key means protected and the red lock means private.
