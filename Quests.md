@@ -169,7 +169,6 @@ questPopup.create();
 
 ```java
 questPopup.update();
-
 questPopup.draw(new SpriteBatch());
 ```
 
@@ -177,7 +176,7 @@ questPopup.draw(new SpriteBatch());
 ## Achievements
 **Making an achievement:**
 ```java
-QuestHidden achievement = new QuestHidden("Test Achievement", "Achievement Description);
+Achievement achievement = new Achievement("Test Achievement", "Achievement Description");
 ```
 
 **Adding an achievement to the achievements page:**
@@ -216,8 +215,6 @@ The testing plan is as follow:
 [TaskTest](https://github.com/UQcsse3200/2024-studio-2/wiki/TaskTest)
 
 [QuestManagerTest](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestManagerTests)
-
-[QuestHiddenTest](https://github.com/UQcsse3200/2024-studio-2/wiki/QuestHiddenTest)
 
 [InventoryCollectionTest](https://github.com/UQcsse3200/2024-studio-2/wiki/InventoryCollectionTest)
 
@@ -440,7 +437,6 @@ These diagrams help to visualise the design and interactions between the quest m
 **Attributes:**
 
 * `achievements` The list of achievements. 
-
 
 **Methods:**
 
