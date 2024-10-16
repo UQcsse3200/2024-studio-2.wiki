@@ -5,7 +5,8 @@ In these combat scenarios, the player will either fight enemy NPCs or boss NPCs.
 
 ## Combat Screen Design 
 The design of the overall combat screen was inspired from pre-existing pixel turned-based RPGs such as Pokémon, however the team wanted to divert from this design and make it somewhat original, resulting in the design below. The screen shows the stats of both the player and enemies, as well as buttons to do four different actions, attacking, guarding, sleeping and the use of items.
-![image](https://github.com/user-attachments/assets/30f4a02f-3628-4a29-9982-6f3ee93cf024)
+
+![image](https://github.com/user-attachments/assets/8bae8d9d-0b8f-44e0-8eee-9bf8d0524d67)
 
 ### Statistics Bars
 On screen, three statistics bars to the left display the players experience progress, current health and current hunger. The experience progress will show you either how much experience you gain upon defeating an enemy, or how much experience you will need to regain when you lose it all against a regular NPC. The health and hunger bars will be crucial in your combat strategy. For the enemy, their health and hunger are shown, ensuring that you can carefully calculate your moves based on the status of the enemy. Next to each bar is a label of their current stat value / the max stat value (in the player's current level). The statistics bars are:
@@ -56,7 +57,13 @@ For each of the moves a player and enemy can make, come different animations to 
 
 
 ### Stat Change Animations ###
-After players have selected their moves, the change in stats for both the player and enemy are shown on screen by the appearance of text (like -10, -5) on top of the player and enemy entities, with each colour of the text matching what stat has decreased. Orange text is a change in the hunger stat, and red text is a change in the health sat. 
+After players have selected their moves, the change in stats for both the player and enemy are shown on screen by the appearance of text (like HP-10, HGR-5) on top of the player and enemy entities, with each colour of the text matching what stat has decreased. Orange text is a change in the hunger stat, and red (damaged) or green (healed) text is a change in the health sat. Changes in stats caused by Boss special move status effects are also shown with the status effect name and affected stat in each status effect's unique text colour (similar to the colour of their corresponding status effects bar shown below): Maroon for Bleeding, Forest green for Poisoned, and Yellow for Shocked.
+
+![image](https://github.com/user-attachments/assets/d5a08c17-6044-4e37-9700-a24a65155ec0)
+![image](https://github.com/user-attachments/assets/e7ddb6fd-a032-4ee6-a104-6ad494f62787)
+![image](https://github.com/user-attachments/assets/6548946e-f36f-4054-99c2-c923dfaa424a)
+
+
 
 
 ### Player and Enemy Sprites Animations ###
@@ -79,7 +86,7 @@ When a player is in combat with Boss NPCs, they should be aware that Bosses have
 |------------------|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
 | Bleeding         | <div align="center"><img src="https://github.com/user-attachments/assets/78ff2cea-1f64-44f1-bdc3-ddaddea4f4a3" width="160" height="40"></div> | For three turns, you lose health and stamina each turn, as well as your guard move not being as effective    |
 | Shocked          | <div align="center"><img src="https://github.com/user-attachments/assets/d4949700-deae-4d8b-a389-a53fbd3ce212" width="150" height="30"></div> | For three turns, you lose health and your attacks are weaker                                                 |
-| Poisoned         | <img src="https://github.com/user-attachments/assets/2e3f513a-28f0-466b-9c82-af95f4497809" width="250" height="50"> | For two turns, you lose stamina and sleeping only heals stamina, not health                                  |
+| Poisoned         | <img src="https://github.com/user-attachments/assets/2e3f513a-28f0-466b-9c82-af95f4497809" width="250" height="50"> | For two turns, your hunger stat is decreased and sleeping only replenishes hunger, not health                                  |
 | Confused         | <img src="https://github.com/user-attachments/assets/c8af0b46-658a-4fa0-aedf-893fd63c7af4" width="250" height="50"> | For one turn, no matter what move button you click, the player's move is randomized                          |
 
 </div>
@@ -97,16 +104,22 @@ In the game, there are three different kingdoms animals can come from, the land,
 
 <div align="center">
 
-| Kingdom Type | Image                |
-|--------------|----------------------|
-| Land         | ![Land Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/land_background.png)                     |
-| Sea          | ![Sea Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/combat_background.png)                    |
-| Sky          | ![Sky Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/air_background.png)                     |
+| Kingdom Type | Image                                                                 |
+|--------------|----------------------------------------------------------------------|
+| Land         | ![Land Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/land_background.png) |
+| Sea          | ![Sea Background](https://github.com/user-attachments/assets/52d73872-0634-4849-9c3c-0b2eed047a21) |
+| Sky          | ![Sky Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/air_background.png) |
 
 </div>
 
+
 ### Dialogue Box
 After each turn in combat, dialogue boxes are displayed on screen illustrating the moves done by both the player and enemy. In combat against the boss, dialogue boxes will also describe the consequences of being under a status effect. Using these improves the user experience of players as it makes them more informed about what has happened and what could happen in combat depending on the moves they select. This improves the overall strategic aspect of combat. For more information about how the Dialogue Box works, refer to this link: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
+
+### Hover Hints
+In combat, you can hover your cursor over certain buttons and indicators to open up a short popup with further details. Hover hints are available for all four combat move buttons to describe each move's effect. Hover hints are also available for status effects bars to give a more technical explanation of the effects applied. 
+
+![image](https://github.com/user-attachments/assets/b0b22c75-c3a7-4f76-aedf-e385f7bc4ece)
 
 
 ### Pixel-Art Design ### 
