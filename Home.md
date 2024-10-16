@@ -127,9 +127,9 @@ Welcome to the 2024-studio-2 wiki!
   * [UnderWater Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game)
   * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
 
-* ## Final Boss
+* ## Boss
+  * [Boss Entity](https://github.com/UQcsse3200/2024-studio-2/wiki/Boss-Entity)
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
-  * [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss)
   * [End Game Stats](https://github.com/UQcsse3200/2024-studio-2/wiki/End-Game-Statistics)
 
   * Special Interaction for Bosses
