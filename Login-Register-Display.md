@@ -106,12 +106,9 @@ private void updateUI() {
 ```
 
 # 4. Functionality Implementation:
-## 4.1 PlayFab
-PlayFab will handle backend services for the Login/Register system. This includes user authentication, data storage, and account management. The integration will allow the application to store and retrieve user credentials securely.
-## 4.2 PlayFab SDK Implementation
-Using the PlayFab Client SDK, we will implement methods to register and log in users. The SDK provides a straightforward interface to communicate with PlayFab’s backend, handling tasks like account creation, password resets, and guest login (in development).
-https://github.com/PlayFab/JavaSDK/tree/master/PlayFabSDK
-## 4.3 Register Method
+## 4.1 Play Fab
+Read Play Fab Implementation here: [Play Fab](https://github.com/UQcsse3200/2024-studio-2/wiki/Play-Fab)
+## 4.2 Register Method
 ```Java
 public static Response registerUser(String username, String email, String password) {
         RegisterPlayFabUserRequest request = new RegisterPlayFabUserRequest();
@@ -132,7 +129,7 @@ public static Response registerUser(String username, String email, String passwo
         }
     }
 ```
-## 4.4 Login Method
+## 4.3 Login Method
 ```Java
 public static Response loginUser(String username, String password) {
         LoginWithPlayFabRequest request = new LoginWithPlayFabRequest();
@@ -152,7 +149,7 @@ public static Response loginUser(String username, String password) {
         }
     }
 ```
-## 4.5 Guest Login
+## 4.4 Guest Login
 Indevelopment.
 
 # 5. UML
