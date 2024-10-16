@@ -7,10 +7,10 @@ Consuming these items directly can have various effects on the player, both in a
 
 <div align="center">
 
-| Potion   | Image                                                                 | Documentation Link                                             |
-|--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
-| Speed  | <![fancy-chest](https://github.com/user-attachments/assets/146f6eb0-4231-45f4-9fd5-63bdb4e3a15a) width="100">  | [Speed Potion](https://github.com/UQcsse3200/2024-studio-2/wiki/Speed)                             |
-| Attack  | <img src="https://github.com/user-attachments/assets/7de9aeb5-32b3-474d-bd9b-a163272b79f4" width="100">  | [Attack Potion](https://github.com/UQcsse3200/2024-studio-2/wiki/Attack_Potion)                             |
+| Potion   | Image                                                                 |
+|--------|-----------------------------------------------------------------------|
+| Speed  | <![fancy-chest](https://github.com/user-attachments/assets/146f6eb0-4231-45f4-9fd5-63bdb4e3a15a) width="100">  |
+| Attack  | <img src="https://github.com/user-attachments/assets/7de9aeb5-32b3-474d-bd9b-a163272b79f4" width="100">  |(https://github.com/UQcsse3200/2024-studio-2/wiki/Attack_Potion)                             |
 | Defence  | <img src="https://github.com/user-attachments/assets/fb82c7dd-86f7-400f-aa63-27122aaa0db7" width="100">  | [Defense Potion](https://github.com/UQcsse3200/2024-studio-2/wiki/Defense_Potion)                          |
 
 </div>
