@@ -33,7 +33,7 @@ The testing methods for this sprint will encompass a variety of approaches to en
 Test cases will be updated and added as necessary to cover the new features and interactions introduced in this sprint, with a focus on ensuring thorough validation of gameplay elements.
 
 ## Steal Task ##
-[View Steal Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/tasks/StealTaskTest.java) 
+[View Steal Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/StealTaskTest.java) 
 
 These tests ensure the proper functioning of the StealTask for collecting items around the map. The StealTask remove items at a designated target when the entity is within range, and the appropriate amount of time has passed.
 
@@ -50,7 +50,7 @@ These tests ensure the proper functioning of the StealTask for collecting items 
 These tests confirm that the StealTask behaves as expected under various conditions, ensuring that pigeon steal item only when appropriate (i.e., within range and after the wait time).
 
 ## Pull Task ##
-[View Pull Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/tasks/PullTaskTest.java) 
+[View Pull Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/PullTaskTest.java) 
 
 These tests ensure the proper functioning of the PullTask, which pull player close to them(Frog Enemy NPCs).
 ### Methods ###
