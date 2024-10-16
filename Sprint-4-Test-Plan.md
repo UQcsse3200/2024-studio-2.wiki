@@ -63,7 +63,7 @@ The Pull Task Tests validate the functionality of the PullTask, which is respons
 - This test checks the behavior of the `PullTas`k when the enemy NPC is within the designated pull range of the player. It ensures that, while the `PullTask` is active, the player is successfully pulled toward the Frog NPC if they fall within the specified range. This test verifies that the correct calculations for distance are performed accurately to determine the player's proximity to the enemy. Additionally, it ensures that the appropriate animations and effects are triggered to signify the pulling action, thereby enhancing the visual feedback for the player and providing a more engaging gameplay experience.
 
 ## Projectile Movement Task ##
-[View Projectile Movement Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/ProjectileMovementTask.java) 
+[View Projectile Movement Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/ProjectileMovementTaskTest.java) 
 
 These tests ensure the proper functionality of the `ProjectileMovementTask`, which manages the movement of projectiles within the game. The `ProjectileMovementTask` facilitates the targeting and movement of projectiles towards specified entities.
 ### Methods ###
