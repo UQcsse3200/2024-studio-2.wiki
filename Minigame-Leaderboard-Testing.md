@@ -123,7 +123,7 @@ public void closeMockedAPI() {
 ```
 
 ## 2.4 Update Fish Leaderboard
-* **_Purpose_**: This test verifies that the snake leaderboard is updated when the user give a "Snake" String into the update function.
+* **_Purpose_**: This test verifies that the snake leaderboard is updated when the user give a "Fish" String into the update function.
 
 * **_What it does_**: Mocks the `PlayFabClientAPI.GetLeaderboard()` and returns the leaderboard based on the given string.
 
