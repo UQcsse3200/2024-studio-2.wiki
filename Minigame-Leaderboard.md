@@ -92,5 +92,3 @@ The leaderboard will refresh when you click to the refresh button. If the given 
 
 # 4. UML
 ![image](https://github.com/user-attachments/assets/a3410a2d-1125-4bbb-8f46-9c1699fb1e83)
-
-# 5. Test Cases
