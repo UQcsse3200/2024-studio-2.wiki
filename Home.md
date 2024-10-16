@@ -104,7 +104,7 @@ Welcome to the 2024-studio-2 wiki!
 * ## Combat
   * [Combat Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Guide)
   
-  **Combat Screen**
+  **Combat Screen & Associated Display Elements**
     * [CombatScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
         * [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
         * [Combat Terrain Factory](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Terrain-Factory)
