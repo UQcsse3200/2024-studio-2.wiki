@@ -19,8 +19,17 @@ In Land Kingdom, Gameareas represent areas in the game, such as levels or differ
 
 **Modular Architecture:** Terrain, player, and item components are managed using independent classes to improve scalability.
 
+**MapHandler：** responsible for map switching and map state management, decoupling the dependencies between different maps.
 
 * Feature
+**Map switching: ** Support for free switching between multiple maps, such as forest, sea and sky areas.
+
+**Entity Management: **
+The GameArea supports generating entities by tile and absolute coordinates (Vector2).
+
+**Map status saving: **
+Use the switchMapTo() method to determine whether to save the current map status for future restoration.
+The resetMapHandler() method resets all map states.
 
 * Design Principles
 
@@ -31,6 +40,8 @@ In Land Kingdom, Gameareas represent areas in the game, such as levels or differ
 
 
 ## UML
+
+![image](https://github.com/user-attachments/assets/c9ef485b-3aed-407f-84e0-b4d33e71a69e)
 
 
 ## Testing
