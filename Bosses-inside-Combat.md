@@ -179,5 +179,10 @@ public class CombatAnimalFactory {
 
 Visual testing, with captioning to explain: https://youtu.be/Ny-1nAlynto
 
+<img width="1274" alt="image" src="https://github.com/user-attachments/assets/dbec737c-1bf5-4b30-850d-045319134533">
+<img width="1274" alt="image" src="https://github.com/user-attachments/assets/36985010-2377-4265-ba30-54cd1f730c56">
+<img width="1273" alt="image" src="https://github.com/user-attachments/assets/87c73863-228c-4510-93fe-8a7ab4ab3bdb">
+
+
 # UML Diagrams
 
