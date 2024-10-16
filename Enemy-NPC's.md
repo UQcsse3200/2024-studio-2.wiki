@@ -13,7 +13,7 @@ In the land area, players will encounter various enemies, each with unique chara
 
 | NPC    | Image                                                                 | Documentation Link                                             |
 |--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
-| Chicken    | <img src="https://github.com/user-attachments/assets/6a414d08-3903-46c8-b7be-d0835a6df39d" width="100">  | [Chicken Documentation](Chicken (NPC))                                  |
+| Chicken    | <img src="https://github.com/user-attachments/assets/6a414d08-3903-46c8-b7be-d0835a6df39d" width="100">  | [Chicken Documentation](ChickenEnemy (NPC))                                  |
 | Monkey | <img src="https://github.com/user-attachments/assets/bbf79db9-7990-4ec2-95f1-83cd04046b1f" width="100">  | [Monkey Documentation](Monkey (NPC))                            |
 | Bear  | <img src="https://github.com/user-attachments/assets/7f728eb8-1d75-4d28-a236-4b60e81e6fb9" width="100">  | [Bear Documentation](Bear (NPC))                              |                         |
 </div>
