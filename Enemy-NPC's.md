@@ -45,3 +45,7 @@ Sky enemies take advantage of aerial mobility, offering unique tactics to challe
 
 ## Programming Guide
 For specifics about how to develop and use Enemy NPCs in game see [Enemy NPCs Programming Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPCs-Programming-Guide)
+
+## Testing Plan
+The [testing plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPCs-Testing-Plan) for the game project will focus on a combination of unit tests, integration tests, and visual testing. The primary goal is to ensure that key features, such as cutscenes, enemy interactions, and animations, function correctly without introducing new bugs. Visual testing will confirm that the cutscenes and animations display properly, while regression tests will ensure that changes made during refactoring do not break existing functionality. Additionally, playtesting will be used to verify that gameplay behaves as expected in various scenarios.
+
