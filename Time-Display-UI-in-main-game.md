@@ -1,20 +1,25 @@
 # TimeDisplay Component
-## Overview
-The `TimeDisplay` component is a UI element that shows the current in-game time on the screen in a simple and user-friendly format. It integrates with the game's Day-Night Cycle to display the current hour based on the game's in-game time progression.
 
-The time is shown in a "HH:00" format, where HH represents the hour of the in-game day (from 00:00 to 23:00). The label dynamically updates as the in-game time progresses.
+## Overview
+The `TimeDisplay` component is a UI element that shows the current in-game time on the screen in a simple and user-friendly format. It integrates with the game's **Day-Night Cycle** and **InGameTime** services to display the current hour based on the game's in-game time progression.
+
+Players can toggle between **12-hour** and **24-hour** time formats by interacting with the `TimeDisplay`, adding flexibility to how the time is shown in-game. The button shows either **HH:00** (24-hour format) or **HH:00 AM/PM** (12-hour format), depending on the selected mode. 
 
 ### Key Features
-#### Live Time Display: The TimeDisplay continuously updates and shows the current in-game hour, allowing players to see what time it is in the game's day-night cycle.
-#### Positioning: The time label is displayed at the top-right corner of the screen, ensuring that it does not obstruct the player's view of the game world.
-Scalable Font: The time label uses scalable fonts to make it more visible and easy to read during gameplay.
+- **Live Time Display:** Continuously updates and shows the current in-game hour, allowing players to see what time it is within the game world.
+- **24-hour and 12-hour Toggle:** Players can toggle between 24-hour and 12-hour formats by clicking the display button.
+- **Positioning:** The time is displayed at the top-right corner of the screen, ensuring that it does not obstruct the player's view of the game world.
+- **Scalable Button:** The time is displayed on a resizable button, with the font size scaling to enhance visibility and readability.
 
 ## Purpose
-The main purpose of the `TimeDisplay` is to give players a visual representation of the in-game time, which is crucial for managing activities like scheduling events, day-night specific interactions, or time-sensitive quests. The component adds immersion to the game by aligning with the real-time day-night cycle that evolves as the game progresses.
+The main purpose of the `TimeDisplay` is to give players a visual representation of the in-game time. This is crucial for managing activities like day-night specific interactions, quests, or events. The toggle functionality allows players to switch between their preferred time display format (12-hour or 24-hour) during gameplay.
 
-# Methods
-### create()
-This method is responsible for initializing the TimeDisplay component by creating the time label and adding it to the stage. The time label is positioned at the top-right of the screen using a Table for layout management.
+---
+
+## Methods
+
+### `create()`
+This method is responsible for initializing the `TimeDisplay` component by creating a button that displays the current time and adding it to the stage. It sets up the button's position, size, and default display format.
 
 #### Example:
 ```java
@@ -25,25 +30,54 @@ public void create() {
 }
 ```
 ### `addActors()`
-This method sets up the layout for the time label using a Table. It positions the time label at the top-right of the screen with padding to ensure it doesn't interfere with other UI elements. The font size of the label is also scaled up for readability.
+This method sets up the layout for the button using a `Table`. It positions the button at the top-right of the screen and configures its size. It also adds a click listener that toggles between 12-hour and 24-hour formats.
 
 #### Example:
 ```java
 private void addActors() {
     table = new Table();
-    table.top().right();
-    table.setFillParent(true);
+    table.top().right();  // Position the table in the top right
+    table.setFillParent(true);  // Make sure the table takes up the entire screen space
 
-    // Create the label to display time
-    timeLabel = new Label("", skin);
+    // Initialize the time button with default text
+    timeButton = new CustomButton("Time: 00:00", skin);
+    timeButton.setButtonSize(220f, 50f); // Resize the button to a smaller size that fits the UI
 
-    // Scale the font size of the label to make it bigger
-    timeLabel.setFontScale(1.5f);
+    // Update the button text with the current time
+    updateTimeText();
 
-    // Add the time label to the table and adjust the padding
-    table.add(timeLabel).padTop(5f).padRight(100f);
+    // Add the time button to the table and add padding
+    table.add(timeButton).padTop(10f).padRight(100f).width(220f).height(50f);
 
+    // Add click listener to toggle between 24-hour and 12-hour format
+    timeButton.addClickListener(() -> {
+        is24HourFormat = !is24HourFormat; // Toggle the format
+        updateTimeText(); // Update the text after the format change
+    });
+
+    // Add the table to the stage
     stage.addActor(table);
+}
+```
+### `updateTimeText()`
+This method updates the time displayed on the button based on the selected format (12-hour or 24-hour). It retrieves the current in-game time from InGameTime and updates the button's label text accordingly.
+```java
+private void updateTimeText() {
+    long currentTime = inGameTime.getTime();
+    float timeOfDay = ((float) (currentTime % DayNightCycle.DAY_LENGTH)) / DayNightCycle.DAY_LENGTH;
+    int hour24 = (int) (timeOfDay * 24); // 24-hour format
+
+    String timeText;
+    if (is24HourFormat) {
+        timeText = String.format("Time: %02d:00", hour24); // 24-hour format
+    } else {
+        // Convert to 12-hour format with AM/PM
+        int hour12 = hour24 % 12 == 0 ? 12 : hour24 % 12;
+        String period = hour24 < 12 ? "AM" : "PM";
+        timeText = String.format("Time: %02d:00 %s", hour12, period); // 12-hour format
+    }
+
+    timeButton.setLabelText(timeText); // Update the button label text
 }
 ```
 ### `draw(SpriteBatch batch)`
@@ -96,4 +130,52 @@ Customization
 Position: The time label can be repositioned by adjusting the table's layout. It is currently positioned at the top-right of the screen with a slight padding (padRight).
 
 # Sequence diagram
-![image](https://github.com/user-attachments/assets/38c4aa05-c88e-4fd5-8738-686f7bb4a449)
+![image](https://github.com/user-attachments/assets/4d579225-3fb8-4e21-bbcf-53947ab00dc3)
+
+sequence diagram PlantUML code (for further dev)
+```
+@startuml
+actor Player
+
+participant "TimeDisplay" as TD
+participant "InGameTime" as IGT
+participant "DayNightCycle" as DNC
+participant "Stage" as ST
+participant "CustomButton" as CB
+participant "Label" as LB
+participant "SpriteBatch" as SB
+
+== Initialization ==
+
+Player -> TD: create()
+TD -> TD: addActors()
+TD -> CB: new CustomButton("Time: 00:00")
+TD -> ST: addActor(CustomButton)
+ST -> TD: Actor added
+
+== Update Time ==
+
+Player -> TD: draw(SpriteBatch batch)
+TD -> IGT: getTime()
+IGT -> TD: return currentTime (long)
+TD -> DNC: getTimeOfDay()
+DNC -> TD: return timeOfDay (float)
+TD -> TD: Calculate hour = timeOfDay * 24
+alt Is 24-hour format
+    TD -> CB: setLabelText("Time: HH:00")
+else Is 12-hour format
+    TD -> TD: Convert hour to 12-hour format
+    TD -> CB: setLabelText("Time: HH:00 AM/PM")
+end
+CB -> TD: Time button label updated
+TD -> SB: Draw updated time button
+
+== Toggle Time Format ==
+
+Player -> CB: Click Time Button
+CB -> TD: Toggle time format (12-hour <-> 24-hour)
+TD -> TD: updateTimeText()
+TD -> SB: Update and redraw time label
+
+@enduml
+```
