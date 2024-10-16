@@ -2,20 +2,15 @@
 The transition from the regular game to boss functionality includes the implementation of transitions for three specific bosses: **Leviathan (Water Boss)**, **Griffin (Air Boss)**, and **Kanga (Land Boss)**. The event starts from triggering the spawn of the respective boss, visual/audio effects during boss chases, and ends with the cutscene-triggered combat. Each boss has a unique transition with thematic elements based on their environment.
 
 ## **Kanga (Land Boss):**
-- **Visuals**: Outback scenery, grassy terrain, and a looming sunset with Kanga towering against the horizon.
 - **Audio**: Booming tension with heartbeats, reflecting the impending challenge.
-
 ![final_boss_kangaroo_idle](https://github.com/user-attachments/assets/672ba2ba-5f23-456c-bfdd-8a86e2061f1b)
-## **Leviathan (Water Boss):**
-- **Visuals**: Oceanic background with crashing waves and Abyssdrake rising from the depths.
-- **Audio**: Tension sound and heartbeats, matching the watery environment.
 
+## **Leviathan (Water Boss):**
+- **Audio**: Tension sound and heartbeats, matching the watery environment.
 ![water_boss_idle](https://github.com/user-attachments/assets/009bb281-8f53-4b18-8a95-4843aec5553e)
 
 ## **Griffin (Air Boss):**
-- **Visuals**: Sky-high scene with floating clouds and Skylash soaring majestically.
 - **Audio**: Airy soundscapes with the sound of flapping wings and heartbeats.
-
 ![air_boss_idle](https://github.com/user-attachments/assets/d2a64e14-f579-4212-b46b-1a10175145b2)
 
 # Implementation
@@ -169,8 +164,6 @@ Then calls the said methods
     heartImage.setScale(1.0f); // Reset to normal scale
   }
 ```
-### The visual effects include the screen corners dimming and health bar beating.
-![image](https://github.com/user-attachments/assets/dd3b3bc0-ee54-40ae-beb9-e8076e4d4cfe)
 
 # Testing Plan
 Testing ensures that the functionalities being developed work as expected, which roughly includes:
