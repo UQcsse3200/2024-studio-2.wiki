@@ -19,33 +19,24 @@ Below are the key testing files used for unit testing various components of the 
 
 1. **AppleTest.java**  
    [26/08]  
-   - Tests the functionality of the apple component, ensuring proper behavior when the snake interacts with it.  
-   [View Source](https://github.com/UQcsse3200/2024-studio-2/blame/main/source/core/src/test/com/csse3200/game/components/minigame/snake/AppleTest.java)
+   - Tests the functionality of the apple component, ensuring proper behaviour when the snake interacts with it.  
+   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/snake/AppleTest.java)
 
-2. **SnakeGameTest.java**  
-   [28/08]  
-   - Validates the core game mechanics, including the interaction between the snake and game objects.  
-   [View Source](https://github.com/UQcsse3200/2024-studio-2/blame/main/source/core/src/test/com/csse3200/game/components/minigame/snake/SnakeGameTest.java)
+2. **EventsTest.java**  
+   - Ensure enums and events work properly.
+   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/snake/EventsTest.java)
 
 3. **SnakeTest.java**  
-   [27/08]  
    - Tests the behavior of the snake, particularly its movement and collision detection.  
-   [View Source](https://github.com/UQcsse3200/2024-studio-2/blame/main/source/core/src/test/com/csse3200/game/components/minigame/snake/SnakeTest.java)
+   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/snake/SnakeTest.java)
 
-4. **GridCellTest.java**  
-   [17/08]  
+4. **SnakeGridTest.java**  
    - Ensures the grid cells function correctly, particularly their interaction with the snake and other objects.  
-   [View Source](https://github.com/UQcsse3200/2024-studio-2/blame/main/source/core/src/test/com/csse3200/game/components/minigame/GridCellTest.java)
+   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/snake/SnakeGridTest.java)
 
-5. **GridTest.java**  
-   [17/08]  
-   - Validates the grid structure and its role in the game's mechanics.  
-   [View Source](https://github.com/UQcsse3200/2024-studio-2/blame/main/source/core/src/test/com/csse3200/game/components/minigame/GridTest.java)
-
-6. **MiniGameScoresTest.java**  
-   [28/08]  
-   - Tests the scoring system for the mini-games, ensuring accuracy in score calculations and display.  
-   [View Source](https://github.com/UQcsse3200/2024-studio-2/blame/main/source/core/src/test/com/csse3200/game/components/minigame/MiniGameScoresTest.java)
+5. **SnakeGameTest.java**  
+   - Tests the game works as expected with the snake, grid and apples.
+   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/snake/SnakeGameTest.java)
 
 ### Classes Unable to Be Tested
 
