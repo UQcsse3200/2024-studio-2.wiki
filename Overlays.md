@@ -153,7 +153,7 @@ The game screen manages the overlays with the following methods:
 
 This UML diagram represents an overview of the Overlays classes in the game, detailing their structure and interactions within the project.
 
-<img width="443" alt="Screenshot 2024-10-02 at 11 47 52 pm" src="https://github.com/user-attachments/assets/5bc45f28-4d63-40f5-bcad-a1f439dbd576">
+![Overlay](https://github.com/user-attachments/assets/2d6bb0ad-8fb8-4810-b042-21dabd7c2dc9)
 
 
 
