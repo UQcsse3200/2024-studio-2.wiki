@@ -81,10 +81,10 @@ CombatManager most notably interacts with the `CombatStatsComponent` class, as t
 
 - `usePlayerItem(AbstractItem item, int index, ItemUsageContext context)`: Handles the logic for using an item from the player’s inventory during combat. Contains parameters relevant to the `useItem` function in the InventoryDisplay class.
 
-- `handlePlayerConfusion()`: Manages the effects of the confusion status, potentially altering the player’s move.
+- `handlePlayerConfusion()`: Manages the effects of the confusion status, altering the player’s move.
 
 ### **Enemy Actions**
-- `selectEnemyMove()`: Generates and returns the action for the enemy's turn.
+- `selectEnemyMove()`: This function is where the enemy move `Action` is selected for each combat turn. The current implementation selects a move using weighted randomness, considering move availability, redundancy avoidance, and the enemy and player's current health and hunger stats, to select a move based on predicted player moves and keep combat engaging.
 
 - `getEnemyMultiHitsLanded()`: Returns the number of successful multi-hits landed by the enemy. At the moment, this is a randomly generated value between 0 and 4.
 
