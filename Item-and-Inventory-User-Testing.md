@@ -7,7 +7,7 @@ The following test pan was used to collect the results for both time on task and
 1. Move around using the w,a,s,d keys and pick up a near by item with the keyboard key "p"
 2. Pick up 8 items and then click on the keyboard key "e"
 3. Close inventory with "e"
-4. Pick up a Apple
+4. Pick up an Apple
 5. Run into a red animal to access combat use a item from your inventory
 6. Kill enemy then open inventory again
 7. Drag any item into the side bar
