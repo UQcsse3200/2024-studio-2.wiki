@@ -52,13 +52,15 @@ These tests confirm that the StealTask behaves as expected under various conditi
 ## Pull Task ##
 [View Pull Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/PullTaskTest.java) 
 
-These tests ensure the proper functioning of the PullTask, which pull player close to them(Frog Enemy NPCs).
+The Pull Task Tests validate the functionality of the PullTask, which is responsible for drawing player characters closer to specific enemy NPCs, such as the Frog Enemy NPCs. These tests are crucial to ensure that the mechanics work as intended and contribute to engaging gameplay interactions.
+
+
 ### Methods ###
 - ```testStartPullTask()```
-- Test PullTask is started correctly and spawn is triggered
+- This test verifies that the PullTask is initiated correctly and triggers the appropriate spawning mechanism for the Frog Enemy NPC
 
 - ```testPullToPlayerWithinRange()```
-- Test when pull task started, the player is pulled by enemy within the pull range
+- This test checks the behavior of the PullTask when the enemy NPC is within the designated pull range of the player
 
 ## Precombat Cutscene ##
 The [Precombat Cutscene Visual Test](https://github.com/UQcsse3200/2024-studio-2/wiki/Precombat-Cutscene-Testing) ensures that the precombat cutscene runs smoothly, displaying all intended animations, transitions, and visual effects. This test verifies that the cutscene triggers correctly when the player enters a combat area, with animations for both enemy NPCs and the player character playing fluidly. Key elements include checking the timing and synchronization of animations with audio cues, assessing camera angles, and ensuring that visual effects enhance immersion. Finally, the test confirms that the cutscene transitions back into gameplay without glitches, positioning the player character correctly for the ensuing combat. This validation is crucial for maintaining the game's overall quality and narrative flow.
