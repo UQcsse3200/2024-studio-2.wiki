@@ -10,12 +10,6 @@ In addition to debuffing the player, the move also buffs Kanga’s strength and 
 # Implementation
 ## `SpecialKangaMove` - special move unique to Kanga
 ```java
-package com.csse3200.game.components.combat.move;
-
-import com.csse3200.game.components.CombatStatsComponent;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-
 /**
  * The SpecialKangaMove class represents Kanga's special combat move, which inflicts debuffs
  * on the player and buffs Kanga's own stats. This move is unique to Kanga and impacts both
@@ -25,18 +19,17 @@ public class SpecialKangaMove extends SpecialMove {
     private static final Logger logger = LoggerFactory.getLogger(SpecialKangaMove.class);
 
     /**
-     * Constructs the SpecialKangaMove with the given move name and stamina cost.
+     * Constructs the SpecialKangaMove with the given move name and hunger cost.
      *
      * @param moveName    the name of the special Kanga move.
-     * @param staminaCost the stamina cost required to perform the special Kanga move.
+     * @param hungerCost the hunger cost required to perform the special Kanga move.
      */
-    public SpecialKangaMove(String moveName, int staminaCost) {
-        super(moveName, staminaCost);
+    public SpecialKangaMove(String moveName, int hungerCost) {
+        super(moveName, hungerCost);
     }
 
     /**
      * Applies a random status effect to the target player after the move is executed
-     *
      * Also apply debuff which decreases Player's strength by 15 and defense by 10.
      *
      * @param targetStats combat stats of the target (player) that will be affected by the debuffs.
@@ -47,9 +40,9 @@ public class SpecialKangaMove extends SpecialMove {
         targetStats.addStrength(-15);
         targetStats.addDefense(-15);
 
-        int rand = (int) (Math.random() * 2);
+        int rand = (int) (MathUtils.random() * 2);
         CombatStatsComponent.StatusEffect statusEffect = switch (rand) {
-            case 0 -> CombatStatsComponent.StatusEffect.CONFUSION;
+            case 0 -> CombatStatsComponent.StatusEffect.CONFUSED;
             case 1 -> CombatStatsComponent.StatusEffect.BLEEDING;
             default -> throw new IllegalStateException("Unexpected value: " + rand);
         };
@@ -59,7 +52,6 @@ public class SpecialKangaMove extends SpecialMove {
 
     /**
      * Buffs Kanga's strength and defense stats after the special move.
-     *
      * This method increases Kanga's strength by 15 and defense by 10.
      *
      * @param attackerStats combat stats of Kanga, who is performing the special move.
@@ -82,9 +74,13 @@ public class SpecialKangaMove extends SpecialMove {
     .
     .
 
-    public void onPlayerActionSelected(String playerActionStr)
-    {
-        // Map the string input to the corresponding enum value
+    /**
+     * Sets the player's action based on input and triggers enemy action selection.
+     * The move combination is then executed, and status effects are processed at the end of the turn.
+     *
+     * @param playerActionStr the action chosen by the player as a string.
+     */
+    public void onPlayerActionSelected(String playerActionStr) {
         try {
             playerAction = Action.valueOf(playerActionStr.toUpperCase());
         } catch (IllegalArgumentException e) {
@@ -92,18 +88,71 @@ public class SpecialKangaMove extends SpecialMove {
             return;
         }
 
-        // The effect of confusion is applied at the start of the round after the player has selected their move.
-        checkForConfusion(playerStats);
-
         enemyAction = selectEnemyMove();
 
-        logger.info("Player action = {}, enemy action = {}", playerAction, enemyAction);
+        handlePlayerConfusion();
 
+        logger.info("(BEFORE) PLAYER {}: health {}, hunger {}", playerAction, playerStats.getHealth(), playerStats.getHunger());
+        logger.info("(BEFORE) ENEMY {}: health {}, hunger {}", enemyAction, enemyStats.getHealth(), enemyStats.getHunger());
+
+        // Execute the selected moves for both player and enemy.
         executeMoveCombination(playerAction, enemyAction);
 
-        // The effect of any status ailments that afflict the player/enemy are applied at the end of each round.
-        processStatusEffects(playerStats);
-        processStatusEffects(enemyStats);
+        handleStatusEffects();
+
+        checkCombatEnd();
+    }
+
+    /**
+     * Randomly select a move to replace the player's selected move if the player has the Confusion status effect
+     */
+    public void handlePlayerConfusion() {
+        if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.CONFUSED)) {
+            logger.info("PLAYER is CONFUSED");
+            ArrayList<Action> actions = new ArrayList<>(List.of(Action.ATTACK, Action.GUARD, Action.SLEEP));
+            actions.remove(playerAction);
+            playerAction = actions.get((int) (MathUtils.random() * actions.size()));
+            moveChangedByConfusion = true;
+        }
+    }
+
+    /**
+     * Process Special Move status effects on the Player by reducing Player health and/or hunger.
+     * Updates the statusEffectDuration and removes expired effects. Confusion only lasts 1 round and is always removed.
+     */
+    public void handleStatusEffects() {
+        // Don't have a status effect, can skip the rest
+        if (!playerStats.hasStatusEffect()) return;
+        
+        //Player has been confused
+        if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.CONFUSED) && moveChangedByConfusion) {
+                playerStats.removeStatusEffect(CombatStatsComponent.StatusEffect.CONFUSED);
+                moveChangedByConfusion = false;
+            }
+        
+        //check if player has been affected by other status effects, handle appropriately
+        //note current implementation means if a player is both poisoned and bleeding, they will only be affected by bleed
+        if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.BLEEDING)) {
+            handleBleed();
+        } else if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.POISONED)) {
+            handlePoisoned();
+        } else if (playerStats.hasStatusEffect(CombatStatsComponent.StatusEffect.SHOCKED)) {
+            handleShocked();
+        }
+    }
+    
+    private void handleBleed() {
+        if (statusEffectDuration == 0) {
+            statusEffectDuration = playerStats.getStatusEffectDuration(CombatStatsComponent.StatusEffect.BLEEDING);
+        } else {
+            // Bleeding reduces health and hunger by 9%, 6%, and 3% respectively each round.
+            double reductionMultiplier = (double) (-3 * statusEffectDuration) / 100;
+            playerStats.addHealth((int) (reductionMultiplier * playerStats.getMaxHealth()));
+            playerStats.addHunger((int) (reductionMultiplier * playerStats.getMaxHunger()));
+            if (--statusEffectDuration <= 0) {
+                playerStats.removeStatusEffect(CombatStatsComponent.StatusEffect.BLEEDING);
+            }
+        }
     }
 
     .
