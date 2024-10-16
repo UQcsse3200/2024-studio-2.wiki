@@ -1,9 +1,9 @@
 # 1. Overview/Description 
 The Notification Manager is a utility for creating pop-up notifications at the top of the screen, providing feedback to users through different types of messages. It supports three types of notifications:
 
-Normal Notification: Used for general information.
-Error Notification: Used to display error messages.
-Success Notification: Used to confirm successful actions.
+1. Normal Notification: Used for general information.
+1. Error Notification: Used to display error messages.
+1. Success Notification: Used to confirm successful actions.
 The notifications appear as a banner at the top of the screen and automatically disappear after a short duration.
 
 <p align="center">
