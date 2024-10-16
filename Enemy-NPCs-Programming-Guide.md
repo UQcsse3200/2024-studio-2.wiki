@@ -1,0 +1,109 @@
+## Feature Components ##
+### NPC Design ###
+The NPC enemy design will be consistent using pixel art for enemies which aligning with the game's aesthetic and style guidelines. Unique and recognisable enemy character sprites will be used, collaborating with the design committee and studio to ensure consistency with the game's vision.
+
+### Player Interaction
+Enemy NPCs remain invisible and dormant until the player enters a designated proximity radius, at which point they spawn and give chase. Upon reaching a specific distance from the player, they engage the player in battle (developed in conjunction with the combat feature team).
+An [enemy cut screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Combat-Screen-for-Enemy-NPCs) displaying the enemy's stats - attack and health, is displayed before combat is engaged. 
+
+Details about each sub-feature functionality can be found below: 
+ * [Enemy NPC Spawns](https://github.com/UQcsse3200/2024-studio-2/wiki/Spawn-animation)
+ * [Enemy NPC Player Detection](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Player-Detection)
+ * [Initiating Combat with Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Combat-Initiation)
+ * [Enemy Converting to Friendly Upon Defeat](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Converting-to-Friendly-Upon-Defeat)
+ * [Enemy Animation in Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
+
+### Statistics
+As mentioned earlier, each enemy has slightly different statistics, and as the game progresses, the general strength of enemies will increase. Enemies have four base statistics:  
+
+* **Health**: an enemy endures more hits.
+* **baseAttack**: an enemy deals more damage with each attack.
+* **baseDefense**: an enemy has a higher success rate when blocking an attack.
+* **Speed**: an enemy attacks faster and is more likely to parry attacks.
+* [**Experience**](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPCs-Experience): an enemy has an associated experience value that is transferred to the player upon defeat.
+
+On each enemy spawn, these statistics (except for speed) will be altered by around 10%. So for example, if an enemies baseAttack is 50 then the actual in game value will be between 45 and 55. Note that these values will always be a round integer. 
+
+Generally, these statistics will be reflected in the type of enemy animal. For example, a chicken has low health, attack and defense but is moderately fast. Whereas a bear has high health and attack, moderate defense and fairly low speed.
+
+As mentioned earlier the general strength of enemies is increased as the game progresses, but within each kingdom (forest, aquatic and aerial) there is also a gradient in animal strength. There will be 4-5 enemy types in each kingdom and there will be varying overall strength between them. In the forest, for example, the chicken is the weakest overall animal, then the monkey, frog and the bear is the strongest. Note that 'strength' here is defined as the sum of all the enemy base stats.
+
+The speed stat is implemented so that a speed of 0.5 is defined as 50 in the enemyNPCs.json file. This is because speed is defined as an int value, but we need to define some speed as a float value, such as 0.5.
+
+To see how these statistics will function in battle, refer to the [Combat Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat).  <br />
+To see the specific statistic for each enemy NPC, refer to the [Enemy NPC Statistics Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Statistics)
+
+## Enemy NPC Implementation ##
+Types of enemies: 
+```java 
+private enum EnemyType {
+    FROG,
+    CHICKEN,
+    MONKEY,
+    BEAR;
+  }
+```
+Example implementation of Base Enemy to create a new enemy NPC of Monkey type: 
+```java
+Entity monkey = createBaseEnemy(playerEntity, EnemyType.MONKEY);
+```
+Create Base Enemy Function:
+``` java 
+private static Entity createBaseEnemy(Entity target, EnemyType type) {
+    AITaskComponent aiComponent = new AITaskComponent();
+
+    if (type == EnemyType.MONKEY) {
+      aiComponent.addTask(new SpecialWanderTask(new Vector2(2f, 2f), 2f));
+      aiComponent.addTask(new RunTask(target, 10, 3f));
+    } else {
+      aiComponent.addTask(new WanderTask(new Vector2(2f, 2f), 2f));
+      aiComponent.addTask(new ChaseTask(target, 10, 3f, 4f));
+    }
+
+    Entity npc =
+        new Entity()
+            .addComponent(new PhysicsComponent())
+            .addComponent(new PhysicsMovementComponent())
+            .addComponent(new ColliderComponent())
+            .addComponent(new HitboxComponent().setLayer(PhysicsLayer.NPC))
+            .addComponent(new TouchAttackComponent(PhysicsLayer.PLAYER))
+            .addComponent(aiComponent);
+
+    PhysicsUtils.setScaledCollider(npc, 0.9f, 0.4f);
+    return npc;
+  }
+```
+
+## Testing Plan ##
+### Sprint 1 ###
+#### Sub-Feature Functionalities to be Tested & Validated ####
+- Enemy creation
+- Enemies show up in the game
+- Animations are loaded correctly
+- Enemies spawn correctly
+- Enemy NPCs rise from the ground based on player vicinity
+- Player Detection
+- Enemy NPCs correctly detect and react to the player
+- Combat Initiation
+- Enemy NPCs initiate combat depending on player vicinity.
+
+#### Testing Methods ####
+* Visual Testing through running the game to ensure that: 
+  * Enemy NPCs have spawned in the correct locations.
+  * Animations and textures have loaded for the monkey, chicken and frog.
+  * Combat is initiated when a player collides with an enemy.
+  * Run task makes the owner (monkey) run from player.
+
+* JUnit Tests to cover entity behaviour and event triggers (see [Enemy NPC Test Cases](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC-Test-Cases))
+### [Sprint 2 Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Sprint-2-Test-Plan) ###
+The test plan for Sprint 2 outlines the approach and scope for testing the latest iteration of the Enemy NPCs and functionalities and features implemented. The plan focuses on ensuring that the new features and functionality implemented during this sprint meet the required quality and functionality standards. By identifying key test areas, outlining the testing approach, and estimating resource requirements, this plan documents the testing done on these functionalities to ensure that all important aspects of this feature are thoroughly validated.
+
+### [Sprint 3 Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Sprint-3-Test-Plan) ###
+The test plan for Sprint 3 details the strategy and scope for testing the latest iteration of the Enemy NPCs and their implemented functionalities and features. This plan is centered on verifying that the new features and functionalities introduced during this sprint, specifically regarding Enemy NPC interactions (such as the BlindBearTask and Bee spawning from hives) align with the necessary quality and performance standards. By highlighting critical test areas, outlining the testing methodology, and estimating resource needs, this document records the testing conducted on these functionalities to ensure that all significant aspects of the feature are thoroughly validated.
+
+## UML Diagram ##
+<img width="1056" alt="image" src="https://github.com/user-attachments/assets/5c353cf1-dd14-4c55-9bd5-0f6f5b31d824">
+
+## Sequence Diagram ## 
+![Sequence Diagram (EnemyNPCs)](https://github.com/user-attachments/assets/b367e2d6-709c-4fe8-b71c-8b7084a92ccd)
+
