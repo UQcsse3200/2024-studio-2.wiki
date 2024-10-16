@@ -1,4 +1,4 @@
-# Enemy/Boss Combat Cut Scene Test
+# Enemy/Boss Combat Cutscene Test
 The Enemy/Boss Combat Cut Scene Test focuses on visually verifying that the cutscene for enemies before combat is triggering correctly. This test ensures that all animations, transitions, and visual elements are displayed and formatted as intended. By conducting this visual test, we aim to maintain the quality and immersion of the gameplay experience.
 
 ## Objectives
