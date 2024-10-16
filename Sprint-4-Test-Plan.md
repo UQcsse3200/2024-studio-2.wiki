@@ -41,12 +41,14 @@ To verify the proper creation and functionality of enemy NPCs, we performed visu
 These tests ensure the proper functioning of the StealTask for collecting items around the map. The StealTask remove items at a designated target when the entity is within range, and the appropriate amount of time has passed.
 
 ### Methods ###
-- ```shouldShootWhenInRangeAndWaitTimeElapsed()```
-- This test verifies that the ShootTask fires a projectile when the target is within range and the wait time (e.g., 1 second) has elapsed. It mocks the game time and ensures that after enough time has passed, the event handler correctly triggers the "Shoot" event, simulating the firing action.
-- ```shouldShootOnlyWhenInDistance()```
-- This test ensures that the ShootTask only fires when the target is within a specific distance (range of 5 units). The test checks priority levels based on distance and verifies that no shooting occurs when the target is out of range.
+- ```testStartStealTask()```
+- Test to verify that the StealTask correctly returns to its original position after stealing item.
+- ```testReturnToOriginalPosition()```
+- Test to verify that the StealTask correctly returns to its original position after stealing item.
+- ```testStealingMultipleItems()```
+- Test to verify that the StealTask can handle stealing multiple items.
 
-These tests confirm that the ShootTask behaves as expected under various conditions, ensuring that projectiles are fired only when appropriate (i.e., within range and after the wait time).
+These tests confirm that the StealTask behaves as expected under various conditions, ensuring that pigeon steal item only when appropriate (i.e., within range and after the wait time).
 
 ## Hive Task ##
 [View Hive Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/tasks/HiveTaskTest.java) 
