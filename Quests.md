@@ -24,6 +24,7 @@ The quest system in the game is designed to provide the players with engaging qu
 * **Tasks:** the list of actions that must be undertaken to progress in a quest.
 * **AbstractQuest:** abstract class with variables and methods to supply information about quests, including a list of tasks that can be undertaken in no particular order that upon completion of all tasks will unlock an achievement and mark the quest as complete.
 * **Quest:** a basic quest class that implements AbstractQuest, using all provided methods. 
+* **QuestBuilder:** a builder class for the quest, wrapping the private constructor.
 * **QuestManager:** the controller class that keeps track of quest progression, completion, dialogue and hints, in relation to NPCs, the quest menu and listening for global events (for task names). This will be updated in later sprints to apply rewards upon quest completion.
 * **DialogueKeys:** are map NPCs and quest progression (number of tasks completed) to dialogue arrays (designed to assist players in the progression of quest (through introductory/explanatory messages including quest task hints).
 * **QuestDisplay:** the UI for the quest menu accessed through the pause menu (pressing 'esc' mid-game) or through the quest screen (pressing 'q' mid-game).
@@ -271,7 +272,7 @@ Note: the green unlock symbol means public, the orange key means protected and t
 ## Package: com.csse3200.game.components.quests;
 This package contains all the classes for quests in the game.
 
-### AbstractQuest (extended by QuestBasic): An abstract Quest class that contains the design for Quest classes that store quest and subtask progression (# of subtasks completed), descriptions and hints.
+### Quest : An abstract Quest class that contains the design for Quest classes that store quest and subtask progression (# of subtasks completed), descriptions and hints.
 **Attributes:**
 
 * `quest Name` The name of the quest.
@@ -384,20 +385,30 @@ This package contains all the classes for quests in the game.
 * `draw(SpriteBatch batch)` Draws the popup message and creates label.
 
 
-### QuestHidden: a stripped back QuestBasic that keeps track only of quest name, quest description, and completion status
+### QuestBuilder: A builder class for the quest, wrapping the private constructor.
 
 **Attributes:**
 
-* `questName` The name of the quest.
-* `questDescription` A description of the quest.
-* `completed` True if the quest is completed. 
+* `name:` The name of the quest.
+* `description:` A description of the quest (default is an empty string).
+* `tasks:` A list of tasks associated with the quest.
+* `dialogueKeys:` A list of dialogue keys linked to the quest.
+* `triggers:` A list of triggers that activate the quest.
+* `active:` A boolean indicating whether the quest is currently active (default is false).
+* `failed:` A boolean indicating whether the quest has failed (default is false).
+* `index:` An integer representing the current task index (default is 0).
+* `follow:` A list of prerequisite quests that must be completed before this quest.
 
 **Methods:**
 
-* `getQuestName`: Gets the name of the quest
-* `getQuestDescription`: Gets the description of the quest
-* `isCompleted`: Checks if the quest has been completed
-* `complete`: Completes the quest
+* `QuestBuilder setDescription():` Sets the description of the quest and returns this QuestBuilder instance for method chaining.
+* `QuestBuilder addTask():` Adds a task to the quest and returns this QuestBuilder instance for method chaining.
+* `QuestBuilder addDialogueKey():` Adds a dialogue key to the quest and returns this QuestBuilder instance for method chaining.
+* `QuestBuilder addTrigger(): `Adds a trigger to the quest and returns this QuestBuilder instance for method chaining.
+* `QuestBuilder setActive():` Sets the active state of the quest and returns this QuestBuilder instance for method chaining.
+* `QuestBuilder setIndex():` Sets the task index of the quest and returns this QuestBuilder instance for method chaining.
+* `QuestBuilder addFollowQuest():` Adds a prerequisite quest to the quest and returns this QuestBuilder instance for method chaining.
+* `QuestBuilder setFailed():` Sets the failed state of the quest and returns this QuestBuilder instance for me
 
 ### AchievementDisplay: Display that contains all of the UI elements of the achievements page
 
