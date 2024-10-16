@@ -120,6 +120,33 @@ public class GriffinTask extends DefaultTask implements PriorityTask {
         lastShotTime = timer.getTime();  // Update the time of the last shot
         owner.getEntity().getEvents().trigger("spawnWindGust", owner.getEntity()); // Trigger the event to shoot
     }
+
+    /**
+     * Plays the tension music to enhance the experience during the chase.
+     */
+    void playTensionMusic() {
+        // Play the music using AudioManager
+        AudioManager.stopMusic();
+        AudioManager.playMusic("sounds/tension-air-boss.mp3", true);
+    }
+
+    /**
+     * Stops playing the tension music and play the background music.
+     */
+    void stopTensionMusic() {
+        // Stop the music using AudioManager
+        AudioManager.stopMusic();
+
+        // Get the selected music track from the user settings
+        UserSettings.Settings settings = UserSettings.get();
+        String selectedTrack = settings.selectedMusicTrack; // This will be "Track 1" or "Track 2"
+
+        if (Objects.equals(selectedTrack, "Track 1")) {
+            AudioManager.playMusic("sounds/BGM_03_mp3.mp3", true);
+        } else if (Objects.equals(selectedTrack, "Track 2")) {
+            AudioManager.playMusic("sounds/track_2.mp3", true);
+        }
+    }
 }
 ```
 
@@ -145,7 +172,7 @@ Entity npc = new Entity().addComponent(aiComponent);
     if (!airBossSpawned) {
       Entity airBoss = BossFactory.createAirBossEntity(player);
       airBoss.getEvents().addListener("spawnWindGust", this::spawnWindGust);
-      spawnEntityOnMap(airBoss);
+      spawnBossOnMap(airBoss);
       enemies.add(airBoss);
       airBossSpawned = true;
     }
