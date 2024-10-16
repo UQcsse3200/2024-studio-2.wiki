@@ -3,7 +3,7 @@
   <img src="https://github.com/user-attachments/assets/f6123b22-5b56-435f-a39b-e44a983e0808" alt="Griffin" width="150">
 </div>
 
-Griffin is the boss of the Air Area, a swift and deadly opponent that dominates the skies. With its unmatched aerial agility, Griffin strikes quickly with wind-based attacks and special abilities. One of its devastating behaviours, the Griffin shoots gusts of wind towards the player and decreases their health on impact, making it difficult to approach the boss. In combat, Griffin uses the SpecialAirMove, which may inflict the player with debuffs like CONFUSED and SHOCKED, reducing their health and impairing their abilities. Griffin also buffs its own strength and defense, making it a lethal threat that players must approach with caution. Defeating Griffin marks the end game, signifying the final victory and the conclusion of the player's journey through the game.
+Griffin is the boss of the Air Area, a swift and deadly opponent that dominates the skies. With its unmatched aerial agility, Griffin strikes quickly with wind-based attacks and special abilities. One of its [special behaviours](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Air-Boss), the Griffin shoots gusts of wind towards the player and decreases their health on impact, making it difficult to approach the boss while it flies away. In combat, Griffin uses the [SpecialAirMove](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Boss-Special-Move), which may inflict the player with debuffs like CONFUSED and SHOCKED, reducing their health and impairing their abilities. Griffin also buffs its own strength and defense, making it a lethal threat that players must approach with caution. Defeating Griffin marks the end game, signifying the final victory and the conclusion of the player's journey through the game.
 
 # Base NPC Attributes
 ```java
@@ -16,7 +16,7 @@ Griffin is the boss of the Air Area, a swift and deadly opponent that dominates 
 ```
 
 ### Drawing Griffin ###
-Details on Griffin animation <br>
+Details on [Griffin animation](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Air-Boss) <br>
 <div align="center">
    <img src="https://github.com/user-attachments/assets/981d526d-4428-4be4-90dc-608b63179a71" width="600"> 
 </div>
