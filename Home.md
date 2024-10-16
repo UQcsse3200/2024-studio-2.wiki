@@ -128,6 +128,7 @@ Welcome to the 2024-studio-2 wiki!
   * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
   * [UnderWater Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game)
   * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
+  * [Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-for-all-three-Mini-Games)
 
 * ## Screens
   * Loading 
