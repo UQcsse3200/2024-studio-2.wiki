@@ -18,6 +18,7 @@ public abstract void update(ItemUsageContext context);
 
 ## Integration with inventory 
 ```java 
+the method `updatePotions()` handles updating the player stats back to the original state using after potion has been used for one round. 
 public void updatePotions(ItemUsageContext context) {
         //unsure if this is intended behaviour but previous behaviour could only be false.
         if (potions.isEmpty()) { return;}
@@ -40,6 +41,7 @@ public void updatePotions(ItemUsageContext context) {
         }
     }
 ```
+This feature ensures that potions will only last after one time of use on a map or combat and will revert effects. For instance, when a player uses speed in the map the effects will last until they enter combat, causing the effects to automatically update and return to the original speed. As for Defense and attack potions they will last for the entire combat when used and then will revert once combat is finished. The combat is over or the player enters combat
 
 
 
