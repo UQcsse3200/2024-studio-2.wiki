@@ -49,8 +49,5 @@ public class PreCombatCutsceneScreen extends ResizableScreen {
 ```
 ### The cutscene shows an animation of the Boss NPC sprite, with its name sliding from the sides of the screen.
 
-![kanga](https://github.com/user-attachments/assets/09d33d41-b792-483b-b5de-c593f00c1f14)
+<img width="1238" alt="image" src="https://github.com/user-attachments/assets/18e5ac0b-4795-4526-b112-43ee76d0f995">
 
-![Abyss](https://github.com/user-attachments/assets/86c97de2-814a-47e8-8db1-9b7e31c29e5f)
-
-![Griph](https://github.com/user-attachments/assets/2c8ca1dd-935f-4c7f-a497-5681910649df)
