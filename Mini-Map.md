@@ -1,9 +1,7 @@
 # 1. Overview/Description 
 The Mini Map feature provides players with a visual representation of their current location and surrounding entities in the game world. This feature enhances the player’s navigation by displaying player positions, and enemy locations in a simplified, top-down view.
 
-![minimap 2](https://github.com/user-attachments/assets/5b189512-b855-45c9-96b8-96397087ee4d)
-
-![minimap 3](https://github.com/user-attachments/assets/39d5995e-621b-41c9-857c-2230dc27a60a)
+![minimap 3]((https://github.com/user-attachments/assets/54699833-293c-4a9a-aa8b-6397461da12c))
 
 The minimap will be housed in a different frame depending on the player's animal of choice.
 
