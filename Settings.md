@@ -102,6 +102,20 @@ switch (overlayType) {
     // Other overlay types...
 }
 ```
+
+Fullscreen Toggle:
+When toggling between fullscreen and windowed mode, the maximize/minimize button's texture wasn't updating correctly. This was addressed by adding a method to dynamically update the button's texture:
+
+```java
+public void updateToggleWindowButtonTexture() {
+    if (Gdx.graphics.isFullscreen()) {
+        toggleWindowBtn.getStyle().imageUp = minimizeDrawable;
+    } else {
+        toggleWindowBtn.getStyle().imageUp = maximizeDrawable;
+    }
+}
+```
+
 ### Resolving UI Conflicts
 One of the challenges during integration was ensuring that the settings menu correctly interacted with the pause menu. Initially, there were issues where the settings menu would interfere with the pause menu controls, preventing the player from reopening the settings after closing it. This was resolved by ensuring proper visibility toggling and input handling through Scene2D's Touchable interface:
 
@@ -119,6 +133,33 @@ Common Issues Encountered During Integration
 The settings menu's background originally interfered with UI elements, making text difficult to read. This was fixed by adjusting the transparency and ensuring that the UI layout was always centered and properly padded.
 ### Button Interaction Issues: 
 Initially, clicking "Close" after opening the settings menu prevented the settings menu from being reopened. This issue was resolved by properly managing the state of the pause menu using the Touchable interface.
+
+---
+
+# The SettingsMenu Class
+The SettingsMenu class handles the actual creation and functionality of the settings window. It is responsible for displaying and managing the settings components such as sliders, checkboxes, and buttons. It also includes methods for saving and applying the user's changes.
+
+## Key Responsibilities of the SettingsMenu Class:
+- Creating UI Components: It initializes and configures the UI components like sliders, checkboxes, and buttons.
+- Displaying the Settings Menu: The settings menu can be shown or hidden, depending on whether the player accesses it from the main menu or pause menu.
+- Handling Changes: It captures changes to the settings and applies them to the game's configuration.
+- FullScreen Toggle: The menu integrates fullscreen toggling, ensuring a seamless user experience between windowed and fullscreen modes.
+
+## Example Code for Fullscreen Toggle
+```java
+fullScreenCheck.addListener(new ChangeListener() {
+    @Override
+    public void changed(ChangeEvent event, Actor actor) {
+        boolean fullscreen = fullScreenCheck.isChecked();
+        if (fullscreen) {
+            Gdx.graphics.setFullscreenMode(Gdx.graphics.getDisplayMode());
+        } else {
+            Gdx.graphics.setWindowedMode(1280, 720);
+        }
+    }
+});
+```
+
 
 ## Common Questions
 **I changed my resolution and now I can't see the game! How do I get back?**
