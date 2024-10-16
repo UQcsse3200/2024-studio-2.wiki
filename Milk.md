@@ -14,4 +14,4 @@ public Milk(int quantity) {
 ```
 
 # Image of Milk
-![Milk](https://github.com/user-attachments/assets/0a3b35c7-d65d-4758-8131-3117b6272435)
+<img src="https://github.com/user-attachments/assets/0a3b35c7-d65d-4758-8131-3117b6272435" width="500">
