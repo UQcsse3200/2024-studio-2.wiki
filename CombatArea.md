@@ -215,9 +215,4 @@ combatArea.dispose();
 - The class manages its own assets, including loading and unloading them.
 - Music and sound effects are handled through the `AudioManager`.
 
-Remember to properly dispose of the `CombatArea` when it's no longer needed to prevent memory leaks and ensure proper resource management.
-</antArtifact>
 
-This updated wiki page provides a comprehensive overview of the `CombatArea` class, including its structure, main functionalities, and usage examples. The class diagram illustrates the relationships between `CombatArea` and its parent class, while the sequence diagram shows the typical flow of operations when creating and using a `CombatArea`.
-
-The code snippets demonstrate how to initialize the `CombatArea`, spawn entities, manage animations, and handle music. This should give readers a clear understanding of how to utilize the `CombatArea` class in their game development process.
