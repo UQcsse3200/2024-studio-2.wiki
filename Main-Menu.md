@@ -98,3 +98,284 @@ The UML diagram shows the structure and relationships of the `MainMenuDisplay` c
 
 The final UML is shown as follows:
  
+![image](https://github.com/user-attachments/assets/536cdd3e-aefd-427f-a184-092bf13d2fb9)
+
+for the code version:
+open https://www.planttext.com/ 
+insert the following code
+```
+@startuml
+skin rose
+
+package "com.csse3200.game.components.mainmenu" {
+    class MainMenuDisplay {
+        - - static final Logger logger
+  - static final float Z_INDEX
+  - Table table
+  - ImageButton toggleWindowBtn
+  - Texture minimizeTexture
+  - Texture maximizeTexture
+  - Drawable minimizeDrawable
+  - Drawable maximizeDrawable
+  - Table menuButtonTable
+  - Table loginRegisterTable
+  - Table leaderboardTable
+  - SettingsMenu settingsMenu
+  - MinigameLeaderboard minigameLeaderboard
+  - Texture mainTitle
+  - Texture lightBackgroundTexture
+  - Texture settingBackground
+  - Texture toggleTexture
+  - Button muteButton
+  - Texture muteTexture
+  - Texture unmuteTexture
+  - Texture dog2Texture
+  - Texture crocTexture
+  - Texture cursorTexture
+  - ChatbotUI chatbotUI
+  - Sound owlSound
+  - Label factLabel
+  - String[] owlFacts
+  - boolean isNightMode
+  - Texture nightBackgroundTexture
+  - Texture dayBackgroundTexture
+  - Sound clickSound
+  - boolean dogDirection
+  - Cursor customCursor
+  - CustomButton startBtn
+  - CustomButton loadBtn
+  - CustomButton minigamesBtn
+  - CustomButton settingsBtn
+  - CustomButton achievementsBtn
+  - CustomButton helpBtn
+  - CustomButton exitBtn
+  - Image birdAniImage
+  - Image monkeyAniImage
+  - Image dogAniImage
+  - static final float WINDOWBUTTONWIDTH
+  - static final float WINDOWBUTTONHEIGHT
+  - static final float WINDOWBUTTONSPACING
+  - static final float FULLSCREENBUTTONWIDTH
+  - static final float FULLSCREENBUTTONHEIGHT
+  - static final float FULLSCREENBUTTONSPACING
+  - Image owlAniImage
+  - Array<TextureRegion> birdTextures
+  - Array<TextureRegion> monkeyTextures
+  - Array<TextureRegion> dogTextures
+  - Array<TextureRegion> owlTextures
+  - boolean birdDirection
+  - int birdCurrentFrame
+  - int monkeyCurrentFrame
+  - int dogCurrentFrame
+  - int owlCurrentFrame
+  - float timer
+  - float owlTimer
+  - Image titleAniImage
+  - Button dayNightBtn
+  - Button profileBtn
+  - Button trophyBtn
+  + void create()
+  - void loadTextures()
+  - void applyUserSettings()
+  - void addActors()
+  - void initializeTopLeftButtons()
+  - void initializeTables()
+  - void initializeMenuButtons()
+  - void addOwl()
+  - void addMonkey()
+  - void addDog()
+  - void addBird()
+  - void addTitle()
+  - void setupCustomCursor()
+  - void setupOwlFacts()
+  - void addOwlToMenu()
+  + void updateMenuButtonLayout()
+  + void setMenuUntouchable()
+  + void setMenuTouchable()
+  + CustomButton createMenuButton(String, Runnable)
+  + void addTopLeftToggle()
+  + void updateTopLeftToggle()
+  - void applyNightMode()
+  - void applyDayMode()
+  - void updateMuteButtonIcon()
+  - void addLoginRegisterTable()
+  + void updateLoginRegisterTable()
+  - void addLeaderboardTable()
+  + void updateLeaderboardTable()
+  - void showHelpWindow()
+  - void addTopRightButtons()
+  + void updateToggleWindowButtonTexture()
+  - void addSettingMenu()
+  - void handleExitConfirmation()
+  + void update()
+  + void updateBirdFly()
+  + void updateDogRun()
+  + ChatbotUI getChatbotUI()
+  + void draw(SpriteBatch)
+  + float getZIndex()
+  + void dispose()
+    }
+}
+
+package "com.csse3200.game.components.settingsmenu" {
+    class SettingsMenu {
+        - Window settingsWindow
+        - TextField fpsText
+        - CheckBox fullScreenCheck
+        - Slider audioScaleSlider
+        - Slider soundScaleSlider
+        - SelectBox<StringDecorator<DisplayMode>> displayModeSelect
+        - Label audioScaleValue
+        - Label soundScaleValue
+        - SelectBox<String> musicSelectBox
+        - Skin skin
+        - Texture backgroundTexture
+        - MainMenuDisplay mainMenuDisplay
+
+        + SettingsMenu(MainMenuDisplay mainMenuDisplay)
+        + void create()
+        + Table makeSettingsTable()
+        + Table createBottomTable()
+        - void setupListeners()
+        - void applyChanges()
+        + void showSettingsMenu()
+        + void hideSettingsMenu()
+        + void update()
+        + void dispose()
+    }
+
+    class SettingsMenuDisplay {
+        - Table rootTable
+        - TextField fpsText
+        - CheckBox fullScreenCheck
+        - Slider audioScaleSlider
+        - Slider soundScaleSlider
+        - SelectBox<StringDecorator<DisplayMode>> displayModeSelect
+        - Label audioScaleValue
+        - Label soundScaleValue
+        - SelectBox<String> musicSelectBox
+
+        + SettingsMenuDisplay()
+        + void create()
+        - void addActors()
+        + Table makeSettingsTable()
+        + void applyChanges()
+        + void update()
+        + void dispose()
+    }
+
+    class UserSettings {
+        - static final String ROOT_DIR
+        - static final String SETTINGS_FILE
+        - static final int WINDOW_WIDTH
+        - static final int WINDOW_HEIGHT
+        - static Map<Sound, Float> soundVolumes
+        - static Map<Music, Float> musicVolumes
+        - static float lastMusicVolume
+        - static float lastSoundVolume
+        - static boolean isMuted
+
+        + static Settings get()
+        + static void set(Settings settings, boolean applyImmediate)
+        + static void applySettings(Settings settings)
+        + static void applyDisplayMode(Settings settings)
+        + static void muteAudio()
+        + static void unmuteAudio()
+        + static void toggleMute()
+    }
+
+    class Settings {
+        + int fps
+        + boolean fullscreen
+        + float audioScale
+        + float soundScale
+        + DisplaySettings displayMode
+        + String selectedMusicTrack
+    }
+
+    class DisplaySettings {
+        + int width
+        + int height
+        + int refreshRate
+
+        + DisplaySettings()
+        + DisplaySettings(DisplayMode displayMode)
+    }
+}
+
+package "com.csse3200.game.components.chatbot" {
+    class ChatbotUI {
+        - Window chatbotWindow
+        - TextField userInputField
+        - Label chatbotResponseLabel
+        - List<String> predefinedQuestions
+
+        + ChatbotUI(Stage stage, Skin skin, MainMenuDisplay menuDisplay)
+        + void openChatbotWindow()
+        + void closeChatbotWindow()
+        + boolean isChatbotWindowVisible()
+        + void processChatInput(String userInput)
+    }
+
+    class ChatbotService {
+        - Map<String, String> responses
+
+        + ChatbotService()
+        - void initializeResponses()
+        + String getResponse(String userMessage)
+    }
+}
+
+package "com.csse3200.game.components.mainmenu" {
+    class Bird {
+        - static final int MOVEMENT
+        - Vector3 position
+        - Rectangle bounds
+        - BirdAnimation birdAnimation
+        - Texture texture
+
+        + Bird(int x, int y)
+        + void update(float dt)
+        + Vector3 getPosition()
+        + TextureRegion getTexture()
+        + Rectangle getBounds()
+        + void dispose()
+    }
+
+    class BirdAnimation {
+        - Array<TextureRegion> frames
+        - float maxFrameTime
+        - float currentFrameTime
+        - int frameCount
+        - int frame
+
+        + BirdAnimation(TextureRegion region, int frameCount, float cycleTime)
+        + void update(float dt)
+        + TextureRegion getFrame()
+    }
+}
+
+Slides <|-- MovementSlide
+Slides <|-- CombatSlide
+Slides <|-- StorylineSlide
+Slides <|-- MinigamesSlide
+Slides <|-- StatsSlide
+
+MainMenuDisplay --> SettingsMenu : uses
+MainMenuDisplay --> SettingsMenuDisplay : uses
+MainMenuDisplay --> Slides : uses
+MainMenuDisplay --> ChatbotUI : uses
+MainMenuDisplay --> Bird : uses
+SettingsMenu --> UserSettings : uses
+SettingsMenuDisplay --> UserSettings : uses
+UserSettings <|-- Settings
+UserSettings <|-- DisplaySettings
+MainMenuDisplay --> "1" Image : uses monkeyAniImage
+MainMenuDisplay --> "1" Image : uses owlAniImage
+MainMenuDisplay --> "1" Image : uses birdAniImage
+MainMenuDisplay --> "1" Image : uses dogAniImage
+Bird *-- BirdAnimation : contains
+ChatbotUI --> ChatbotService : uses
+
+@enduml
+```
