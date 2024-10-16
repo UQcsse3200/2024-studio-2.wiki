@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `WaterAnimalSoundPlayer` class is responsible for managing the playback of water-animal-related sounds. This class is primarily focused on handling the swimming sounds.
+The WaterAnimalSoundPlayer class is responsible for managing the playback of water-animal-related sounds, such as swimming. It leverages the ServiceLocator to load sounds and the AudioManager to control their volume.
 
 ## Purpose
 
@@ -25,14 +25,18 @@ public WaterAnimalSoundPlayer(Sound swimmingSound) {
 ```
 ## Methods 
 
-### playSwimmingSound(float volume)
+### playSwimmingSound()
 
-Plays the swimming sound in a loop if it isn't already playing.
+Plays the swimming sound in a loop if it is not already playing, using the volume from the AudioManager.
 ```java
-public void playSwimmingSound(float volume) {
+public void playSwimmingSound() {
     if (swimmingSoundId == -1) {
-        swimmingSoundId = swimmingSound.loop(volume);
-        logger.info("Swimming sound started looping with volume: " + volume);
+        Sound swimmingSound = ServiceLocator.getResourceService().getAsset(swimmingSoundPath, Sound.class);
+        if (swimmingSound != null) {
+            float volume = AudioManager.getSoundVolume();
+            swimmingSoundId = swimmingSound.loop(volume);
+            logger.info("Swimming sound started looping with volume: {}", volume);
+        }
     }
 }
 ```
@@ -53,12 +57,12 @@ public void stopSwimmingSound() {
 
 ### updateSwimmingSound(boolean isSwimming, float volume)
 
-Updates the swimming sound's state based on whether the animal is swimming. Plays the swimming sound if the animal is swimming, otherwise stops it.
+Updates the state of the swimming sound based on whether the animal is swimming. It starts the swimming sound if the animal is swimming and stops it when the animal is stationary.
 
 ```java
-public void updateSwimmingSound(boolean isSwimming, float volume) {
+public void updateSwimmingSound(boolean isSwimming) {
     if (isSwimming) {
-        playSwimmingSound(volume);
+        playSwimmingSound();
     } else {
         stopSwimmingSound();
     }
@@ -67,15 +71,12 @@ public void updateSwimmingSound(boolean isSwimming, float volume) {
 
 ## Usage 
 
-To use the WaterAnimalSoundPlayer, instantiate it with a Sound object for swimming, and control the playback of this sound based on the game's logic.
+To use the WaterAnimalSoundPlayer, instantiate it with a file path for the swimming sound, then control the playback of this sound based on the game’s logic.
 
 ```java
-Sound swimmingSound = Gdx.audio.newSound(Gdx.files.internal("water_swimming.mp3"));
-WaterAnimalSoundPlayer waterAnimalSoundPlayer = new WaterAnimalSoundPlayer(swimmingSound);
+WaterAnimalSoundPlayer waterAnimalSoundPlayer = new WaterAnimalSoundPlayer("water_swimming.mp3");
 
-// Example usage:
-waterAnimalSoundPlayer.updateSwimmingSound(isFishSwimming, volume);
-```
+waterAnimalSoundPlayer.updateSwimmingSound(isFishSwimming);
 
 ## Testing
 
