@@ -106,7 +106,7 @@ In the game, there are three different kingdoms animals can come from, the land,
 </div>
 
 ### Dialogue Box
-After each turn in combat, dialogue boxes are displayed on screen illustrating the moves done by both the player and enemy, and the relevant stat changes associated with this. In combat against the boss, dialogue boxes will also describe the consequences of being under a status effect. Using these improves the user experience of players as it makes them more informed about what has happened and what could happen in combat depending on the moves they select. This improves the overall strategic aspect of combat. For more information about how the Dialogue Box works, refer to this link: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
+After each turn in combat, dialogue boxes are displayed on screen illustrating the moves done by both the player and enemy. In combat against the boss, dialogue boxes will also describe the consequences of being under a status effect. Using these improves the user experience of players as it makes them more informed about what has happened and what could happen in combat depending on the moves they select. This improves the overall strategic aspect of combat. For more information about how the Dialogue Box works, refer to this link: [Dialogue Box (NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box)
 
 
 ### Pixel-Art Design ### 
