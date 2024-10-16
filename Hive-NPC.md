@@ -2,12 +2,12 @@
 
 <img width="372" alt="image" src="https://github.com/user-attachments/assets/5be3cdda-c976-4aaf-80ae-8f78ac67bea6">
 
-The **Hive enemy** is a non-playable entity that spawns and releases swarms of bees to chase and attack the target, typically a player. It features predefined AI tasks that control the behavior of the bees, making them actively seek out and engage the target. 
+The **Hive enemy** is a non-playable entity that periodically spawns homing bees, which actively chase and attack the target, typically a player. To defeat the hive, the player must find the source and walk close to the it. This will result in the hive and bees which have been spawned by that particular hive to despawn. The Hive features predefined AI tasks that control the behavior of the bees, making them continuously seek out and engage the target.
 
 ### Key Features:
-- **Defensive Structure**: The Hive acts as a base that spawns bees to attack the target.
-- **Bee Swarms**: The primary method of offense, where the bees continuously chase and attempt to damage the target.
-- **Floating Animation**: The Hive has a unique floating animation, providing it with a distinct visual presence.
+- **Periodic Spawning**: The Hive spawns a set number of homing bees at intervals, which aggressively chase the target.
+- **Bee Swarms**: The bees are homing entities that follow the player until they hit or the hive is defeated.
+- **Despawning Mechanism**: Once the player walks close to the hive it will despawn it and its bees.
 
 # Example of Usage
 
