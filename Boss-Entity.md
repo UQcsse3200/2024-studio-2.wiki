@@ -25,6 +25,9 @@ For specifics about how to develop and use the Bosses NPCs in game see [Boss Pro
 * Spawning of the bosses
   * [Triggers for Bosses](https://github.com/UQcsse3200/2024-studio-2/wiki/Triggers-for-Bosses)
 
+* Transitioning Cutscene
+  * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
+
 * Bosses special behaviours
   * [Special Interaction for Land Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Land-Boss)
   * [Special Interaction for Water Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Water-Boss)
