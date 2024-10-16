@@ -86,6 +86,34 @@ There are five different point types on the mini map, representing different ent
 ## 3.3 Update Points' Position
 When the number of entities changes (e.g., an enemy is defeated or a new friendly NPC is added), the mini map will reinitialize the points accordingly. 
 Additionally, the mini map will update the positions of the points relative to the entities and hide any points representing entities that are outside the mini map's range based on their distance from the player. 
+```Java
+private void updatePoints(List<Image> pointImages, List<Entity> entities) {
+        if (pointImages.size() != entities.size()) {
+            if (pointImages.equals(redDotPointImages)) {
+                initializeRedDotImages();
+            } else if (pointImages.equals(blueDotPointImages)) {
+                initializeBlueDotImages();
+            } else if (pointImages.equals(largeRedPointImages)) {
+                initializeLargeRedPointImages();
+            } else if (pointImages.equals(purplePointImages)) {
+                initializePurplePointImages();
+            }
+        }
+
+        for (int i = 0; i < entities.size(); i++) {
+            Entity enemy = entities.get(i);
+            Vector2 enemyMiniMapPos = transferToMiniMapPos(enemy);
+
+            float distanceFromCenter = Vector2.dst(centerX, centerY, enemyMiniMapPos.x, enemyMiniMapPos.y);
+            if (distanceFromCenter <= minimapRadius) {
+                pointImages.get(i).setVisible(true);
+                pointImages.get(i).setPosition(enemyMiniMapPos.x, enemyMiniMapPos.y);
+            } else {
+                pointImages.get(i).setVisible(false);
+            }
+        }
+    }
+```
 
 ## 3.4 Update once per frame
 Updating the positions of the points every frame can cause a drop in FPS. To address this, an additional frame counter is used. The points on the mini map are updated once every 15 frames, which results in 4 updates per second if the FPS is 60.
