@@ -16,7 +16,7 @@ public AttackPotion(int quantity) {
 ```
 
 ### useItem override 
-the use item function is overridden to include the effects of defense and access the player stats to modify them. Before the potion is to update the attack it keeps a local copy of the original stats.
+the use item function is overridden to include the effects of attack and access the player stats to modify them. Before the potion is to update the attack it keeps a local copy of the original stats.
 ```java
  @Override
     public void useItem(ItemUsageContext context) {
