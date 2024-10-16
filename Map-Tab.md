@@ -3,8 +3,12 @@ The MapTabComponent provides players with a detailed, larger-scale map when they
 
 ### Features
 **Toggle Visibility:** Players can toggle the map on and off by pressing the 'M' key.
+
 **Dynamic Sizing:** The map maintains its aspect ratio and adjusts according to the window size.
+
 **Blurred Regions:** The ocean and sky sections can be blurred.
+
 **Player & Landmark Icons:** Displays player and preloaded landmarks on the map.
+
 **Legend:** The legend provides context for the player and landmark icons, including a north compass.
 
