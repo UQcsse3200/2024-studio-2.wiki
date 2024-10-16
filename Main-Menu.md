@@ -9,6 +9,10 @@ The **Main Menu** serves as the central hub through which players can access the
 - The class dynamically adjusts the menu's layout and behavior based on user settings and screen size (responsive design).
 - It also integrates other important systems such as the `ChatbotUI`, `SettingsMenu`, and `MinigameLeaderboard`.
 
+![Screenshot 2024-10-16 183951](https://github.com/user-attachments/assets/31e603db-1320-440a-8470-fa995c77a3d8)
+
+
+
 ---
 
 ### Buttons and Interactions
@@ -25,6 +29,11 @@ The main buttons in the menu include:
 
 Each button has sound feedback when clicked, and most buttons trigger animations to enhance user engagement.
 
+![image](https://github.com/user-attachments/assets/9cb2963b-68b6-4e7b-8352-ad9f922a70e4)
+
+
+
+
 ---
 
 ### Animal Animations
@@ -32,6 +41,15 @@ Each button has sound feedback when clicked, and most buttons trigger animations
 - **Owl**: An animated owl character resides in the top-right corner of the main menu. When clicked, the owl hoots and displays random fun facts about various animals. It uses an `Image` object that cycles through textures for the animation and is dynamically resized based on screen resolution.
 - **Monkey**: The monkey character sits on the bottom-left corner of the menu. Clicking on the monkey opens the chatbot window. The monkey’s animation consists of six frames, and like the owl, it adjusts its size dynamically with screen changes.
 - **Bird and Dog Animations**: Additional animated characters, such as a bird and a dog, traverse the screen in dynamic patterns, providing further visual engagement.
+
+![Screenshot 2024-10-16 173031](https://github.com/user-attachments/assets/3773d4c8-0ad2-49a1-aeb9-cdeafb60a1fc)
+![Screenshot 2024-10-16 174642](https://github.com/user-attachments/assets/3ff8be23-eac7-4682-9832-dc331f3183d5)
+![Screenshot 2024-10-16 175254](https://github.com/user-attachments/assets/1da16145-a9b0-43e9-9185-c1d9dd1c3989)
+![Screenshot 2024-10-16 175445](https://github.com/user-attachments/assets/026c15a0-dda5-4801-b3f7-70bc38473cb2)
+
+
+
+
 
 ---
 
@@ -41,11 +59,19 @@ Each button has sound feedback when clicked, and most buttons trigger animations
 - The chatbot window is resizable and positioned dynamically based on screen size.
 - Players can ask questions about basic game mechanics, and the chatbot responds accordingly.
 
+![image](https://github.com/user-attachments/assets/fd3eb348-fa95-48d7-ba9f-404e0b4c9602)
+
+
 ---
 
 ### Settings Menu Integration
 
 - **User Settings**: The `applyUserSettings()` method ensures that user preferences (such as fullscreen or windowed mode and audio settings) are applied as soon as the menu is loaded. The settings menu can be accessed via the **Settings Button**, allowing players to further adjust their game preferences.
+
+![Screenshot 2024-10-16 175826 (1)](https://github.com/user-attachments/assets/272356e9-e74e-475c-a91d-b75d90d8cfd9)
+
+
+
 
 ### Help Window and Slides
 
@@ -58,6 +84,17 @@ Each button has sound feedback when clicked, and most buttons trigger animations
 - Players can navigate between slides using “Previous” and “Next” buttons, or they can use keyboard inputs for easier navigation.
 - Each slide dynamically resizes and repositions elements based on the screen size to ensure readability and responsiveness. [More Info](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu)
 
+![Screenshot 2024-10-16 181602](https://github.com/user-attachments/assets/c01e0f56-2f0b-411d-82e1-d8b720ca097b)
+![Screenshot 2024-10-16 182000](https://github.com/user-attachments/assets/0a807e54-3eaf-4715-8c07-6f8bfcc9b3c9)
+![Screenshot 2024-10-16 182011](https://github.com/user-attachments/assets/433da6bd-49b2-4fe5-94a5-b85d346ac439)
+![Screenshot 2024-10-16 182021](https://github.com/user-attachments/assets/27d58725-ea7a-4ec3-ad2b-9acb93762134)
+
+![Screenshot 2024-10-16 182030](https://github.com/user-attachments/assets/262a06a9-9d7e-47ee-a844-30d0517e361a)
+![Screenshot 2024-10-16 182040](https://github.com/user-attachments/assets/514dee51-b2eb-4bcc-abee-68cb9bbd8ae5)
+![Screenshot 2024-10-16 182048](https://github.com/user-attachments/assets/127b88c1-1a1b-491b-9abe-0768e6032662)
+
+
+
 ---
 
 ### Audio Feedback
@@ -65,12 +102,18 @@ Each button has sound feedback when clicked, and most buttons trigger animations
 - The entire menu features sound effects to improve the user experience. Each button has a unique sound, and interactive elements like the owl and chatbot play different audio cues when interacted with.
 - **Mute/Unmute Button**: The top-right corner of the screen includes a mute toggle button, allowing players to easily enable or disable background music and sound effects.
 
+![image](https://github.com/user-attachments/assets/0f597b28-820f-4f9a-bd26-a4eca8842be5)
+
+
 ---
 
 ### Exit Confirmation Dialog
 
 - When the **Exit Button** is clicked, a confirmation dialog appears, asking the player if they are sure they want to exit the game. 
 - This dialog is styled to match the game's visual theme and features "Yes" and "No" options to either close the game or cancel the action.
+
+![Screenshot 2024-10-16 182916](https://github.com/user-attachments/assets/3003fc4e-1564-4ff7-9112-34ef3177114a)
+
 
 ### Responsive Design
 
