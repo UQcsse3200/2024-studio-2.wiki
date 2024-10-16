@@ -4,7 +4,7 @@
 </div>
 
 
-Leviathan is the boss of the Water Area and serves as a formidable obstacle for players. This aquatic monster wields immense power and employs a variety of water-based attacks to overwhelm its foes. Leviathan’s SpecialWaterMove includes powerful debuffs like CONFUSED and POISONED, which hinder the player's mobility and reaction time, while also boosting Leviathan’s attack power. It guards the gate to the next area, making its defeat crucial for unlocking the Air Area and continuing the player's journey onto the final stage of the game.
+Leviathan is the boss of the Water Area and serves as a formidable obstacle for players. This aquatic monster wields immense power and employs a variety of water-based attacks to overwhelm its foes. Leviathan’s SpecialWaterMove includes powerful debuffs like CONFUSED and POISONED, which reduce the player's hunger stats, while also boosting Leviathan’s attack power. It guards the gate to the next area, making its defeat crucial for unlocking the Air Area and continuing the player's journey onto the final stage of the game.
 
 # Base NPC Attributes
 ```java
