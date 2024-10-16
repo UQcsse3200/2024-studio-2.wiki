@@ -14,6 +14,9 @@ The `CombatButtonDisplay` class is a crucial component in the game's combat syst
 - **Animation Integration**: Coordinates with the `CombatArea` to trigger enemy animations.
 - **Item Usage**: Handles item selection and confirmation during combat.
 
+## Visuals
+![image](https://github.com/user-attachments/assets/ab92772d-4ee6-42ea-916a-ee21597c14a3)
+ 
 ## Usage Guide
 
 ### Initialization
