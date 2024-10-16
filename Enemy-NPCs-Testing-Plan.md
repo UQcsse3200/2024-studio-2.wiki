@@ -1,6 +1,6 @@
 
 ## Testing Plan ##
-### Sprint 1 ###
+### [Sprint 1 Test Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Sprint-1-Test-Plan) ###
 #### Sub-Feature Functionalities to be Tested & Validated ####
 - Enemy creation
 - Enemies show up in the game
