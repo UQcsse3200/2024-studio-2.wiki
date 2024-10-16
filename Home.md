@@ -6,6 +6,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Entities)
   * [Friendly NPC Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs)
   * [Enemy NPC's](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC's)
+  * [Boss Entity](https://github.com/UQcsse3200/2024-studio-2/wiki/Boss-Entity)
   * [Projectile Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Projectile-Entities)
   * [Components](https://github.com/UQcsse3200/2024-studio-2/wiki/Components)
   * [Configuring Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Configuring-Entities)
@@ -127,12 +128,6 @@ Welcome to the 2024-studio-2 wiki!
   * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
   * [UnderWater Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Underwater-Maze-Mini%E2%80%90Game)
   * [Snake Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/Snake-Mini%E2%80%90Game)
-
-* ## Boss
-  * [Boss Entity](https://github.com/UQcsse3200/2024-studio-2/wiki/Boss-Entity)
-  * [Triggers for Bosses](https://github.com/UQcsse3200/2024-studio-2/wiki/Triggers-for-Bosses)
-  * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
-  * [End Game Stats](https://github.com/UQcsse3200/2024-studio-2/wiki/End-Game-Statistics)
 
 * ## Screens
   * Loading 
