@@ -1,2 +1,45 @@
 # Overview #
-A large part of understanding what is occurring during combat is having audio that plays depending on the combination of player and enemy action as well as their stats.
+A large part of understanding what is occurring during combat is having audio that plays depending on the combination of player and enemy action as well as their stats. This class has a large dependency on the CombatAnimationDisplay class as the sounds played need to reflect the animations that are occurring on screen for combat.
+
+# Types of audio #
+* Attack consist of 2 types of audio:
+    * Attack hitting an unguarded entity, which is played by calling `attackHit()` method
+    * Attack hitting an entity using guard, which is played by calling `attackBlock()` method
+* Entity using sleep played via `sleep()` method
+* An Entity that is not being attacked using guard and is played by calling `raiseGuard()` method
+
+# Moves in Combat and Audio Combinations #
+| **Player Move** | **Enemy Move** | **Audio played**                                                                                                |
+|-----------------|----------------|-----------------------------------------------------------------------------------------------------------------|
+| Attack          | Attack         | `attackHit()` followed by a delay from `CombatAnimationDisplay.bothAttackAnimationDelay` and then `attackHit()` |
+| Attack          | Guard          | `attackBlock()`                                                                                                 |
+| Attack          | Sleep          | `attackHit()` and `sleep()`                                                                                     |
+| Guard           | Guard          | `raiseGuard()` followed by a delay from `CombatAnimationDisplay.rockTravelTime` and then `raiseGuard()`                   |
+| Sleep           | Sleep          | `sleep()` followed by a delay from `CombatAnimationDisplay.rockTravelTime` and then `sleep()`                   |
+| Guard           | Sleep          | `raiseGuard()` followed by a delay from `CombatAnimationDisplay.rockTravelTime` and then `sleep()`                   |
+
+The last 3 rows are speed independent combination (The speed stats of the player and the oponent have no affect on how these move combination works) so to make animations and audio more consist the player entity audio and animation are played first followed by a short delay (`CombatAnimationDisplay.rockTravelTime`) and then the enemies animation and audio. Having a short delay helps the user understand what is happening as user testing showed that it was quite confusing when animations and audio were occuring simultaneously (E.g. playing the `raiseGuard()` method and `sleep()` method at the same time.
+
+# Sound Details #
+* `attackHit()` consist of a sound `attack start.wav` that is the start of the attack followed by the delay stored in `CombatAnimationDisplay.rockTravelTime` and then a sound of a rock breaking apart to indicate contact with another unguarded entity `attack hit.wav`.
+* `attackBlock()` consist of the `attack start.wav` sound that indicates the start of the attack followed by the `CombatAnimationDisplay.rockTravelTime` delay and then the sound of a rock hitting a metal object to indicate contact with a guarded entity `attack blocked.wav`. The design decision was made not to play the `guard.wav` sound as having the `attack start.wav` sound and the `guard.wav` sound simultaneously was confusing for the user
+* `raiseGuard()` consist of the `guard.wav` that indicates an entity has used guard when it isn't attacked.
+
+# Sounds #
+**Audio warning** recommend turning down volume prior to playing
+[`attack start.wav`](https://github.com/user-attachments/assets/fa8da53b-95d9-42db-9ddf-fbe5dad8187d)
+[`attack blocked.wav`](https://github.com/user-attachments/assets/b434bb60-540a-4d7e-81c7-4f2a6b4604bc)
+[`attack hit.wav`](https://github.com/user-attachments/assets/7c6463d2-c24b-4ffb-89df-852a69685dcd)
+[`guard.wav`](https://github.com/user-attachments/assets/d5694143-ca33-44f2-a3c3-9765cbab3a01)
+[`sleep.wav`](https://github.com/user-attachments/assets/4a1d8784-0d75-4ec4-913e-39c45c51f270)
+
+
+
+
+
+
+
+
+
+
+
