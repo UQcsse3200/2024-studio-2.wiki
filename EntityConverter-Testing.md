@@ -14,6 +14,6 @@ The below tests are identical in testing for functionality for the other three c
 `testChickenInitialisation()` - Tests that the friendly chicken is correctly initialised.
 `testChickenHasCorrectBaseHint()` - Tests that the friendly chicken has the correct base hint.
 `testChickenIsFriendly()` - Tests that the friendly chicken is indeed friendly AKA has a friendly AI controller.
-`testChickenSetPosition() - Tests that the friendly chicken is in the correct spot when placed.
+`testChickenSetPosition()` - Tests that the friendly chicken is in the correct spot when placed.
 
 
