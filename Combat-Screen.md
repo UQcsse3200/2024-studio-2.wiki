@@ -132,11 +132,12 @@ public class CombatScreen extends ResizableScreen {
 * Handles spawning of individual entities and obstacles to combat screen
 
 ### Associated Files Added
-`source/core/assets/images/combat_base.png // Combat Base for Enemy and Player to Spawn on`
-`source/core/assets/images/combatBase.atlas // Texture Atlas file to accompany and control positioning of combat_base.png`
+- `source/core/assets/images/land_background.png`
+- `source/core/assets/images/water_background.png`
+- `source/core/assets/images/air_background.png`
 
-*Rough Wireframe Design for Combat Screen*
-![image](https://github.com/user-attachments/assets/9bafbdbd-3c2b-4988-90e1-d4fda5a888d3)
+*Final Combat Screen Design - example below is for the Water Kingdom*
+![image](https://github.com/user-attachments/assets/64133fd5-a9ac-4572-9f77-b4b116851c58)
 
 ## Asset Management
 
