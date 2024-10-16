@@ -26,3 +26,6 @@ Details on [Leviathan animation](https://github.com/UQcsse3200/2024-studio-2/wik
 <div align="center">
    <img src="https://github.com/user-attachments/assets/dddebdad-4230-4833-829b-fbf0f8e216e5" width="600"> 
 </div>
+
+### Testing Plan ###
+Specific testing for the Leviathan can be found here: [Leviathan Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Leviathan-Testing-Plan)
