@@ -21,9 +21,9 @@ Refer to Dogs story as it has an example of how the screens are added.
 # Testing
 Visual Testing was undertaken for the Bird Story. This tests included:
 
- -> Backsplashes follows the order of above photos.
- -> Dialogue follows the order and links with splash.
- -> Buttons on screen work as intended (i.e next, back and skip).
+ - Backsplashes follows the order of above photos.
+ - Dialogue follows the order and links with splash.
+ - Buttons on screen work as intended (i.e next, back and skip).
 
 
 https://github.com/user-attachments/assets/f8c606fe-a357-4153-a4be-abd6df495379
