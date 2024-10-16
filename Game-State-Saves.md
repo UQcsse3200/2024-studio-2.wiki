@@ -21,24 +21,26 @@ public class GameState {
 
 To save all fields in GameState:
 ``` Java
-  SaveHandler.save(GameState.class, "saves");
+  SaveHandler.getInstance().save(GameState.class, "saves", FileLoader.Location.LOCAL);
 ```
 Save files are currently saved to "<projectlocaldir>/assets/", consistent with the libgdx local file default. Check the javadocs of GameState to see exactly where you should save your data files to.
 
 To load all fields in GameState:
 ``` Java
-  SaveHandler.load(GameState.class, "saves");
+  SaveHandler.load(GameState.class, "saves", FileLoader.Location.LOCAL);
 ```
+If you are loading from the default saves, use Location.INTERNAL instead.
 
 To clear saves:
 ``` Java
-  SaveHandler.delete(GameState.class, "saves");
+  SaveHandler.delete(GameState.class, "saves", FileLoader.Location.LOCAL);
 ```
 
-To clean the GameState fields but not remove the JSON saves:
+To clean the fields of GameState or Achievement but not remove the JSON saves:
 ``` Java
   GameState.clearState();
 ```
+
 If data that you add is non-primitive (eg. ArrayList), you may need to manually serialize the class by implementing JSON.Serialize. Please see [here](https://libgdx.com/wiki/utils/reading-and-writing-json) for more information.
 
 # Unit Testing
@@ -62,8 +64,6 @@ To test the functionality of saves, we have a step by step process described bel
 **3. Performance Testing:**
 
 * Ensure that saving and loading JSON files with large amounts of data does not lag the game.
-
-These processes will be expanded upon as saves are integrated into more features.
 
 # UML Diagram
 
