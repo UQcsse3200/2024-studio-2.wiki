@@ -19,125 +19,14 @@ The event starts from triggering the spawn of the respective boss, visual/audio 
 <img src="https://github.com/user-attachments/assets/d2a64e14-f579-4212-b46b-1a10175145b2" width=100>
 
 # Implementation
-## Triggering the spawn
-In class `ForestGameArea`, add a listener to detect the event triggering the spawn of each bosses
-```java
-    // Add listener for event which will trigger the spawn of a Boss
-    player.getEvents().addListener("spawnLandBoss", this::spawnKangarooBoss);
-    player.getEvents().addListener("spawnWaterBoss", this::spawnWaterBoss);
-    player.getEvents().addListener("spawnAirBoss", this::spawnAirBoss);
-    // Initialise the flag when creating the area
-    landBossSpawned = false;
-    airBossSpawned = false;
-    waterBossSpawned = false;
-```
-which then calls the method to spawn the boss, with a flag to check whether it has spawned already to prevent multiple spawn of the boss
-```java
-    private void spawnKangarooBoss() {
-        if (!kangarooBossSpawned) {
-            Entity kangarooBoss = BossFactory.createKangaBossEntity(player);
-            kangarooBoss.getEvents().addListener("spawnJoey", this::spawnJoeyEnemy);
-            spawnBossOnMap(kangarooBoss);
-            bosses.add(kangarooBoss);
-            kangarooBossSpawned = true;
-        }
-    }
 
-    private void spawnWaterBoss() {
-        if (!waterBossSpawned) {
-            Entity waterBoss = BossFactory.createWaterBossEntity(player);
-            waterBoss.getEvents().addListener("spawnWaterSpiral", this::spawnWaterSpiral);
-            spawnBossOnMap(waterBoss);
-            bosses.add(waterBoss);
-            waterBossSpawned = true;
-        }
-    }
-
-    private void spawnAirBoss() {
-        if (!airBossSpawned) {
-            Entity airBoss = BossFactory.createAirBossEntity(player);
-            airBoss.getEvents().addListener("spawnWindGust", this::spawnWindGust);
-            spawnBossOnMap(airBoss);
-            bosses.add(airBoss);
-            airBossSpawned = true;
-        }
-    }
-```
-
-## Boss Chase
-Adding an attribute to specify if NPC entity in class `ChaseTask` and `WanderTask` (used in `AITaskComponent` when creating an NPC)
-```java
-private final boolean isBoss;
-
-  public ChaseTask(Entity target, int priority, float viewDistance, float maxChaseDistance, boolean isBoss) {
-    ...
-    this.isBoss = isBoss;
-  }
-```
-The method to create a Boss NPC entity, where `WanderTask` and `ChaseTask` are attached with `isBoss` as `true`
-```java
-public static Entity createBossNPC(Entity target) {
-    AITaskComponent aiComponent =
-            new AITaskComponent()
-                    .addTask(new WanderTask(new Vector2(2f, 2f), 2f, true))
-                    .addTask(new ChaseTask(target, 10, 3f, 4f, true));
-    Entity npc =
-            new Entity()
-                    .addComponent(new PhysicsComponent())
-                    .addComponent(new PhysicsMovementComponent())
-                    .addComponent(new ColliderComponent())
-                    .addComponent(new HitboxComponent().setLayer(PhysicsLayer.NPC))
-                    .addComponent(new TouchAttackComponent(PhysicsLayer.PLAYER, 1.5f))
-                    .addComponent(aiComponent);
-
-    PhysicsUtils.setScaledCollider(npc, 0.9f, 0.4f);
-    return npc;
-  }
-```
-In method `start()` and `stop()` in `ChaseTask`, add conditions to start/stop the effects once the chase started/stopped
-```java
-public void start() {
-    ...
-    if (this.isBoss) {
-        playTensionSound();
-        this.target.getEvents().trigger("startHealthBarBeating");
-    }
-}
-public void stop() {
-    ...
-    if (this.isBoss) {
-        stopTensionSound();
-        this.target.getEvents().trigger("stopHealthBarBeating");
-    }
-}
-```
-With these two methods to play/stop the tension (heart beating) sound
-```java
-  void playTensionSound() {
-    if (heartbeatSound == null && ServiceLocator.getResourceService() != null) {
-      heartbeatSound = ServiceLocator.getResourceService().getAsset(heartbeat, Music.class);
-      heartbeatSound.setLooping(true);
-      heartbeatSound.setVolume(1.0f);
-    }
-    if (heartbeatSound != null) {
-      ForestGameArea.pauseMusic();
-      heartbeatSound.play();
-    }
-  }
-
-  void stopTensionSound() {
-    if (heartbeatSound != null) {
-      ForestGameArea.playMusic();
-      heartbeatSound.stop();
-    }
-  }
-```
-In the `PlayerStatsDisplay` class, add listeners to detect the triggers mentioned
+### To start the healthbar beating, in the `PlayerStatsDisplay` class, add listeners to detect the triggers mentioned
 ```java
     // Add listener for kanga chase start/stop to trigger beating effect
     entity.getEvents().addListener("startHealthBarBeating", this::startHealthBarBeating);
     entity.getEvents().addListener("stopHealthBarBeating", this::stopHealthBarBeating);
 ```
+
 Then calls the said methods
 ```java
   public void startHealthBarBeating() {
