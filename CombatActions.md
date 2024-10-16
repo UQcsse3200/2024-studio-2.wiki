@@ -4,7 +4,7 @@ The `CombatActions` class is a crucial component in managing combat-related even
 
 ## Class Diagram
 
-<antArtifact identifier="combat-actions-class-diagram" type="application/vnd.ant.mermaid" title="CombatActions Class Diagram">
+```mermaid
 classDiagram
     class Component {
         +create()
@@ -28,7 +28,7 @@ classDiagram
         +dispose()
     }
     Component <|-- CombatActions
-
+```
 
 ## Key Components
 
