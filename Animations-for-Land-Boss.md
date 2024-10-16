@@ -17,51 +17,80 @@ Kanga boss also has the special ability to spawn little Joeys to attack the play
 
 # Implementation
 
-## `KangaBossAnimationController` class
+## `BossAnimationController` class
 
 ```java
-public class KangaBossAnimationController extends Component {
-    AnimationRenderComponent animator;
+/**
+ * This class listens to events related to the Boss entity's state and plays the appropriate animation
+ * when one of the events is triggered. The Boss has animations for wandering and chasing in both the
+ * left and right directions.
+ */
+public class BossAnimationController extends Component {
+  // Animation render component responsible for playing animations
+  private AnimationRenderComponent animator;
 
-    @Override
-    public void create() {
-        super.create();
-        animator = this.entity.getComponent(AnimationRenderComponent.class);
-        entity.getEvents().addListener("wanderLeft", this::animateWanderLeft);
-        entity.getEvents().addListener("wanderRight", this::animateWanderRight);
-        entity.getEvents().addListener("chaseLeft", this::animateChaseLeft);
-        entity.getEvents().addListener("chaseRight", this::animateChaseRight);
-    }
+  /**
+   * Called when the component is created. Sets up listeners for the Boss movement events
+   * and links them to corresponding animation triggers.
+   */
+  @Override
+  public void create() {
+    super.create();
+    // Retrieves the AnimationRenderComponent from the entity
+    animator = this.entity.getComponent(AnimationRenderComponent.class);
 
-    private void animateWanderLeft() {
-        animator.setFlipX(true);
-        animator.startAnimation("wander");
-    }
+    // Set up listeners for movement-related events and assign appropriate animations
+    entity.getEvents().addListener("wanderLeft", this::animateWanderLeft);
+    entity.getEvents().addListener("wanderRight", this::animateWanderRight);
+    entity.getEvents().addListener("chaseLeft", this::animateChaseLeft);
+    entity.getEvents().addListener("chaseRight", this::animateChaseRight);
+  }
 
-    private void animateWanderRight() {
-        animator.setFlipX(false);
-        animator.startAnimation("wander");
-    }
+  /**
+   * Plays the wander animation with the entity facing left by flipping the animation on the X-axis.
+   */
+  private void animateWanderLeft() {
+    animator.setFlipX(true);
+    animator.startAnimation("wander");
+  }
 
-    private void animateChaseLeft() {
-        animator.setFlipX(true);
-        animator.startAnimation("chase");
-    }
+  /**
+   * Plays the wander animation with the entity facing right (default direction).
+   */
+  private void animateWanderRight() {
+    animator.setFlipX(false);
+    animator.startAnimation("wander");
+  }
 
-    private void animateChaseRight() {
-        animator.setFlipX(false);
-        animator.startAnimation("chase");
-    }
+  /**
+   * Plays the chase animation with the entity facing left by flipping the animation on the X-axis.
+   */
+  private void animateChaseLeft() {
+    animator.setFlipX(true);
+    animator.startAnimation("chase");
+  }
+
+  /**
+   * Plays the chase animation with the entity facing right (default direction).
+   */
+  private void animateChaseRight() {
+    animator.setFlipX(false);
+    animator.startAnimation("chase");
+  }
 }
 ```
 
 ### Used in `BossFactory` class
 
 ```java
-    public static Entity createKangaBossEntity(Entity target) {
-        Entity kangarooBoss = createBossNPC(target, Entity.EnemyType.KANGAROO);
-        BaseEnemyEntityConfig config = configs.kangarooBoss;
-        kangarooBoss.setEnemyType(Entity.EnemyType.KANGAROO);
+     /**
+     * Creates a boss NPC to be used as a boss entity by more specific NPC creation methods.
+     *
+     * @param target the entity to chase
+     * @param type the type of the boss
+     * @return entity
+     */
+    public static Entity createBossNPC(Entity target, Entity.EnemyType type, BaseEnemyEntityConfig config) {
 
         AnimationRenderComponent animator =
                 new AnimationRenderComponent(
@@ -69,13 +98,11 @@ public class KangaBossAnimationController extends Component {
         animator.addAnimation("wander", 0.1f, Animation.PlayMode.LOOP);
         animator.addAnimation("chase", 0.1f, Animation.PlayMode.LOOP);
 
-        kangarooBoss.addComponent(animator)
-            .addComponent(new KangaBossAnimationController());
+        Entity npc = new Entity()
+                .addComponent(animator)
+                .addComponent(new BossAnimationController());
 
-        kangarooBoss.getComponent(AnimationRenderComponent.class).scaleEntity();
-        kangarooBoss.scaleHeight(4.0f);
-
-        return kangarooBoss;
+        return npc;
     }
 ```
 
