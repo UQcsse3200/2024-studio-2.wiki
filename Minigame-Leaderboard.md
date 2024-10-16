@@ -1,5 +1,6 @@
 # 1. Overview/Description 
 The Leaderboard feature provides players with a visual representation of their scores and the scores of other players in the minigame. It allows players to see their current ranking and compare their performance with others. This feature enhances the competitive aspect of the game by motivating players to improve their scores. The leaderboard displays three different types of rankings: Bird, Snake, and Fish, each representing distinct score categories or game modes.
+![image](https://github.com/user-attachments/assets/107c6c7d-f418-43a5-b0b3-c00731272412)
 
 # 2. Features:
 There are some features of mini map, including:
