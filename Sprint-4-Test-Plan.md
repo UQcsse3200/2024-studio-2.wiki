@@ -22,15 +22,15 @@ In Sprint 4, the focus is on finalizing the game by thoroughly testing and valid
 
 
 ## Testing Approach ##
-The following test styles were used during the testing process for Sprint 2
-- Execution
-- Pass/fail (JUnit assertions)
-- Visual Inspection
+The testing methods for this sprint will encompass a variety of approaches to ensure comprehensive coverage:
+- Execution: Running the game to manually observe and test functionalities in real-time.
+- Pass/fail (JUnit assertions): Using JUnit assertions for automated tests to validate expected behaviors of game mechanics.
+- Visual Inspection: Conducting visual checks on animations, transitions, and overall presentation to confirm that the user interface and gameplay are visually appealing and functioning correctly.
 
 
 # Test Documentation #
 
-Test cases have been added to test new classes that have been created
+Test cases will be updated and added as necessary to cover the new features and interactions introduced in this sprint, with a focus on ensuring thorough validation of gameplay elements.
 
 ## Enemy NPC Creation Testing ##
 To verify the proper creation and functionality of enemy NPCs, we performed visual tests by observing their animations, movements, and behavior in the game environment. Each time an NPC was spawned, we ensured that the correct animations were triggered and running smoothly, validating that the visual representation aligned with the expected design. Additionally, we confirmed that the NPCs moved as intended, responding accurately to player actions and environmental stimuli. These visual tests were conducted in various in-game scenarios to ensure consistent performance and behavior across different conditions.
