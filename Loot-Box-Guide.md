@@ -17,7 +17,7 @@ Consuming these items directly can have various effects on the player, both in a
 
 
 ### Design ### 
-The potions are designed to be consistent with the overall style of the game, with bright pixel-art designs for each one.
+The Loot Boxes are designed to be consistent with the overall style of the game, with pixel-art designs for each one.
 
 # Programming Guide #
 Please go to [Items](https://github.com/UQcsse3200/2024-studio-2/wiki/Items) and [Timed Used Items](https://github.com/UQcsse3200/2024-studio-2/wiki/TimedUsedItems) for the programming guide for items and timed use items (potions) respectively.
