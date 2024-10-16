@@ -33,3 +33,10 @@ Other subclasses of Food are:
 * [Chicken leg](Chicken-leg)
 * [Apple](Apple)
 * [Candy](Candy)
+* Shrimp
+* Milk
+* Sushi
+* Fried Fish
+* Cotton CLoud
+* Cotton Cupcakes
+* Cotton Cookie
