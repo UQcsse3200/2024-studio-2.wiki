@@ -123,3 +123,6 @@ We implement functions for logged users to submit score to the leaderboard.
 ![image](https://github.com/user-attachments/assets/a3410a2d-1125-4bbb-8f46-9c1699fb1e83)
 
 # 5. Test Cases
+## 5.1 Login Register Test Cases
+
+## 5.2 Minigame Leaderboard Test Cases
