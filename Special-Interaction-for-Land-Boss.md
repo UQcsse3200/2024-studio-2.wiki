@@ -109,7 +109,7 @@ AITaskComponent aiComponent = new AITaskComponent();
 
 if (type == Entity.EnemyType.KANGAROO) {
      aiComponent.addTask(new ChaseTask(target, 10, 12f, 14f, true))
-         .addTask(new KangaJoeyTask(target, 6f, 2));
+         .addTask(new KangaJoeyTask(target, 9f, 2));
 }
 
 Entity npc = new Entity().addComponent(aiComponent);
@@ -122,7 +122,7 @@ Entity npc = new Entity().addComponent(aiComponent);
       if (!kangarooBossSpawned) {
           Entity kangarooBoss = BossFactory.createKangaBossEntity(player);
           kangarooBoss.getEvents().addListener("spawnJoey", this::spawnJoeyEnemy);
-          spawnEntityOnMap(kangarooBoss);
+          spawnBossOnMap(kangarooBoss);
           enemies.add(kangarooBoss);
           kangarooBossSpawned = true;
       }
