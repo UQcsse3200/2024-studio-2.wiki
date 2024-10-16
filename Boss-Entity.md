@@ -8,9 +8,9 @@ Each entity has unique behaviours like spawning enemies, shooting projectiles, e
 
 | NPC    | Image                                                                 | Documentation Link                                             |
 |--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
-| Kanga | <img src="https://github.com/user-attachments/assets/17243354-b94f-47fe-b3d1-065d184df0c3" width=100> | [Kangaroo Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss) |
-| Leviathan | <img src="https://github.com/user-attachments/assets/9dc41d5b-abfd-4b73-9264-56ccbe27fc31" width=100> | [Leviathan Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Leviathan-Boss) |
-| Griffin | <img src="https://github.com/user-attachments/assets/92220f15-b862-4786-aaed-724c3a8b3675" width=100> | [Griffin Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Griffin-Boss) |
+| Kanga | <img src="https://github.com/user-attachments/assets/17243354-b94f-47fe-b3d1-065d184df0c3" width=100> | [Kanga](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Land-Boss) |
+| Leviathan | <img src="https://github.com/user-attachments/assets/9dc41d5b-abfd-4b73-9264-56ccbe27fc31" width=100> | [Leviathan](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Water-Boss) |
+| Griffin | <img src="https://github.com/user-attachments/assets/92220f15-b862-4786-aaed-724c3a8b3675" width=100> | [Griffin](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Air-Boss) |
 
 </div>
 
