@@ -26,14 +26,18 @@ public DogSoundPlayer(Sound pantingSound, Sound barkingSound) {
 ```
 ## Methods 
 
-### playPantingSound(float volume)
+### playPantingSound()
 
-Plays the panting sound in a loop if it isn't already playing.
+Plays the panting sound in a loop if it is not already playing, using the volume from the AudioManager.
 ```java
-public void playPantingSound(float volume) {
+public void playPantingSound() {
     if (pantingSoundId == -1) {
-        pantingSoundId = pantingSound.loop(volume);
-        logger.info("Panting sound started looping with volume: " + volume);
+        Sound pantingSound = ServiceLocator.getResourceService().getAsset(pantingSoundPath, Sound.class);
+        if (pantingSound != null) {
+            float volume = AudioManager.getSoundVolume();
+            pantingSoundId = pantingSound.loop(volume);
+            logger.info("Panting sound started looping with volume: {}", volume);
+        }
     }
 }
 ```
@@ -68,29 +72,27 @@ public void updatePantingSound(boolean isMoving, float volume) {
 
 ### playBarkingSound(float volume)
 
-Plays the barking sound with the specified volume.
-
+Plays the barking sound once, using the volume from the AudioManager.
 ```java
-public void playBarkingSound(float volume) {
+public void playBarkingSound() {
+    Sound barkingSound = ServiceLocator.getResourceService().getAsset(barkingSoundPath, Sound.class);
     if (barkingSound != null) {
+        float volume = AudioManager.getSoundVolume();
         barkingSound.play(volume);
-        logger.info("Barking sound played with volume: " + volume);
+        logger.info("Barking sound played with volume: {}", volume);
     }
 }
 ```
 
 ## Usage 
 
-To use the DogSoundPlayer, instantiate it with two Sound objects for panting and barking, and control the playback of these sounds based on the game’s logic.
+To use the DogSoundPlayer, instantiate it with file paths for the panting and barking sounds, then control the playback of these sounds based on the game’s logic.
 
 ```java
-Sound pantingSound = Gdx.audio.newSound(Gdx.files.internal("dog_panting.mp3"));
-Sound barkingSound = Gdx.audio.newSound(Gdx.files.internal("dog_barking.mp3"));
-DogSoundPlayer dogSoundPlayer = new DogSoundPlayer(pantingSound, barkingSound);
+DogSoundPlayer dogSoundPlayer = new DogSoundPlayer("dog_panting.mp3", "dog_barking.mp3");
 
-Example usage:
-dogSoundPlayer.updatePantingSound(isDogMoving, volume);
-dogSoundPlayer.playBarkingSound(volume);
+dogSoundPlayer.updatePantingSound(isDogMoving);
+dogSoundPlayer.playBarkingSound();
 ```
 
 ## Testing
