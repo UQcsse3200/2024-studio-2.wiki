@@ -9,6 +9,7 @@ LandKingdom is a 2D land exploration game. Players explore different areas of th
 * Feature
 
 *Design Principles
+
 **Pixel Art Design: **Custom-made tiles that fit 3x3 grids to create visually consistent maps.
 
 **Seamless Map Transitions: **Ensures smooth movement between different terrain types.
