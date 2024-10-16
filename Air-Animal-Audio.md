@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `AirAnimalSoundPlayer` class is responsible for managing the playback of air-animal-related sounds. This class focuses on handling the wings flapping and screech sounds for birds or other air animals.
+The AirAnimalSoundPlayer class is responsible for managing the playback of air-animal-related sounds, such as wings flapping and bird screeches. It leverages the ServiceLocator to load sounds and the AudioManager to control their volume.
 
 ## Purpose
 
@@ -28,12 +28,17 @@ public AirAnimalSoundPlayer(Sound flappingSound, Sound screechSound) {
 
 ### playFlappingSound(float volume)
 
-Plays the wings flapping sound in a loop if it isn't already playing.
+Plays the wings flapping sound in a loop if it is not already playing, using the volume from the AudioManager.
+
 ```java
-public void playFlappingSound(float volume) {
+public void playFlappingSound() {
     if (flappingSoundId == -1) {
-        flappingSoundId = flappingSound.loop(volume);
-        logger.info("Wings flapping sound started looping with volume: " + volume);
+        Sound flappingSound = ServiceLocator.getResourceService().getAsset(flappingSoundPath, Sound.class);
+        if (flappingSound != null) {
+            float volume = AudioManager.getSoundVolume();
+            flappingSoundId = flappingSound.loop(volume);
+            logger.info("Wings flapping sound started looping with volume: {}", volume);
+        }
     }
 }
 ```
@@ -52,45 +57,44 @@ public void stopFlappingSound() {
 }
 ```
 
-### updateFlappingSound(boolean isFlying, float volume)
+### updateFlappingSound(boolean isFlying)
 
-Updates the flapping sound's state based on whether the animal is flying. Plays the flapping sound if the animal is flying, otherwise stops it.
+Updates the state of the flapping sound based on whether the animal is flying. It starts the flapping sound if the animal is flying and stops it when the animal is stationary.
 
 ```java
-public void updateFlappingSound(boolean isFlying, float volume) {
+public void updateFlappingSound(boolean isFlying) {
     if (isFlying) {
-        playFlappingSound(volume);
+        playFlappingSound();
     } else {
         stopFlappingSound();
     }
 }
 ```
 
-### playScreechSound(float volume)
+### playScreechSound()
 
-Plays the bird screech sound with the specified volume.
+Plays the bird screech sound once, using the volume from the AudioManager.
 
 ```java
-public void playScreechSound(float volume) {
+public void playScreechSound() {
+    Sound screechSound = ServiceLocator.getResourceService().getAsset(screechSoundPath, Sound.class);
     if (screechSound != null) {
+        float volume = AudioManager.getSoundVolume();
         screechSound.play(volume);
-        logger.info("Bird screech sound played with volume: " + volume);
+        logger.info("Bird screech sound played with volume: {}", volume);
     }
 }
 ```
 
 ## Usage 
 
-To use the AirAnimalSoundPlayer, instantiate it with two Sound objects for flapping and screeching, and control the playback of these sounds based on the game's logic.
+To use the AirAnimalSoundPlayer, instantiate it with file paths for the flapping and screeching sounds, then control the playback of these sounds based on the game’s logic.
 
 ```java
-Sound flappingSound = Gdx.audio.newSound(Gdx.files.internal("wings_flapping.mp3"));
-Sound screechSound = Gdx.audio.newSound(Gdx.files.internal("bird_screech.mp3"));
-AirAnimalSoundPlayer airAnimalSoundPlayer = new AirAnimalSoundPlayer(flappingSound, screechSound);
+AirAnimalSoundPlayer airAnimalSoundPlayer = new AirAnimalSoundPlayer("wings_flapping.mp3", "bird_screech.mp3");
 
-// Example usage:
-airAnimalSoundPlayer.updateFlappingSound(isBirdFlying, volume);
-airAnimalSoundPlayer.playScreechSound(volume);
+airAnimalSoundPlayer.updateFlappingSound(isBirdFlying);
+airAnimalSoundPlayer.playScreechSound();
 ```
 
 ## Testing
