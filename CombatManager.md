@@ -86,8 +86,6 @@ CombatManager most notably interacts with the `CombatStatsComponent` class, as t
 ### **Enemy Actions**
 - `selectEnemyMove()`: This function is where the enemy move `Action` is selected for each combat turn. The current implementation selects a move using weighted randomness, considering move availability, redundancy avoidance, and the enemy and player's current health and hunger stats, to select a move based on predicted player moves and keep combat engaging.
 
-- `getEnemyMultiHitsLanded()`: Returns the number of successful multi-hits landed by the enemy. At the moment, this is a randomly generated value between 0 and 4.
-
 ### **Status Effect Management**
 - `handleStatusEffects()`: Applies and updates all active status effects on entities during combat.
 
@@ -106,9 +104,9 @@ CombatManager most notably interacts with the `CombatStatsComponent` class, as t
 - `getPlayer()`: Returns the player entity involved in combat.
 - `getEnemy()`: Returns the enemy entity involved in combat.
 - `getPlayerStats()`: Retrieves the player's combat statistics.
-- `getEnemyStats()`:
-Retrieves the enemy's combat statistics.
+- `getEnemyStats()`: Retrieves the enemy's combat statistics.
 - `playerStatusEffects()`: Returns a string representing the player's active status effects.
+- `getMultiHitsLanded()`: Returns the number of successful multi-hits landed (between 0 and 4), as simulated by a Bernoulli distribution.
 
 
 ## Sequence Diagram
