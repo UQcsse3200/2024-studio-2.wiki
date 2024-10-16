@@ -157,5 +157,4 @@ The priorities for player and enemy moves is indicated in the table below.
 _The priority of moves for enemy (top row) and player (left column)_
 
 ### 9.2 Additional Priority Rules
-* Status effects are applied at the start of the round after the player has selected their move. 
-    * When first applied, status effects begin to affect the player from the start of the next round.
+* Status effects are first applied at the start of the next round, after the player has selected their move. 
