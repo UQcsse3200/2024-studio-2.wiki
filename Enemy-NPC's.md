@@ -4,7 +4,7 @@ The enemy NPC feature will introduce dynamic and challenging opponents and diver
 al kingdom, ensuring a fresh and exciting experience.
 
 ### Entity-Specific Documentation 
-Each entity has unique characteristics like whether they provide general game hints, quest specific hints, drop items that can prove fruitful later etc. Their details can be found below: 
+Each entity has unique characteristics like whether they attack or shock player by throwing items, drop items that can prove fruitful later etc. Their details can be found below: 
 
 <div align="center">
 
