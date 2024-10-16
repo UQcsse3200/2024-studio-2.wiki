@@ -44,6 +44,18 @@ public TerrainComponent createBackgroundTerrainWater(TerrainType terrainType, Gr
 * Accepts an enum of the terrain type, the player's spawn position, and the size of the screen to scale the image to
 * Returns the terrain as an entity to be spawned on the Combat Area prior to spawning of other entities (i.e. player, enemy etc.)
 
+## Real-time Implementation of Backgrounds
+
+<div align="center">
+
+| Kingdom Type | Image                |
+|--------------|----------------------|
+| Land         | ![Land Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/land_background.png)                     |
+| Sea          | ![Sea Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/combat_background.png)                    |
+| Sky          | ![Sky Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/air_background.png)                     |
+
+</div>
+
 ## Sequence Diagram
 
 ![combat terrain factory sequence diagram](https://github.com/user-attachments/assets/496d02f9-4d2b-4f74-9e5b-67bc8cde73c4)
