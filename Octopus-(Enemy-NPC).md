@@ -6,11 +6,11 @@ The Octopus NPC is a formidable enemy residing in the Water Kingdom. This massiv
 ## Enemy Stats ##
 The Octopus NPC's stats are defined in an NPC.json file, which is loaded into the game using the FileLoader class.
 
-* Health: 10
-* Base Attack: 10
-* Base Defense: 15
-* Speed: 75
-* Experience: 100
+* Health: 8
+* Base Attack: 2
+* Base Defense: 5
+* Speed: 170
+* Experience: 15
 
 ## Octopus NPC Implementation ##
 The Octopus NPC is generated through the EnemyFactory class, which is responsible for creating non-playable character (NPC) entities.
