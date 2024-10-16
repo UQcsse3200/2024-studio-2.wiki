@@ -20,6 +20,22 @@ The `GameArea` class represents a specific area in the game, such as a level or 
 ## Quest System
 The game features a comprehensive quest system managed by the `QuestManager` class. This system handles quest progression, completion, and integration with the game's event system.
 
+## Cutscene
+
+- [Cutscene](https://github.com/UQcsse3200/2024-studio-2/wiki/CutSceneScreen)
+    - [Enemy Transition](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Transition-CutScene-Screen)
+- [Story Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Story-Screen#storyscreen-class-documentation)
+- 
+
+## Animal Selection
+
+- [UI Alignment](https://github.com/UQcsse3200/2024-studio-2/wiki/PopupDialogBox-UI-Alignment-and-Formatting)
+- [Roulette Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Animal-Roulette-Screen)
+- [Roulette Display](https://github.com/UQcsse3200/2024-studio-2/wiki/AnimalRouletteDisplay-for-Land,-Water,-and-Air)
+    - [Land Kingdom](https://github.com/UQcsse3200/2024-studio-2/wiki/Land-Kingdom-in-Roulette)
+    - [Water Kingdom](https://github.com/UQcsse3200/2024-studio-2/wiki/Water-Kingdom-in-Roulette)
+    - [Air Kingdom](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Kingdom-in-Roulette)
+
 ## Classes
 - [AnimalSelectionScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Animal-Selection-Screen)
 - [AnimalSelectionActions](https://github.com/UQcsse3200/2024-studio-2/wiki/AnimalSelectionActions)
