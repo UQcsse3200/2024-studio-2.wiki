@@ -1,5 +1,5 @@
 # Overview
-The transition from the regular game to boss functionality includes the implementation of transitions for three specific bosses: **Abyssdrake (Water Boss)**, **Skylash (Air Boss)**, and **Kanga (Land Boss)**. The event starts from triggering the spawn of the respective boss, visual/audio effects during boss chases, and ends with the cutscene-triggered combat. Each boss has a unique transition with thematic elements based on their environment.
+The transition from the regular game to boss functionality includes the implementation of transitions for three specific bosses: **Leviathan (Water Boss)**, **Griffin (Air Boss)**, and **Kanga (Land Boss)**. The event starts from triggering the spawn of the respective boss, visual/audio effects during boss chases, and ends with the cutscene-triggered combat. Each boss has a unique transition with thematic elements based on their environment.
 
 ## **Kanga (Land Boss):**
 - **Visuals**: Outback scenery, grassy terrain, and a looming sunset with Kanga towering against the horizon.
@@ -20,10 +20,10 @@ The transition from the regular game to boss functionality includes the implemen
 
 # Implementation
 ## Triggering the spawn
-In class `ForestGameArea`, add a listener to detect the event triggering the spawn of a Boss
+In class `ForestGameArea`, add a listener to detect the event triggering the spawn of each bosses
 ```java
     // Add listener for event which will trigger the spawn of a Boss
-    player.getEvents().addListener("spawnKangaBoss", this::spawnKangarooBoss);
+    player.getEvents().addListener("spawnLandBoss", this::spawnKangarooBoss);
     player.getEvents().addListener("spawnWaterBoss", this::spawnWaterBoss);
     player.getEvents().addListener("spawnAirBoss", this::spawnAirBoss);
     // Initialise the flag when creating the area
@@ -33,17 +33,37 @@ In class `ForestGameArea`, add a listener to detect the event triggering the spa
 ```
 which then calls the method to spawn the boss, with a flag to check whether it has spawned already to prevent multiple spawn of the boss
 ```java
-  private void spawnKangarooBoss() {
-    if (!kangarooBossSpawned) {
-      // Create entity
-      Entity kangarooBoss = NPCFactory.createKangaBossEntity(player);
-      // Create in the world
-      spawnEntityOnMap(kangarooBoss);
-      // Set flag to true after Kanga Boss is spawned
-      kangarooBossSpawned = true;
+    private void spawnKangarooBoss() {
+        if (!kangarooBossSpawned) {
+            Entity kangarooBoss = BossFactory.createKangaBossEntity(player);
+            kangarooBoss.getEvents().addListener("spawnJoey", this::spawnJoeyEnemy);
+            spawnBossOnMap(kangarooBoss);
+            bosses.add(kangarooBoss);
+            kangarooBossSpawned = true;
+        }
     }
-  }
+
+    private void spawnWaterBoss() {
+        if (!waterBossSpawned) {
+            Entity waterBoss = BossFactory.createWaterBossEntity(player);
+            waterBoss.getEvents().addListener("spawnWaterSpiral", this::spawnWaterSpiral);
+            spawnBossOnMap(waterBoss);
+            bosses.add(waterBoss);
+            waterBossSpawned = true;
+        }
+    }
+
+    private void spawnAirBoss() {
+        if (!airBossSpawned) {
+            Entity airBoss = BossFactory.createAirBossEntity(player);
+            airBoss.getEvents().addListener("spawnWindGust", this::spawnWindGust);
+            spawnBossOnMap(airBoss);
+            bosses.add(airBoss);
+            airBossSpawned = true;
+        }
+    }
 ```
+
 ### Currently, the task which trigger the spawn of Kanga: to walk, and to attack (press spacebar)
 ![image](https://github.com/user-attachments/assets/3eb43bdd-441f-4d0c-955f-b9da3cf987c8)
 
