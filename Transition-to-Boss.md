@@ -64,13 +64,6 @@ which then calls the method to spawn the boss, with a flag to check whether it h
     }
 ```
 
-### Currently, the task which trigger the spawn of Kanga: to walk, and to attack (press spacebar)
-![image](https://github.com/user-attachments/assets/3eb43bdd-441f-4d0c-955f-b9da3cf987c8)
-
-### After completing the required tasks, the Kanga Boss will spawn
-![image](https://github.com/user-attachments/assets/a2287590-645e-47d8-a458-2fd44e5096dd)
-
-
 ## Boss Chase
 Adding an attribute to specify if NPC entity in class `ChaseTask` and `WanderTask` (used in `AITaskComponent` when creating an NPC)
 ```java
