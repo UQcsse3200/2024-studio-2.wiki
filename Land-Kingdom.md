@@ -3,6 +3,9 @@ Land Kingdom is the first level each player will enter. Specifically, players wi
 
 Once the Final Boss has been defeated, the fog will disappear and players will be able to travel from Land Kingdom to Ocean Kingdom.
 
+In Land Kingdom, Gameareas represent areas in the game, such as levels or different map scenes. Different types of maps (e.g., forest, sea, sky, etc.) are managed and switched through MapHandler. MapHandler is also responsible for handling the storage and switching of map states, as well as unlocking logic for specific areas such as "water" or "air".
+
+
 ## APIs, code, feature & design used
 * APIs
 
