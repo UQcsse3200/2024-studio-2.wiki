@@ -18,19 +18,19 @@ Key files for unit testing the BirdieDash mini-game components include:
 
 1. **BirdTest.java**  
    - Testing the behaviour and movement of the bird, including responses to player input and collision detection with other game objects (Pipes, Coins, and Spikes).  
-   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/Minigame/source/core/src/test/com/csse3200/game/components/minigames/birdieDash/entities/BirdTest.java)
+   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/birdiedash/entities/BirdTest.java)
 
 2. **CoinTest.java**  
    - Ensuring that the coin component functions correctly, particularly its interaction with the bird (when collected) and disappearance upon collection.  
-   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/Minigame/source/core/src/test/com/csse3200/game/components/minigames/birdieDash/entities/CoinTest.java)
+   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/birdiedash/entities/CoinTest.java)
 
 3. **PipeTest.java**  
    - Validating the Pipe's behaviour, ensuring it moves correctly and triggers appropriate game events upon collision with the bird.  
-   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/Minigame/source/core/src/test/com/csse3200/game/components/minigames/birdieDash/entities/PipeTest.java)
+   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/birdiedash/entities/PipeTest.java)
 
 4. **SpikeTest.java**  
    - Confirms the proper interaction between the bird and the spikes, including triggering game over events upon collision.  
-   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/Minigame/source/core/src/test/com/csse3200/game/components/minigames/birdieDash/entities/SpikeTest.java)
+   [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/birdiedash/entities/SpikeTest.java)
 
 5. **CollisionHandlerTest.java**
    - Confirm if collisions between the bird and pipes, coins, or spikes trigger appropriate game events, such as increasing the score or ending the game. [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/birdiedash/collision/CollisionHandlerTest.java)
