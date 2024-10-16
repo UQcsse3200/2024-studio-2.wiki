@@ -13,5 +13,5 @@ public Sushi(int quantity) {
     }
 ```
 
-# Image of Milk
+# Image of Sushi
 <img src="https://github.com/user-attachments/assets/a68dd63d-0882-4062-ba1d-543862a29b85" width="250">
