@@ -49,17 +49,16 @@ These tests ensure the proper functioning of the StealTask for collecting items 
 
 These tests confirm that the StealTask behaves as expected under various conditions, ensuring that pigeon steal item only when appropriate (i.e., within range and after the wait time).
 
-## Hive Task ##
-[View Hive Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/tasks/HiveTaskTest.java) 
+## Pull Task ##
+[View Pull Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/tasks/PullTaskTest.java) 
 
-These tests ensure the proper functioning of the HiveTask, which triggers the "float" event for the hive entity and verifies the task's priority.
-
+These tests ensure the proper functioning of the PullTask, which pull player close to them(Frog Enemy NPCs).
 ### Methods ###
-- ```shouldTriggerFloatEvent()```
-- This test verifies that the HiveTask triggers the "float" event when the task is started. The event simulates the hive's floating movement. The game time is mocked, and an event listener is added to check if the event is correctly fired when the HiveTask is initiated.
+- ```testStartPullTask()```
+- Test PullTask is started correctly and spawn is triggered
 
-- ```shouldReturnCorrectPriority()```
-- This test ensures that the HiveTask returns the correct priority level. In this case, the expected priority for the task is set to 11.
+- ```testPullToPlayerWithinRange()```
+- Test when pull task started, the player is pulled by enemy within the pull range
 
 ## Precombat Cutscene ##
 The [Precombat Cutscene Visual Test](https://github.com/UQcsse3200/2024-studio-2/wiki/Precombat-Cutscene-Testing) ensures that the precombat cutscene runs smoothly, displaying all intended animations, transitions, and visual effects. This test verifies that the cutscene triggers correctly when the player enters a combat area, with animations for both enemy NPCs and the player character playing fluidly. Key elements include checking the timing and synchronization of animations with audio cues, assessing camera angles, and ensuring that visual effects enhance immersion. Finally, the test confirms that the cutscene transitions back into gameplay without glitches, positioning the player character correctly for the ensuing combat. This validation is crucial for maintaining the game's overall quality and narrative flow.
