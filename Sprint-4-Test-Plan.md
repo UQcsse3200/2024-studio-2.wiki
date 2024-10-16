@@ -113,6 +113,19 @@ These tests ensure the proper functionality of the `BaseEntityConfig` and `BaseE
 
 These tests confirm that the entity configuration classes function as intended, providing the necessary attributes for entities and enemy entities in the game.
 
+## Entity ##
+[View Entity Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/StealTaskTest.java) 
+
+These tests ensure the proper functionality of the Entity class, validating its behavior regarding component management, disposal, and equality comparisons. The tests confirm that entities behave correctly during their lifecycle and that the equality checks function as expected.
+
+### Methods ###
+- ```shouldNotDisposeAnimationComponent()```
+- This test verifies that the `AnimationRenderComponent` is not disposed of when the `specialDispose` method is called on the entity. It ensures that only specific components (in this case, `TestComponent1`) are disposed of while the animation component remains intact. The test also checks that the entity is unregistered from the `EntityService`, confirming that the entity’s lifecycle is managed correctly without affecting its animation rendering capabilities.
+
+- ```shouldNotEqualDifferentClass()```
+- This test assesses the equality comparison of the `Entity` class with instances of different classes. It ensures that an `Entity` object is not considered equal to an instance of another class (in this case, `TestComponent1`). This test helps cover all branches of the equals method, contributing to code quality metrics by ensuring proper functionality in equality checks.
+
+
 
 ## Precombat Cutscene ##
 The [Precombat Cutscene Visual Test](https://github.com/UQcsse3200/2024-studio-2/wiki/Precombat-Cutscene-Testing) ensures that the precombat cutscene runs smoothly, displaying all intended animations, transitions, and visual effects. This test verifies that the cutscene triggers correctly when the player enters a combat area, with animations for both enemy NPCs and the player character playing fluidly. Key elements include checking the timing and synchronization of animations with audio cues, assessing camera angles, and ensuring that visual effects enhance immersion. Finally, the test confirms that the cutscene transitions back into gameplay without glitches, positioning the player character correctly for the ensuing combat. This validation is crucial for maintaining the game's overall quality and narrative flow.
