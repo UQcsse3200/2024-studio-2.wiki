@@ -1,31 +1,25 @@
 ## Overview
 
-There are currently 2 animation states in combat: IDLE and MOVE.
+The combat animation system in our game currently supports two animation states: IDLE and MOVE. These animations are controlled by the `CombatAnimationController` component and are used for both player and enemy entities in the Combat Screen.
 
-- IDLE animations are started automatically when entities are added to the Combat Screen.
+- **IDLE animations** are automatically started when entities are added to the Combat Screen.
+- **MOVE animations** are triggered when the player interacts with Move buttons (Attack, Guard, Sleep, or Items). MOVE animations are replaced by IDLE animations when a combat turn is being processed by the UI.
 
-- MOVE animations are started when the player clicks on one of the Move buttons (Attack, Guard, Sleep, or Items). MOVE animations are stopped (and replaced with the IDLE animation) when a combat turn is being processed by the UI (i.e. after combat dialogue boxes close, Move buttons reshown, and the next turn begins).
-
-An example of IDLE and MOVE animations are shown for Enemy Frog animations through [video testing](https://drive.google.com/file/d/1-NpkyGH5KSC7mT0JVqRv5ah-tRltjlW1/view?usp=drive_link)
+An example of IDLE and MOVE animations for the Enemy Frog can be seen in this [video demonstration](https://drive.google.com/file/d/1-NpkyGH5KSC7mT0JVqRv5ah-tRltjlW1/view?usp=drive_link).
 
 ## Implementation
 
 ### `CombatAnimationController` class
 
-This class is responsible for switching between combat animations and the direction they are facing. (The player placed on the left side of the combat screen and therefore faces Right, while the Enemy/Boss faces Left). This centralized animation controller for all combat screen animal animations requires that `combat_idle` and `combat_move` be defined in the respective atlas file.
+This class is responsible for switching between combat animations and controlling the direction entities are facing. It listens to events and triggers the appropriate animation.
 
 ```java
-/**
- * This class listens to events relevant to an entity's state in combat and plays the animation when one
- * of the events is triggered.
- */
 public class CombatAnimationController extends Component {
     AnimationRenderComponent animator;
 
     @Override
     public void create() {
         super.create();
-        // Get the AnimationRenderComponent associated with the entity and store it in the animator field
         animator = this.entity.getComponent(AnimationRenderComponent.class);
         entity.getEvents().addListener("idleLeft", this::animateIdleLeft);
         entity.getEvents().addListener("idleRight", this::animateIdleRight);
@@ -34,7 +28,9 @@ public class CombatAnimationController extends Component {
     }
 
     private void animateIdleLeft() {
-        animator.setFlipX(true);
+        if (this.entity.getEnemyType() != Entity.EnemyType.BEE) {
+            animator.setFlipX(true);
+        }
         animator.startAnimation("combat_idle");
     }
 
@@ -44,7 +40,9 @@ public class CombatAnimationController extends Component {
     }
 
     private void animateMoveLeft() {
-        animator.setFlipX(true);
+        if (this.entity.getEnemyType() != Entity.EnemyType.BEE) {
+            animator.setFlipX(true);
+        }
         animator.startAnimation("combat_move");
     }
 
@@ -54,73 +52,135 @@ public class CombatAnimationController extends Component {
     }
 }
 ```
-### Animations are added in the `CombatAnimalFactory` class
 
-This class is responsible for creating the entities of animals for displaying in the Combat Screen. It defines a function `createCombatBaseEnemy()` that is to be used by other functions to create animal-specific enemy entities. An example is shown below for creating the Chicken enemy in `createChickenCombatEnemy()`.
+### `CombatAnimalFactory` class
+
+This class is responsible for creating entity instances for various animals in the Combat Screen. It provides a base method `createCombatBaseEnemy()` which is used by specific entity creation methods.
 
 ```java
-/**
- * Factory to create display entities in the Combat Screen with predefined components.
- *
- * <p>Each NPC entity type should have a creation method that returns a corresponding entity.
- * Predefined entity properties can be loaded from configs stored as json files which are defined in 
- * "NPCConfigs".
- */
 public class CombatAnimalFactory {
     private static final NPCConfigs configs =
             FileLoader.readClass(NPCConfigs.class, "configs/enemyNPCs.json");
 
-    /**
-     * Creates a base Combat NPC to be used by more specific NPC creation methods.
-     *
-     * @return entity
-     */
-    public static Entity createCombatBaseEnemy() {
-        Entity entity =
-                new Entity()
-                        .addComponent(new PhysicsComponent())
-                        .addComponent(new ColliderComponent());
+    public static Entity createCombatBaseEnemy(BaseEnemyEntityConfig config, Entity.EnemyType type) {
+        Entity entity = new Entity()
+                .addComponent(new PhysicsComponent())
+                .addComponent(new ColliderComponent());
 
         PhysicsUtils.setScaledCollider(entity, 0.9f, 0.4f);
+        
+        entity.setEnemyType(type);
+        
+        TextureAtlas textureAtlas = ServiceLocator.getResourceService().getAsset(config.getSpritePath(), TextureAtlas.class);
+        AnimationRenderComponent animator = new AnimationRenderComponent(textureAtlas);
+        
+        animator.addAnimation("combat_idle", 0.8f, Animation.PlayMode.LOOP);
+        animator.addAnimation("combat_move", 0.2f, Animation.PlayMode.LOOP);
+        
+        entity.addComponent(animator)
+              .addComponent(new CombatAnimationController());
+        
         return entity;
     }
 
-    /**
-     * Creates chicken enemy as entity for combat display
-     *
-     * @return entity
-     * */
+    // Example of a specific enemy creation method
     public static Entity createChickenCombatEnemy() {
-        Entity chickenEnemy = createCombatBaseEnemy();
         BaseEnemyEntityConfig config = configs.chicken;
-        chickenEnemy.setEnemyType(Entity.EnemyType.CHICKEN);
-
-        TextureAtlas chickenAtlas = ServiceLocator.getResourceService().getAsset(config.getSpritePath(), TextureAtlas.class);
-        AnimationRenderComponent animator = new AnimationRenderComponent(chickenAtlas);
-
-        animator.addAnimation("combat_idle", 1.0f, Animation.PlayMode.LOOP);
-        animator.addAnimation("combat_move", 0.1f, Animation.PlayMode.LOOP);
-
-        chickenEnemy
-                .addComponent(animator)
-                .addComponent(new CombatAnimationController());
-
-        chickenEnemy.scaleHeight(90.0f);
-
+        Entity chickenEnemy = createCombatBaseEnemy(config, Entity.EnemyType.CHICKEN);
+        chickenEnemy.scaleHeight(110.0f);
         return chickenEnemy;
     }
+
+    // Other enemy creation methods...
+}
 ```
-which is then used by specific spawn functions when the `CombatArea` is created, such as
-```java
-    /** The following functions spawn chicken, monkey, and frog entities as NPC's for static combat
-     */
-    private void spawnChicken() {
-        Entity enemyDisplay = CombatAnimalFactory.createChickenCombatEnemy();
-        spawnEntityAt(enemyDisplay, new GridPoint2(800, 328), true, true);
-        this.enemyDisplay = enemyDisplay;
+
+## UML Diagrams
+
+### Class Diagram
+
+```mermaid
+classDiagram
+    class Entity {
+        +addComponent(Component)
+        +getComponent(Class)
+        +setEnemyType(EnemyType)
     }
+    class Component {
+        +create()
+    }
+    class CombatAnimationController {
+        -AnimationRenderComponent animator
+        +create()
+        -animateIdleLeft()
+        -animateIdleRight()
+        -animateMoveLeft()
+        -animateMoveRight()
+    }
+    class AnimationRenderComponent {
+        +setFlipX(boolean)
+        +startAnimation(String)
+        +addAnimation(String, float, PlayMode)
+    }
+    class CombatAnimalFactory {
+        +createCombatBaseEnemy(BaseEnemyEntityConfig, EnemyType)
+        +createChickenCombatEnemy()
+        +createMonkeyCombatEnemy()
+        +createFrogCombatEnemy()
+    }
+
+    Entity "1" *-- "many" Component
+    CombatAnimationController --|> Component
+    CombatAnimationController --> AnimationRenderComponent
+    CombatAnimalFactory ..> Entity : creates
+    CombatAnimalFactory ..> CombatAnimationController : adds
 ```
 
-## UML Diagram
-![image](https://github.com/user-attachments/assets/fa9e28fc-1eeb-4465-bee8-e21a1fcdfb6a)
+### Sequence Diagram
 
+```mermaid
+sequenceDiagram
+    participant CombatScreen
+    participant CombatAnimalFactory
+    participant Entity
+    participant CombatAnimationController
+    participant AnimationRenderComponent
+
+    CombatScreen->>CombatAnimalFactory: createChickenCombatEnemy()
+    CombatAnimalFactory->>Entity: new Entity()
+    CombatAnimalFactory->>Entity: addComponent(AnimationRenderComponent)
+    CombatAnimalFactory->>Entity: addComponent(CombatAnimationController)
+    CombatAnimalFactory-->>CombatScreen: return chickenEnemy
+
+    CombatScreen->>Entity: getEvents().trigger("idleLeft")
+    Entity->>CombatAnimationController: animateIdleLeft()
+    CombatAnimationController->>AnimationRenderComponent: setFlipX(true)
+    CombatAnimationController->>AnimationRenderComponent: startAnimation("combat_idle")
+
+    CombatScreen->>Entity: getEvents().trigger("moveRight")
+    Entity->>CombatAnimationController: animateMoveRight()
+    CombatAnimationController->>AnimationRenderComponent: setFlipX(false)
+    CombatAnimationController->>AnimationRenderComponent: startAnimation("combat_move")
+```
+
+## Usage
+
+To use the combat animation system:
+
+1. Define `combat_idle` and `combat_move` animations in the entity's texture atlas.
+2. Create enemy entities using the `CombatAnimalFactory` methods.
+3. Add entities to the Combat Screen.
+4. Trigger animation changes by calling the appropriate event on the entity:
+   - `entity.getEvents().trigger("idleLeft")`
+   - `entity.getEvents().trigger("idleRight")`
+   - `entity.getEvents().trigger("moveLeft")`
+   - `entity.getEvents().trigger("moveRight")`
+
+The `CombatAnimationController` will automatically handle the animation changes based on these events.
+
+## Notes
+
+- The player is placed on the left side of the combat screen and faces right, while enemies face left.
+- The `CombatAnimationController` handles flipping the entity sprite based on the direction it should face.
+- Special handling is implemented for the Bee enemy type, which does not flip when facing left.
+- Animation speeds and entity scaling can be adjusted in the `CombatAnimalFactory` for each specific enemy type.
