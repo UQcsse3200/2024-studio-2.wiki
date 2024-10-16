@@ -10,18 +10,18 @@ LandKingdom is a 2D land exploration game. Players explore different areas of th
 
 * Code
 
-**Game Logic: **Written in Java using object-oriented principles.
+**Game Logic:** Written in Java using object-oriented principles.
 
-**Modular Architecture: **Terrain, player, and item components are managed using independent classes to improve scalability.
+**Modular Architecture:** Terrain, player, and item components are managed using independent classes to improve scalability.
 
 
 * Feature
 
 * Design Principles
 
-**Pixel Art Design: **Custom-made tiles that fit 3x3 grids to create visually consistent maps.
+**Pixel Art Design:** Custom-made tiles that fit 3x3 grids to create visually consistent maps.
 
-**Seamless Map Transitions: **Ensures smooth movement between different terrain types.
+**Seamless Map Transitions:** Ensures smooth movement between different terrain types.
 
 
 
