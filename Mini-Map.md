@@ -4,7 +4,7 @@ The Mini Map feature provides players with a visual representation of their curr
 ![minimap 3](https://github.com/user-attachments/assets/54699833-293c-4a9a-aa8b-6397461da12c)
 
 
-# 2. Features:
+# 2. Features
 There are some features of mini map, including:
 ## 2.1 Dynamic Entity Representation: 
 The Mini Map visually represents entities in the game world using colorful dots:
@@ -21,7 +21,7 @@ The Mini Map updates in real-time, displaying the movement of the player and oth
 ## 2.3 Terrain Visualization (future development)
 The background of the Mini Map represents the terrain and environment surrounding the player. When player moves from forest to water area, the terrains will be updated from green to blue texture.
 
-# 3. Implementation:
+# 3. Implementation
 ## 3.1 Transfer real-world position to mini map's position
 When mapping an entity's position to the mini map, the player's coordinates are treated as (0,0), which is the center of the mini map. Therefore, the entity's coordinates are adjusted relative to the player's position. 
 The scaleFactor determines the representation of distance on the mini map: a higher value results in entities appearing farther from the player.
