@@ -1,5 +1,9 @@
 # 1. Overview/Description 
 The Notification Manager will help you to create a pop-up notification on the top of the screen, including 3 types: Normal, Error and Success Notification.
+<figure>
+    <img src="https://github.com/user-attachments/assets/79c7cb85-8e84-447d-a9a2-2032bee9d329" alt="Label for the image">
+    <figcaption>Successful Notification </figcaption>
+</figure>
 
 # 2. Implementation:
 ## 2.1 Normal Notifcation: 
