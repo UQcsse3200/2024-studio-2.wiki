@@ -11,9 +11,9 @@ This details the tests for various features specific to enemy NPCs and tests the
 `testInitiateDialogue()` - Tests that initiateDialogue functions as expected.
 
 The below tests are identical in testing for functionality for the other three convertible enemies tested being monkey, bear and frog.
-`testChickenInitialisation()` - Tests that the friendly chicken is correctly initialised.
-`testChickenHasCorrectBaseHint()` - Tests that the friendly chicken has the correct base hint.
-`testChickenIsFriendly()` - Tests that the friendly chicken is indeed friendly AKA has a friendly AI controller.
-`testChickenSetPosition()` - Tests that the friendly chicken is in the correct spot when placed.
+- `testChickenInitialisation()` - Tests that the friendly chicken is correctly initialised.
+- `testChickenHasCorrectBaseHint()` - Tests that the friendly chicken has the correct base hint.
+- `testChickenIsFriendly()` - Tests that the friendly chicken is indeed friendly AKA has a friendly AI controller.
+- `testChickenSetPosition()` - Tests that the friendly chicken is in the correct spot when placed.
 
 
