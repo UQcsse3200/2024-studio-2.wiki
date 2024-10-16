@@ -51,3 +51,24 @@ public class PreCombatCutsceneScreen extends ResizableScreen {
 
 <img width="1238" alt="image" src="https://github.com/user-attachments/assets/18e5ac0b-4795-4526-b112-43ee76d0f995">
 
+### For Land enemy NPCs:
+
+
+
+https://github.com/user-attachments/assets/3da206c3-8cc0-4351-a4cd-a009a058dfce
+
+
+
+
+### For Underwater enemy NPCs:
+
+
+https://github.com/user-attachments/assets/331a775d-883a-46a1-a8ac-b66d4bd0a972
+
+
+
+
+### For Sky enemy NPCs:
+
+https://github.com/user-attachments/assets/e032f0cb-0a7f-4105-b9e2-f562f062c9f9
+
