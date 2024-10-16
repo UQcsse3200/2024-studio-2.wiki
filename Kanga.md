@@ -3,24 +3,20 @@
   <img src="https://github.com/user-attachments/assets/2919fa44-b369-4a42-b37f-43f8faf0d135" alt="Kanga" width="150">
 </div>
 
-Charlie the Cow is a resident of the land kingdom and offers quest-specific hints whenever available. As a standard Friendly NPC, Charlie exhibits typical behavior patterns, enriching the player's experience with helpful guidance during quests. When a player talks to the cow there is a 60% chance that the cow will drop the milk bucket. This probability is specific to each cow and is determined when the cow is created.
-
+Kanga is the boss of the Land Area and presents a significant challenge to players. As a powerful and strategic enemy, Kanga is equipped with several devastating abilities, such as the SpecialKangaMove, which inflicts debuffs like CONFUSION and BLEEDING on the player, while also buffing its own strength and defense. Players must prepare wisely, as this boss guards the gate necessary for advancement. Defeating Kanga is essential for unlocking the Water area of the game and progressing further into the story. 
 
 # Base NPC Attributes
 ```java
- - baseHint: [["Go complete your quest adventurer!"]]
- - animalName: "Cow"
- - soundPath: "sounds/mooing-cow.wav"
- - spritePath: "images/friendly_npcs/Cow.atlas"
- - AnimationSpeed: 0.2f
- - itemProbability: 0.4
+ - Health: 150
+ - Base Attack: 50
+ - Defense: 50
+ - Speed: 70
+ - Experience: 300
+ - Sprite Path: "images/final_boss_kangaroo.atlas"
 ```
 
 ### Drawing Cow ###
-Details on Cow animation <br>
+Details on Kanga animation <br>
 <div align="center">
-   <img src="https://github.com/user-attachments/assets/f3b8a697-28a0-4209-a818-a5ecf5f38b09" width="600"> 
+   <img src="https://github.com/user-attachments/assets/79579da1-2984-4c7c-9850-58de8898eec8" width="600"> 
 </div>
-
-### Testing Plan ###
-Specific testing for the cow can be found here: [Cow Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Cow-Testing)
