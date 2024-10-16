@@ -9,7 +9,7 @@ Consuming these items directly can have various effects on the player, both in a
 
 | Potion   | Image                                                                 |
 |--------|-----------------------------------------------------------------------|
-| Speed  | <img src="https://github.com/user-attachments/assets/146f6eb0-4231-45f4-9fd5-63bdb4e3a15a" width="300">  |
+| Speed  | <img src="https://github.com/user-attachments/assets/146f6eb0-4231-45f4-9fd5-63bdb4e3a15a" width="300" height="200">  |
 | Attack  | <img src="https://github.com/user-attachments/assets/7de9aeb5-32b3-474d-bd9b-a163272b79f4" width="100">  |
 | Defence  | <img src="https://github.com/user-attachments/assets/fb82c7dd-86f7-400f-aa63-27122aaa0db7" width="100">  |
 </div>
