@@ -43,8 +43,10 @@ These tests ensure the proper functioning of the StealTask for collecting items 
 ### Methods ###
 - ```testStartStealTask()```
 - Test to verify that the StealTask correctly returns to its original position after stealing item.
+
 - ```testReturnToOriginalPosition()```
 - Test to verify that the StealTask correctly returns to its original position after stealing item.
+
 - ```testStealingMultipleItems()```
 - Test to verify that the StealTask can handle stealing multiple items.
 
