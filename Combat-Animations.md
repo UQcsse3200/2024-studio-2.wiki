@@ -60,6 +60,18 @@ public void initiatePlayerAnimation(CombatManager.Action animationType) {
 - `sleepAnimation()`: Displays "zzz" above the sleeping entity.
 - `guardAnimation()`: Shows a shield for the guarding entity.
 
+### Animation Images
+
+<div align="left">
+
+| Move       | Animation Image                    | Description                                                                                 |
+|------------|------------------------------------|---------------------------------------------------------------------------------------------|
+| Attack     | ![attack image](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/rock.png)                                   | The attack animation is a rock being thrown, as rocks can be seen anywhere in the world and can be easily utilised by animals to fight each other. |
+| Sleep      | ![sleep image](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/zzz.png)                                   | The Z's animation is used as it is universal when related to sleep, and matches the brighter aesthetic of the game, calming down the potentially dark nature of combat. |
+| Guard      | ![guard image](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/shield_flipped.png)                                   | The shield animation is used for guarding as a shield is usually what is associated when protecting one's self. |
+
+</div>
+
 ## Notable Features
 - Use of `Timer` and `Timer.Task` for timed animations independent of combat logic speed.
 - Adaptation to different kingdom types (e.g., WATER) for positioning animations.
