@@ -76,7 +76,7 @@ This test checks that the `ProjectileMovementTask` returns the correct priority 
 These tests confirm that the `ProjectileMovementTask` behaves as expected, ensuring that projectiles can effectively target and move towards entities in the game while maintaining the proper event handling and prioritization.
 
 ## Entity Configuration ##
-[View Entity Configuration Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/StealTaskTest.java) 
+[View Entity Configuration Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/entities/factories/EntityConfigTest.java) 
 
 These tests ensure the proper functionality of the `BaseEntityConfig` and `BaseEnemyEntityConfig` classes, which define the configuration for entities and enemy entities within the game. The tests validate various properties such as sprite paths, health, hunger, attack, defense, speed, and experience.
 
