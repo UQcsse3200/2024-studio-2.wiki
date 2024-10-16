@@ -39,21 +39,17 @@ This section outlines the tests performed on the creation of the [Leviathan](htt
    - **Assertion:** `assertTrue(waterBoss.getComponent(AnimationRenderComponent.class).hasAnimation("idle"), "Water Boss should have idle animation.");`
 
 ### 6. `TestWaterBossSetPosition`
-   - Verifies that the Water Boss can be set to a specific position, such as (10, 10).
+   - Verifies that the Water Boss can be set to a specific position, such as (0, 0).
    - **Assertion:**
      ```java
-     Vector2 pos = new Vector2(10f, 10f);
+     Vector2 pos = new Vector2(0f, 0f);
      waterBoss.setPosition(pos);
      assertEquals(pos, waterBoss.getPosition());
      ```
 
-### 7. `TestWaterAttackComponent`
-   - Tests the functionality of the `WaterAttackComponent`, ensuring that it can execute the water-based attack when triggered.
-   - **Assertion:** `assertTrue(waterBoss.getComponent(WaterAttackComponent.class).isReadyToAttack(), "Water Boss should be ready to perform an attack.");`
-
 ---
 
-These tests ensure that the Water Boss entity is correctly initialized with essential components, proper animations, and water-specific attack capabilities.
+These tests ensure that the Leviathan entity is correctly initialized with essential components, proper animations.
 
 ## Visual Testing ##
 https://youtu.be/Ny-1nAlynto?si=YHTMeVGWBflDFPY8&t=67
