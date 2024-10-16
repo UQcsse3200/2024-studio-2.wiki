@@ -1,32 +1,100 @@
 # Main Menu Overview
 
-The **Main Menu** is the primary interface through which players can navigate the game. It serves as the entry point to various game functionalities, such as starting a new game, loading a saved game, accessing settings, viewing help information, and exiting the game.
+The **Main Menu** serves as the central hub through which players can access the various features of the game, such as starting a new game, loading a saved game, viewing achievements, playing minigames, accessing settings, receiving help, and exiting the game. It also features an interactive chatbot and animated elements to enhance the player’s experience.
 
 ## Key Components
 
 ### MainMenuDisplay
-- The `MainMenuDisplay` class is responsible for rendering the main menu UI and handling user interactions. It organizes the layout of buttons and screens within the main menu, including the start, load, minigames, settings, help, and exit options.
-- The class manages the background, applies user settings, and ensures a responsive design across different screen sizes.
+- **`MainMenuDisplay`** is the core class responsible for rendering the main menu and managing interactions. It defines the layout of buttons, animations, and additional features. 
+- The class dynamically adjusts the menu's layout and behavior based on user settings and screen size (responsive design).
+- It also integrates other important systems such as the `ChatbotUI`, `SettingsMenu`, and `MinigameLeaderboard`.
+
+---
 
 ### Buttons and Interactions
-- **Start Button**: Initiates a new game session.
-- **Load Button**: Opens the interface to load a saved game.
-- **Minigames Button**: Provides access to various in-game minigames.
-- **Settings Button**: Opens the settings menu where players can adjust game options such as display settings, audio levels, and more.
-- **Help Button**: Displays a help window with multiple slides, providing guidance on game mechanics like movement, combat, and storyline.
-- **Exit Button**: Prompts the player with a confirmation dialog to exit the game.
 
-### Help Window
-- The help window is an interactive guide featuring multiple slides (`MovementSlide`, `CombatSlide`, `StorylineSlide`, `MinigamesSlide`, `StatsSlide`). Each slide offers detailed information about specific aspects of the game, helping players understand controls, objectives, and game mechanics.
-- Navigation between slides is handled through "Previous" and "Next" buttons, with additional support for keyboard navigation.
+The main buttons in the menu include:
+- **Start Button**: Launches a new game session.
+- **Load Button**: Opens the interface to load previously saved game data.
+- **Minigames Button**: Directs players to various in-game minigames.
+- **Settings Button**: Opens the settings menu where players can adjust their game preferences (e.g., display mode, audio settings).
+- **Achievements Button**: Displays the player's achievements.
+- **Help Button**: Shows a help window with multiple instructional slides to guide the player through game mechanics and features.
+- **Exit Button**: Triggers a confirmation dialog for exiting the game.
+- **Chatbot Button (Monkey Icon)**: Interacts with a chatbot that responds to common questions and provides useful gameplay tips.
+
+Each button has sound feedback when clicked, and most buttons trigger animations to enhance user engagement.
+
+---
+
+### Animal Animations
+
+- **Owl**: An animated owl character resides in the top-right corner of the main menu. When clicked, the owl hoots and displays random fun facts about various animals. It uses an `Image` object that cycles through textures for the animation and is dynamically resized based on screen resolution.
+- **Monkey**: The monkey character sits on the bottom-left corner of the menu. Clicking on the monkey opens the chatbot window. The monkey’s animation consists of six frames, and like the owl, it adjusts its size dynamically with screen changes.
+- **Bird and Dog Animations**: Additional animated characters, such as a bird and a dog, traverse the screen in dynamic patterns, providing further visual engagement.
+
+---
+
+### Chatbot Integration
+
+- **ChatbotUI**: The `ChatbotUI` allows users to interact with a chatbot by either typing questions or selecting from pre-defined FAQs. The chatbot window is opened by clicking on the monkey icon in the menu.
+- The chatbot window is resizable and positioned dynamically based on screen size.
+- Players can ask questions about basic game mechanics, and the chatbot responds accordingly.
+
+---
 
 ### Settings Menu Integration
-- The settings menu can be accessed via the main menu and allows players to customize game settings. Changes made in the settings menu are applied immediately to ensure a seamless gaming experience.
+
+- **User Settings**: The `applyUserSettings()` method ensures that user preferences (such as fullscreen or windowed mode and audio settings) are applied as soon as the menu is loaded. The settings menu can be accessed via the **Settings Button**, allowing players to further adjust their game preferences.
+
+### Help Window and Slides
+
+- The help window provides an interactive guide for the game. It features multiple slides, each covering a specific aspect of gameplay:
+    - **MovementSlide**: Explains the basic movement mechanics in the game.
+    - **CombatSlide**: Teaches the combat system and available actions.
+    - **StorylineSlide**: Provides background on the game’s narrative and main objectives.
+    - **MinigamesSlide**: Shows the player how to access and play in-game minigames.
+    - **StatsSlide**: Explains how player stats are tracked and how to view achievements.
+- Players can navigate between slides using “Previous” and “Next” buttons, or they can use keyboard inputs for easier navigation.
+- Each slide dynamically resizes and repositions elements based on the screen size to ensure readability and responsiveness. [More Info](https://github.com/UQcsse3200/2024-studio-2/wiki/Help-Menu)
+
+---
+
+### Audio Feedback
+
+- The entire menu features sound effects to improve the user experience. Each button has a unique sound, and interactive elements like the owl and chatbot play different audio cues when interacted with.
+- **Mute/Unmute Button**: The top-right corner of the screen includes a mute toggle button, allowing players to easily enable or disable background music and sound effects.
+
+---
+
+### Exit Confirmation Dialog
+
+- When the **Exit Button** is clicked, a confirmation dialog appears, asking the player if they are sure they want to exit the game. 
+- This dialog is styled to match the game's visual theme and features "Yes" and "No" options to either close the game or cancel the action.
 
 ### Responsive Design
-- The main menu is designed to adjust dynamically based on screen resolution and fullscreen/windowed mode, ensuring a consistent experience across different devices and display settings.
 
-# UML diagram
-![UML sprint 2](https://github.com/user-attachments/assets/5212c86e-25ad-49f2-a257-87972519cbda)
+- The main menu layout is fully responsive, dynamically adjusting its elements to suit different screen resolutions and display modes (fullscreen or windowed).
+- Elements like buttons, animations, and the background are resized proportionally to maintain visual consistency across different devices and screen configurations.
+  
+---
 
+## UML Breakdown (Updated)
 
+The UML diagram shows the structure and relationships of the `MainMenuDisplay` class and its related components. Here is a breakdown of the main elements:
+
+- **MainMenuDisplay**:
+  - Contains multiple methods responsible for adding UI elements (`addMonkey()`, `addOwl()`, `addDog()`, etc.).
+  - Holds references to other components such as `SettingsMenu`, `ChatbotUI`, and animated `Image` objects (e.g., `owlAniImage`, `monkeyAniImage`).
+  
+- **ChatbotUI**:
+  - Integrated into `MainMenuDisplay` and manages the interaction with the chatbot window. It uses methods such as `openChatbotWindow()` and `closeChatbotWindow()` to control visibility.
+
+- **Slides**:
+  - The help window consists of multiple slides (`MovementSlide`, `CombatSlide`, `StorylineSlide`, `MinigamesSlide`, `StatsSlide`). Each slide provides specific gameplay instructions and is managed by the `HelpWindow` class.
+
+- **DogActor**:
+  - Represents the animated dog character, managed by the `MovementSlide`. It uses its own methods for drawing, acting, and handling input.
+
+The final UML is shown as follows:
+ 
