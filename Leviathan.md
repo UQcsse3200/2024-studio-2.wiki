@@ -5,7 +5,7 @@
 
 Leviathan is the boss of the Water Area and serves as a formidable obstacle for players. This aquatic monster wields immense power and employs a variety of water-based attacks to overwhelm its foes. 
 
-Outside of combat, Leviathan uses a [unique ability](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Water-Boss) where it chases the player and shoot stream of Water Spiral, which causes damage on impact. 
+Outside of combat, Leviathan uses a [special ability](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Water-Boss) where it chases the player and shoot stream of Water Spiral, which causes damage on impact. 
 
 Inside combat, its combat move, [SpecialWaterMove](https://github.com/UQcsse3200/2024-studio-2/wiki/Water-Boss-Special-Move), includes powerful debuffs like CONFUSED and POISONED, which reduce the player's hunger stats, while also boosting Leviathan’s attack power and defense. 
 
