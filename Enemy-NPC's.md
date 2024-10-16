@@ -6,7 +6,7 @@ al kingdom, ensuring a fresh and exciting experience.
 ### Entity-Specific Documentation 
 Each entity has unique characteristics like whether they attack or shock player by throwing items, drop items that can prove fruitful later etc. Their details can be found below: 
 
-### Land Animals ###
+### Land Enemies ###
 
 <div align="center">
 
@@ -17,7 +17,7 @@ Each entity has unique characteristics like whether they attack or shock player 
 | Bear  | <img src="https://github.com/user-attachments/assets/7f728eb8-1d75-4d28-a236-4b60e81e6fb9" width="100">  | [Bear Documentation](Bear (NPC))                              |                         |
 </div>
 
-### Underwater Animals ###
+### Underwater Enemies ###
 
 <div align="center">
 
@@ -29,7 +29,7 @@ Each entity has unique characteristics like whether they attack or shock player 
 | Octopus | <img src="https://github.com/user-attachments/assets/6aa10f5c-0ecc-4d4d-9620-62db1c76889a" width="100">  | [Octopus Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Octopus) |
 </div>
 
-### Sky Animals ###
+### Sky Enemies ###
 
 <div align="center">
 
