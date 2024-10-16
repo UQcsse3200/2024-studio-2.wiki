@@ -2,7 +2,7 @@
 The Login/Register Menu is an essential feature that allows players to login to their existing account or create a new one to start using game services. It enhances user security while also providing an intuitive user experience.
 
 <p align="center">
-    <img src=https://github.com/user-attachments/assets/35a8788e-7ed4-422d-a6a1-00d1974a4c20">
+    <img src="https://github.com/user-attachments/assets/35a8788e-7ed4-422d-a6a1-00d1974a4c20">
     <br>
     <em> Figure 1: Login Menu </em>
 </p>
