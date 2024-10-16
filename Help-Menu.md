@@ -12,22 +12,25 @@ Multi-Slide Structure: The Help Window contains multiple slides, each dedicated 
 * Stats: Details on how to manage and interpret player stats within the game.
 Navigation Controls:
 
-Previous/Next Buttons: The window includes buttons to navigate between slides. Players can move back to the previous slide or forward to the next slide as needed.
-Keyboard Support: The window supports keyboard inputs (LEFT and RIGHT arrow keys) for easier navigation through the slides.
-Resizable and Movable Window: The Help Window is both resizable and movable, allowing players to adjust its size and position on the screen for better readability and convenience.
+**Previous/Next Buttons:** The window includes buttons to navigate between slides. Players can move back to the previous slide or forward to the next slide as needed.
 
-Close Button: A close button (X) is available to exit the Help Window, returning the player to the main menu without affecting their progress.
+**Keyboard Support:** The window supports keyboard inputs (LEFT and RIGHT arrow keys) for easier navigation through the slides.
 
-Slide Visibility Management: The system ensures that only one slide is visible at a time. As players navigate through the slides, the current slide becomes visible while the others remain hidden.
+**Resizable and Movable Window:** The Help Window is both resizable and movable, allowing players to adjust its size and position on the screen for better readability and convenience.
 
-Dynamic Positioning: The window is centered on the screen upon opening, ensuring that it’s easily accessible and in focus.
+**Close Button:** A close button (X) is available to exit the Help Window, returning the player to the main menu without affecting their progress.
 
-Implementation Details:
-Customizable Appearance: The Help Window uses the game's skin for a consistent look and feel. The background and layout are set up using LibGDX’s Window and Table classes, allowing for a clean and organized UI.
+**Slide Visibility Management:** The system ensures that only one slide is visible at a time. As players navigate through the slides, the current slide becomes visible while the others remain hidden.
 
-Interaction with Game Events: The Help Window is triggered by a "Help" button in the main menu, and it’s integrated with the game's event system, allowing for seamless interaction between the help content and other game components.
+**Dynamic Positioning:** The window is centered on the screen upon opening, ensuring that it’s easily accessible and in focus.
 
-User Input Handling: It includes an InputListener to handle user inputs, which ensures that keyboard navigation is smooth and intuitive.
+**Implementation Details:**
+
+* Customizable Appearance: The Help Window uses the game's skin for a consistent look and feel. The background and layout are set up using LibGDX’s Window and Table classes, allowing for a clean and organized UI.
+
+* Interaction with Game Events: The Help Window is triggered by a "Help" button in the main menu, and it’s integrated with the game's event system, allowing for seamless interaction between the help content and other game components.
+
+* User Input Handling: It includes an InputListener to handle user inputs, which ensures that keyboard navigation is smooth and intuitive.
 
 
 # ****Key features (in-depth explanation)****
