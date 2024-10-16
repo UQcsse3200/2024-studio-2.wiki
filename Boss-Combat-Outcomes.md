@@ -69,3 +69,7 @@ Handle the event triggers and event listeners after defeating or losing to the b
     entity.getEvents().trigger("endOfBossCombatDialogue", enemy, false);
   }
 ```
+
+# Testing Plan
+
+Visual testing, with captioning to explain: https://youtu.be/Ny-1nAlynto
