@@ -1,35 +1,168 @@
 ## Overview
-The `CombatActions` class manages practically all events, triggers, and signals associated with the combat screen. It listens for combat-related events (e.g., attack, guard, win, loss) and triggers appropriate responses, such as updating the [CombatStatsDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay) or triggering the execution of the corresponding [CombatMove](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves) in the [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager) class. It also handles transitions from the combat screen back to the [MainGameScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Main-Game-Screen) upon successfully defeating the enemy in combat.
 
-## Initialisation / Construction
-The CombatActions class extends the [Component](https://github.com/UQcsse3200/2024-studio-2/wiki/Components) class. It is added as a component to the `ui` entity of the relevant [CombatScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen). This is necessary as it requires access to an entity to trigger events.
-The `CombatActions` class is initialised with instances of:
-- `GdxGame`: the current game instance, necessary for accessing the functionality for screen switching.
-- `CombatManager`: the combat manager initialised for this specific combat screen.
-- `previousScreen`: instance of `Screen` used to return to the `MainGameScreen`.
-- `previousServices`: instance of ServiceContainer used to return to the `MainGameScreen`.
+The `CombatActions` class is a crucial component in managing combat-related events and interactions within the game. It extends the `Component` class and is responsible for listening to various combat events, triggering appropriate responses, and managing transitions between different game states during and after combat.
 
-## Significant Methods
-### `onCombatWin()`
-- Handles the event when the player wins a combat sequence.
-- Resets the player's stamina, triggers a win event, and returns to the previous screen with the previous services.
+## Class Diagram
 
-### `onCombatLoss()`
-- Handles the event when the player loses (is defeated) in a combat sequence.
-- Transitions to the game over (loss) screen.
+<antArtifact identifier="combat-actions-class-diagram" type="application/vnd.ant.mermaid" title="CombatActions Class Diagram">
+classDiagram
+    class Component {
+        +create()
+        +dispose()
+    }
+    class CombatActions {
+        -GdxGame game
+        -CombatManager manager
+        -Screen previousScreen
+        -ServiceContainer previousServices
+        +CombatActions(GdxGame, CombatManager, Screen, ServiceContainer)
+        +create()
+        -onCombatWin(Entity)
+        -onCombatLoss(Entity)
+        -onBossCombatWin(Entity)
+        -onBossCombatLoss(Entity)
+        -onAttack(Screen, ServiceContainer)
+        -onGuard(Screen, ServiceContainer)
+        -onSleep(Screen, ServiceContainer)
+        -onItems(Screen, ServiceContainer)
+        +dispose()
+    }
+    Component <|-- CombatActions
 
-### `onAttack()`
-- Handler function for the listener which is triggered on the click of the 'Attack' combat button.
-- Triggers the attack logic in the CombatManager, and emits an "onAttack" trigger containing the player and enemy's stats. This is used for updating the stats UI.
 
-### `onGuard()`
-- Handler function for the listener which is triggered on the click of the 'Guard' combat button.
-- Triggers the guard logic in the CombatManager, emits an "onGuard" trigger containing the player and enemy's stats. This is used for updating the stats UI.
+## Key Components
 
-### `onSleep()`
-- Handler function for the listener which is triggered on the click of the 'Sleep' combat button.
-- Executes the sleep action in the CombatManager, and emits an "onSleep" trigger containing the player and enemy's stats. This is used for updating the stats UI.
+1. **GdxGame**: Represents the main game instance, used for screen transitions.
+2. **CombatManager**: Manages the combat logic and state.
+3. **Screen**: Represents the previous screen to return to after combat.
+4. **ServiceContainer**: Contains services used in the main game screen.
 
-### `onItem()`
-- Handler function for the listener which is triggered on the click of the 'Item' combat button to also trigger the inventory toggle. 
-- To use the item combat action the player must use an item to trigger the combat action in ComnatManager, which emits an "onItems" trigger containing the player and enemy's stats. This is used for updating the stats UI.
+## Initialization
+
+The `CombatActions` class is initialized with the following parameters:
+
+```java
+public CombatActions(GdxGame game, CombatManager manager, Screen previousScreen, ServiceContainer previousServices) {
+    this.game = game;
+    this.manager = manager;
+    this.previousServices = previousServices;
+    this.previousScreen = previousScreen;
+}
+```
+
+## Event Listeners
+
+The `create()` method sets up various event listeners:
+
+```java
+@Override
+public void create() {
+    entity.getEvents().addListener("combatWin", this::onCombatWin);
+    entity.getEvents().addListener("combatLoss", this::onCombatLoss);
+    entity.getEvents().addListener("bossCombatWin", this::onBossCombatWin);
+    entity.getEvents().addListener("bossCombatLoss", this::onBossCombatLoss);
+    entity.getEvents().addListener("Attack", this::onAttack);
+    entity.getEvents().addListener("Guard", this::onGuard);
+    entity.getEvents().addListener("Sleep", this::onSleep);
+    entity.getEvents().addListener("Items", this::onItems);
+    // ... other listeners ...
+}
+```
+
+## Key Methods
+
+### onCombatWin(Entity enemy)
+
+Handles the event when the player wins a combat sequence:
+
+```java
+private void onCombatWin(Entity enemy) {
+    game.setEnemyWasBeaten(true);
+    this.manager.getPlayer().getEvents().trigger("defeatedEnemy", this.manager.getEnemy());
+    
+    int enemyExp = enemy.getComponent(CombatStatsComponent.class).getExperience();
+    manager.getPlayer().getComponent(CombatStatsComponent.class).addExperience(enemyExp);
+    
+    entity.getEvents().trigger("onCombatWin", manager.getPlayerStats());
+    entity.getEvents().trigger("endOfCombatDialogue", enemy, true);
+}
+```
+
+### onCombatLoss(Entity enemy)
+
+Handles the event when the player loses a combat sequence:
+
+```java
+private void onCombatLoss(Entity enemy) {
+    int lossExp = 0;
+    int maxPlayerHealth = manager.getPlayerStats().getMaxHealth();
+    int maxPlayerHunger = manager.getPlayerStats().getMaxHunger();
+    int statusRestoreMult = 2;
+    
+    manager.getPlayerStats().setExperience(lossExp);
+    this.manager.getPlayer().getComponent(PlayerInventoryDisplay.class).clearInventory();
+    
+    manager.getPlayerStats().setHealth(maxPlayerHealth/statusRestoreMult);
+    manager.getPlayerStats().setHunger(maxPlayerHunger/statusRestoreMult);
+    
+    entity.getEvents().trigger("onCombatLoss", manager.getPlayerStats());
+    entity.getEvents().trigger("endOfCombatDialogue", enemy, false);
+}
+```
+
+### Combat Action Methods
+
+Methods like `onAttack()`, `onGuard()`, `onSleep()`, and `onItems()` handle specific combat actions:
+
+```java
+private void onAttack(Screen screen, ServiceContainer container) {
+    manager.onPlayerActionSelected("ATTACK");
+    entity.getEvents().trigger("onAttack", manager.getPlayerStats(), manager.getEnemyStats());
+}
+
+private void onGuard(Screen screen, ServiceContainer container) {
+    manager.onPlayerActionSelected("GUARD");
+    entity.getEvents().trigger("onGuard", manager.getPlayerStats(), manager.getEnemyStats());
+}
+
+// Similar implementations for onSleep() and onItems()
+```
+
+## Sequence Diagram
+
+The following sequence diagram illustrates the flow of a typical combat action:
+
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant CB as CombatButtonDisplay
+    participant CA as CombatActions
+    participant CM as CombatManager
+    participant E as Entity
+    participant CSD as CombatStatsDisplay
+
+    U->>CB: Click Attack Button
+    CB->>CA: Trigger "Attack" event
+    CA->>CM: onPlayerActionSelected("ATTACK")
+    CA->>E: Trigger "onAttack" event
+    E->>CSD: Update display
+    CM->>CA: Return combat result
+    CA->>E: Trigger appropriate event (win/loss)
+    E->>CSD: Update final stats
+
+```
+
+## Usage
+
+To use the `CombatActions` class:
+
+1. Create an instance of `CombatActions` with the required parameters.
+2. Add it as a component to the UI entity of the CombatScreen.
+3. The class will automatically handle combat-related events and transitions.
+
+Example:
+
+```java
+CombatActions combatActions = new CombatActions(game, combatManager, previousScreen, previousServices);
+uiEntity.addComponent(combatActions);
+```
