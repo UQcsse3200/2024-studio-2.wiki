@@ -186,3 +186,4 @@ Visual testing, with captioning to explain: https://youtu.be/Ny-1nAlynto
 
 # UML Diagrams
 
+![CombatArea](https://github.com/user-attachments/assets/1c1db56a-57a9-47f4-986b-cf0f99fa6898)
