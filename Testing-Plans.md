@@ -18,7 +18,6 @@ This wiki outlines the testing plan for the Snake mini-game, detailing the testi
 Below are the key testing files used for unit testing various components of the Snake mini-game:
 
 1. **AppleTest.java**  
-   [26/08]  
    - Tests the functionality of the apple component, ensuring proper behaviour when the snake interacts with it.  
    [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/snake/AppleTest.java)
 
