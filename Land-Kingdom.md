@@ -1,5 +1,7 @@
 ## Description
-LandKingdom is a 2D land exploration game. Players explore different areas of the land, interact with forest creatures, and collect items. The main goal is to complete missions and gather resources while exploring seamlessly connected land regions.
+Land Kingdom is the first level each player will enter. Specifically, players will explore different areas of the land, interact with forest creatures, and collect items. The main goal is to complete quests and lead to combat the Final Boss.
+
+Once the Final Boss has been defeated, the fog will disappear and players will be able to travel from Land Kingdom to Ocean Kingdom.
 
 ## APIs, code, feature & design used
 * APIs
@@ -27,16 +29,15 @@ LandKingdom is a 2D land exploration game. Players explore different areas of th
 
 ## UML
 
+
 ## Testing
-* Unit Testing
 
 **Player Movement Test:** Ensure the player moves correctly across all terrain types.
+```java
+
+```
 
 **Inventory Management Test:** Validate that collected items are stored properly and quantities update correctly.
+```java
 
-* Visual Testing
-
-
-
-## Summary
-LandKingdom is a simple, fun game with basic exploration and resource collection mechanics. It focuses on seamless movement between areas, player interactions, and completing tasks. With basic physics, rendering, and background music, it offers a lightweight gaming experience.
+```
