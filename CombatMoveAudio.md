@@ -1,5 +1,5 @@
 # Overview #
-A large part of understanding what is occurring during combat is having audio that plays depending on the combination of player and enemy action as well as their stats. This class has a large dependency on the CombatAnimationDisplay class as the sounds played need to reflect the animations that are occurring on screen for combat.
+A large part of understanding what is occurring during combat is having audio that plays depending on the combination of player and enemy action as well as their stats. This class has a large dependency on the CombatAnimationDisplay class as the sounds played need to reflect the animations that are occurring on screen for combat. This page will cover audio that is currently in combat and how it is implemented as well as how to add in additional audio.
 
 # Types of audio #
 * Attack consist of 2 types of audio:
