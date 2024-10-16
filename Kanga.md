@@ -16,7 +16,7 @@ Kanga is the boss of the Land Area and presents a significant challenge to playe
  - Sprite Path: "images/final_boss_kangaroo.atlas"
 ```
 
-### Drawing Cow ###
+### Drawing Kanga ###
 Details on Kanga animation <br>
 <div align="center">
    <img src="https://github.com/user-attachments/assets/79579da1-2984-4c7c-9850-58de8898eec8" width="600"> 
