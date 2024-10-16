@@ -1,7 +1,7 @@
 # Overview
 The transition from the regular game to boss functionality includes the implementation of transitions for three specific bosses: **Kanga (Land Boss)**, **Leviathan (Water Boss)**, and **Griffin (Air Boss)**. 
 
-The event starts from triggering the spawn of the respective boss, visual/audio effects during boss encounters, and ends with the pre-combat cutscene. Each boss has a unique transition with thematic elements based on their environment.
+The event starts from triggering the [spawn of the respective boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Spawning-Bosses), visual/audio effects during boss encounters, and ends with the [pre-combat cutscene](https://github.com/UQcsse3200/2024-studio-2/wiki/Pre-combat-Cutscene). Each boss has a unique transition with thematic elements based on their environment.
 
 ## **Kanga (Land Boss):**
 - **Audio**: Booming tension with heartbeats, reflecting the impending challenge.
