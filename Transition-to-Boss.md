@@ -84,9 +84,8 @@ Testing ensures that the functionalities being developed work as expected, which
 - **Code Smells**: 7 - These refer to areas in the code that could be improved for readability, maintainability, or efficiency. However, they do not negatively impact the performance or functionality of the game.
 
 
-## Visual Testing - https://youtu.be/yU9CXT3zjS0
-
-https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
+## Testing Plan
+Visual testing, with captioning to explain: https://youtu.be/Ny-1nAlynto
 
 # UML Diagram
 <img width="1102" alt="image" src="https://github.com/user-attachments/assets/475e2ff7-5a88-4e99-8070-990e96afec95">
