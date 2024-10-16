@@ -6,7 +6,7 @@ Welcome to the 2024-studio-2 wiki!
   * [Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Entities)
   * [Friendly NPC Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs)
   * [Enemy NPC's](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPC's)
-  * [Boss Entity](https://github.com/UQcsse3200/2024-studio-2/wiki/Boss-Entity)
+  * [Boss NPCs](https://github.com/UQcsse3200/2024-studio-2/wiki/Boss-NPCs)
   * [Projectile Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Projectile-Entities)
   * [Components](https://github.com/UQcsse3200/2024-studio-2/wiki/Components)
   * [Configuring Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Configuring-Entities)
