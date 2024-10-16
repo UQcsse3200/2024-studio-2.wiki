@@ -39,13 +39,13 @@ These tests ensure the proper functioning of the StealTask for collecting items 
 
 ### Methods ###
 - ```testStartStealTask()```
-- This test verifies that the StealTask initiates the stealing behavior correctly when an NPC approaches an item. It checks whether the task correctly identifies the target item and whether the NPC moves toward it to execute the steal action. Additionally, the test confirms that after the steal action is completed, the NPC resumes its previous state or behavior as intended. Assertions will be made to ensure that the item's state is updated (i.e., removed from the game or inventory) and that the NPC returns to its original position.
+This test verifies that the StealTask initiates the stealing behavior correctly when an NPC approaches an item. It checks whether the task correctly identifies the target item and whether the NPC moves toward it to execute the steal action. Additionally, the test confirms that after the steal action is completed, the NPC resumes its previous state or behavior as intended. Assertions will be made to ensure that the item's state is updated (i.e., removed from the game or inventory) and that the NPC returns to its original position.
 
 - ```testReturnToOriginalPosition()```
-- This test ensures that the StealTask accurately returns the NPC to its original position after successfully stealing an item. It verifies that the NPC tracks its initial position before engaging in the stealing action. After the steal action is performed, the test checks if the NPC moves back to this recorded position without deviations. This test is crucial for maintaining consistent NPC behavior and ensuring that movement mechanics work as expected.
+This test ensures that the StealTask accurately returns the NPC to its original position after successfully stealing an item. It verifies that the NPC tracks its initial position before engaging in the stealing action. After the steal action is performed, the test checks if the NPC moves back to this recorded position without deviations. This test is crucial for maintaining consistent NPC behavior and ensuring that movement mechanics work as expected.
 
 - ```testStealingMultipleItems()```
-- This test assesses the capability of the StealTask to handle scenarios where multiple items are available for stealing. It verifies that the NPC can successfully steal items in succession without failure or erroneous behavior. The test checks whether the NPC correctly identifies each item, approaches, and executes the steal action, then returns to its original position after each item is taken. Assertions will also ensure that the game state reflects the removal of each stolen item from the environment or player's inventory, confirming that the task can effectively manage multiple interactions in a single session.
+This test assesses the capability of the StealTask to handle scenarios where multiple items are available for stealing. It verifies that the NPC can successfully steal items in succession without failure or erroneous behavior. The test checks whether the NPC correctly identifies each item, approaches, and executes the steal action, then returns to its original position after each item is taken. Assertions will also ensure that the game state reflects the removal of each stolen item from the environment or player's inventory, confirming that the task can effectively manage multiple interactions in a single session.
 
 These tests confirm that the StealTask behaves as expected under various conditions, ensuring that pigeon steal item only when appropriate (i.e., within range and after the wait time).
 
@@ -57,10 +57,10 @@ The Pull Task Tests validate the functionality of the PullTask, which is respons
 
 ### Methods ###
 - ```testStartPullTask()```
-- This test verifies that the `PullTask` is initiated correctly and activates the spawning mechanism for the Frog Enemy NPC. It ensures that the task transitions seamlessly from its initial state to an active state when the specified conditions are met. Additionally, this test confirms that the Frog NPC is instantiated properly within the game world upon starting the PullTask. It also checks that all relevant events, such as animations and sound effects associated with the initiation of the `PullTask`, are triggered correctly, providing a cohesive and immersive experience for the player.
+This test verifies that the `PullTask` is initiated correctly and activates the spawning mechanism for the Frog Enemy NPC. It ensures that the task transitions seamlessly from its initial state to an active state when the specified conditions are met. Additionally, this test confirms that the Frog NPC is instantiated properly within the game world upon starting the PullTask. It also checks that all relevant events, such as animations and sound effects associated with the initiation of the `PullTask`, are triggered correctly, providing a cohesive and immersive experience for the player.
 
 - ```testPullToPlayerWithinRange()```
-- This test checks the behavior of the `PullTas`k when the enemy NPC is within the designated pull range of the player. It ensures that, while the `PullTask` is active, the player is successfully pulled toward the Frog NPC if they fall within the specified range. This test verifies that the correct calculations for distance are performed accurately to determine the player's proximity to the enemy. Additionally, it ensures that the appropriate animations and effects are triggered to signify the pulling action, thereby enhancing the visual feedback for the player and providing a more engaging gameplay experience.
+This test checks the behavior of the `PullTas`k when the enemy NPC is within the designated pull range of the player. It ensures that, while the `PullTask` is active, the player is successfully pulled toward the Frog NPC if they fall within the specified range. This test verifies that the correct calculations for distance are performed accurately to determine the player's proximity to the enemy. Additionally, it ensures that the appropriate animations and effects are triggered to signify the pulling action, thereby enhancing the visual feedback for the player and providing a more engaging gameplay experience.
 
 ## Projectile Movement Task ##
 [View Projectile Movement Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/ProjectileMovementTaskTest.java) 
@@ -68,7 +68,7 @@ The Pull Task Tests validate the functionality of the PullTask, which is respons
 These tests ensure the proper functionality of the `ProjectileMovementTask`, which manages the movement of projectiles within the game. The `ProjectileMovementTask` facilitates the targeting and movement of projectiles towards specified entities.
 ### Methods ###
 - ```testTriggerEvent()```
-- This test verifies that the various movement events related to projectile direction are triggered correctly. It ensures that when specific directional events (up, right, down, left, and their combinations) are invoked, the projectile responds as intended. The test checks if all relevant callbacks for the movement events are executed successfully, validating that the projectile can change its direction appropriately based on player input or game conditions.
+This test verifies that the various movement events related to projectile direction are triggered correctly. It ensures that when specific directional events (up, right, down, left, and their combinations) are invoked, the projectile responds as intended. The test checks if all relevant callbacks for the movement events are executed successfully, validating that the projectile can change its direction appropriately based on player input or game conditions.
 
 - ```testReturnCorrectPriority()```
 This test checks that the `ProjectileMovementTask` returns the correct priority level. It verifies that the task prioritization is set correctly based on the input parameters. The test involves mocking a target entity and asserting that the priority value matches the expected value, confirming that the task's importance within the AI task queue is accurately reflected.
@@ -82,34 +82,34 @@ These tests ensure the proper functionality of the `BaseEntityConfig` and `BaseE
 
 ### Methods ###
 - ```testGetSpritePath()```
-- This test verifies that the `getSpritePath` method of `BaseEntityConfig` correctly returns the expected sprite path. It ensures that the entity's graphical representation is accurately specified in the configuration.
+This test verifies that the `getSpritePath` method of `BaseEntityConfig` correctly returns the expected sprite path. It ensures that the entity's graphical representation is accurately specified in the configuration.
 
 - ```testFriendly()```
-- This test checks the behavior of the `isFriendly` and `setFriendly` methods in the `BaseEntityConfig`. It confirms that the entity's friendly status can be set and retrieved correctly, ensuring the proper classification of entities as friendly or not.
+This test checks the behavior of the `isFriendly` and `setFriendly` methods in the `BaseEntityConfig`. It confirms that the entity's friendly status can be set and retrieved correctly, ensuring the proper classification of entities as friendly or not.
 
 - ```testGetAnimationSpeed()```
-- This test assesses the `getAnimationSpeed` method, verifying that it returns the correct animation speed for the entity. It ensures that animations are played at the specified speed during gameplay.
+This test assesses the `getAnimationSpeed` method, verifying that it returns the correct animation speed for the entity. It ensures that animations are played at the specified speed during gameplay.
 
 - ```testGetSoundPath()```
-- This test evaluates the `getSoundPath` method to ensure that it returns the correct array of sound paths. It verifies that the associated sound effects are correctly defined in the entity configuration.
+This test evaluates the `getSoundPath` method to ensure that it returns the correct array of sound paths. It verifies that the associated sound effects are correctly defined in the entity configuration.
 
 - ```testHealth()```
-- This test checks the health-related methods of `BaseEnemyEntityConfig`. It verifies that the default health is set correctly and that the health can be updated and retrieved accurately after modification.
+This test checks the health-related methods of `BaseEnemyEntityConfig`. It verifies that the default health is set correctly and that the health can be updated and retrieved accurately after modification.
 
 - ```testHunger()```
-- This test verifies the hunger-related methods, ensuring that the default hunger value is correct and that changes to the hunger value can be set and retrieved accurately.
+This test verifies the hunger-related methods, ensuring that the default hunger value is correct and that changes to the hunger value can be set and retrieved accurately.
 
 - ```testAttack()```
-- This test assesses the `setBaseAttack` method, verifying that the base attack value can be updated correctly. It ensures that the enemy entity's attacking capability is represented accurately in the configuration.
+This test assesses the `setBaseAttack` method, verifying that the base attack value can be updated correctly. It ensures that the enemy entity's attacking capability is represented accurately in the configuration.
 
 - ```testDefence()```
-- This test evaluates the defense-related methods of `BaseEnemyEntityConfig`. It checks that the default defense value is correct and that it can be modified and retrieved accurately.
+This test evaluates the defense-related methods of `BaseEnemyEntityConfig`. It checks that the default defense value is correct and that it can be modified and retrieved accurately.
 
 - ```testSpeed()```
-- This test checks the speed-related methods, verifying that the default speed value is set correctly and that modifications to the speed can be accurately retrieved.
+This test checks the speed-related methods, verifying that the default speed value is set correctly and that modifications to the speed can be accurately retrieved.
 
 - ```testExperience()```
-- This test assesses the experience-related methods, ensuring that the default experience value is accurate and that it can be updated and retrieved correctly.
+This test assesses the experience-related methods, ensuring that the default experience value is accurate and that it can be updated and retrieved correctly.
 
 These tests confirm that the entity configuration classes function as intended, providing the necessary attributes for entities and enemy entities in the game.
 
