@@ -48,11 +48,11 @@ public TerrainComponent createBackgroundTerrainWater(TerrainType terrainType, Gr
 
 <div align="center">
 
-| Kingdom Type | Image                |
-|--------------|----------------------|
-| Land         | ![Land Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/land_background.png)                     |
-| Sea          | ![Sea Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/combat_background.png)                    |
-| Sky          | ![Sky Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/air_background.png)                     |
+| Kingdom Type | Image                                                                 |
+|--------------|----------------------------------------------------------------------|
+| Land         | ![Land Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/land_background.png) |
+| Sea          | ![Sea Background](https://github.com/user-attachments/assets/52d73872-0634-4849-9c3c-0b2eed047a21) |
+| Sky          | ![Sky Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/air_background.png) |
 
 </div>
 
