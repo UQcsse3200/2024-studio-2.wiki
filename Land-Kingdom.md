@@ -3,12 +3,17 @@ LandKingdom is a 2D land exploration game. Players explore different areas of th
 
 ## APIs, code, feature & design used
 * APIs
+**LibGDX:** Game framework used for graphics, input handling, and sound.
+**JSON:** Used to load and configure levels such as terrain types and spawn points.
 
 * Code
+**Game Logic: **Written in Java using object-oriented principles.
+**Modular Architecture: **Terrain, player, and item components are managed using independent classes to improve scalability.
+
 
 * Feature
 
-*Design Principles
+* Design Principles
 
 **Pixel Art Design: **Custom-made tiles that fit 3x3 grids to create visually consistent maps.
 
@@ -24,7 +29,7 @@ LandKingdom is a 2D land exploration game. Players explore different areas of th
 
 **Inventory Management Test:** Validate that collected items are stored properly and quantities update correctly.
 
-*Visual Testing
+* Visual Testing
 
 
 
