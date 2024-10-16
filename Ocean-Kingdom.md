@@ -36,6 +36,8 @@ The resetMapHandler() method resets all map states.
 
 ## UML
 
+![image](https://github.com/user-attachments/assets/b25ea2bb-b5b6-4e7c-bfa4-9ea73f3439c5)
+
 ## Testing
 * Unit Testing
 
