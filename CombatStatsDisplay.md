@@ -6,11 +6,11 @@ The `CombatStatsDisplay` is a crucial component of the game's combat system. It 
 
 ### Key Features:
 - Displays player stats: health, hunger, and experience
-- Displays enemy stats: health
+- Displays enemy stats: health, and hunger
 - Updates stats bars based on combat actions
 - Manages status effects UI
 
-![Combat Screen](https://github.com/user-attachments/assets/49b6bbfe-123c-450d-aa06-23dcd13afa68)
+![Combat Screen](https://github.com/user-attachments/assets/c12ac388-210a-4b74-8f0f-0fd3ca7e2a36)
 
 ## Key Changes
 
