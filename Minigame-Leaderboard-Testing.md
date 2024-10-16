@@ -74,7 +74,7 @@ public void closeMockedAPI() {
 }
 ```
 
-## 5.2 Update Snake Leaderboard
+## 2.2 Update Snake Leaderboard
 * **_Purpose_**: This test verifies that the snake leaderboard is updated when the user give a "Snake" String into the update function.
 
 * **_What it does_**: Mocks the `PlayFabClientAPI.GetLeaderboard()` and returns the leaderboard based on the given string.
@@ -95,6 +95,52 @@ public void closeMockedAPI() {
         assertEquals("9", playFab.getHighscores().get(1));
         assertEquals("User2", playFab.getUsernames().get(2));
         assertEquals("8", playFab.getHighscores().get(2));
-
     }
 ```
+
+## 2.3 Update Bird Leaderboard
+* **_Purpose_**: This test verifies that the snake leaderboard is updated when the user give a "Bird" String into the update function.
+
+* **_What it does_**: Mocks the `PlayFabClientAPI.GetLeaderboard()` and returns the leaderboard based on the given string.
+
+* **_Why This Test_**: Ensures that the correct leaderboard is returned.
+* **_Code_**:
+```Java
+@Test
+    public void testUpdateBirdLeaderboard() {
+        // Act
+        PlayFab.updateLeaderboard("Bird");
+        // Assert
+        assertEquals(3, playFab.getUsernames().size());
+        assertEquals(3, playFab.getHighscores().size());
+        assertEquals("User3", playFab.getUsernames().get(0));
+        assertEquals("7", playFab.getHighscores().get(0));
+        assertEquals("User4", playFab.getUsernames().get(1));
+        assertEquals("6", playFab.getHighscores().get(1));
+        assertEquals("User5", playFab.getUsernames().get(2));
+        assertEquals("5", playFab.getHighscores().get(2));
+    }
+```
+
+## 2.4 Update Fish Leaderboard
+* **_Purpose_**: This test verifies that the snake leaderboard is updated when the user give a "Snake" String into the update function.
+
+* **_What it does_**: Mocks the `PlayFabClientAPI.GetLeaderboard()` and returns the leaderboard based on the given string.
+
+* **_Why This Test_**: Ensures that the correct leaderboard is returned.
+* **_Code_**:
+```Java
+@Test
+    public void testUpdateFishLeaderboard() {
+        // Act
+        PlayFab.updateLeaderboard("Fish");
+        // Assert
+        assertEquals(2, playFab.getUsernames().size());
+        assertEquals(2, playFab.getHighscores().size());
+        assertEquals("User6", playFab.getUsernames().get(0));
+        assertEquals("4", playFab.getHighscores().get(0));
+        assertEquals("User7", playFab.getUsernames().get(1));
+        assertEquals("3", playFab.getHighscores().get(1));
+    }
+```
+
