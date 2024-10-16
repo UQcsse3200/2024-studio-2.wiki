@@ -19,6 +19,12 @@ public class GameState {
 }
 ```
 
+To access the SaveHandler, you must call getInstance as it is a Singleton implementation:
+
+``` Java
+  SaveHandler.getInstance();
+```
+
 To save all fields in GameState:
 ``` Java
   SaveHandler.getInstance().save(GameState.class, "saves", FileLoader.Location.LOCAL);
@@ -27,13 +33,13 @@ Save files are currently saved to "<projectlocaldir>/assets/", consistent with t
 
 To load all fields in GameState:
 ``` Java
-  SaveHandler.load(GameState.class, "saves", FileLoader.Location.LOCAL);
+  SaveHandler.getInstance().load(GameState.class, "saves", FileLoader.Location.LOCAL);
 ```
 If you are loading from the default saves, use Location.INTERNAL instead.
 
 To clear saves:
 ``` Java
-  SaveHandler.delete(GameState.class, "saves", FileLoader.Location.LOCAL);
+  SaveHandler.getInstance().delete(GameState.class, "saves", FileLoader.Location.LOCAL);
 ```
 
 To clean the fields of GameState or Achievement but not remove the JSON saves:
