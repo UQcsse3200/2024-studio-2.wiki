@@ -1,41 +1,112 @@
-# Overview
-
-This class organizes and implements general animations for players and enemies during combat. It is unique to the entity animations as it is generalised across all types of enemies and players.
+## Overview
+The `CombatAnimationDisplay` class manages and implements animations for both players and enemies during combat. It extends `UIComponent` to add images to an invisible stage over the Combat Screen, providing a visual representation of combat actions.
 
 ## Usage
+The `CombatAnimationDisplay` is instantiated in the `CombatManager` class, which handles combat logic:
 
-The Combat Animations are handled within the CombatAnimationDisplay Class which extends UI Component to allow for adding of images to an invisible stage over the Combat Screen.
+```java
+private final CombatAnimationDisplay combatAnimationDisplay = new CombatAnimationDisplay();
+```
 
-The class is instantiated in CombatManager, which handles combat logic, as below:
+Animations are triggered through the `animateCombat` method, which takes into account both player and enemy actions, as well as which entity is faster:
 
-`private final CombatAnimationDisplay combatAnimationDisplay = new CombatAnimationDisplay();`
+```java
+combatAnimationDisplay.animateCombat(playerAction, enemyAction, playerIsFaster);
+```
 
-The methods, outlined in the section below, are called through either `initiateAnimation(animationType)` or `initiateEnemyAnimation(animationType)` to call the correct enemy or player animations depending on the chosen action.
+## Key Methods
 
-## Prominent Methods
+### animateCombat
+This method determines the order and timing of animations based on player and enemy actions:
 
-`attackAnimation()`:
-* handles fireball animation upon player attack from player position to enemy position
-* uses LibGDX 2D Library to spawn a fireball and move it across the screen towards the enemy to stimulate combat
+```java
+public void animateCombat(CombatManager.Action playerAction, CombatManager.Action enemyAction, Boolean playerFaster) {
+    if (playerAction == CombatManager.Action.ATTACK || enemyAction == CombatManager.Action.ATTACK) {
+        if (playerAction == enemyAction && playerFaster) {
+            initiatePlayerAnimation(playerAction);
+            Timer.schedule(new Timer.Task() {
+                @Override
+                public void run() {
+                    initiateEnemyAnimation(enemyAction);
+                }
+            }, bothAttackAnimationDelay);
+            return;
+        }
+        // ... (other conditions)
+    }
+    // ... (other logic)
+}
+```
 
-`enemyAttackAnimation()`:
-* performs the same as above with a flipped fireball spawning at the enemy and firing towards the player entity's position
+### initiatePlayerAnimation and initiateEnemyAnimation
+These methods trigger the appropriate animation based on the action:
 
-`sleepAnimation()`: 
-* implements a sleeping animation that causes a 'zzz' image to show up above the player entity with the player selects sleep as their action
+```java
+public void initiatePlayerAnimation(CombatManager.Action animationType) {
+    create();
+    if (animationType == CombatManager.Action.ATTACK) {
+        playerAttackAnimation();
+    } else if (animationType == CombatManager.Action.GUARD) {
+        guardAnimation();
+    } else if (animationType == CombatManager.Action.SLEEP) {
+        sleepAnimation();
+    }
+}
+```
 
-`enemySleepAnimation()`:
-* performs the same as the sleepAnimation for the enemy
+### Specific Animations
+- `playerAttackAnimation()`: Animates a rock moving from player to enemy.
+- `enemyAttackAnimation()`: Animates a rock moving from enemy to player.
+- `sleepAnimation()`: Displays "zzz" above the sleeping entity.
+- `guardAnimation()`: Shows a shield for the guarding entity.
 
-`guardAnimation()`:
-* causes a shield to appear as the general guard animation when users select guard as the player action during combat
+## Notable Features
+- Use of `Timer` and `Timer.Task` for timed animations independent of combat logic speed.
+- Adaptation to different kingdom types (e.g., WATER) for positioning animations.
+- Scaling of animations based on stage dimensions for consistency across different screen sizes.
 
-`enemyGuardAnimation()`:
-* performs the same as guardAnimation using a flipped shield image when enemy action is randomized to be guard
+## Class Diagram
 
-`dispose()`:
-* ensures all animation related images are removed after their timeout and do not interfere outside of combat
+```mermaid
+classDiagram
+    UIComponent <|-- CombatAnimationDisplay
+    CombatAnimationDisplay : -Image combatImage
+    CombatAnimationDisplay : -Image guardImage
+    CombatAnimationDisplay : -Image sleepImage
+    CombatAnimationDisplay : -Image enemyCombatImage
+    CombatAnimationDisplay : -Image enemySleepImage
+    CombatAnimationDisplay : -Image enemyGuardImage
+    CombatAnimationDisplay : +animateCombat(playerAction, enemyAction, playerFaster)
+    CombatAnimationDisplay : +initiatePlayerAnimation(animationType)
+    CombatAnimationDisplay : +initiateEnemyAnimation(animationType)
+    CombatAnimationDisplay : -playerAttackAnimation()
+    CombatAnimationDisplay : -enemyAttackAnimation()
+    CombatAnimationDisplay : -sleepAnimation()
+    CombatAnimationDisplay : -guardAnimation()
+    CombatAnimationDisplay : +dispose()
+```
 
-## Other
+## Sequence Diagram
 
-A notable feature of this class is the use of TimerTask and Timer. These libraries have allowed for animations to be conducted over set periods of time and to run independent of the speed of combat logic (which is exponentially faster). This has allowed more processing time for users as animations are less overwhelming.
+```mermaid
+sequenceDiagram
+    participant CM as CombatManager
+    participant CAD as CombatAnimationDisplay
+    participant Timer
+    CM->>CAD: animateCombat(playerAction, enemyAction, playerFaster)
+    alt playerAttack
+        CAD->>CAD: initiatePlayerAnimation(ATTACK)
+        CAD->>CAD: playerAttackAnimation()
+        CAD->>Timer: schedule(enemyAnimation)
+    else enemyAttack
+        CAD->>CAD: initiateEnemyAnimation(ATTACK)
+        CAD->>CAD: enemyAttackAnimation()
+    else playerGuard
+        CAD->>CAD: initiatePlayerAnimation(GUARD)
+        CAD->>CAD: guardAnimation()
+    else playerSleep
+        CAD->>CAD: initiatePlayerAnimation(SLEEP)
+        CAD->>CAD: sleepAnimation()
+    end
+    Timer-->>CAD: run scheduled animation
+```
