@@ -99,7 +99,7 @@ public void closeMockedAPI() {
 ```
 
 ## 2.3 Update Bird Leaderboard
-* **_Purpose_**: This test verifies that the snake leaderboard is updated when the user give a "Bird" String into the update function.
+* **_Purpose_**: This test verifies that the bird leaderboard is updated when the user give a "Bird" String into the update function.
 
 * **_What it does_**: Mocks the `PlayFabClientAPI.GetLeaderboard()` and returns the leaderboard based on the given string.
 
@@ -123,7 +123,7 @@ public void closeMockedAPI() {
 ```
 
 ## 2.4 Update Fish Leaderboard
-* **_Purpose_**: This test verifies that the snake leaderboard is updated when the user give a "Fish" String into the update function.
+* **_Purpose_**: This test verifies that the fish leaderboard is updated when the user give a "Fish" String into the update function.
 
 * **_What it does_**: Mocks the `PlayFabClientAPI.GetLeaderboard()` and returns the leaderboard based on the given string.
 
@@ -141,6 +141,72 @@ public void closeMockedAPI() {
         assertEquals("4", playFab.getHighscores().get(0));
         assertEquals("User7", playFab.getUsernames().get(1));
         assertEquals("3", playFab.getHighscores().get(1));
+    }
+```
+
+
+## 2.5 New User Submit Score To Snake Leaderboard
+* **_Purpose_**: This test verifies that the snake leaderboard is added one more entry when logged user submits new score
+
+* **_What it does_**: Mocks the `PlayFabClientAPI.UpdatePlayerStatistics()` to send the request to PlayFab, which submits score for the logged user.
+
+* **_Why This Test_**: Ensures that a new value is added to the right leaderboard.
+* **_Code_**:
+```Java
+@Test
+    public void testSubmitSnakeScoreNewUser() {
+        PlayFab.isLogin = true;
+        // Act
+        PlayFab.submitScore("Snake", 20);
+        PlayFab.updateLeaderboard("Snake");
+        // Assert
+        assertEquals(4, mockSnakeLeaderboardResult.Result.Leaderboard.size()); // New user added
+        assertEquals(newUser, playFab.getUsernames().get(3));
+        assertEquals("20", playFab.getHighscores().get(3));
+    }
+```
+
+
+## 2.6 New User Submit Score To Bird Leaderboard
+* **_Purpose_**: This test verifies that the bird leaderboard is added one more entry when logged user submits new score
+
+* **_What it does_**: Mocks the `PlayFabClientAPI.UpdatePlayerStatistics()` to send the request to PlayFab, which submits score for the logged user.
+
+* **_Why This Test_**: Ensures that a new value is added to the right leaderboard.
+* **_Code_**:
+```Java
+@Test
+    public void testSubmitBirdScoreNewUser() {
+        PlayFab.isLogin = true;
+        // Act
+        PlayFab.submitScore("Bird", 20);
+        PlayFab.updateLeaderboard("Bird");
+        // Assert
+        assertEquals(4, mockBirdLeaderboardResult.Result.Leaderboard.size()); // New user added
+        assertEquals(newUser, playFab.getUsernames().get(3));
+        assertEquals("20", playFab.getHighscores().get(3));
+    }
+```
+
+
+## 2.7 New User Submit Score To Fish Leaderboard
+* **_Purpose_**: This test verifies that the fish leaderboard is added one more entry when logged user submits new score
+
+* **_What it does_**: Mocks the `PlayFabClientAPI.UpdatePlayerStatistics()` to send the request to PlayFab, which submits score for the logged user.
+
+* **_Why This Test_**: Ensures that a new value is added to the right leaderboard.
+* **_Code_**:
+```Java
+@Test
+    public void testSubmitFishScoreNewUser() {
+        PlayFab.isLogin = true;
+        // Act
+        PlayFab.submitScore("Fish", 20);
+        PlayFab.updateLeaderboard("Fish");
+        // Assert
+        assertEquals(3, mockFishLeaderboardResult.Result.Leaderboard.size()); // New user added
+        assertEquals(newUser, playFab.getUsernames().get(2));
+        assertEquals("20", playFab.getHighscores().get(2));
     }
 ```
 
