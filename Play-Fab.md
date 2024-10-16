@@ -10,7 +10,10 @@ There are some features of mini map, including:
 
 
 # 3. Implementation:
-## 3.1 Register
+## 3.1 PlayFab SDK Implementation
+Using the PlayFab Client SDK, we will implement methods to register and log in users. The SDK provides a straightforward interface to communicate with PlayFab’s backend, handling tasks like account creation, password resets, and guest login (in development).
+https://github.com/PlayFab/JavaSDK/tree/master/PlayFabSDK
+## 3.2 Register
 A function is provided for user registration that accepts a username and password, returning a response indicating success or failure. If you want to register with email also, you can set the `request.RequireBothUsernameAndEmail` to `true`
 ```Java
     public static Response registerUser(String username, String password) {
@@ -33,7 +36,7 @@ A function is provided for user registration that accepts a username and passwor
         }
     }
 ```
-## 3.2 Login
+## 3.3 Login
 Users can use the registered account to login and get the saved data.
 ``` Java
 public static Response loginUser(String username, String password) {
@@ -61,7 +64,7 @@ public static Response loginUser(String username, String password) {
         }
     }
 ```
-## 3.3 Update leaderboard
+## 3.4 Update leaderboard
 We implement functions to retrieve the leaderboard. There are 3 types of leaderboard: Snake, Bird, and Fish
 ```Java
     public static void updateLeaderboard(String gameName){
@@ -87,7 +90,7 @@ We implement functions to retrieve the leaderboard. There are 3 types of leaderb
     }
 ```
 
-## 3.4 Submit Score
+## 3.5 Submit Score
 We implement functions for logged users to submit score to the leaderboard. 
 ```Java
     public static void submitScore(String gameName, int score) {
