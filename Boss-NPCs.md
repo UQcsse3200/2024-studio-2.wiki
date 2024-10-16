@@ -6,7 +6,7 @@ Each bosses (Kanga, Griffin, and Leviathan) offer distinct combat mechanics and 
 These bosses serve as key adversaries within the game, offering crucial milestones for progression. Defeating them is essential for unlocking new areas and advancing further in the game.
 
 ### Entity-Specific Documentation 
-Each entity has unique behaviours like spawning enemies, shooting projectiles, etc. Their details can be found below: 
+Each entity has unique behaviours, abilities, combat moves, and animations. Their details can be found below: 
 
 <div align="center">
 
