@@ -13,9 +13,9 @@ In Sprint 4, the focus is on finalizing the game by thoroughly testing and valid
 
 - Enemy Animation Testing - Validate that all enemy animations (idle, move, attack) function properly in various game contexts and transition smoothly between states.
 
-- EnemyFactory Interactions - Ensure that the EnemyFactory correctly creates enemy instances with appropriate attributes and behaviors, confirming that all interactions work as intended.
+- EnemyFactory Interactions - Ensure that the `EnemyFactory` correctly creates enemy instances with appropriate attributes and behaviors, confirming that all interactions work as intended.
 
-- Visual Testing for Pre-Combat Cutscenes - Check that pre-combat cutscenes play correctly, with proper animations, timing, and transitions, ensuring a seamless experience for players.
+- Visual Testing for Pre-Combat Cutscenes - Check that `Precombat cutscenes` play correctly, with proper animations, timing, and transitions, ensuring a seamless experience for players.
 
 - User Testing - Conduct sessions to assess player experience, usability, and overall satisfaction with game mechanics, gathering valuable feedback for potential improvements.
 
