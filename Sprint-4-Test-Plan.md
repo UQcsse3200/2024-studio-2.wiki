@@ -139,7 +139,7 @@ This test verifies that the Eel has the correct animation setup. It checks for t
 - ```TestJoeyAnimation()```
 This test ensures that the Joey has the appropriate animations. It checks that the JoeyAnimationController is present and verifies that the AnimationRenderComponent includes the "chase," "wander," and "spawn" animations.
 
--```TestBeeAnimation()```
+- ```TestBeeAnimation()```
 This test confirms that the Bee entity has the correct animations. It checks for the presence of the BeeAnimationController and verifies that the AnimationRenderComponent contains the "chase," "float," and "alert" animations.
 
 - ```TestOctopusAnimation()```
