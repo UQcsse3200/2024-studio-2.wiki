@@ -104,8 +104,7 @@ Welcome to the 2024-studio-2 wiki!
 * ## Combat
   * [Combat Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Guide)
   
-
-  * Combat Screen:
+  **Combat Screen**
     * [CombatScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
         * [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
         * [Combat Terrain Factory](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Terrain-Factory)
@@ -116,12 +115,15 @@ Welcome to the 2024-studio-2 wiki!
     * [ComatMoveAudio](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatMoveAudio)
     * [Combat Status Effect Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Displaying-Status-Effect-UI)
     * [Combat Action Illustration](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Action-Display-in-Combat-Screen)
-  * Animations in Combat:
+  
+  **Animations in Combat**
     * [CombatAnimationDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animations)
     * [Combat Animal Animations](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
-  * Testing
-    * * [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets)
-  * Combat Logic:
+  
+  **Testing**
+    * [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets)
+  
+   **Combat Logic**
     * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
     * [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
     * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
