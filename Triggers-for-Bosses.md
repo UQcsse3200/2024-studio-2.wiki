@@ -61,7 +61,10 @@ Handle the event triggers and event listeners which spawn the boss into the main
             airBossSpawned = true;
         }
     }
+```
 
+### the method `spawnBossOnMap()` determine which location the bosses will spawn in, usually will be around the gate going to the next area, with the exception for the Griffin (final boss) which spawns around the middle of its area.
+```java
     private void spawnBossOnMap(Entity entity) {
         GridPoint2 minPos = null;
         GridPoint2 maxPos = null;
