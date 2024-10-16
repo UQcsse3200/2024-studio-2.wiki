@@ -17,8 +17,8 @@ public abstract void update(ItemUsageContext context);
 ```
 
 ## Integration with inventory 
+the method `updatePotions()` handles updating the player stats back to the original state after the potion has been used for one round. 
 ```java 
-the method `updatePotions()` handles updating the player stats back to the original state using after potion has been used for one round. 
 public void updatePotions(ItemUsageContext context) {
         //unsure if this is intended behaviour but previous behaviour could only be false.
         if (potions.isEmpty()) { return;}
