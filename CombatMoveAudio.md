@@ -27,11 +27,11 @@ The last 3 rows are speed independent combination (The speed stats of the player
 
 # Sounds #
 **Audio warning** recommend turning down volume prior to playing
-[`attack start.wav`](https://github.com/user-attachments/assets/fa8da53b-95d9-42db-9ddf-fbe5dad8187d)
-[`attack blocked.wav`](https://github.com/user-attachments/assets/b434bb60-540a-4d7e-81c7-4f2a6b4604bc)
-[`attack hit.wav`](https://github.com/user-attachments/assets/7c6463d2-c24b-4ffb-89df-852a69685dcd)
-[`guard.wav`](https://github.com/user-attachments/assets/d5694143-ca33-44f2-a3c3-9765cbab3a01)
-[`sleep.wav`](https://github.com/user-attachments/assets/4a1d8784-0d75-4ec4-913e-39c45c51f270)
+* [`attack start.wav`](https://github.com/user-attachments/assets/fa8da53b-95d9-42db-9ddf-fbe5dad8187d): Swoosh sound of a rock flying through the air to indicate the start of an attack.
+* [`attack blocked.wav`](https://github.com/user-attachments/assets/b434bb60-540a-4d7e-81c7-4f2a6b4604bc): Sound of a rock hitting a metal object to indicate the attack hitting an entity using guard.
+* [`attack hit.wav`](https://github.com/user-attachments/assets/7c6463d2-c24b-4ffb-89df-852a69685dcd): Sound of a rock breaking apart to indicate the attack hitting an entity not using guard.
+* [`guard.wav`](https://github.com/user-attachments/assets/d5694143-ca33-44f2-a3c3-9765cbab3a01): Sound metal clanging to indicate an entity not being attacked is using guard.
+* [`sleep.wav`](https://github.com/user-attachments/assets/4a1d8784-0d75-4ec4-913e-39c45c51f270): Sound of snoring to indicate an entity is using sleep.
 
 
 
