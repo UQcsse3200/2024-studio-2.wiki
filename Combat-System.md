@@ -27,7 +27,7 @@ Animals have five statistics that perform different roles in battle:
 ### 3.1 Overview
 Hunger in battle $Sb$ is represented using a bar, where $0 \leq Sb \leq 100$
 
-At the beginning of battle, the player's hunger bar value is passed in from the main game, while the enemy's hunger bar is full.
+At the beginning of battle, the player's health and hunger bar values are passed in from the main game, while the enemy's health and hunger bar is full to their unique maximum value. After combat, the player's remaining health and hunger values are passed back into the main game screen. However, on a combat loss, the player is not sent back into the main game with 0 health or hunger - these stats are set to half of their respective maximum value.
 
 ### 3.2 Moves that Use Hunger
 Attack and guard drain a user's hunger in battle. If an animal drains too much hunger, then attack moves become weaker.
@@ -46,7 +46,7 @@ Sleep regains 25% of the user's hunger.
 
 ## 4. Attack
 ### 4.1 Overview
-Attack is used to deal damage and lower the HP of the opponent. Attacks will generally only hit the opponent once per turn. If the opponent is asleep and the user chooses to attack on the same turn, then the user can hit the opponent multiple times. The conditions for achieving multiple hits are different depending on if the user is the player or an enemy (see [Section 6.1](#61-overview)).
+Attack is used to deal damage and lower the HP of the opponent. Attacks will generally only hit the opponent once per turn. If the opponent is asleep and the user chooses to attack on the same turn, then the user can hit the opponent multiple times. For the conditions for achieving multiple hits, (see [Section 6.1](#61-overview)).
 
 The formula for determining the damage of an attack is as follows:
 
