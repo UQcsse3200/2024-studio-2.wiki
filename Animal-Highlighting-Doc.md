@@ -1,5 +1,5 @@
 ## Overview
-The **Animal Highlighting** feature provides visual feedback to the player by applying a red tint to the selected animal image, making it easily distinguishable from the other animals in the roulette.
+The **Animal Highlighting** feature provides visual feedback to the player by applying a red color to the selected animal image, making it easily distinguishable from the other animals in the roulette.
 
 ## Methods Involved
 
