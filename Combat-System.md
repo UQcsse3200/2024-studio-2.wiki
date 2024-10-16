@@ -46,7 +46,7 @@ Sleep regains 25% of the user's hunger.
 
 ## 4. Attack
 ### 4.1 Overview
-Attack is used to deal damage and lower the HP of the opponent. Attacks will generally only hit the opponent once per turn. If the opponent is asleep and the user chooses to attack on the same turn, then the user can hit the opponent multiple times. For the conditions for achieving multiple hits, (see [Section 6.1](#61-overview)).
+Attack is used to deal damage and lower the HP of the opponent. Attacks will generally only hit the opponent once per turn. If the opponent is asleep and the user chooses to attack on the same turn, then the user can hit the opponent multiple times. For the conditions for achieving multiple hits, see [Section 6.1](#61-overview).
 
 The formula for determining the damage of an attack is as follows:
 
@@ -54,7 +54,7 @@ $$\begin{equation}
  damage = \left\lfloor m_1m_2m_3m_4 \cdot \left(\frac{(Lvl + 2) \cdot At/Df}{2} + 2\right)\right\rfloor
 \end{equation}$$
 
-- $m_1$ is a damage multiplier for user's active buffs or debuffs
+- $m_1$ is a damage multiplier for user's active buffs or debuffs, e.g. 30% weakened attacks from the Shocked status effect.
 - $m_2$ is a damage multiplier for user's hunger
 - $m_3$ is a damage multiplier for opponent's guard
 - $m_4$ is a damage multiplier for multi-hit attacks
@@ -106,18 +106,16 @@ $$m_4 =
        1, &\text{otherwise}
    \end{cases}$$
 
-This multiplier is applied to all hits performed in the attack. Enemies do not receive a damage bonus if they land all hits.
-
 ## 5. Guard
-Guard is a defensive move that reduces the amount of damage received from an attacking opponent by 50%.
+Guard is a defensive move that reduces the amount of damage received from an attacking opponent by 50%. However, if the player is currently affected by the Bleeding status effect, incoming damage is only reduced by 30%.
 
 If the player uses guard on the same turn that an enemy uses a negative special move, it is blocked (see [Section 7](#7-special)).
 
 ## 6. Sleep
 ### 6.1 Overview
-Sleep is a single-turn move which restores 25% of a user's hunger and 10% of their health. It is the only way for an animal to restore hunger during battle. 
+Sleep is a single-turn move which restores 25% of a user's hunger and 10% of their health. It is the only way for an animal to restore hunger during battle. However, if the player is currently affected by a Poisoned status effect, sleep will only replenish hunger but not health.
 
-The downside to sleeping is that it makes the user more vulnerable to attacks. If an opponent attacks the sleeping user, they can hit them multiple times. The number of times depends on the opponent's level and ranges from 1-4 hits. Each hit is equivalent to performing 1 attack move and follows the same damage formula outlined in [Section 4](#41-overview) above.
+The downside to sleeping is that it makes the user more vulnerable to attacks. If an opponent attacks the sleeping user, they can hit them multiple times (ranges from 1-4 hits). Each hit is equivalent to performing 1 attack move and follows the same damage formula outlined in [Section 4](#41-overview) above.
 
 Even if an opponent can hit the sleeping user multiple times, not all the hits will necessarily land. The number of successful hits will depend on how many successful RNG rolls they perform.
 
