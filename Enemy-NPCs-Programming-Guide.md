@@ -1,3 +1,32 @@
+## Enemy NPC Documentation ## 
+A list of enemy NPCs implemented in the game, as well as their respective stats, specific implementations and other details can be found below.
+ * [Chicken (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Chicken-(Enemy-NPC))
+ * [Frog (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Frog-(Enemy-NPC))
+ * [Monkey (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Monkey-(Enemy-NPC))
+ * [Bear (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Bear-(Enemy-NPC))
+ * [Pigeon (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Pigeon-(Enemy-NPC))
+ * [Eel (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Eel-(Enemy-NPC))
+ * [Macaw (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Macaw-(Enemy-NPC))
+ * [Bee (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Bee-(Enemy-NPC))
+ * [BigSawFish (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Big-Saw-Fish-(Enemy-NPC))
+
+
+Enemies are spawned into the [ForestGameArea](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/main/com/csse3200/game/areas/ForestGameArea.java), which consists of 3 different regions: Land, Water, and Air. Enemies only spawn in their appropriate region, meaning all land animals such as bears and monkeys only spawn in the land area, all water animals such as the eel and frog only spawn in the water area, and all air animals such as the pigeon and macaw only spawn in the air region. A supplier is used to generate entities of the selected enemy type and spawns them randomly within the specified area. The number of enemies spawned is determined in the configuration settings. This method of generation ensures that enemies are spawned in a way that is challenging for the player while keeping the game novel. 
+The amount of enemies are determined by the spawn configurations:
+ 
+```java public int NUM_CHICKENS;
+    public int NUM_FROGS;
+    public int NUM_MONKEYS;
+    public int NUM_BEARS; ...
+```
+
+The numbers for each enemy type are defined in the `entitySpawn` json file:
+```java "NUM_CHICKENS" : 4,
+  "NUM_FROGS" : 4,
+  "NUM_MONKEYS" : 5,
+  "NUM_BEARS" : 4, ... 
+```
+
 ## Feature Components ##
 ### NPC Design ###
 The NPC enemy design will be consistent using pixel art for enemies which aligning with the game's aesthetic and style guidelines. Unique and recognisable enemy character sprites will be used, collaborating with the design committee and studio to ensure consistency with the game's vision.
