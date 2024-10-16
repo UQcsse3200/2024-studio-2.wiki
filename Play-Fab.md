@@ -124,5 +124,6 @@ We implement functions for logged users to submit score to the leaderboard.
 
 # 5. Test Cases
 ## 5.1 Login Register Test Cases
-
+[Login Register Test Cases](https://github.com/UQcsse3200/2024-studio-2/wiki/Login-Register-Display)
 ## 5.2 Minigame Leaderboard Test Cases
+[ Minigame Leaderboard Test Cases](https://github.com/UQcsse3200/2024-studio-2/wiki/Minigame-Leaderboard-Testing)
