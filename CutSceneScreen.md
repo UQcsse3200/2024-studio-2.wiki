@@ -1,113 +1,119 @@
-
-# CutSceneScreen
-
 ## Overview
+The `CutSceneScreen` class is part of the game's screen management system and represents a narrative cutscene that the player experiences before transitioning to the next game state. It handles the display of a cutscene with background visuals, a story text that reveals character-by-character, and background audio, along with a "Continue" button that allows the player to proceed to the next screen.
 
-The **`CutSceneScreen`** class represents a screen in the game that displays a cutscene before transitioning to the next game state. It is built using LibGDX and extends **`ScreenAdapter`**, providing methods for managing the screen's lifecycle, including rendering, resizing, and disposing of resources.
+---
 
-## Purpose
+## Functionality
+- **Character-by-Character Text Reveal**: Displays a block of text that is gradually revealed, simulating a typewriter effect telling the user about the story  
+- **Background Visual and Audio**: Plays a custom background image and sound during the cutscene.
+- **User Interaction**: Provides a "Continue" button for users to advance to the next game screen.
+- **Stage and Asset Management**: Utilizes LibGDX's `Stage` and `Skin` for UI, and handles asset loading for textures, fonts, and sounds.
 
-The **`CutSceneScreen`** is responsible for:
 
-- Displaying a visual cutscene to enhance storytelling within the game.
-- Handling user input to navigate to the next game state.
-- Managing assets and UI components relevant to the cutscene.
-- Utilizing services such as **`RenderService`**, **`EntityService`**, and **`ResourceService`** for rendering graphics and managing game entities.
+## Key Methods
 
-## Structure
-
-### Constructor
-
-The constructor initializes the screen by setting up the required services, loading assets, creating the cutscene, and establishing user input handling.
-
+### Constructor: `CutSceneScreen(GdxGame game)`
+- Initialises the cutscene screen, loading assets (e.g., images, sounds), setting up UI components (e.g., labels, buttons), and assigning the input processor.
 ```java
 public CutSceneScreen(GdxGame game) {
     this.game = game;
-    this.spriteBatch = new SpriteBatch();
-    this.stage = new Stage();
-    this.renderService = new RenderService();
-    this.entityService = new EntityService();
-    this.resourceService = new ResourceService();
-    renderService.setStage(stage);
-
-    loadAssets();
-    createCutScene();
-    createContinueButton();
-
-    Gdx.input.setInputProcessor(stage);
+    // Initialization logic including asset loading, creating cutscene and button
 }
 ```
 
-## Methods
+### `loadAssets()`
+- Loads the required assets for the cutscene, including the background image and sound.
+```java
+private void loadAssets() {
+    cutSceneTexture = new Texture(Gdx.files.internal("images/animal/Black and White Modern Forest Scenery At Night Desktop Wallpapaer.png"));
+    cutSceneSound = Gdx.audio.newSound(Gdx.files.internal("sounds/animal/birds-and-animals-before-sunrise-246785.mp3"));
+}
+```
 
-### render(float delta)
+### `createCutScene()`
+- Sets up the text and layout of the cutscene. The full text of the story is revealed character-by-character as the cutscene progresses.
+```java
+private void createCutScene() {
+    fullText = "Once upon a time, after humans mysteriously vanished...";
+    displayedText = new StringBuilder(); // Initialize displayed text
+    label = new Label("", labelStyle);  // Empty label initially
+    stage.addActor(table); // Add label to stage
+}
+```
 
-The **`render`** method clears the screen and renders the cutscene along with any UI elements. It updates entities and draws the cutscene texture and stage.
+### `createContinueButton()`
+- Creates the "Continue" button that allows the player to proceed to the next screen, such as the animal selection screen. The button is added to the stage and listens for clicks.
+```java
+private void createContinueButton() {
+    CustomButton continueButton = new CustomButton("Continue", skin);
+    continueButton.addListener(new ClickListener() {
+        @Override
+        public void clicked(InputEvent event, float x, float y) {
+            game.setScreen(GdxGame.ScreenType.ANIMAL_SELECTION);
+        }
+    });
+    stage.addActor(continueButton); // Add button to stage
+}
+```
 
+### `render(float delta)`
+- Manages the rendering of the cutscene screen. This includes updating the entity service, drawing the background image, and gradually revealing the text.
 ```java
 @Override
 public void render(float delta) {
-    entityService.update();
     spriteBatch.begin();
-    renderService.render(spriteBatch);
     spriteBatch.draw(cutSceneTexture, 0, 0, Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
     spriteBatch.end();
+    // Text reveal logic
+    if (currentCharacterIndex < fullText.length()) {
+        displayedText.append(fullText.charAt(currentCharacterIndex));
+        label.setText(displayedText.toString());
+        currentCharacterIndex++;
+    }
     stage.act(delta);
     stage.draw();
 }
 ```
 
-### resize(int width, int height)
-
-The **`resize`** method updates the viewport size of the stage when the screen is resized. This is essential for ensuring that the UI elements remain correctly positioned and scaled according to the new screen dimensions.
-
-```java
-@Override
-public void resize(int width, int height) {
-    renderService.getStage().getViewport().update(width, height, true);
-}
-```
-
-**Functionality:**
-
-- **Viewport Update**: The `renderService.getStage().getViewport().update(width, height, true);` line updates the viewport to adapt to the new screen size, ensuring that the rendering maintains the correct aspect ratio.
-  
-**Usage**: This method is automatically called by the LibGDX framework when the screen or window is resized, allowing for responsive design.
-
-### dispose()
-
-The **`dispose`** method frees up resources used by the screen, including services and textures.
-
+### `dispose()`
+- Releases resources (e.g., textures, sounds, sprite batches) when the cutscene screen is no longer needed.
 ```java
 @Override
 public void dispose() {
-    renderService.dispose();
-    entityService.dispose();
-    resourceService.loadAll();
     spriteBatch.dispose();
     stage.dispose();
     cutSceneTexture.dispose();
+    if (cutSceneSound != null) {
+        cutSceneSound.dispose();
+    }
 }
 ```
 
-## Dependencies
+---
 
-This screen relies on the following components:
+## Key Properties
+- **`game`**: Reference to the main game object to facilitate transitioning to other screens.
+- **`cutSceneSound`**: The sound effect that plays during the cutscene.
+- **`cutSceneTexture`**: The background image of the cutscene.
+- **`label`**: Displays the cutscene text which is revealed character-by-character.
+- **`stage`**: Manages UI elements like the text label and buttons.
 
-- **`RenderService`**: Manages the rendering of graphics and UI elements.
-- **`EntityService`**: Handles the game entities and their updates.
-- **`ResourceService`**: Responsible for loading and managing game assets.
-- **`Skin`**: Defines the appearance and style of UI components.
+---
 
 ## Usage
 
-To use the **`CutSceneScreen`**, instantiate it by passing the **`GdxGame`** instance, and set it as the current screen in your game:
-
+To display the cutscene, instantiate the `CutSceneScreen` and set it as the active screen in your game:
 ```java
-GdxGame game = new GdxGame();
 CutSceneScreen cutSceneScreen = new CutSceneScreen(game);
 game.setScreen(cutSceneScreen);
 ```
 
-The **`CutSceneScreen`** class supports a **Continue** button, allowing players to navigate to the next screen in the game. The UI can be further enhanced with additional features such as animated transitions or more complex cutscene logic.
+Once the cutscene finishes or the "Continue" button is pressed, the game transitions to the next state.### 
 
+## Additional Notes
+
+- The cutscene sound will automatically play once the screen is loaded and will stop when the screen is disposed.
+
+<img width="1276" alt="Screenshot 2024-10-16 at 4 46 28 PM" src="https://github.com/user-attachments/assets/78cdfaf2-5173-4242-9970-95e5518f4b82">
+
+For User Testing view go here : https://youtu.be/THPp7MdA00Q
