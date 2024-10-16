@@ -3,13 +3,13 @@ The Notification Manager will help you to create a pop-up notification on the to
 <p align="center">
     <img src="https://github.com/user-attachments/assets/05da39db-9f3e-46c9-9ab9-5495195b0295">
     <br>
-    Figure 1: Success Notification
+    <em> Figure 1: Success Notification </em>
 </p>
 
 <p align="center">
     <img src="https://github.com/user-attachments/assets/b704fd0b-2350-4e79-b850-3060ed801d6a">
     <br>
-    Figure 2: Success Notification
+    <em> Figure 2: Success Notification </em>
 </p>
 
 
