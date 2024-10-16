@@ -4,17 +4,23 @@ The transition from the regular game to boss functionality includes the implemen
 The event starts from triggering the [spawn of the respective boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Spawning-Bosses), visual/audio effects during boss encounters, and ends with the [pre-combat cutscene](https://github.com/UQcsse3200/2024-studio-2/wiki/Pre-combat-Cutscene). Each boss has a unique transition with thematic elements based on their environment.
 
 ## **Kanga (Land Boss):**
-- **Audio**: `sounds/tension-land-boss.mp3`
+Rhythmic jungle-style drums, evoking the raw energy of the wild. The beat sets a tense yet primal tone, matching Kanga's powerful presence.
+
+**Audio**: `sounds/tension-land-boss.mp3`
 
 <img src="https://github.com/user-attachments/assets/672ba2ba-5f23-456c-bfdd-8a86e2061f1b" width=100>
 
 ## **Leviathan (Water Boss):**
-- **Audio**: `sounds/tension-land-boss.mp3`
+Eerie soundscape creating an unsettling underwater tension. Haunting, deep reverberations echo through, giving the sense of a vast and mysterious creature lurking beneath the surface.
+
+**Audio**: `sounds/tension-water-boss.mp3`
 
 <img src="https://github.com/user-attachments/assets/009bb281-8f53-4b18-8a95-4843aec5553e" width=100>
 
 ## **Griffin (Air Boss):**
-- **Audio**: `sounds/tension-land-boss.mp3`
+Sinister tone, with sharp, dark melodies that cut through the air. The ominous vibe intensifies the feeling of facing a swift and dangerous enemy from the skies.
+
+**Audio**: `sounds/tension-air-boss.mp3`
 
 <img src="https://github.com/user-attachments/assets/d2a64e14-f579-4212-b46b-1a10175145b2" width=100>
 
