@@ -25,7 +25,6 @@ The game features a comprehensive quest system managed by the `QuestManager` cla
 - [Cutscene](https://github.com/UQcsse3200/2024-studio-2/wiki/CutSceneScreen)
     - [Enemy Transition](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-Transition-CutScene-Screen)
 - [Story Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Story-Screen#storyscreen-class-documentation)
-- 
 
 ## Animal Selection
 
