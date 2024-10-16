@@ -125,6 +125,7 @@ These tests ensure the proper functionality of the Entity class, validating its 
 - ```shouldNotEqualDifferentClass()```
 - This test assesses the equality comparison of the `Entity` class with instances of different classes. It ensures that an `Entity` object is not considered equal to an instance of another class (in this case, `TestComponent1`). This test helps cover all branches of the equals method, contributing to code quality metrics by ensuring proper functionality in equality checks.
 
+These tests confirm that the `Entity` class operates as intended, effectively managing its components and adhering to correct object-oriented principles regarding equality.
 
 
 ## Precombat Cutscene ##
