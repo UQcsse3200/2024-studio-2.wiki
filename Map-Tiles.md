@@ -135,3 +135,7 @@ public void preloadLandmarks() {
 
 ## Handling unlocked regions
 To check if players have met the requirements to unlock regions and lift the fog it is checked first whether the trigger of `landBossDefeated`, `waterBossDefeated` or `airBossDefeated`. 
+
+
+## Testing
+![image](https://github.com/user-attachments/assets/a77e4b35-98ea-4ca4-b671-a39c0fda2e90)
