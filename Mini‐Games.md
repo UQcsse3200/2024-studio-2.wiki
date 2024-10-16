@@ -68,3 +68,6 @@ For more detailed information about the Underwater maze mini game check out the 
 
 # Minigames Menu
 This game can be played as part of the main game to earn rewards and unlock achievements. However, if you just want to dive into the fun and challenge of the mini-game itself, there's also a separate [mini game menu](https://github.com/UQcsse3200/2024-studio-2/wiki/MiniGame-Menu-Screen) where you can play it independently. 
+
+# Testing Plan
+Here is the [testing plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan-for-all-three-Mini-Games) for all three mini-games: Snake, BirdieDash, and Underwater Maze. Each game has its own dedicated testing plan, covering both functional and visual testing to ensure that the games work as expected and provide a consistent user experience.
