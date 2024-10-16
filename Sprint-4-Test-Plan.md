@@ -114,7 +114,7 @@ This test assesses the experience-related methods, ensuring that the default exp
 These tests confirm that the entity configuration classes function as intended, providing the necessary attributes for entities and enemy entities in the game.
 
 ## Entity ##
-[View Entity Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/StealTaskTest.java) 
+[View Entity Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/entities/EntityTest.java) 
 
 These tests ensure the proper functionality of the Entity class, validating its behavior regarding component management, disposal, and equality comparisons. The tests confirm that entities behave correctly during their lifecycle and that the equality checks function as expected.
 
