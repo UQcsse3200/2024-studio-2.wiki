@@ -1,5 +1,5 @@
 # User Guide #
-[Attack on Animals](https://github.com/UQcsse3200/2024-studio-2/wiki) contains a range of potions of minigames that can deliver multiple Lootboxes for the user to have.
+[Attack on Animals](https://github.com/UQcsse3200/2024-studio-2/wiki) contains a range of minigames that can deliver multiple Lootboxes for the user to have.
 
 ## Loot Boxes ##
 
