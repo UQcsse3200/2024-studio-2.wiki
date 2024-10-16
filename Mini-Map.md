@@ -131,7 +131,7 @@ Updating the positions of the points every frame can cause a drop in FPS. To add
 ```
 
 # 4. UML
-<img width="1193" alt="PlayFabUMLDiagram" src="https://github.com/user-attachments/assets/43a1c0e8-319d-42e0-83c1-51809afe14eb">
+![image](https://github.com/user-attachments/assets/a3410a2d-1125-4bbb-8f46-9c1699fb1e83)
 
 # 5. Test Cases
 ## 5.1 Test Player Position In Mini Map
