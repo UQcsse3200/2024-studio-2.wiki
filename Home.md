@@ -108,16 +108,15 @@ Welcome to the 2024-studio-2 wiki!
     * [CombatScreen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen)
         * [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
         * [Combat Terrain Factory](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Terrain-Factory)
-    * [CombatActions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
-    * [CombatButtonDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatButtonDisplay)
-    * [CombatInventoryDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatInventoryDisplay)
-    * [CombatStatsDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay)
-    * [ComatMoveAudio](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatMoveAudio)
+    * [Combat Button Display](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatButtonDisplay)
+    * [Combat Inventory Display](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatInventoryDisplay)
+    * [Combat Stats Display](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay)
+    * [Comat Move Audio](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatMoveAudio)
     * [Combat Status Effect Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Displaying-Status-Effect-UI)
     * [Combat Action Illustration](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Action-Display-in-Combat-Screen)
   
   **Animations in Combat**
-    * [CombatAnimationDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animations)
+    * [Combat Animation Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animations)
     * [Combat Animal Animations](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
   
   **Testing**
@@ -125,9 +124,10 @@ Welcome to the 2024-studio-2 wiki!
   
    **Combat Logic**
     * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
-    * [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
+    * [Combat Manager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
     * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
     * [Quick-Time Events](https://github.com/UQcsse3200/2024-studio-2/wiki/Quick%E2%80%90Time-Events)
+    * [Combat Actions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
 
 * ## [Mini-Games](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Games)
   * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
