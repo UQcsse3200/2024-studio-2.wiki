@@ -3,7 +3,7 @@
 The enemy NPC feature will introduce dynamic and challenging opponents and diverse animal types that increase in stat difficulty as the player progresses through levels. Enemies will spawn and then initiate battles when within a certain radius, and each animal type will have unique abilities and potentially super effective moves. Defeated enemies will drop items, and players will face a new set of enemies in each element
 al kingdom, ensuring a fresh and exciting experience.
 
-### Entity-Specific Documentation 
+## Entity-Specific Documentation 
 Each entity has unique characteristics like whether they attack or shock player by throwing items, drop items that can prove fruitful later etc. Their details can be found below: 
 
 ### Land Enemies ###
