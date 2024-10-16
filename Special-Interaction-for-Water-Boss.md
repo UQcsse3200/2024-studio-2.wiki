@@ -147,22 +147,24 @@ public class LeviathanTask extends DefaultTask implements PriorityTask {
         owner.getEntity().getEvents().trigger("spawnWaterSpiral", owner.getEntity());
     }
 
-    private void playTensionSound() {
-        if (heartbeatSound == null && ServiceLocator.getResourceService() != null) {
-            heartbeatSound = ServiceLocator.getResourceService().getAsset(heartbeat, Music.class);
-            heartbeatSound.setLooping(true);
-            heartbeatSound.setVolume(1.0f);
-        }
-        if (heartbeatSound != null) {
-            ForestGameArea.puMusic();
-            heartbeatSound.play();
-        }
+    void playTensionMusic() {
+        // Play the music using AudioManager
+        AudioManager.stopMusic();
+        AudioManager.playMusic("sounds/tension-water-boss.mp3", true);
     }
 
-    private void stopTensionSound() {
-        if (heartbeatSound != null) {
-            ForestGameArea.pMusic();
-            heartbeatSound.stop();
+    void stopTensionMusic() {
+        // Stop the music using AudioManager
+        AudioManager.stopMusic();
+
+        // Get the selected music track from the user settings
+        UserSettings.Settings settings = UserSettings.get();
+        String selectedTrack = settings.selectedMusicTrack; // This will be "Track 1" or "Track 2"
+
+        if (Objects.equals(selectedTrack, "Track 1")) {
+            AudioManager.playMusic("sounds/BGM_03_mp3.mp3", true);
+        } else if (Objects.equals(selectedTrack, "Track 2")) {
+            AudioManager.playMusic("sounds/track_2.mp3", true);
         }
     }
 }
@@ -191,7 +193,7 @@ Entity npc = new Entity().addComponent(aiComponent);
     if (!waterBossSpawned) {
       Entity waterBoss = BossFactory.createWaterBossEntity(player);
       waterBoss.getEvents().addListener("spawnWaterSpiral", this::spawnWaterSpiral);
-      spawnEntityOnMap(waterBoss);
+      spawnBossOnMap(waterBoss);
       enemies.add(waterBoss);
       waterBossSpawned = true;
     }
