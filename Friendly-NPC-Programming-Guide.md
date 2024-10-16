@@ -98,7 +98,12 @@ As there are so many dependencies in creating a friendly entity, a UML which can
 </p>
 All methods are well outlined in the JavaDocs, so if any clarification on what a method does is needed, it is recommended to look there.
 
-Additionally, as previously mentioned, entities are spawned from the file `ForestGameArea`. Entity Conversion also has some new methods in responsible for generating new friendly entities. These process' dependencies can be seen below: 
+
+Additionally, as previously mentioned, entities are spawned from the file `ForestGameArea`. Entity Conversion also has some new methods in responsible for generating new friendly entities. These process' dependencies can be seen below in the partial UML diagram: 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/3bfd8d1f-a356-42ac-96f5-958500818ea6" alt="image" width="600">
+</p>
+
 
 # Testing
 Each entity's testing guide, which is focused in NPC Factory and the classes and file that it uses, may be seen below:
