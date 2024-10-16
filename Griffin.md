@@ -1,4 +1,4 @@
-# Leviathan
+# Griffin
 <div align="center">
   <img src="https://github.com/user-attachments/assets/f6123b22-5b56-435f-a39b-e44a983e0808" alt="Griffin" width="150">
 </div>
