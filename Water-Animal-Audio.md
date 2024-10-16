@@ -77,6 +77,7 @@ To use the WaterAnimalSoundPlayer, instantiate it with a file path for the swimm
 WaterAnimalSoundPlayer waterAnimalSoundPlayer = new WaterAnimalSoundPlayer("water_swimming.mp3");
 
 waterAnimalSoundPlayer.updateSwimmingSound(isFishSwimming);
+```
 
 ## Testing
 
