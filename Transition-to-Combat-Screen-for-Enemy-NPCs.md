@@ -5,18 +5,26 @@ The transition to the combat scene involves a cutscene that plays before the pla
 The implementation and definition for the enemy combat cut scene screen can be found at [EnemyCutsceneScreen](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/main/com/csse3200/game/screens/EnemyCutsceneScreen.java).
 
 
-### For chicken enemy NPCs:
-
-![image](https://github.com/user-attachments/assets/301be14e-9eaf-41ec-b4f6-7735567869a9)
+### For Land enemy NPCs:
 
 
-### For monkey enemy NPCs:
 
-![image](https://github.com/user-attachments/assets/b7bdc23e-0de3-4e89-baf2-30807162bd56)
+https://github.com/user-attachments/assets/3da206c3-8cc0-4351-a4cd-a009a058dfce
 
-### For frog enemy NPCs:
 
-![image](https://github.com/user-attachments/assets/46a65b32-4cf9-4251-8316-7ea0a8272023)
+
+
+### For Underwater enemy NPCs:
+
+
+https://github.com/user-attachments/assets/331a775d-883a-46a1-a8ac-b66d4bd0a972
+
+
+
+
+### For Sky enemy NPCs:
+
+https://github.com/user-attachments/assets/e032f0cb-0a7f-4105-b9e2-f562f062c9f9
 
 
 
