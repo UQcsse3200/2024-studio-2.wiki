@@ -48,9 +48,9 @@ For each of the moves a player and enemy can make, come different animations to 
 
 | Move       | Animation Image                    | Description                                                                                 |
 |------------|------------------------------------|---------------------------------------------------------------------------------------------|
-| Attack     |                                    | The attack animation is a rock being thrown, as rocks can be seen anywhere in the world and can be easily utilised by animals to fight each other. |
-| Sleep      |                                    | The Z's animation is used as it is universal when related to sleep, and matches the brighter aesthetic of the game, calming down the potentially dark nature of combat. |
-| Guard      |                                    | The shield animation is used for guarding as a shield is usually what is associated when protecting one's self. |
+| Attack     | ![attack image](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/rock.png)                                   | The attack animation is a rock being thrown, as rocks can be seen anywhere in the world and can be easily utilised by animals to fight each other. |
+| Sleep      | ![sleep image](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/zzz.png)                                   | The Z's animation is used as it is universal when related to sleep, and matches the brighter aesthetic of the game, calming down the potentially dark nature of combat. |
+| Guard      | ![guard image](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/shield_flipped.png)                                   | The shield animation is used for guarding as a shield is usually what is associated when protecting one's self. |
 
 </div>
 
@@ -99,9 +99,9 @@ In the game, there are three different kingdoms animals can come from, the land,
 
 | Kingdom Type | Image                |
 |--------------|----------------------|
-| Land         |                      |
-| Sea          |                      |
-| Sky          |                      |
+| Land         | ![Land Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/land_background.png)                     |
+| Sea          | ![Sea Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/combat_background.png)                    |
+| Sky          | ![Sky Background](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/assets/images/air_background.png)                     |
 
 </div>
 
