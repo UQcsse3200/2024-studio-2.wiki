@@ -9,14 +9,38 @@ TimedUsedItems are the items with one timed use-only effect. For instance, if de
   - [Attack Potion](Attack_Potion)
   - [Speed Potion](Speed_Potion)
 
-## Code Details
+## Code Details and significant function
 ### update()
-The function `update()` is an abstract function that updates the stats back to the original state after the TimedUsedItens have been used. This function will be called in the `InventoryInterface` and the items used before will be updated in previous used potion list to keep track of them. 
+The function `update()` is an abstract function that updates the stats to the original state after using the TimedUsedItens. This function will be called in the `InventoryInterface` and the items used before will be updated in the previously used potion list to keep track of them. 
 ```java
 public abstract void update(ItemUsageContext context);
 ```
 
-## Example Usage
+## Integration with inventory 
+```java 
+public void updatePotions(ItemUsageContext context) {
+        //unsure if this is intended behaviour but previous behaviour could only be false.
+        if (potions.isEmpty()) { return;}
+
+        Deque<Integer> removals = new ArrayDeque<>();
+
+        // Find all items to remove
+        for (int i = 0; i < potions.size(); i++) {
+            TimedUseItem potion = potions.get(i);
+            if (potion.onlyCombatItem()) {
+                potions.get(i).update(context);
+                removals.addFirst(i);  // Equivalent to stack.push(i)
+            }
+        }
+
+        // Remove those items
+        while (!removals.isEmpty()) {
+            int i = removals.removeFirst();  // Equivalent to stack.pop()
+            potions.remove(i);
+        }
+    }
+```
+
 
 
 
