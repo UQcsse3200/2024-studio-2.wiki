@@ -1,8 +1,5 @@
-Both the Dialogue Box and Dialogue Box Service are tested in parallel. This makes sense as in the design process the Dialogue Box Service was made to be the only interface between some method / class and the Dialogue Box. 
-
-### DialogueBoxServiceTest
-
-This class contains unit tests for the `DialogueBoxService` class, which manages the display and functionality of dialogue boxes in the game. It ensures that various features of the `DialogueBoxService` are working as expected.
+## DialogueBoxService Testing
+To test various tasks of the Dialogue Box Service and Diaglogue Box, a mix of JUnit tests and in-game functionality tests were implemented. The tests ensure that dialogue interactions, entity highlighting, animations, and text updates work as expected. Below is a breakdown of the key testing areas and the corresponding tests. The tests can be found in the `DialogueBoxServiceTest.java` and cover 66% of the lines in the Dialogue Box Class and covers 87% of the lines in Dialogue Box Service. Some of the lines of code were difficult to test using unit tests so see the bottom of the page for visual verification that resizing works. 
 
 **Class-level Annotations:**
 - `@ExtendWith(GameExtension.class)`: Integrates with the game's extension to set up the necessary environment for testing.
@@ -96,8 +93,8 @@ Furthermore, entities that are interacting with the player will have an outline.
 - **Checks**: 
   - The NPC is highlighted when interacting with player.
 
-Additionally, testing UI and resizing of elements present a large challenge hence the resizing methods inside the DialogueBoxService and DialogueBox were visually tested. Such methods include: DialogueBoxService::resizeElements and DialogueBox::resizeElements. To see this please see the video below: 
+Additionally, testing UI and resising of elements present a large challenge hence the resising methods inside the DialogueBoxService and DialogueBox were visually tested. Such methods include: DialogueBoxService::resiseElements and DialogueBox::resiseElements. To see this please see the video below: 
 
-[![CSSE3200 Screen Resizing Visual Test](https://github.com/user-attachments/assets/8df2e96e-fc72-4aab-ae7d-1b06d755e2f7)](https://youtu.be/k2hU3qXwdGE "CSSE3200 Screen Resizing Visual Test")
+[![CSSE3200 Screen Resising Visual Test](https://github.com/user-attachments/assets/8df2e96e-fc72-4aab-ae7d-1b06d755e2f7)](https://youtu.be/k2hU3qXwdGE "CSSE3200 Screen Resising Visual Test")
 
 
