@@ -39,7 +39,8 @@ Sounds were played using methods from [`AudioManager`](https://github.com/UQcsse
 This class is instantiated in `CombatManager` and the method `playCombatSound` is called in `executeMoveCombination` in order to play sounds. `playCombatSound(CombatManager.Action playerMove, CombatManager.Action enemyMove)` takes in an Enum that represents the move the player chose and take in an Enum that represents the move that the enemy chose and plays the corresponding audio given the move combination. 
 The flow of code can be seen in the sequence diagram below:
 ![tLJBJiCm4BpxAwoU4YcqTmwe0Qu52Se7REDLOiMnAtiTrB_7Zw0YH7W8wA4-hEruFEFCE5ax0aj-K0mQCfO_ERICnSelhlYD6NP06pDYxOKq_9Bl5HpoqqVZjIZY76r4L1mr3eSuB1a3HVmE9NM128YWwHtZeRrd329fi04DRS1cXSozSB5pgoRjMJc5k5y-mxWeUJZfBAxrO4N6pKbkvP](https://github.com/user-attachments/assets/2ebaa9a6-01e6-4529-b122-d81cd47ee1a2)
-
+And the UML class diagram can be seen below:
+![TL5BQiCm4Dtx55ewDEq1l8hJGhifbCGNc4eJMrYV88q28UJkbIpP9YtLGg2Pzvatsda2Hq6hgk8Al6UlLdy3VTeBja58osuLY-VfhE2QMqSRZAZJ6rs2DJC53FJeNbfEqfejGuFw-ZzWC-a-Ev0UtmCuKPSA404VFoGz5lRAyd4kUOLuZe_xhwcpGvaPJT0icwt0ATGZRigMKvsamY-WeM](https://github.com/user-attachments/assets/687c008f-cf3e-456a-936c-529e736e4a65)
 
 # Adding Sounds and Moves #
 Once a new move has been added (adding to as an Acton enum in `CombatManager`, adding buttons for it etc,.) the logic for what audio to play and when to play it needs to be added in to the sound controller method `playCombatSound`
