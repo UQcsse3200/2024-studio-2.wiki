@@ -7,8 +7,8 @@ Consuming these items directly can have various effects on the player, both in a
 
 <div align="center">
 
-| Chest | Image                                                                 |
-|--------|-----------------------------------------------------------------------|
+| Chest  | Image                                                                                                    |
+|--------|----------------------------------------------------------------------------------------------------------|
 | Speed  | <img src="https://github.com/user-attachments/assets/146f6eb0-4231-45f4-9fd5-63bdb4e3a15a" width="100">  |
 | Attack | <img src="https://github.com/user-attachments/assets/6c19b1f4-8d9b-482b-8bd4-a27f6afd835a" width="100">  |
 | Defence| <img src="https://github.com/user-attachments/assets/5b46f278-0387-48d6-a699-7695e8de6b7c" width="100">  |
