@@ -8,9 +8,9 @@ Each entity has unique behaviours like spawning enemies, shooting projectiles, e
 
 | NPC    | Image                                                                 | Documentation Link                                             |
 |--------|-----------------------------------------------------------------------|----------------------------------------------------------------|
-| Kanga | <img src="https://github.com/user-attachments/assets/17243354-b94f-47fe-b3d1-065d184df0c3" width=100> | [Kanga](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Land-Boss) |
-| Leviathan | <img src="https://github.com/user-attachments/assets/9dc41d5b-abfd-4b73-9264-56ccbe27fc31" width=100> | [Leviathan](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Water-Boss) |
-| Griffin | <img src="https://github.com/user-attachments/assets/92220f15-b862-4786-aaed-724c3a8b3675" width=100> | [Griffin](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Air-Boss) |
+| Kanga | <img src="https://github.com/user-attachments/assets/b1f2da1c-3df5-4c64-b56c-736664acbc0c" width=200> | [Kanga](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Land-Boss) |
+| Leviathan | <img src="https://github.com/user-attachments/assets/b039ea1b-2327-48df-b674-9bfcfc7cbffb" width=200> | [Leviathan](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Water-Boss) |
+| Griffin | <img src="https://github.com/user-attachments/assets/0b562298-2ecb-46e8-a01e-c3c4ad648c77" width=200> | [Griffin](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Air-Boss) |
 
 </div>
 
