@@ -29,7 +29,7 @@ For specifics about how to develop and use the Bosses NPCs in game see:
 * Spawning of the bosses
   * [Spawning Bosses](https://github.com/UQcsse3200/2024-studio-2/wiki/Spawning-Bosses)
 
-* Transitioning Cutscene
+* Transitioning
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
   * [Pre-combat Cutscene](https://github.com/UQcsse3200/2024-studio-2/wiki/Pre-combat-Cutscene)
 
