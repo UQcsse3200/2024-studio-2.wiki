@@ -2,11 +2,13 @@
 The Help Window in the Main Menu UI component is a feature designed to assist players by providing them with detailed instructions and information about the game. It offers a series of slides that cover various aspects of gameplay, ensuring that players can navigate and understand the game more effectively. Here’s a breakdown of its features:
 
 ### Features:
-Multi-Slide Structure: The Help Window contains multiple slides, each dedicated to a different topic. The window initially loads with five predefined slides, each focusing on a different aspect of the game:
+Multi-Slide Structure: The Help Window contains multiple slides, each dedicated to a different topic. The window initially loads with seven predefined slides, each focusing on a different aspect of the game:
 Movement: Instructions on how to move the player character.
 Combat: Guidelines for engaging in combat and using various combat mechanics.
 Storyline: An overview of the game's storyline, providing context and narrative background.
-Minigames: Information on the different minigames available within the game.
+Minigames: Information on the Snake minigame
+Minigames1: Information on the Birdie Dash game
+Minigames2: Information on the Underwater maze game
 Stats: Details on how to manage and interpret player stats within the game.
 Navigation Controls:
 
