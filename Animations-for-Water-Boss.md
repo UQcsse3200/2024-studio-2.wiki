@@ -14,51 +14,80 @@ Water Spiral animation, which Leviathan shoots toward the player.
 
 # Implementation
 
-## `WaterBossAnimationController` class
+## `BossAnimationController` class
+
 ```java
-public class WaterBossAnimationController extends Component {
-    AnimationRenderComponent animator;
+/**
+ * This class listens to events related to the Boss entity's state and plays the appropriate animation
+ * when one of the events is triggered. The Boss has animations for wandering and chasing in both the
+ * left and right directions.
+ */
+public class BossAnimationController extends Component {
+  // Animation render component responsible for playing animations
+  private AnimationRenderComponent animator;
 
-    @Override
-    public void create() {
-        super.create();
-        animator = this.entity.getComponent(AnimationRenderComponent.class);
-        entity.getEvents().addListener("wanderLeft", this::animateWanderLeft);
-        entity.getEvents().addListener("wanderRight", this::animateWanderRight);
-        entity.getEvents().addListener("chaseLeft", this::animateChaseLeft);
-        entity.getEvents().addListener("chaseRight", this::animateChaseRight);
-    }
+  /**
+   * Called when the component is created. Sets up listeners for the Boss movement events
+   * and links them to corresponding animation triggers.
+   */
+  @Override
+  public void create() {
+    super.create();
+    // Retrieves the AnimationRenderComponent from the entity
+    animator = this.entity.getComponent(AnimationRenderComponent.class);
 
-    private void animateWanderLeft() {
-        animator.setFlipX(true);
-        animator.startAnimation("wander");
-    }
+    // Set up listeners for movement-related events and assign appropriate animations
+    entity.getEvents().addListener("wanderLeft", this::animateWanderLeft);
+    entity.getEvents().addListener("wanderRight", this::animateWanderRight);
+    entity.getEvents().addListener("chaseLeft", this::animateChaseLeft);
+    entity.getEvents().addListener("chaseRight", this::animateChaseRight);
+  }
 
-    private void animateWanderRight() {
-        animator.setFlipX(false);
-        animator.startAnimation("wander");
-    }
+  /**
+   * Plays the wander animation with the entity facing left by flipping the animation on the X-axis.
+   */
+  private void animateWanderLeft() {
+    animator.setFlipX(true);
+    animator.startAnimation("wander");
+  }
 
-    private void animateChaseLeft() {
-        animator.setFlipX(true);
-        animator.startAnimation("chase");
-    }
+  /**
+   * Plays the wander animation with the entity facing right (default direction).
+   */
+  private void animateWanderRight() {
+    animator.setFlipX(false);
+    animator.startAnimation("wander");
+  }
 
-    private void animateChaseRight() {
-        animator.setFlipX(false);
-        animator.startAnimation("chase");
-    }
+  /**
+   * Plays the chase animation with the entity facing left by flipping the animation on the X-axis.
+   */
+  private void animateChaseLeft() {
+    animator.setFlipX(true);
+    animator.startAnimation("chase");
+  }
+
+  /**
+   * Plays the chase animation with the entity facing right (default direction).
+   */
+  private void animateChaseRight() {
+    animator.setFlipX(false);
+    animator.startAnimation("chase");
+  }
 }
-
 ```
 
 ### Used in `BossFactory` class
 
 ```java
-public static Entity createWaterBossEntity(Entity target) {
-        Entity waterBoss = createBossNPC(target, Entity.EnemyType.WATER_BOSS);
-        BaseEnemyEntityConfig config = configs.waterBoss;
-        waterBoss.setEnemyType(Entity.EnemyType.WATER_BOSS);
+     /**
+     * Creates a boss NPC to be used as a boss entity by more specific NPC creation methods.
+     *
+     * @param target the entity to chase
+     * @param type the type of the boss
+     * @return entity
+     */
+    public static Entity createBossNPC(Entity target, Entity.EnemyType type, BaseEnemyEntityConfig config) {
 
         AnimationRenderComponent animator =
                 new AnimationRenderComponent(
@@ -66,14 +95,11 @@ public static Entity createWaterBossEntity(Entity target) {
         animator.addAnimation("wander", 0.1f, Animation.PlayMode.LOOP);
         animator.addAnimation("chase", 0.1f, Animation.PlayMode.LOOP);
 
-        waterBoss
+        Entity npc = new Entity()
                 .addComponent(animator)
-                .addComponent(new WaterBossAnimationController());
+                .addComponent(new BossAnimationController());
 
-        waterBoss.getComponent(AnimationRenderComponent.class).scaleEntity();
-        waterBoss.scaleHeight(5.0f);
-
-        return waterBoss;
+        return npc;
     }
 ```
 
