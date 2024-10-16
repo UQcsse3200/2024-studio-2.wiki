@@ -1,5 +1,3 @@
-# Water Kingdom Wiki
-
 ## Overview
 
 The **Water Kingdom** represents the water animal in the Animal Roulette Screen. This kingdom is known for its resilience, strength, and aquatic abilities, making it a strategic choice for players.
@@ -27,5 +25,5 @@ The **Water Kingdom** represents the water animal in the Animal Roulette Screen.
 
 Return to the main [Animal Roulette Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Animal-Roulette-Screen) for more options or explore other kingdoms:
 
-- [Land Kingdom Wiki](#Dog-Kingdom-Wiki)
-- [Air Kingdom Wiki](#Bird-Kingdom-Wiki)
+- [Land Kingdom Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Land-Kingdom-in-Roulette)
+- [Air Kingdom Wiki](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Kingdom-in-Roulette)
