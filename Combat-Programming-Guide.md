@@ -44,6 +44,13 @@ The `CombatArea` class handles the loading of terrain and entities into the comb
 
 ---
 
+### [CombatTerrainFactory](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Terrain-Factory)
+The `CombatTerrainFactory` class handles the creation of the background terrains for combat so that they may be loaded in the Combat Area. It is responsible for creating an enhanced visual background pertinent to each kingdom. This section covers:
+- **The methods invoked to produce a terrain consistent with each kingdom i.e. land, sea, sky**
+- **How the class and its methods are referenced through Combat Area**
+
+---
+
 ### [CombatButtonDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatButtonDisplay)
 The `CombatButtonDisplay` class manages the buttons for combat actions such as Attack, Guard, Sleep, etc. This section explains:
 - **How the move buttons are displayed and interacted with.**
