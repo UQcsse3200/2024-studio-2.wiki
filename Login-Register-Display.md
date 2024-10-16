@@ -153,10 +153,7 @@ public static Response loginUser(String username, String password) {
 Indevelopment.
 
 # 5. UML
-The UML includes LoginRegisterDisplay.java, PlayFab.java and NotifManager.
-<p align="center">
-<img src="https://github.com/UQcsse3200/2024-studio-2/blob/main/assets/wiki/UML/login/LoginUML.png" width="800">
-</p>
+The UML Diagram for Login Register Display is included in Play Fab UML Diagram: [Play Fab](https://github.com/UQcsse3200/2024-studio-2/wiki/Play-Fab)
 
 # 6. Testing
 ## 6.1 Register Unit Testing
