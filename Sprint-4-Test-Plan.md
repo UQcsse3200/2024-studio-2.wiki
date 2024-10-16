@@ -127,6 +127,29 @@ These tests ensure the proper functionality of the Entity class, validating its 
 
 These tests confirm that the `Entity` class operates as intended, effectively managing its components and adhering to correct object-oriented principles regarding equality.
 
+## Enemy Factory ##
+[View Enemy Factory Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/entities/factories/EnemyFactoryTest.java) 
+
+These tests ensure that the enemies created by the `EnemyFactory` have the correct animations and animation controllers associated with their behaviors. Each test verifies that the corresponding animation controller is present and that the expected animations are available for each enemy type.
+
+### Methods ###
+- ```TestEelAnimation()```
+This test verifies that the Eel has the correct animation setup. It checks for the presence of the EelAnimationController and confirms that the AnimationRenderComponent contains the expected animations, including "swim_down," "swim_down_right," "swim_right," "swim_up_right," and "swim_up."
+
+- ```TestJoeyAnimation()```
+This test ensures that the Joey has the appropriate animations. It checks that the JoeyAnimationController is present and verifies that the AnimationRenderComponent includes the "chase," "wander," and "spawn" animations.
+
+-```TestBeeAnimation()```
+This test confirms that the Bee entity has the correct animations. It checks for the presence of the BeeAnimationController and verifies that the AnimationRenderComponent contains the "chase," "float," and "alert" animations.
+
+- ```TestOctopusAnimation()```
+This test ensures that the Octopus has the correct animations. It verifies the presence of the OctopusAnimationController and checks that the AnimationRenderComponent includes the "chase" and "float" animations.
+
+- ```TestMacawAnimation()```
+This test checks that the Macaw has the correct animations. It verifies the presence of the MacawAnimationController and checks for the "chase," "walk," and "spawn" animations within the AnimationRenderComponent.
+
+- ```TestBigSawFishAnimation()```
+This test confirms that the BigSawFish has the correct animations. It ensures that the BigSawFishAnimationController is present and verifies that the AnimationRenderComponent contains the "chase," "float," and "spawn" animations.
 
 ## Precombat Cutscene ##
 The [Precombat Cutscene Visual Test](https://github.com/UQcsse3200/2024-studio-2/wiki/Precombat-Cutscene-Testing) ensures that the precombat cutscene runs smoothly, displaying all intended animations, transitions, and visual effects. This test verifies that the cutscene triggers correctly when the player enters a combat area, with animations for both enemy NPCs and the player character playing fluidly. Key elements include checking the timing and synchronization of animations with audio cues, assessing camera angles, and ensuring that visual effects enhance immersion. Finally, the test confirms that the cutscene transitions back into gameplay without glitches, positioning the player character correctly for the ensuing combat. This validation is crucial for maintaining the game's overall quality and narrative flow.
