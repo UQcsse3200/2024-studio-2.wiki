@@ -116,4 +116,4 @@ Once the cutscene finishes or the "Continue" button is pressed, the game transit
 
 <img width="1276" alt="Screenshot 2024-10-16 at 4 46 28 PM" src="https://github.com/user-attachments/assets/78cdfaf2-5173-4242-9970-95e5518f4b82">
 
-For User Testing view go here : https://youtu.be/THPp7MdA00Q
+Video Link for Testing purpose ( it does not include background music because of copyright issues ) : https://youtu.be/THPp7MdA00Q
