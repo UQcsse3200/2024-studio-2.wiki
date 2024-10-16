@@ -32,6 +32,9 @@ Key files for unit testing the BirdieDash mini-game components include:
    - Confirms the proper interaction between the bird and the spikes, including triggering game over events upon collision.  
    [View Source](https://github.com/UQcsse3200/2024-studio-2/blob/Minigame/source/core/src/test/com/csse3200/game/components/minigames/birdieDash/entities/SpikeTest.java)
 
+5. **CollisionHandlerTest.java**
+   - Confirm if collisions between the bird and pipes, coins, or spikes trigger appropriate game events, such as increasing the score or ending the game. [View Source] (https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/minigames/birdiedash/collision/CollisionHandlerTest.java)
+
 ### Classes Unable to Be Tested
 
 Some components of the BirdieDash mini-game require visual confirmation rather than unit testing, as they involve graphical rendering or complex screen interactions.
@@ -45,13 +48,9 @@ Some components of the BirdieDash mini-game require visual confirmation rather t
 3. **BackgroundRenderer**
    - Works as expected if the background scrolls smoothly during gameplay, without any glitches or interruptions.
 
-4. **CollisionHandler**
-   - Works if collisions between the bird and pipes, coins, or spikes trigger appropriate game events, such as increasing the score or ending the game.
-
 ### Visual Checks
 
 To confirm the visual elements work are working fine: 
 
 - **BirdieDashGameScreen** should display all entities, such as the bird, pipes, spikes, and coins. User inputs (spacebar for jumping) should be responsive.
 - **BirdRenderer, CoinRenderer, PipeRenderer, SpikeRenderer** should ensure smooth animations and that all objects appear correctly.
-- **CollisionHandler** should accurately detect interactions between entities.
