@@ -57,10 +57,10 @@ The Pull Task Tests validate the functionality of the PullTask, which is respons
 
 ### Methods ###
 - ```testStartPullTask()```
-- This test verifies that the PullTask is initiated correctly and triggers the appropriate spawning mechanism for the Frog Enemy NPC
+- This test verifies that the PullTask is initiated correctly and activates the spawning mechanism for the Frog Enemy NPC. It ensures that the task transitions seamlessly from its initial state to an active state when the specified conditions are met. Additionally, this test confirms that the Frog NPC is instantiated properly within the game world upon starting the PullTask. It also checks that all relevant events, such as animations and sound effects associated with the initiation of the PullTask, are triggered correctly, providing a cohesive and immersive experience for the player.
 
 - ```testPullToPlayerWithinRange()```
-- This test checks the behavior of the PullTask when the enemy NPC is within the designated pull range of the player
+- This test checks the behavior of the PullTask when the enemy NPC is within the designated pull range of the player. It ensures that, while the PullTask is active, the player is successfully pulled toward the Frog NPC if they fall within the specified range. This test verifies that the correct calculations for distance are performed accurately to determine the player's proximity to the enemy. Additionally, it ensures that the appropriate animations and effects are triggered to signify the pulling action, thereby enhancing the visual feedback for the player and providing a more engaging gameplay experience.
 
 ## Precombat Cutscene ##
 The [Precombat Cutscene Visual Test](https://github.com/UQcsse3200/2024-studio-2/wiki/Precombat-Cutscene-Testing) ensures that the precombat cutscene runs smoothly, displaying all intended animations, transitions, and visual effects. This test verifies that the cutscene triggers correctly when the player enters a combat area, with animations for both enemy NPCs and the player character playing fluidly. Key elements include checking the timing and synchronization of animations with audio cues, assessing camera angles, and ensuring that visual effects enhance immersion. Finally, the test confirms that the cutscene transitions back into gameplay without glitches, positioning the player character correctly for the ensuing combat. This validation is crucial for maintaining the game's overall quality and narrative flow.
