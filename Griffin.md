@@ -26,3 +26,6 @@ Details on [Griffin animation](https://github.com/UQcsse3200/2024-studio-2/wiki/
 <div align="center">
    <img src="https://github.com/user-attachments/assets/981d526d-4428-4be4-90dc-608b63179a71" width="600"> 
 </div>
+
+### Testing Plan ###
+Specific testing for the Griffin can be found here: [Griffin Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Griffin-Testing-Plan)
