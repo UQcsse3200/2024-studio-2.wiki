@@ -7,6 +7,7 @@ al kingdom, ensuring a fresh and exciting experience.
 Each entity has unique characteristics like whether they attack or shock player by throwing items, drop items that can prove fruitful later etc. Their details can be found below: 
 
 ### Land Enemies ###
+In the land area, players will encounter various enemies, each with unique characteristics and abilities. These enemies include:
 
 <div align="center">
 
@@ -18,6 +19,7 @@ Each entity has unique characteristics like whether they attack or shock player 
 </div>
 
 ### Underwater Enemies ###
+In the water area, enemies have adapted to the aquatic environment, offering unique challenges:
 
 <div align="center">
 
@@ -30,6 +32,7 @@ Each entity has unique characteristics like whether they attack or shock player 
 </div>
 
 ### Sky Enemies ###
+Sky enemies take advantage of aerial mobility, offering unique tactics to challenge players:
 
 <div align="center">
 
