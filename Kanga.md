@@ -27,3 +27,6 @@ Details on [Kanga animation](https://github.com/UQcsse3200/2024-studio-2/wiki/An
 <div align="center">
    <img src="https://github.com/user-attachments/assets/79579da1-2984-4c7c-9850-58de8898eec8" width="600"> 
 </div>
+
+### Testing Plan ###
+Specific testing for the Kanga can be found here: [Kanga Testing Plan](https://github.com/UQcsse3200/2024-studio-2/wiki/Kanga-Testing-Plan)
