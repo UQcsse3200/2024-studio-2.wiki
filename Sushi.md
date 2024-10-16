@@ -2,7 +2,7 @@
 Sushi is a subclass of the [Food](Food) class. This item provides values for the quantity, limit, texture, name, effect, and item code of this specific item. 
 
 # Expected Behaviour
-The item should be able to increase the player's hunger stat by 16 and should be deleted from inventory after 1 uses
+The item should be able to increase the player's hunger stat by 17 and should be deleted from inventory after 1 uses
 
 # Creating item 
 ```java
