@@ -54,7 +54,7 @@ $$\begin{equation}
  damage = \left\lfloor m_1m_2m_3m_4 \cdot \left(\frac{(Lvl + 2) \cdot At/Df}{2} + 2\right)\right\rfloor
 \end{equation}$$
 
-- $m_1$ is a damage multiplier for user's active buffs or debuffs, e.g. 30% weakened attacks from the Shocked status effect.
+- $m_1$ is a damage multiplier for user's active buffs or debuffs
 - $m_2$ is a damage multiplier for user's hunger
 - $m_3$ is a damage multiplier for opponent's guard
 - $m_4$ is a damage multiplier for multi-hit attacks
@@ -68,7 +68,7 @@ Based on the Pokémon Gen 1 damage calculation ([source](https://m.bulbapedia.bu
 
 This is the multiplier which represents buffs or debuffs to a user's damage in battle. 
 
-These are caused by using an item or being afflicted by a special move.
+These are caused by using an item or being afflicted by a special move, e.g. 30% weakened attacks from the Shocked status effect.
 
 $$\begin{align}
        &m_1 = 1, \text{by default}\\
