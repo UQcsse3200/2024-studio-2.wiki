@@ -20,7 +20,8 @@ The dialogue in order of the screens.
 5. "Sparky saw this and was inspired..."
 
 # Implementation
-Refer to Dogs story as it has an example of how the screens are added.
+Using the StoryScreen class loads the textures (images) above. 
+You can find this class in com/csse3200/game/screens/StoryScreen.
 
 # Testing
 Visual Testing was undertaken for the Bird Story. This tests included:
