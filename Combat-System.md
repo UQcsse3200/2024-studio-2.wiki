@@ -11,8 +11,8 @@ There is a fourth move that is used in combat by high-level enemies and bosses: 
 * $At$ refers to the strength stat
 * $Df$ refers to the defense stat
 * $Sp$ refers to the speed stat
-* $St$ refers to the stamina stat
-* $Sb$ refers to the stamina bar
+* $St$ refers to the hunger stat
+* $Sb$ refers to the hunger bar
 
 ## 2. Statistics
 Animals have five statistics that perform different roles in battle:
@@ -151,9 +151,9 @@ The priorities for player and enemy moves is indicated in the table below.
 
 | **Enemy** **Player** | **Attack** |  **Guard** | **Sleep** | **Special** |
 |:------------------------|:----------|:-----------|:----------|:------------|
-| **Attack** | Animal with the highest speed stat attacks first. Hunger decreases for both. | Enemy guards first, and player's attack damage is reduced by 50%. Hunger decreases for both. | Enemy falls asleep, raising its hunger & health. Player performs multi-hit attack. Player stamina decreases. | Enemy's special is activated. Player performs attack. Player hunger decreases. |
+| **Attack** | Animal with the highest speed stat attacks first. Hunger decreases for both. | Enemy guards first, and player's attack damage is reduced by 50%. Hunger decreases for both. | Enemy falls asleep, raising its hunger & health. Player performs multi-hit attack. Player hunger decreases. | Enemy's special is activated. Player performs attack. Player hunger decreases. |
 | **Guard** | Player guards first, and enemy’s attack damage is reduced by 50%. Hunger decreases for both. | Both animals guard but nothing happens. Hunger decreases for both. | Enemy falls asleep, raising its hunger & health. Player hunger decreases. | Enemy’s special is activated. Negative specials are blocked by guard. Player hunger decreases. |
-| **Sleep** | Player falls asleep, raising its hunger & health. Enemy performs multi-hit attack. Enemy hunger decreases. | Player falls asleep, raising its hunger & health. Enemy hungeer decreases. | Both animals fall asleep, raising their hunger & health. | Enemy’s special is activated. Player falls asleep, raising hunger & health. |
+| **Sleep** | Player falls asleep, raising its hunger & health. Enemy performs multi-hit attack. Enemy hunger decreases. | Player falls asleep, raising its hunger & health. Enemy hunger decreases. | Both animals fall asleep, raising their hunger & health. | Enemy’s special is activated. Player falls asleep, raising hunger & health. |
 | **Item**  | Player uses an item and its effects are applied. Enemy attacks player. Enemy hunger decreases. | Player uses an item and its effects are applied. Enemy hunger decreases. | Player uses an item and its effects are applied. Enemy falls asleep, raising its hunger & health. | Player uses an item and its effects are applied. Enemy’s special is activated. |
 
 _The priority of moves for enemy (top row) and player (left column)_
