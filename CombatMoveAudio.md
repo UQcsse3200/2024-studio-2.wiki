@@ -34,8 +34,8 @@ The last 3 rows are speed independent combination (The speed stats of the player
 * [`guard.wav`](https://github.com/user-attachments/assets/d5694143-ca33-44f2-a3c3-9765cbab3a01): Sound metal clanging to indicate an entity not being attacked is using guard.
 * [`sleep.wav`](https://github.com/user-attachments/assets/4a1d8784-0d75-4ec4-913e-39c45c51f270): Sound of snoring to indicate an entity is using sleep.
 
-
-
+# Sound Controller #
+This class is instantiated in `CombatManager` and the method `playCombatSound` is called in `executeMoveCombination` in order to play sounds. `playCombatSound(CombatManager.Action playerMove, CombatManager.Action enemyMove)` takes in an Enum that represents the move the player chose and take in an Enum that represents the move that the enemy chose and plays the corresponding audio given the move combination.
 
 
 
