@@ -4,6 +4,7 @@ Defense potions are a subclass of the [TimedUsedItems](TimedUsedItems) class. Th
 # Expected Behaviour
 The item should be able to increase the player's defence stat by 25 and then remove the effects it applied when combat is over.
 ### Creating Defense Potion
+the creation of the potion is written in the following class.
 ```java
 public DefensePotion(int quantity) {
         super("Defense Potion", 53, 3, quantity, 25, DURATION, MSG);
@@ -12,3 +13,24 @@ public DefensePotion(int quantity) {
         this.onlyCombatItem = true;
     }
 ```
+
+### useItem override 
+the use item function is overridden to include the effects of defense and access the player stats to modify them. Before the potion is to update the defense it keeps a local copy of the original stats.
+```java
+ @Override
+    public void useItem(ItemUsageContext context) {
+        super.useItem(context);
+        context.player.getComponent(CombatStatsComponent.class).addDefense(this.effectAmount);
+    }
+```
+
+### update override
+`update()` function is overridden and changes the current stats to the original stats. As mentioned before the original stats recorded will be used to replace the current stats after the potion was applied
+```java  
+@Override
+     public void update(ItemUsageContext context) {
+        CombatStatsComponent stats = context.player.getComponent(CombatStatsComponent.class);
+        stats.setDefense(stats.getDefense() - this.effectAmount);
+    }
+```
+
