@@ -27,18 +27,3 @@ For specifics about how to develop and use the Bosses NPCs in game see:
 
 * Transitioning Cutscene
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
-
-* Bosses special behaviours
-  * [Special Interaction for Land Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Land-Boss)
-  * [Special Interaction for Water Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Water-Boss)
-  * [Special Interaction for Air Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Special-Interaction-for-Air-Boss)
-
-* Animations
-  * [Animations for Land Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Land-Boss)
-  * [Animations for Water Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Water-Boss)
-  * [Animations for Air Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Animations-for-Air-Boss)
-
-* Combat Special Move
-  * [Kangaroo Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move)
-  * [Water Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Water-Boss-Special-Move)
-  * [Air Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Boss-Special-Move)
