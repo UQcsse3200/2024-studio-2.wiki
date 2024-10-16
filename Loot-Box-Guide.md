@@ -13,7 +13,7 @@
 </div>
 
 ### Expected Behaviour ###
-When you get a Lootbox depending on the rarity, you will get a certain amount of Loot. You will be made aware of Loot you received when you click on the Lootbox from your Inventory or Hotbar.
+When you get a Lootbox depending on the rarity, you will get a certain amount of Loot. You will be made aware of the Loot you received when you click on the Lootbox from your Inventory or Hotbar.
 
 ### Design ### 
 The Loot Boxes are designed to be consistent with the overall style of the game, with pixel-art designs for each one. 
