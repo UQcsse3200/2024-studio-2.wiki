@@ -2,7 +2,7 @@
 The SpecialKangaMove is a special move used in combat by the Kanga Boss, extending from the SpecialMove abstract class (as described in [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)).
 
 This move applies at random one of the two status effects to the player:
-- **CONFUSION**: The player executes a random move.
+- **CONFUSED**: The player executes a random move.
 - **BLEEDING**: Lasts 3 turns. Guard will block only 30% of incoming damage instead of 50%. The player's health and stamina are also decreased by 9% (Turn 1 of Bleeding), 6% (Turn 2), then 3% (Turn 3) before each affected turn.
 
 In addition to debuffing the player, the move also buffs Kanga’s strength and defense.
@@ -173,6 +173,7 @@ public class SpecialKangaMove extends SpecialMove {
  * Unit tests for the SpecialKangaMove class.
  * These tests use Mockito to mock the behaviour of dependent components (e.g., CombatStatsComponent).
  */
+@ExtendWith(GameExtension.class)
 class SpecialKangaMoveTest {
 
     private SpecialKangaMove specialKangaMove;
@@ -185,7 +186,7 @@ class SpecialKangaMoveTest {
      */
     @BeforeEach
     void setUp() {
-        // Create an instance of SpecialKangaMove with a mock move name and stamina cost.
+        // Create an instance of SpecialKangaMove with a mock move name and hunger cost.
         specialKangaMove = new SpecialKangaMove("Kanga Rage", 20);
 
         // Mock the target and attacker stats (CombatStatsComponent).
@@ -206,14 +207,14 @@ class SpecialKangaMoveTest {
         verify(mockTargetStats).addStrength(-15);
         verify(mockTargetStats).addDefense(-15);
 
-        // Capture the added status effect (CONFUSION or BLEEDING).
+        // Capture the added status effect (CONFUSED or BLEEDING).
         ArgumentCaptor<CombatStatsComponent.StatusEffect> statusCaptor = ArgumentCaptor.forClass(CombatStatsComponent.StatusEffect.class);
         verify(mockTargetStats).addStatusEffect(statusCaptor.capture());
 
         CombatStatsComponent.StatusEffect appliedEffect = statusCaptor.getValue();
-        assertTrue(appliedEffect == CombatStatsComponent.StatusEffect.CONFUSION ||
+        assertTrue(appliedEffect == CombatStatsComponent.StatusEffect.CONFUSED ||
                         appliedEffect == CombatStatsComponent.StatusEffect.BLEEDING,
-                "Random status effect should be CONFUSION or BLEEDING.");
+                "Random status effect should be CONFUSED or BLEEDING.");
     }
 
     /**
@@ -263,6 +264,7 @@ class SpecialKangaMoveTest {
         verify(mockAttackerStats, times(1)).addDefense(10);
     }
 }
+
 ```
 
 # UML Diagram
