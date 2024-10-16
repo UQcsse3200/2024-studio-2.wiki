@@ -1,46 +1,44 @@
-
 ## Triggering combat
 In `PlayerActions` class, add a listener to listen to the trigger to start combat
 ```java
 entity.getEvents().addListener("startCombat", this::startCombat);
 ```
-which calls this method which will determine whether to go into a cutscene first before the actual combat if that enemy is a boss
+which calls this method which will goes into the pre-combat cutscene
 ```java
-  public void startCombat(Entity enemy){
-    AITaskComponent aiTaskComponent = enemy.getComponent(AITaskComponent.class);
-    PriorityTask currentTask = aiTaskComponent.getCurrentTask();
-
-    if ((currentTask instanceof WanderTask && ((WanderTask) currentTask).isBoss() ||
-            (currentTask instanceof ChaseTask  && ((ChaseTask) currentTask).isBoss()))) {
-      currentTask.stop();
-      game.addBossCutsceneScreen(enemy);
-    } else {
-      game.addCombatScreen(enemy);
-    }
+  public void startCombat(Entity enemy) {
+    // Stop player movement
+    stopWalking();
+    // Goes into the pre-combat cutscene
+    game.addPreCombatCutsceneScreen(player, enemy);
   }
 ```
-if `addBossCutsceneScreen(enemy)` is called, the screen will go transitioned into the screen from `BossCutsceneScreen` class, which after 3 seconds will transition into to the combat screen.
+
+the screen will go transitioned into the screen from `PreCombatCutsceneScreen` class, which after 3 seconds will transition into to the combat screen.
 ```java
-public class BossCutsceneScreen extends ScreenAdapter {
+public class PreCombatCutsceneScreen extends ResizableScreen {
     private static final float CUTSCENE_DURATION = 3.0f; // Cutscene lasts for 3 seconds
     private float timeElapsed = 0;
     private boolean transition;
     ...
 
+    @Override
     public void render(float delta) {
-        if (!isPaused) {
-            physicsEngine.update();
-            ServiceLocator.getEntityService().update();
-            renderer.render();
+      if (!isPaused) {
+        physicsEngine.update();
+        ServiceLocator.getEntityService().update();
+        renderer.render();
 
-            timeElapsed += delta;
-            if (timeElapsed >= CUTSCENE_DURATION && !transition) {
-                transition = true;
-                logger.info("Cutscene finished, transitioning to combat screen");
-                // dispose();
-                game.setScreen(new CombatScreen(game, oldScreen, oldScreenServices, enemy));
-            }
+        timeElapsed += delta;
+        if (timeElapsed >= CUTSCENE_DURATION && !transition) {
+          transition = true;
+          logger.info("Cutscene finished, transitioning to combat screen");
+
+          // Stop the cutscene music before transitioning
+          AudioManager.stopMusic();
+
+          game.setScreen(new CombatScreen(game, oldScreen, oldScreenServices, player, enemy));
         }
+      }
     }
 
     private void createUI() {
