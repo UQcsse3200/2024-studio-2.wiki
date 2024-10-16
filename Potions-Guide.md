@@ -1,7 +1,7 @@
 # User Guide #
 [Attack on Animals](https://github.com/UQcsse3200/2024-studio-2/wiki) contains a range of potions which spawn randomly on the map and can be picked up by the user. 
 
-Consuming these items directly can have various effects on the player, both in and out of combat. Certain items can only be used in combat (combat)(https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
+Consuming these items directly can have various effects on the player, both in and out of combat. Certain items can only be used in combat [combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat)
 
 ## Potions ##
 
