@@ -33,5 +33,8 @@ For specifics about how to develop and use the Bosses NPCs in game see:
   * [Transition to Boss](https://github.com/UQcsse3200/2024-studio-2/wiki/Transition-to-Boss)
   * [Pre-combat Cutscene](https://github.com/UQcsse3200/2024-studio-2/wiki/Pre-combat-Cutscene)
 
+* Boss Combat
+  * [Bosses inside Combat](https://github.com/UQcsse3200/2024-studio-2/wiki/Bosses-inside-Combat)
+
 * Bosses Post-combat
   * [Boss Combat Outcomes](https://github.com/UQcsse3200/2024-studio-2/wiki/Boss-Combat-Outcomes)
