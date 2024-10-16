@@ -26,7 +26,88 @@ Sinister tone, with sharp, dark melodies that cut through the air. The ominous v
 
 # Implementation
 
-### To start the healthbar beating, in the `PlayerStatsDisplay` class, add listeners to detect the triggers mentioned
+### Starting with the boss creation in `BossFactory`class
+
+Each of the bosses are created, where they are assigned their unique tasks. They are initialized with AI Task Components like ChaseTask, LeviathanTask, and GriffinTask.
+
+```java
+public class BossFactory {
+    public static Entity createBossNPC(Entity target, Entity.EnemyType type, BaseEnemyEntityConfig config) {
+        AITaskComponent aiComponent = new AITaskComponent();
+
+        // Add specific tasks for each boss type
+        if (type == Entity.EnemyType.KANGAROO) {
+            aiComponent.addTask(new ChaseTask(target, 10, 12f, 14f, new Vector2(configs.kangarooBoss.getSpeed(), configs.kangarooBoss.getSpeed()), true))
+                    .addTask(new KangaJoeyTask(target, 9f, 2));
+        } else if (type == Entity.EnemyType.WATER_BOSS) {
+            aiComponent.addTask(new LeviathanTask(target, 10, 10f, 16f, 100f, 300));
+        } else if (type == Entity.EnemyType.AIR_BOSS) {
+            aiComponent.addTask(new GriffinTask(target, 10, 30f, 300, 100f));
+        }
+        .
+        .
+    }
+}
+```
+
+### Then in the `...Task` component, methods are called to `playTensionMusic()` and trigger health bar beat
+
+### For example, for Kanga in `ChaseTask`
+```java
+public ChaseTask(Entity target, int priority, float viewDistance, float maxChaseDistance, Vector2 speed, boolean isBoss) {
+    @Override
+    public void start() {
+        super.start();
+        .
+        .
+        if (this.isBoss) {
+            playTensionMusic();
+            this.target.getEvents().trigger("startHealthBarBeating");
+        }
+        .
+        .
+    }
+
+    /**
+     * Plays the tension music to enhance the experience during the chase.
+     */
+    void playTensionMusic() {
+        // Play the music using AudioManager
+        AudioManager.stopMusic();
+        AudioManager.playMusic("sounds/tension-land-boss.mp3", true);
+    }
+
+    /**
+     * Stops playing the tension music and play the background music.
+     */
+    void stopTensionMusic() {
+        // Stop the music using AudioManager
+        AudioManager.stopMusic();
+
+        // Get the selected music track from the user settings
+        UserSettings.Settings settings = UserSettings.get();
+        String selectedTrack = settings.selectedMusicTrack; // This will be "Track 1" or "Track 2"
+
+        if (Objects.equals(selectedTrack, "Track 1")) {
+            AudioManager.playMusic("sounds/BGM_03_mp3.mp3", true);
+        } else if (Objects.equals(selectedTrack, "Track 2")) {
+            AudioManager.playMusic("sounds/track_2.mp3", true);
+        }
+    }
+    
+    @Override
+    public void stop() {
+        super.stop();
+        movementTask.stop();
+        
+        if (this.isBoss) {
+            stopTensionMusic();
+            this.target.getEvents().trigger("stopHealthBarBeating");
+        }
+    }
+```
+
+### To start the health bar beating, in the `PlayerStatsDisplay` class, add listeners to detect the triggers mentioned
 ```java
     // Add listener for kanga chase start/stop to trigger beating effect
     entity.getEvents().addListener("startHealthBarBeating", this::startHealthBarBeating);
