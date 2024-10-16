@@ -19,4 +19,4 @@ Consuming these items directly can have various effects on the player, both in a
 The Loot Boxes are designed to be consistent with the overall style of the game, with pixel-art designs for each one.
 
 # Programming Guide #
-Please go to [Items](https://github.com/UQcsse3200/2024-studio-2/wiki/Items) and [Timed Used Items](https://github.com/UQcsse3200/2024-studio-2/wiki/TimedUsedItems) for the programming guide for items and timed use items (potions) respectively.
+Please go to [Items](https://github.com/UQcsse3200/2024-studio-2/wiki/Items) and [Loot Boxes](https://github.com/UQcsse3200/2024-studio-2/wiki/LootBoxes) for the programming guide for items and Loot Boxes respectively.
