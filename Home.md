@@ -123,7 +123,7 @@ Welcome to the 2024-studio-2 wiki!
   
    **Combat Logic**
     * [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System)
-    * [Combat Manager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
+    * [Combat Manager](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Manager)
     * [Combat Moves](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Moves)
     * [Quick-Time Events](https://github.com/UQcsse3200/2024-studio-2/wiki/Quick%E2%80%90Time-Events)
     * [Combat Actions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
