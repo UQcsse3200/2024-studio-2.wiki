@@ -114,4 +114,11 @@ This section explains the `Combat Moves` class, responsible for implementing the
 
 ---
 
+### [CombatStatsChangePopup](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsChangePopup)
+This section explains the `CombatStatsChangePopup` class, responsible for displaying changes in health and hunger stats caused by combat moves. It covers:
+- **How combat stats change animations are implemented.**
+- **Communication between popup and combat-related classes.**
+
+---
+
 #### If you would like to see Visual Recordings of the Features, they are accessible at [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets) ####
