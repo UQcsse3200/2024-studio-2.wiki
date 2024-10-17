@@ -5,11 +5,11 @@ This special enemy npc interaction is used by enemy NPCs:
 * Frog 
 * Octopus
 
-**Inheritance**
+##Inheritance##
 
 PullTask extends the DefaultTask class and implements the PriorityTask interface
 
-**Dependencies**
+## Dependencies ##
 
 The PullTask class relies on several external components and services, including:
 
@@ -18,11 +18,11 @@ The PullTask class relies on several external components and services, including
 * Rendering: Uses DebugRenderer for visual debugging.
 * Service Locator: Accesses game services through the ServiceLocator to get instances of PhysicsEngine and DebugRenderer.
 
-**Constructor**
+## Constructor ##
 ```java
 public PullTask(int priority, Entity target, float viewDistance, float pullDistance)
 ```
-**Parameters**
+## Parameters ##
 * ```priority```: (type int) The priority of the task.
 * ```target```: (type Entity) The player entity that will be pulled.
 * ```viewDistance```: (type float) The maximum distance at which the enemy can detect the player.
