@@ -48,7 +48,7 @@ Tilly the Turtle is a resident of the water kingdom and offers general game hint
     </tr>
     <tr>
       <td><strong>Option 2:</strong> How to beat the final boss</td>
-      <td>"Final boss?? That Kangaroo??"</td>
+      <td>"Final boss?? That Abyssdrake??"</td>
     </tr>
     <tr>
       <td></td>
