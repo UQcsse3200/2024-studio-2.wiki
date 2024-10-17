@@ -6,9 +6,12 @@ The CombatStatsComponent class is part of the com.csse3200.game.components packa
 The CombatStatsComponent class is responsible for:
 
 Managing combat stats such as health, strength, defense, and speed.
-Tracking status effects that impact combat, such as CONFUSED, BLEEDING, POISONED, and SHOCKED.
+
 Handling combat interactions, such as reducing health upon being attacked.
+
 Managing player level, experience, and hunger.
+
+
 ## Attributes
 
 ### Basic Stats
