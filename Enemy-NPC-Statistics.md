@@ -2,7 +2,7 @@
 
 Enemy NPC strength varies within and between the different map settings. This page is dedicated to giving an overview of the strength of each of these enemies, as well as some other miscellaneous attributes.
 
-## Strength Calculations ##
+## Stat Calculations ##
 
 The enemy statistics have been implemented so that there is a gradient of strengths within each kingdom, with at least a weak enemy, and mediocre enemy and a strong enemy. To represent the overall strength of an enemy, the 'Base Stats' is calculated for each enemy with the following formula:
 
