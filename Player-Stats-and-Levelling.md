@@ -10,6 +10,7 @@ Tracking status effects that impact combat, such as CONFUSED, BLEEDING, POISONED
 Handling combat interactions, such as reducing health upon being attacked.
 Managing player level, experience, and hunger.
 ## Attributes
+
 ### Basic Stats
 maxHealth: The maximum health of the entity.
 health: The current health of the entity.
@@ -21,6 +22,8 @@ strength: The strength attribute, influencing attack damage.
 defense: The defense attribute, reducing damage taken.
 
 speed: The speed attribute, influencing movement and potentially dodge rate.
+
+
 
 ### Leveling and Experience
 experience: Current experience points, which can increase with combat and other actions.
@@ -53,6 +56,8 @@ setHunger(int hunger): Sets hunger, capping at maxHunger.
 
 addHunger(int change): Adjusts hunger by a specified amount.
 
+
+
 ### Level and Experience
 getExperience(): Returns current experience points.
 
@@ -66,9 +71,16 @@ setLevel(int level): Sets the entity's level, capped at maxLevel.
 
 addLevel(int level): Increases or decreases level.
 
-Example of initialisation and stats change:
-CombatStatsComponent playerStats = new CombatStatsComponent(100, 50, 20, 10, 15, 0, true, false, 1);
-playerStats.addHealth(10);
-playerStats.setExperience(100);
 
-This setup creates a new player with initial health, hunger, and combat stats. The player gains health, levels up through experience, and can have status effects applied or removed.
+
+
+## Health and Level Reduction
+
+If the player's health reaches **0**, the following actions occur:
+- The player's **level** is halved (rounded ip if necessary).
+- All player stats (such as **strength**, **defense**, and **speed**) are reduced to fit the new level, meaning they are recalculated based on the lower level to ensure balance in gameplay.
+
+### Example Scenario
+If the player is at **level 10** and their health drops to **0**:
+1. Their level will decrease to **5**.
+2. Stats like **strength** and **defense** will be updated according to the stats appropriate for **level 5**, reducing their effectiveness in combat until they regain their previous level.
