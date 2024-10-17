@@ -14,11 +14,12 @@ The statistics were calculated by comparison to the player character. Statistics
 
 See the 'Total Turns' in Column D in the Excel file: 
 [Combat System & Enemy Stats Simulator.xlsx](https://github.com/user-attachments/files/17406260/Combat.System.Enemy.Stats.Simulator.xlsx)
+
 The file also contains all the other calculation relevant to the stat choices.
 
 ## Base Statistics ## 
 ### Forest Biome ###
-Chicken
+[Chicken](https://github.com/UQcsse3200/2024-studio-2/wiki/Chicken-(Enemy-NPC))
 * Total Base Stats: 75
 * Health: 5
 * Attack: 10
@@ -26,7 +27,7 @@ Chicken
 * Speed: 100
 * Experience: 40
 
-Monkey
+[Monkey](https://github.com/UQcsse3200/2024-studio-2/wiki/Monkey-(Enemy-NPC))
 * Total Base Stats: 102.5
 * Health: 15
 * Attack: 30
@@ -34,7 +35,7 @@ Monkey
 * Speed: 75
 * Experience: 80
 
-Bear
+[Bear](https://github.com/UQcsse3200/2024-studio-2/wiki/Bear-(Enemy-NPC))
 * Total Base Stats: 147.5
 * Health: 25
 * Attack: 55
@@ -42,8 +43,9 @@ Bear
 * Speed: 37
 * Experience: 200
 
+
 ### Underwater Biome ###
-Frog
+[Frog](https://github.com/UQcsse3200/2024-studio-2/wiki/Frog-(Enemy-NPC))
 * Total Base Stats: 92.5
 * Health: 10
 * Attack: 60
@@ -51,24 +53,7 @@ Frog
 * Speed: 25
 * Experience: 60
 
-Electric Eel
-* Total Base Stats: 105
-* Health: 20
-* Attack: 20
-* Defense: 15
-* Speed: 100
-* Experience: 100
-
-
-Big Sawfish
-* Total Base Stats: 123.5
-* Health: 30
-* Attack: 45
-* Defense: 30
-* Speed: 37
-* Experience: 140
-
-Octopus
+[Octopus](https://github.com/UQcsse3200/2024-studio-2/wiki/Octopus-(Enemy-NPC))
 * Total Base Stats: 100.5
 * Health: 25
 * Attack: 3
@@ -76,8 +61,25 @@ Octopus
 * Speed: 85
 * Experience: 120
 
+[Electric Eel](https://github.com/UQcsse3200/2024-studio-2/wiki/Eel-(Enemy-NPC))
+* Total Base Stats: 105
+* Health: 20
+* Attack: 20
+* Defense: 15
+* Speed: 100
+* Experience: 100
+
+[Big Sawfish](https://github.com/UQcsse3200/2024-studio-2/wiki/Big-Saw-Fish-(Enemy-NPC))
+* Total Base Stats: 123.5
+* Health: 30
+* Attack: 45
+* Defense: 30
+* Speed: 37
+* Experience: 140
+
+
 ### Sky Biome ###
-Bee
+[Bee](https://github.com/UQcsse3200/2024-studio-2/wiki/Bee-(Enemy-NPC))
 * Total Base Stats: 102.5
 * Health: 5
 * Attack: 25
@@ -85,20 +87,19 @@ Bee
 * Speed: 135
 * Experience: 60
 
-Pigeon
+[Pigeon](https://github.com/UQcsse3200/2024-studio-2/wiki/Pigeon-(Enemy-NPC))
 * Total Base Stats: 120
 * Health: 20
 * Attack: 25
 * Defense: 25
 * Speed: 100
-* Experience: 25
+* Experience: 100
 
-Macaw
+[Macaw](https://github.com/UQcsse3200/2024-studio-2/wiki/Macaw-(Enemy-NPC))
 * Total Base Stats: 124
 * Health: 30
 * Attack: 40
 * Defense: 29
 * Speed: 50
 * Experience: 160
-
 
