@@ -1,10 +1,10 @@
 ## Overview ##
 The PullTask class is a component of the game's AI system, responsible for creating a behaviour where an enemy can pull a player character towards itself. As a part of the priority task system, it determines its execution order based on the proximity and visibility of the target. This behaviour is implemented through a task that checks the distance and visibility between the enemy and the player, applying a pulling force if the player is within a specified range. The use of priority tasks allows for dynamic and responsive AI behaviour, ensuring that the most relevant actions are executed in an efficient manner.
 
-** Inheritance **
+**Inheritance**
 PullTask extends the DefaultTask class and implements the PriorityTask interface
 
-** Dependencies **
+**Dependencies**
 The PullTask class relies on several external components and services, including:
 
 * Logging: Utilizes SLF4J for logging events.
@@ -12,11 +12,11 @@ The PullTask class relies on several external components and services, including
 * Rendering: Uses DebugRenderer for visual debugging.
 * Service Locator: Accesses game services through the ServiceLocator to get instances of PhysicsEngine and DebugRenderer.
 
-** Constructor **
+**Constructor**
 ```java
 public PullTask(int priority, Entity target, float viewDistance, float pullDistance)
 ```
-** Parameters **
+**Parameters**
 * ```priority```: (type int) The priority of the task.
 * ```target```: (type Entity) The player entity that will be pulled.
 * ```viewDistance```: (type float) The maximum distance at which the enemy can detect the player.
