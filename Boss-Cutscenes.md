@@ -2,6 +2,8 @@
 
 Multiple end screen cutscenes have been designed and implemented to the displayed story boards. 
 Each of the land, water, and air boss will have different scenes.
+Each boss has different finishing dialogues.
+
 
 # Implementation
 
