@@ -12,3 +12,6 @@ The MapTabComponent provides players with a detailed, larger-scale map when they
 
 **Legend:** The legend provides context for the player and landmark icons, including a north compass.
 
+### UML Diagram
+![image](https://github.com/user-attachments/assets/866a4cac-e201-49e2-a515-1386a705533e)
+
