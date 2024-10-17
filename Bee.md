@@ -9,7 +9,7 @@ Bee NPCs spawn in groups from nearby hives, appearing every 7 seconds until 5-10
 ### Special Interaction Stats ### 
 * Number Spawned from Hive: 5-10 bees
 * Spawn Rate: one bee every 7 seconds
-* Deactivation: Despawn bees when the player finds the hive and walks close to it
+* Deactivation: Despawn bees when the player finds the its hive and walks close to it
 
 https://github.com/user-attachments/assets/eebdf3f6-4f8e-4368-b1b4-0d9a9e793777
 
