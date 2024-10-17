@@ -72,7 +72,7 @@ Stats are written to and read from json using the StatSave class within GameStat
     }
 ```
 # Saving and Loading
-Stats are Saved through the SaveHandler, and can be loaded in the same way.
+Stats are Saved through the SaveHandler, and can be loaded in the same way. Currently stats are saved once a stat is incremented and when the player exits the game.
 ```java
     SaveHandler.getInstance().save(GameState.class, "saves", FileLoader.Location.LOCAL);
 
