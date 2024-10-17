@@ -27,4 +27,4 @@ Each stat type has some sub-types. This aims to further categorise stats for the
 
 # Programming Guide 
 
-For specifics about how to develop and use Enemy NPCs in game see [Enemy NPCs Programming Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPCs-Programming-Guide)
+For specifics about how to develop and use Enemy NPCs in game see [End Game Statistics Programming Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/End-Game-Statistics-Programming-Guide)
