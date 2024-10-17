@@ -164,7 +164,7 @@ Note: No stat can go below a value of 0.
 ## Unit Testing and Coverage Summary
 
 - **`Stat` Class**:
-  - The `Stat` class is thoroughly unit tested, with **100% method coverage** and **90% line coverage**.
+  - The `Stat` class is thoroughly unit tested, with **100% method coverage** and **94% line coverage**.
   - The following functionalities are covered by the tests:
     - Constructor validation, ensuring the correct instantiation of stat attributes (`statName`, `statDescription`, `current`, `max`, `hasMax`, and `type`).
     - `getCurrent()`, `getMax()`, `hasMax()` methods for retrieving stat values and max limits.
