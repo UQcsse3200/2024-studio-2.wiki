@@ -1,3 +1,6 @@
+
+<img width="1272" alt="image" src="https://github.com/user-attachments/assets/a68b50dd-17f4-4b82-ae42-cd26a5aa3c01">
+
 ## Description
 Land Kingdom is the first level each player will enter. Specifically, players will explore different areas of the land, interact with forest creatures, and collect items. The main goal is to complete quests and lead to combat the Final Boss.
 
