@@ -45,7 +45,7 @@ Pixel Art can be found [here:](https://github.com/UQcsse3200/2024-studio-2/wiki/
 
 
 ## UML
-
+![image](https://github.com/user-attachments/assets/25776af1-3034-42f5-b06e-baa2fd61cbbb)
 
 ## Testing
 **Check if Game Area is initialised**
