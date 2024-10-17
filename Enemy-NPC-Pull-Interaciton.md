@@ -2,9 +2,11 @@
 The PullTask class is a component of the game's AI system, responsible for creating a behaviour where an enemy can pull a player character towards itself. As a part of the priority task system, it determines its execution order based on the proximity and visibility of the target. This behaviour is implemented through a task that checks the distance and visibility between the enemy and the player, applying a pulling force if the player is within a specified range. The use of priority tasks allows for dynamic and responsive AI behaviour, ensuring that the most relevant actions are executed in an efficient manner.
 
 **Inheritance**
+
 PullTask extends the DefaultTask class and implements the PriorityTask interface
 
 **Dependencies**
+
 The PullTask class relies on several external components and services, including:
 
 * Logging: Utilizes SLF4J for logging events.
