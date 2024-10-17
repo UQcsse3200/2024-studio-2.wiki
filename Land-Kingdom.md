@@ -32,11 +32,10 @@ The GameArea supports generating entities by tile and absolute coordinates (Vect
 Use the switchMapTo() method to determine whether to save the current map status for future restoration.
 The resetMapHandler() method resets all map states.
 
-* Design Principles
+**Design Principles**
+* Pixel Art Design: Custom-made tiles that fit 3x3 grids to create visually consistent maps.
 
-**Pixel Art Design:** Custom-made tiles that fit 3x3 grids to create visually consistent maps.
-
-**Seamless Map Transitions:** Ensures smooth movement between different terrain types.
+* Seamless Map Transitions: Ensures smooth movement between different terrain types.
 
 Pixel Art can be found [here:](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tiles):
 
