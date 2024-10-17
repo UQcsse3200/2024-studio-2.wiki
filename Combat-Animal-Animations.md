@@ -189,7 +189,7 @@ sequenceDiagram
 
 ## Usage
 
-To use the combat animation system:
+To use the combat animation system, e.g. add combat animal animations to a new enemy entity:
 
 1. Define `combat_idle` and `combat_move` animations in the entity's texture atlas.
 2. Create enemy entities using the `CombatAnimalFactory` methods.
