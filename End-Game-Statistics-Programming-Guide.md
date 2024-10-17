@@ -125,6 +125,8 @@ Stats are displayed at the end of the game, following the defeat of the final Ka
 
 <img width="1279" alt="Screen Shot 2024-10-17 at 1 19 41 pm" src="https://github.com/user-attachments/assets/6debdb87-ed61-490e-869e-c359004df97c">
 
+
+
 ## Logging
 `StatManager` uses logging to provide information when updating stats. This is for debugging and tracking operations during gameplay:
 ```java
@@ -162,7 +164,7 @@ Note: No stat can go below a value of 0.
 ## Unit Testing and Coverage Summary
 
 - **`Stat` Class**:
-  - The `Stat` class is thoroughly unit tested, with **94% method coverage** and **90% line coverage**.
+  - The `Stat` class is thoroughly unit tested, with **100% method coverage** and **90% line coverage**.
   - The following functionalities are covered by the tests:
     - Constructor validation, ensuring the correct instantiation of stat attributes (`statName`, `statDescription`, `current`, `max`, `hasMax`, and `type`).
     - `getCurrent()`, `getMax()`, `hasMax()` methods for retrieving stat values and max limits.
@@ -191,6 +193,11 @@ Note: No stat can go below a value of 0.
   - **Stat Updates**: Ensuring stats like "items collected", "enemies defeated", and "player actions" were updated correctly during gameplay and reflected in the UI.
   - **Stat Display**: Verifying that the end-game display shows accurate and readable statistics after defeating the final boss.
   - **Saving and Loading**: Ensuring stats were accurately saved to and loaded from the save file during different game sessions.
+
+
+https://github.com/user-attachments/assets/2d26581b-e366-43e6-91b5-74003eaf66ef
+
+
 
 # UML
 
