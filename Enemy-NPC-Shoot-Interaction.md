@@ -1,5 +1,6 @@
 ## Overview ##
 [View ShootTask Implementation](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/main/com/csse3200/game/components/tasks/ShootTask.java)
+
 The ShootTask class is a component of the game's AI system, responsible for allowing an entity to wait for a specified duration before shooting a projectile at a target. As part of the priority task system, it determines when to shoot based on the distance to the target and the time elapsed since the last shot. This behaviour enables dynamic interaction in combat scenarios, ensuring that entities engage with their targets at appropriate distances and intervals.
 
 ## Inheritance ##
