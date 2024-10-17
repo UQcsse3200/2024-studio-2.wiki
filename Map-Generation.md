@@ -37,8 +37,12 @@ Dynamic Map : Continuously updating grid data and terrain based on nearby chunks
 
 ## UML
 
+![image](https://github.com/user-attachments/assets/a3c56360-1ac9-40b3-9fe5-e4dbd2378055)
+
+This UML class diagram presents four main classes along with their attributes, methods, and relationships: ForestGameArea, GameArea, TerrainLoaderComponent, Component, and TerrainFactory. The UML class diagram provides a detailed description of the collaboration between ForestGameArea and TerrainFactory, showcasing how TerrainLoaderComponent is used to load terrain chunks, thereby illustrating a hierarchical system for creating and managing game areas.
 
 ## Testing
+
 
 
 
