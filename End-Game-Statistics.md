@@ -1,7 +1,7 @@
 # Introduction
 The game has a Statistics Tracking System, which works off of the [events](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System) system.
 
-The system is made up of the `StatManager`, `StatSaveManager`, `StatDisplay` and `Stat` classes. The `StatManager` is a Component which is currently added to the Player entity. The `StatManager` allows the addition of multiple stats through json configs. These are loaded and saved using the `StatSaveManager`. 
+The system is made up of the `StatManager`, `StatDisplay` and `Stat` classes. The `StatManager` is a Component which is currently added to the Player entity. The `StatManager` allows the addition of multiple stats through json configs. These are loaded and saved using the `StatSaveManager`. 
 
 Each stat has a statName that is used as the string for events listeners and a description that is used to display the stat information to the player. A stat currently holds one value, a type and an optional max value and provides a handler to update the value on an event being triggered.
 
