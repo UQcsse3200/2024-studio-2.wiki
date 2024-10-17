@@ -222,6 +222,8 @@ Entity npc = new Entity().addComponent(aiComponent);
 
 # Testing Plan
 
+## Unit Tests for the Projectile is documented in [Bosses Projectile Tests](https://github.com/UQcsse3200/2024-studio-2/wiki/Bosses-Projectile-Tests)
+
 ## Visual Testing - https://youtu.be/yU9CXT3zjS0
 
 https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
