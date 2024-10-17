@@ -64,16 +64,7 @@ We've implemented a diverse set of move types to encourage strategic gameplay. A
 - Invalid state handling success: 98%
 - Calculation accuracy: 100% for damage, status effects, and move execution order
 
-## 5. Test Coverage Goals
-
-- Line coverage: ≥ 90%
-- Branch coverage: ≥ 85%
-- Function coverage: ≥ 95%
-- Combat combinations tested: 100%
-- Status effect combinations tested: ≥ 90%
-- Enemy type variations tested: 100%
-
-## 6. Integration Test Points
+## 5. Integration Test Points
 
 - DialogueBoxService interaction during combat
 - GameState updates pre and post-combat
@@ -82,7 +73,7 @@ We've implemented a diverse set of move types to encourage strategic gameplay. A
 - ItemUsageContext handling during combat
 - StatusEffect system integration with other game systems
 
-## 7. Combat Manager Test Matrix
+## 6. Combat Manager Test Matrix
 
 | Test Category | Test Case | Input | Expected Outcome | Validation Method |
 |---------------|-----------|-------|------------------|-------------------|
@@ -99,19 +90,19 @@ We've implemented a diverse set of move types to encourage strategic gameplay. A
 | Resource Depletion | Zero Stamina Actions | Entity attempts action with 0 stamina | Appropriate handling/fallback | No crash, logical outcome |
 
 
-## 8. Conclusion
+## 7. Conclusion
 
 The combat system is a critical component of our game, integrating complex mechanics, stat management, and player strategy. Effective user testing of this system is crucial to ensure a balanced, engaging, and bug-free player experience. Key points to remember:
 
-1. **Comprehensive Testing**: Cover all aspects of combat, from basic actions to complex special moves and status effects. This ensures that all game mechanics work as intended and interact correctly.
+1. **Comprehensive User Testing**: Due to the cyclic nature of dependencies and complex constructor arguments in our combat system, traditional unit testing is not feasible. Instead, we rely heavily on thorough and systematic user testing. This approach covers all aspects of combat, from basic actions to complex special moves and status effects. Through meticulous manual testing and user scenarios, we ensure that all game mechanics work as intended and interact correctly.
 
 2. **Performance Focus**: Maintain a strong emphasis on performance metrics. Smooth, responsive combat is essential for player enjoyment and immersion.
 
-3. **Edge Cases and Error Handling**: Pay special attention to unusual scenarios and potential error states. Robust error handling contributes significantly to the overall stability and polish of the game.
+3.**AI Behavior and Edge Cases**: Our combat AI employs a sophisticated system of weighted probabilities to select moves, introducing an element of controlled randomness. This AI considers factors such as current health, hunger levels, and the opponent's state when making decisions. While this creates more engaging and unpredictable combat, it also introduces a wide range of potential scenarios. Pay special attention to these varying combat flows, particularly focusing on edge cases where the AI's decision-making might lead to unusual game states. Thorough testing of these scenarios is crucial for ensuring the overall stability and polish of the game, as well as maintaining balanced and fair combat across different encounters.
 
 4. **User Experience**: While technical correctness is crucial, equally important is how the combat system feels to the player. User acceptance criteria should guide testing to ensure the system is not just functional, but also intuitive and enjoyable.
 
-5. **Integration**: Remember that combat doesn't exist in isolation. Testing its integration with other game systems (dialogue, save/load, animations) is vital for a cohesive player experience.
+5. **Integration**: Testing its integration with other game systems (dialogue, save/load, animations) is taken into consideration to ensure cohesive player experience and made functional sacrifices accordingly.
 
 6. **Iterative Improvement**: Use the insights gained from user testing to refine and balance the combat system. Be prepared to make adjustments based on player feedback and test results.
 
