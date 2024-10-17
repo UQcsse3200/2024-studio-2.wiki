@@ -2,6 +2,7 @@ Welcome to the 2024-studio-2 wiki!
 * ## Entities, Components
 
   * [Player](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
+    * [Player Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/Player-Stats-and-Levelling)
   * [Entity Component System (ECS)](https://github.com/UQcsse3200/2024-studio-2/wiki/Entity-Component-System-(ECS))
   * [Entities](https://github.com/UQcsse3200/2024-studio-2/wiki/Entities)
   * [Friendly NPC Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-NPCs)
