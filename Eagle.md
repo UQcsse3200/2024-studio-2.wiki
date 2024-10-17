@@ -48,7 +48,7 @@ Ethan the Eagle is a resident of the Air Kingdom and offers general game hints. 
     </tr>
     <tr>
       <td><strong>Option 2:</strong> How to beat the final boss</td>
-      <td>"Final boss?? That Kangaroo??"</td>
+      <td>"Final boss?? That Skylash??"</td>
     </tr>
     <tr>
       <td></td>
