@@ -49,6 +49,20 @@ This test assesses the capability of the StealTask to handle scenarios where mul
 
 These tests confirm that the StealTask behaves as expected under various conditions, ensuring that pigeon steal item only when appropriate (i.e., within range and after the wait time).
 
+## BlindBearTask Tests ##
+[View BlindBearTask Tests](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/test/com/csse3200/game/components/tasks/BlindBearTaskTest.java)
+
+These tests ensure the proper functioning of the `BlindBearTask`, which controls the wandering behavior of the bear NPC and how it interacts with the target (often the player). The task manages the bear's movement towards the target, handles wandering within a set range, and prioritizes movement based on the proximity of the player.
+
+### Methods ###
+- ```shouldMoveTowardsTarget()```
+This test verifies that the bear NPC moves towards the target when the `BlindBearTask` is active. The test mocks the `PlayerActions` component to simulate player movement and checks whether the bear reduces its distance from the target over a few cycles. This ensures that the bear's movement logic is functioning correctly and that it effectively closes the gap when the player is within range.
+
+- ```priorityTest()```
+This test ensures that the bear NPC correctly adjusts its task priority based on the target's distance and visibility. The test verifies that the bear only prioritizes chasing the target when within the specified view distance and if the target is visible. When the target is out of range or not moving, the task should return a negative priority, ensuring that the bear does not chase the target unnecessarily. The test covers various scenarios where the target's position changes, and the bear adjusts its behavior accordingly.
+
+These tests confirm that the `BlindBearTask` behaves as expected under different conditions, ensuring that the bear NPC moves towards the target only when appropriate and respects the prioritization logic for chasing or wandering.
+
 ## Pull Task ##
 [View Pull Task Tests](https://github.com/UQcsse3200/2024-studio-2/blob/enemyTests/source/core/src/test/com/csse3200/game/components/tasks/PullTaskTest.java) 
 
