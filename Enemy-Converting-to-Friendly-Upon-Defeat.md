@@ -28,7 +28,7 @@ Each entity has unique characteristics like whether they provide general game hi
 | Octopus   | <img src="https://github.com/user-attachments/assets/0b186df0-67c0-487b-8898-f035496ab8ff" width="100">  | [Octopus Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-Octopus)                                |
 | Bee | <img src="https://github.com/user-attachments/assets/75eddd83-6ab9-42fe-ac0d-218574d4b609" width="100">  | [Bee Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-Bee) |
 | Pigeon   | <img src="https://github.com/user-attachments/assets/add0272f-547e-431c-ba68-ad5e33eac8e7" width="100">  | [Pigeon Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-Pigeon)                                |
-| Bigsawfish | <img src="https://github.com/user-attachments/assets/b0e50e9f-0998-44f8-acec-95fe37f3efdd" width="100">  | [Bigsawfish Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-Bigsawfish)                            |
+| Bigsawfish | <img src="https://github.com/user-attachments/assets/b0e50e9f-0998-44f8-acec-95fe37f3efdd" width="100">  | [Bigsawfish Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-Bigsaw-Fish)                            |
 | Macaw  | <img src="https://github.com/user-attachments/assets/bc95b333-39c2-4680-9305-2b14f8793023" width="100">  | [Macaw Documentation](https://github.com/UQcsse3200/2024-studio-2/wiki/Friendly-Macaw)                              |
 
 </div>
