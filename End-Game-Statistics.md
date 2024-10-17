@@ -1,7 +1,7 @@
 # Introduction
-The game has a Statistics Tracking System, which works off of the [events](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System) system.
+The game has a Statistics Tracking System, which works off of the [events](https://github.com/UQcsse3200/2024-studio-2/wiki/Event-System). It utilises the GameState and SaveHandler class to maintain stats through play sessions. Upon starting a new game, or dying all stats are wiped
 
-The system is made up of the `StatManager`, `StatDisplay` and `Stat` classes. The `StatManager` is a Component which is currently added to the Player entity. The `StatManager` allows the addition of multiple stats through json configs. These are loaded and saved using the `StatSaveManager`. 
+The system is made up of the `StatManager`, `StatDisplay` and `Stat` classes. The `Stat` class handles stat initialisation and incrementation methods. The `StatManager` class handles subscribing to listeners and firing triggers for incrementing stats. The `StatDisplay` creates the stat logbook, displaying end game stats to the player.
 
 Each stat has a statName that is used as the string for events listeners and a description that is used to display the stat information to the player. A stat currently holds one value, a type and an optional max value and provides a handler to update the value on an event being triggered.
 
@@ -9,17 +9,17 @@ Each stat has a statName that is used as the string for events listeners and a d
 # Usage
 `Stat` has the following constructor
 ```java
-    public Stat(String statName, String description, int current,  Integer max, Boolean hasMax, StatType type) {
+    public Stat(String statName, String description, int current, Integer statMax, Boolean hasMax, StatType type) {
         this.statName = statName;
         this.statDescription = description;
         this.current = current;
-        this.max = max;
+        this.statMax = statMax;
         this.hasMax = hasMax;
         this.type = type;
     }
 
 ```
-Stats can be instantiated by adding them to `assets/endgameStats.config` file :
+Stats can be instantiated by adding them to `assets/defaultsaves/stats.json` file :
 ```java
 [
   {
@@ -36,40 +36,48 @@ Stats are added using the `StatManager` component in the player factory
 ```java
     player.addComponent((new StatManager(player)));
 ```
-
-# Saving and Loading
-Stats are Initialised through the StatSaveManager
+# Reading and Writing
+Stats are written to and read from json using the StatSave class within GameState.
 ```java
-    private static final String CONFIG_PATH = "configs/endgameStats.json";
-    private static final String SAVE_PATH = "saves/endgameStats.json";
+        public void write(Json json) {
+        json.writeArrayStart("stats");
+        for(Stat element : stats) {
+            json.writeObjectStart();
+            json.writeType(element.getClass());
+            json.writeValue("statName", element.getStatName());
+            json.writeValue("statDescription", element.getStatDescription());
+            json.writeValue("statCurrent", element.getCurrent());
+            json.writeValue("statHasMax", element.getStatMax()!=-1);
+            json.writeValue("statMax", element.getStatMax());
+            json.writeValue("type", element.getType());
+            json.writeObjectEnd();
+        }
+        json.writeArrayEnd();
+    }
 
-    // Initialise from config
-    FileHandle configFile = Gdx.files.local(CONFIG_PATH);
-    Array<Stat> configStats = json.fromJson(Array.class, Stat.class, configFile);
+    public void read(Json json, JsonValue jsonData) {
+        JsonValue.JsonIterator iterator = jsonData.child.iterator();
+        while(iterator.hasNext()) {
+            JsonValue value = iterator.next();
+            Stat newStat = new Stat(
+                    value.get("statName").asString(),
+                    value.get("statDescription").asString(),
+                    value.get("statCurrent").asInt(),
+                    value.get("statMax").asInt(),
+                    value.get("statHasMax").asBoolean(),
+                    Stat.StatType.valueOf(value.get("type").asString())
+            );
+            stats.add(newStat);
+        }
+    }
+```
+# Saving and Loading
+Stats are Saved through the SaveHandler, and can be loaded in the same way.
+```java
+    SaveHandler.getInstance().save(GameState.class, "saves", FileLoader.Location.LOCAL);
 
 ```
-And loaded into or from saves
-```java
-    // Check if save file exists and is not empty
-    FileHandle saveFile = Gdx.files.local(SAVE_PATH);
-    if (!saveFile.exists() || saveFile.length() == 0) {
-        // Copy config stats to save file
-        saveFile.writeString(json.prettyPrint(configStats), false);
-    } else {
-        // Load stats from save
-        stats = json.fromJson(Array.class, Stat.class, saveFile);
-
-        // Ensure all config stats are in save stats
-        for (Stat configStat : configStats) {
-            if (!containsStat(stats, configStat.getStatName())) {
-                stats.add(configStat);
-            }
-        }
-
-        // Save the updated stats back to the save file
-        saveFile.writeString(json.prettyPrint(stats), false);
-    }
-They are saved to `assets/saves/endgameStats.json`. These stats are used for tracking until the file is manually reset.
+They are saved to `assets/saves/stats`. These stats are used for tracking until the file is manually reset.
 ```java
 [
 {
@@ -88,7 +96,7 @@ They are saved to `assets/saves/endgameStats.json`. These stats are used for tra
 ## Event Service Integration
 The `StatManager` integrates with the EventService by registering event listeners for each stat using its statName. When an event with the matching name is triggered, `incrementStat` is invoked, modifying the corresponding stat based on the provided operation.
 
-Stats are managed within the StatManager. Firstly they are setup and a listener is registered for now only tracking item collection
+Stats are managed within the StatManager. Firstly they are setup and a listener (example using item collection)
 ```java
     void setupStats() {
         // Event for defeating an enemy
@@ -115,7 +123,7 @@ If an "addItem" event is triggered handle the collection of an item by triggerin
 # Stat Display 
 Stats are displayed at the end of the game, following the defeat of the final Kangaroo Boss. This is achieved within the `StatDisplay` class using the GDXLib table ui system.
 
-<img width="1392" alt="Screen Shot 2024-09-12 at 9 11 10 am" src="https://github.com/user-attachments/assets/a555a484-132d-4246-96ab-000e5b5df825">
+<img width="1279" alt="Screen Shot 2024-10-17 at 1 19 41 pm" src="https://github.com/user-attachments/assets/6debdb87-ed61-490e-869e-c359004df97c">
 
 ## Logging
 `StatManager` uses logging to provide information when updating stats. This is for debugging and tracking operations during gameplay:
@@ -176,14 +184,6 @@ Note: No stat can go below a value of 0.
   
   - **Approach**: Integration testing was performed by simulating real gameplay, where item collection events and combat events trigger stat updates. The final boss defeat scenario tested the correct display of all accumulated statistics.
 
-- **StatSaveManager**:
-  - This component was visually verified to ensure correct functionality during gameplay.
-  - **Focus**: Checking that stats are properly saved and loaded between game sessions.
-  - **Testing Approach**:
-    - Game progress was saved after events (such as item collection or combat victories).
-    - Upon reloading the game, the stats were checked for consistency, ensuring no data loss or corruption in the save file.
-    - The system also ensures that new stats added in configuration are correctly merged into the save file.
-
 ## Play Testing
 
 - **Objective**: Play testing was performed to ensure the `StatManager`, `StatDisplay`, and `StatSaveManager` work cohesively during a full playthrough, especially during combat and after defeating the final boss.
@@ -191,11 +191,6 @@ Note: No stat can go below a value of 0.
   - **Stat Updates**: Ensuring stats like "items collected", "enemies defeated", and "player actions" were updated correctly during gameplay and reflected in the UI.
   - **Stat Display**: Verifying that the end-game display shows accurate and readable statistics after defeating the final boss.
   - **Saving and Loading**: Ensuring stats were accurately saved to and loaded from the save file during different game sessions.
-
-# Improvements
-More complex stats will be calculated for such as win percentages / item usages / steps taken / damage dealt / taken
-
-Stat saves will need to be flushed and removed on game exit and new game start, only being saved when the game is loaded.
 
 # UML
 
