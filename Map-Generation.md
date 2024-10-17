@@ -43,6 +43,33 @@ This UML class diagram presents four main classes along with their attributes, m
 
 ## Testing
 
+This test is initialized and it is checked that the grid within the object is properly initialized and not null, confirming that its size is zero. It then verifies that the tile type count map is initialized and not null, ensuring the object starts in a valid state.
+
+```
+    public void setUp() {
+        // Create simulated TiledMap and TerrainResource objects
+        tiledMap = Mockito.mock(TiledMap.class);
+        terrainResource = Mockito.mock(TerrainComponent.TerrainResource.class);
+
+        // Create a mock MapLayers object and set it to the return value of TiledMap
+        MapLayers mapLayers = Mockito.mock(MapLayers.class);
+        TiledMapTileLayer tileLayer = Mockito.mock(TiledMapTileLayer.class);
+        Mockito.when(mapLayers.get(0)).thenReturn(tileLayer);
+        Mockito.when(tiledMap.getLayers()).thenReturn(mapLayers);
+
+        // initialise TerrainChunk
+        terrainChunk = new TerrainChunk(new GridPoint2(0, 0), tiledMap);
+    }
+
+    public void testInitialization() {
+        // Check that the grid is initialized
+        assertNotNull(terrainChunk.grid);
+        assertEquals(0, terrainChunk.grid.size);
+
+        // Check that the tile is initialized
+        assertNotNull(terrainChunk.tileTypeCount);
+    }
+```
 
 
 
