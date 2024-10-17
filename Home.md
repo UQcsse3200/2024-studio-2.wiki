@@ -129,8 +129,7 @@ Welcome to the 2024-studio-2 wiki!
     * [Combat Actions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
 
   **Testing**
-    * [Testing Plan: Combat Logic User Test](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
-
+    * [Testing Plan: Combat Logic User Test](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Logic-User-Tests)
 
 * ## [Mini-Games](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Games)
   * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
