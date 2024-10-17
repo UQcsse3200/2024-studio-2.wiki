@@ -14,15 +14,15 @@ This test documentation covers both components' functionality, integration, and 
 
 | ID | Test Case | Input | Expected Output | Preconditions |
 |----|-----------|-------|-----------------|---------------|
-| UI1 | Create UI components | Component creation | All UI elements properly initialized | Graphics context available |
+| UI1 | Load combat screen with UI components | Component creation | All UI elements properly initialized | Game, Screen, Entities and Buttons are initialized and loaded properly |
 | UI2 | Asset loading | Resource paths | Assets loaded correctly | Valid asset files |
-| UI3 | Table layout | Window dimensions | Correct component positioning | Stage initialized |
+| UI3 | Table layout | Window dimensions | Correct component positioning | Button Stage initialized Entity stats loaded |
 
-### 2.2 Input Handling
+### 2.2 Input Handling In QTE
 
 | ID | Test Case | Input | Expected Output | Preconditions |
 |----|-----------|-------|-----------------|---------------|
-| IH1 | Button click responses | Click events | Appropriate event triggers | UI fully initialized |
+| IH1 | Button click to initiate events in QTE | Click events | Appropriate event triggers | UI fully initialized |
 | IH2 | QTE timing window | Button press within window | Perfect hit registered | QTE active |
 | IH3 | QTE timing - too early | Early button press | Fast indicator shown | QTE active |
 | IH4 | QTE timing - too late | Late/no button press | Slow indicator shown | QTE active |
@@ -44,13 +44,6 @@ This test documentation covers both components' functionality, integration, and 
 | SM2 | Update cycle | Time progression | Correct count updates | Countdown active |
 | SM3 | Screen transition | Count reaches 0 | Combat screen loaded | Game instance available |
 
-### 2.5 Event Generation
-
-| ID | Test Case | Input | Expected Output | Preconditions |
-|----|-----------|-------|-----------------|---------------|
-| EG1 | QTE sequence creation | Demo request | 4 QTEs with correct timings | None |
-| EG2 | Event timing verification | QTE array | Correct duration sequence | None |
-| EG3 | Delay timing verification | QTE array | Proper delays between events | None |
 
 ## 3. Integration Tests
 
@@ -66,11 +59,10 @@ This test documentation covers both components' functionality, integration, and 
 
 | ID | Test Case | Input | Expected Output | Preconditions |
 |----|-----------|-------|-----------------|---------------|
-| RM1 | Asset lifecycle | Screen lifecycle | Proper loading/unloading | ResourceService available |
-| RM2 | Memory cleanup | Dispose calls | Resources properly freed | Components initialized |
-| RM3 | Service locator usage | Service requests | Correct service provision | ServiceLocator configured |
+| RM1 | Asset Availability | Screen Sequencing | Proper loading/unloading | Required Services registered correctly |
+| RM2 | Service locator usage | Service requests | Correct service provision | ServiceLocator registered |
 
-## 4. Integration Test Failures and Their Impact
+## 4. Integration Test Failures and Impacts
 
 Several integration tests have failed, revealing significant issues in the QuickTimeEvent system:
 
@@ -86,7 +78,7 @@ These failures are causing ripple effects throughout the codebase, particularly 
 
 The integration test failures have brought attention to pre-existing issues in the main game code:
 
-1. Circular Dependencies: The codebase suffers from extensive circular dependencies, with this class being part of 98 cycles containing 87 classes. This issue has been flagged in the SonarCloud analysis for the UQ CSSE3200 2024 Studio 2 project at the University of Queensland.
+1. Circular Dependencies: The codebase suffers from extensive circular dependencies, with this class being part of 98 cycles containing 87 classes. This issue has been flagged in the [SonarCloud](https://sonarcloud.io/project/issues?impactSeverities=HIGH&issueStatuses=OPEN%2CCONFIRMED&id=UQcsse3200_2024-studio-2&open=AZJbBygmXuQSTwq478-f).
 
 2. Impact of Circular Dependencies:
    - Disrupts dependency hierarchy and layer structure between packages
