@@ -104,3 +104,26 @@ For information on how the attack move was calculated refer to the [Combat Syste
 * Speed: 50
 * Experience: 160
 
+** Implementation **
+All enemy npc statistics are defined in the enemyNPCs.json file:
+
+'''java
+  "chicken": {
+    "spritePath": "images/enemy-chicken.atlas",
+    "health": 5,
+    "baseAttack": 10,
+    "defense": 10,
+    "speed": 200,
+    "experience": 40,
+    "isEnemy": 1
+  },
+  "frog": {
+    "spritePath": "images/enemy-frog.atlas",
+    "health": 10,
+    "baseAttack": 60,
+    "defense": 10,
+    "speed": 50,
+    "experience": 60,
+    "isEnemy": 1
+  },
+'''
