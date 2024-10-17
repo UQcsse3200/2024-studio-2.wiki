@@ -11,6 +11,10 @@ Bee NPCs spawn in groups from nearby hives, appearing every 7 seconds until 5-10
 * Spawn Rate: one bee every 7 seconds
 * Deactivation: Despawn bees when the player finds the hive and walks close to it
 
+https://github.com/user-attachments/assets/eebdf3f6-4f8e-4368-b1b4-0d9a9e793777
+
+
+
 ## Enemy Stats ## 
 Enemy Bee NPC stats are defined in an NPC.json file which are loaded into the game using the FileLoader class.
 * health : 10
