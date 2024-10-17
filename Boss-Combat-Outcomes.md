@@ -73,3 +73,6 @@ Handle the event triggers and event listeners after defeating or losing to the b
 # Testing Plan
 
 Visual testing, with captioning to explain: https://youtu.be/Ny-1nAlynto
+
+https://github.com/user-attachments/assets/8a6d154b-2e65-4957-bd56-997df252fc82
+
