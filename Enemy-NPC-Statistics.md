@@ -16,7 +16,7 @@ See the 'Total Turns' in Column D in the Excel file:
 [Combat System & Enemy Stats Simulator.xlsx](https://github.com/user-attachments/files/17406429/Combat.System.Enemy.Stats.Simulator.xlsx).
 
 The file also contains all the other calculation relevant to the stat choices.
-For information on how the attack move was calculated refer to the (Combat System)[https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System].
+For information on how the attack move was calculated refer to the [Combat System](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System).
 
 ## Base Statistics ## 
 ### Forest Biome ###
