@@ -2,11 +2,6 @@
 The `CombatStatsChangePopup` class provides a visual representation of changes in stats (health and hunger) for both the player and animal during combat, covering all stats changes caused by combat moves. The stats changes are displayed briefly as an entity is affected by individual combat moves, before they are animated and fade out of the screen. A demonstration of how it works can be seen from the [video testing](https://drive.google.com/file/d/1np6zF1KxJ32hjFa7ZHqQDesYXmvArc_I/view?usp=sharing).
 
 # Design
-The combat system follows a turn-based approach where players select their moves, and the outcomes are displayed on screen. Stat changes are visualized using color-coded text that appears above the entities involved in combat.
-
-Certainly! I'll rewrite the "Design" section in markdown format with the information you've provided:
-
-## Design
 
 The combat system follows a turn-based approach where players select their moves, and the outcomes are displayed on screen. Stat changes are visualized using color-coded text that appears above the entities involved in combat.
 
