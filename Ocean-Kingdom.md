@@ -1,3 +1,7 @@
+
+<img width="1274" alt="Screenshot 2024-10-17 at 12 51 18 PM" src="https://github.com/user-attachments/assets/4fcb6f09-a87e-497e-b102-b660468e3a55">
+
+
 ## Description
 Ocean Kingdom is the second level after the First Final Boss is defeated. Likewise, players will explore different areas, interact with ocean creatures, and collect items. The main goal is to complete quests and lead to combat the second Final Boss.
 
