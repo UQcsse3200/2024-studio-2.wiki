@@ -166,5 +166,8 @@ Testing ensures that the functionalities being developed work as expected, which
 ## Testing Plan
 Visual testing, with captioning to explain: https://youtu.be/Ny-1nAlynto?si=SvrpFAjzTigmaW_O&t=25
 
+https://github.com/user-attachments/assets/4553a3ba-251a-412c-804c-97092cabe9dc
+
+
 # UML Diagram
 ![BossFactory](https://github.com/user-attachments/assets/0b82f73a-e989-4820-acbb-d4ac6313cbff)
