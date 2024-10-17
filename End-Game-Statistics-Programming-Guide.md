@@ -194,4 +194,5 @@ Note: No stat can go below a value of 0.
 
 # UML
 
-![StatUML](https://github.com/user-attachments/assets/f528fd01-834f-4ff5-bb3f-40fd8afa320f)
+![STAT_UML](https://github.com/user-attachments/assets/e0e69e56-a7d6-4095-8719-216e868abd6a)
+
