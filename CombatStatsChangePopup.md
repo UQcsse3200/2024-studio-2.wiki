@@ -36,10 +36,65 @@ For special moves, the change in health, hunger, and `playerStats` are passed in
 
 # UML Diagrams
 ## Class Diagram
-![image](https://github.com/user-attachments/assets/b68487fb-acb2-40ef-b592-4e8033ada700)
+
+```mermaid
+classDiagram
+    class CombatManager {
+        -Entity player
+        -Entity enemy
+        -CombatStatsComponent playerStats
+        -CombatStatsComponent enemyStats
+        -Action playerAction
+        -Action enemyAction
+        +executeMoveCombination(Action, Action)
+        +handleStatusEffects()
+        +checkCombatEnd()
+    }
+    class CombatStatsChangePopup {
+        +create()
+        +update()
+        -displayStatChange(Entity, String, int)
+    }
+    class UIComponent {
+        +create()
+        +render()
+    }
+    class Component {
+        +create()
+        +update()
+    }
+    class Entity {
+        +addComponent(Component)
+        +getComponent(Class)
+    }
+    CombatManager --|> Component
+    CombatStatsChangePopup --|> UIComponent
+    UIComponent --|> Component
+    CombatManager --> Entity : manages
+    CombatManager --> CombatStatsChangePopup : uses
+    Entity --> Component : has
+```
 
 ## Sequence Diagram
-![image](https://github.com/user-attachments/assets/51bc0383-b77c-4e69-ad48-112aa0b19dfd)
+
+```mermaid
+sequenceDiagram
+    participant Player
+    participant CombatManager
+    participant Enemy
+    participant CombatStatsChangePopup
+
+    Player->>CombatManager: Select Action
+    CombatManager->>Enemy: Select Action
+    CombatManager->>CombatManager: executeMoveCombination()
+    CombatManager->>CombatStatsChangePopup: Trigger stat changes
+    CombatStatsChangePopup->>Player: Display player stat changes
+    CombatStatsChangePopup->>Enemy: Display enemy stat changes
+    CombatManager->>CombatManager: handleStatusEffects()
+    CombatManager->>CombatStatsChangePopup: Trigger status effect changes
+    CombatStatsChangePopup->>Player: Display status effect changes
+    CombatManager->>CombatManager: checkCombatEnd()
+```
 
 # Visual Testing
 
