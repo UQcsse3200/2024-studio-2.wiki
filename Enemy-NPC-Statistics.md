@@ -104,10 +104,10 @@ For information on how the attack move was calculated refer to the [Combat Syste
 * Speed: 50
 * Experience: 160
 
-** Implementation **
-All enemy npc statistics are defined in the enemyNPCs.json file:
+## Implementation ##
+All enemy npc statistics are defined in the enemyNPCs.json file. The following is an example of how the chicken and frog are implemented:
 
-'''java
+```java
   "chicken": {
     "spritePath": "images/enemy-chicken.atlas",
     "health": 5,
@@ -126,4 +126,16 @@ All enemy npc statistics are defined in the enemyNPCs.json file:
     "experience": 60,
     "isEnemy": 1
   },
-'''
+```
+
+In combat, certain stats are slightly randomized for unpredictability. Health and Defense are randomized by +- 1, and Attack by +- 2. This is done in the createBaseEnemy function in EnemyFactory.java:
+```java
+.addComponent(new CombatStatsComponent(config.getHealth() + (int)(MathUtils.random() * 2) - 1,
+    config.getHunger(), Math.max(0,
+    config.getBaseAttack() + (int)(MathUtils.random() * 5) - 2),
+    config.getDefense() + (int)(MathUtils.random() * 2), config.getSpeed()/2,
+    config.getExperience(), false, false, 1))
+```
+
+It is also worth mentioning that the combat speed is half of what is defined in the config, this is because the overworld speed matches what is in the config, but combat speed for the player is roughly half.
+
