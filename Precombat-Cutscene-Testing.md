@@ -9,7 +9,7 @@ The Enemy/Boss Combat Cut Scene Test focuses on visually verifying that the cuts
 - Confirm that the cutscene transitions back into gameplay without glitches, positioning the player character correctly for combat.
 
 ## Testing Process
-The testing process involves running the game and observing the precombat cutscene in various scenarios. Key aspects are recorded to ensure functionality and adherence to design specifications.
+The [testing process](https://www.youtube.com/watch?v=Ny-1nAlynto) involves running the game and observing the precombat cutscene in various scenarios. Key aspects are recorded to ensure functionality and adherence to design specifications.
 
 ### Visual Testing for Land Enemy/Boss NPCs:
 
