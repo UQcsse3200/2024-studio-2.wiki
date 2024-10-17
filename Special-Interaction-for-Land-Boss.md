@@ -186,6 +186,82 @@ Entity npc = new Entity().addComponent(aiComponent);
 
 https://github.com/user-attachments/assets/8cd3d9bb-1fea-43e9-b8b3-2c146fc2736d
 
+## Testing for the Joey entity
+### In `EnemyFactoryTest` class:
+```java
+/**
+     * Tests Creation of a joey.
+     */
+    @Test
+    void TestJoeyCreation() {
+        assertNotNull(joey, "Joey should not be null.");
+    }
+
+    /**
+     * Tests that the joey is an Entity.
+     */
+    @Test
+    void TestJoeyIsEntity() {
+        assertEquals(joey.getClass(), Entity.class);
+    }
+
+    /**
+     * Tests that the joey has the correct components.
+     */
+    @Test
+    void TestJoeyHasComponents() {
+        assertNotNull(joey.getComponent(PhysicsComponent.class));
+        assertNotNull(joey.getComponent(PhysicsMovementComponent.class));
+        assertNotNull(joey.getComponent(JoeyAnimationController.class));
+        assertNotNull(joey.getComponent(CombatStatsComponent.class));
+        assertNotNull(joey.getComponent(HitboxComponent.class));
+        assertNotNull(joey.getComponent(ColliderComponent.class));
+    }
+
+    /**
+     * Tests that the joey has the correct stats.
+     */
+    @Test
+    void TestJoeyStats() {
+        assertTrue((joey.getComponent(CombatStatsComponent.class).getHealth() > 45)
+                        && (joey.getComponent(CombatStatsComponent.class).getHealth() < 55),
+                "joey should have between 45 and 55 HP.");
+        assertTrue((joey.getComponent(CombatStatsComponent.class).getStrength() > 20)
+                        && (joey.getComponent(CombatStatsComponent.class).getStrength() < 30),
+                "joey should have between 20 and 30 Attack.");
+        assertTrue((joey.getComponent(CombatStatsComponent.class).getDefense() > 20)
+                        && (joey.getComponent(CombatStatsComponent.class).getDefense() < 30),
+                "joey should have between 20 and 30 defense.");
+        assertEquals(400,
+                joey.getComponent(CombatStatsComponent.class).getSpeed(),
+                "joey should have 400 speed.");
+        assertEquals(85,
+                joey.getComponent(CombatStatsComponent.class).getExperience(),
+                "joey should have 85 experience.");
+    }
+
+    /**
+     * Tests that the joey has correct animations.
+     */
+    @Test
+    void TestJoeyAnimation() {
+        assertTrue(joey.getComponent(AnimationRenderComponent.class).hasAnimation("wander") ,
+                "Joey should have wander animation.");
+        assertTrue(joey.getComponent(AnimationRenderComponent.class).hasAnimation("chase") ,
+                "Joey should have chase animation.");
+    }
+
+    /**
+     * Tests that the joey is in the correct spot when placed.
+     */
+    @Test
+    void TestJoeySetPosition() {
+        Vector2 pos = new Vector2(0f, 0f);
+        joey.setPosition(pos);
+        assertEquals(pos, joey.getPosition());
+    }
+```
+
 # UML Diagram
 
 ## Sequence Diagram
