@@ -13,9 +13,10 @@ Speed is deemed to have less importance as it only acts as a binary in combat, f
 The statistics were calculated by comparison to the player character. Statistics for how much each attack does to the player and vice versa were calculated to give an approximate in-game strength value, and then tinkered with until reasonable.
 
 See the 'Total Turns' in Column D in the Excel file: 
-[Combat System & Enemy Stats Simulator.xlsx](https://github.com/user-attachments/files/17406260/Combat.System.Enemy.Stats.Simulator.xlsx)
+[Combat System & Enemy Stats Simulator.xlsx](https://github.com/user-attachments/files/17406429/Combat.System.Enemy.Stats.Simulator.xlsx).
 
 The file also contains all the other calculation relevant to the stat choices.
+For information on how the attack move was calculated refer to the (Combat System)[https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-System].
 
 ## Base Statistics ## 
 ### Forest Biome ###
