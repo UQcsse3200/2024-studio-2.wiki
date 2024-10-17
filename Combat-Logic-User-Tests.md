@@ -1,115 +1,83 @@
+# Combat Logic User Tests
+
 ## Overview
-The `CombatManager` class is the core controller for the turn-based combat system, managing all behind-the-scenes combat interactions between the player and enemy.
-CombatManager extends the Component class, allowing it to be added as a part of combat screen and giving access to the same entity event calls that happen within the scope of combat.
 
-## Key Components
-### Move Combinations
-Executes 16 unique player-enemy move combinations, ensuring all interactions—such as Attack vs Guard or Sleep vs Item—produce the correct combat outcomes each turn.
+The Combat Manager is a critical component of the game's battle system, responsible for orchestrating turn-based combat between player and enemy entities. This test suite aims to verify the reliability, accuracy, and performance of all combat-related functionality while ensuring a seamless player experience.
 
-### Enemy Move Generation
-Dynamically selects enemy actions by mixing randomness and strategy, adjusting behaviour based on the combat situation (e.g., healing when health is low).
+The CombatManager class handles the following core responsibilities:
 
-### Status Effects
-Manages and applies Bleed, Poisoned, and Shocked effects, tracking their duration and impact each round. These effects persist, draining health or causing other penalties, and CombatManager keeps track of all of these.
+1. **Combat Flow Management**
+   - Turn sequence coordination
+   - Action selection processing
+   - Move execution ordering
+   - Combat state management
 
-### Confusion Move Handling
-If Confusion status is active, the player’s chosen move is replaced with a random one mid-turn, forcing unexpected actions and disrupting their strategy.
+2. **Stats and Effects Processing**
+   - Health and stamina calculations
+   - Status effect application and duration tracking
+   - Multi-hit attack calculations
+   - Guard and defense modifications
 
-### Dialogue Management
-Generates detailed text for each combat round, summarising player and enemy actions along with narrative-driven status effects to maintain immersion.
+3. **Special Move Management**
+   - Enemy move pattern recognition
+   - Special move combination tracking
+   - Effect trigger management
+   - Move history maintenance
 
-### Animation Signalling
-Coordinates combat actions with animations by triggering events in sync with the game's state, ensuring smooth visual feedback during battles.
+4. **Combat Resolution**
+   - Victory/defeat condition checking
+   - Experience and reward calculation
+   - Combat state cleanup
+   - Game state updates
 
+## Combat Manager Test Matrix
 
-## Usage
-As of Sprint 4, in the context of the combat system and combat screen, a `CombatManager` is instantiated when a new CombatScreen class is created, and is added as a component to it. It is also initialised beforehand so it can be passed into the CombatActions class (which is also a component of the CombatScreen's ui entity), as CombatActions requires it for logic passing.
-```java
-public class CombatScreen extends ScreenAdapter {
-   ...
-  /**
-   * Creates the main game's ui including components for rendering ui elements to the screen and
-   * capturing and handling ui input.
-   */
-  private void createUI() {
-    ...
-    // Initialise combat manager with instances of player and enemy to be passed into combat actions
-    CombatManager manager = new CombatManager(player, enemy);
+| Test Category | Test Case | Input | Expected Outcome | Validation Method |
+|---------------|-----------|-------|------------------|-------------------|
+| Basic Combat Actions | Player Attack vs Enemy Attack | Player selects ATTACK, Enemy selects ATTACK | Both entities take damage based on strength/defense stats | Health values decrease appropriately |
+| | Player Guard vs Enemy Attack | Player selects GUARD, Enemy selects ATTACK | Player takes reduced damage | Player's health decreases by less than a normal attack |
+| | Player Sleep vs Enemy Guard | Player selects SLEEP, Enemy selects GUARD | Player recovers stamina, no damage dealt | Player's stamina increases, health unchanged |
+| Status Effects | Confusion Effect | Player is confused and selects an action | Action may be randomly changed | Check if action executed matches selected action |
+| | Bleeding Effect | Player has bleeding status | Player takes damage over time | Health decreases each turn by correct percentage |
+| Special Moves | Enemy Special Move Combination | Enemy performs specific move sequence | Special move triggers | Special effects are applied correctly |
+| Invalid States | Null Action Selection | Either player or enemy action is null | Error logged, turn skipped | No crash, appropriate error message |
+| | Missing Components | Entity missing CombatMoveComponent | Error logged, graceful handling | No crash, appropriate error message |
+| Edge Cases | Zero Health Combat | Entity starts with 0 health | Combat ends immediately | Appropriate end combat event triggered |
+| | Maximum Stat Values | Stats at maximum possible values | Calculations handle large numbers | No overflow, correct results |
+| Resource Depletion | Zero Stamina Actions | Entity attempts action with 0 stamina | Appropriate handling/fallback | No crash, logical outcome |
 
-    Entity ui = new Entity();
+## Performance Metrics
 
-    ui.addComponent(new InputDecorator(stage, 10))
-        .addComponent(manager)
-        .addComponent(new CombatActions(
-            this.game, manager, oldScreen, oldScreenServices
-        ))
-        ...
+- Combat round resolution: < 100ms
+- Status effect calculation: < 50ms
+- Move combination execution: < 150ms
+- Combat end check: < 50ms
 
-    ServiceLocator.getEntityService().register(ui);
-  }
-```
+## Quality Metrics
 
-## UML Diagram: CombatManager
-The UML diagram below illustrates the interactions between CombatManager and other classes.
+- Combat system uptime: 99.9%
+- Error recovery rate: 95%
+- Invalid state handling success: 98%
+- Damage calculation precision: 100%
+- Status effect timing accuracy: 100%
+- Move execution order accuracy: 100%
 
-CombatManager most notably interacts with the `CombatStatsComponent` class, as this is the structure that stores the attacking and defending enemy's stats which are being affected.
+## Test Coverage Requirements
 
-![image](https://github.com/user-attachments/assets/7bad628c-ec79-4c9b-bee1-d25e829f0955)
+- Line coverage: ≥ 90%
+- Branch coverage: ≥ 85%
+- Function coverage: ≥ 95%
+- Combat combinations tested: 100%
+- Status effect combinations tested: ≥ 90%
+- Enemy type variations tested: 100%
 
-## CombatManager Class
-## Attributes:
-- `player`: A reference to the player entity involved in the combat.
-- `enemy`: A reference to the enemy entity the player is fighting against.
-- `playerStats`: Stores the original combat stats of the player.
-- `enemyStats`: Stores the original combat stats of the enemy.
-- `playerAction`: The action chosen by the player during their turn.
-- `enemyAction`: The action selected by the enemy for its turn.
-- `playerMove`: A reference to the player's CombatMoveComponent. This will contain the player's CombatMoves initialised in the PlayerFactory.
-- `enemyMove`: A reference to the player's CombatMoveComponent. This will contain the enemy's CombatMoves initialised in the PlayerFactory.
-- `playerItem`: The item the player has selected to use during combat.
-- `playerItemIndex`: The index of the selected item in the player’s inventory.
-- `playerItemContext`: The context in which the selected item is being used.
-- `statusEffectDuration`: Tracks the duration of any status effects applied during combat.
-- `moveChangedByConfusion`: A flag indicating if the player’s move was altered by confusion status.
+## Integration Test Points
 
-## Functions
-### **Initialisation & Setup**
-- `create()`: Initialises the combat manager and sets up the components for the battle.
-
-### **Player Actions & Item Usage**
-- `onPlayerActionSelected(String playerActionStr)`: Processes the action chosen by the player, such as attacking or defending. This function takes in the parameter 'playerActionStr', which is passed in from CombatActions from a corresponding button trigger. It should be one of "ATTACK", "GUARD", "SLEEP", or "ITEMS".
-
-- `usePlayerItem(AbstractItem item, int index, ItemUsageContext context)`: Handles the logic for using an item from the player’s inventory during combat. Contains parameters relevant to the `useItem` function in the InventoryDisplay class.
-
-- `handlePlayerConfusion()`: Manages the effects of the confusion status, altering the player’s move.
-
-### **Enemy Actions**
-- `selectEnemyMove()`: This function is where the enemy move `Action` is selected for each combat turn. The current implementation selects a move using weighted randomness, considering move availability, redundancy avoidance, and the enemy and player's current health and hunger stats, to select a move based on predicted player moves and keep combat engaging.
-
-### **Status Effect Management**
-- `handleStatusEffects()`: Applies and updates all active status effects on entities during combat.
-
-- `handleBleed()`: Processes the mechanics of the "bleed" status effect.
-
-- `handlePoisoned()`: Manages the poisoned status on an entity.
-
-- `handleShocked()`: Handles the effects of the "shocked" status during the battle.
-
-### **Combat Move Handling, Sequencing & Execution**
-- `executeMoveCombination(Action playerAction, Action enemyAction)`: Given a player action and enemy action, handles the unique move combination and relevant sequencing. The sequencing can be based on either the speed of the two entities, or the combination of moves themselves (using an item always goes first). Also executes the CombatMoves.
-- `checkSpecialMoveCombination()`: Checks if the player and enemy performed a special move combination.
-- `checkCombatEnd()`: Checks if the conditions to end the combat have been met.
-
-### **Getters & Helper Functions**
-- `getPlayer()`: Returns the player entity involved in combat.
-- `getEnemy()`: Returns the enemy entity involved in combat.
-- `getPlayerStats()`: Retrieves the player's combat statistics.
-- `getEnemyStats()`: Retrieves the enemy's combat statistics.
-- `playerStatusEffects()`: Returns a string representing the player's active status effects.
-- `getMultiHitsLanded()`: Returns the number of successful multi-hits landed (between 0 and 4), as simulated by a Bernoulli distribution.
-
-
-## Sequence Diagram
-The diagram outlines the core mechanics of a combat encounter, including the interaction between the Player, Enemy, and the CombatManager responsible for managing the battle.
-
-![image](https://github.com/user-attachments/assets/36c32855-f9b5-420a-a011-9fd454c281f3)
+- DialogueBoxService interaction
+- GameState management
+- SaveHandler integration
+- AnimationDisplay synchronization
+- CombatStatsComponent interaction
+- CombatMoveComponent coordination
+- ItemUsageContext handling
+- StatusEffect system integration
