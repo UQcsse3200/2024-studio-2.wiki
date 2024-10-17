@@ -95,6 +95,24 @@ public class CombatAnimalFactory {
 }
 ```
 
+
+### `CombatArea` class
+
+Changes in animations (between IDLE and MOVE) are triggered from this class. Specifically, the functions `startEnemyAnimation(CombatAnimation animation)` and `startPlayerAnimation(CombatAnimation animation)`.
+
+```java
+    public void startEnemyAnimation(CombatAnimation animation) {
+        switch (animation) {
+            case IDLE:
+                enemyDisplay.getEvents().trigger("idleLeft");
+                break;
+            case MOVE:
+                enemyDisplay.getEvents().trigger("moveLeft");
+                break;
+        }
+    }
+```
+
 ## UML Diagrams
 
 ### Class Diagram
@@ -169,18 +187,12 @@ To use the combat animation system:
 
 1. Define `combat_idle` and `combat_move` animations in the entity's texture atlas.
 2. Create enemy entities using the `CombatAnimalFactory` methods.
-3. Add entities to the Combat Screen.
-4. Trigger animation changes by calling the appropriate event on the entity:
-   - `entity.getEvents().trigger("idleLeft")`
-   - `entity.getEvents().trigger("idleRight")`
-   - `entity.getEvents().trigger("moveLeft")`
-   - `entity.getEvents().trigger("moveRight")`
-
-The `CombatAnimationController` will automatically handle the animation changes based on these events.
+3. Ensure the necessary textures (sprite sheet image file) and texture Atlases are loaded into the `CombatArea` by `CombatAreaConfig.java`.
+4. Changes in animations will be triggered centrally from the `CombatArea`.
 
 ## Notes
 
 - The player is placed on the left side of the combat screen and faces right, while enemies face left.
 - The `CombatAnimationController` handles flipping the entity sprite based on the direction it should face.
-- Special handling is implemented for the Bee enemy type, which does not flip when facing left.
+- Special handling is implemented for the Bee enemy type, because it faces a different side in the sprite sheet.
 - Animation speeds and entity scaling can be adjusted in the `CombatAnimalFactory` for each specific enemy type.
