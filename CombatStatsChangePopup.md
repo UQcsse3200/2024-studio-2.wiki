@@ -4,29 +4,23 @@ The `CombatStatsChangePopup` class provides a visual representation of changes i
 # Design
 The combat system follows a turn-based approach where players select their moves, and the outcomes are displayed on screen. Stat changes are visualized using color-coded text that appears above the entities involved in combat.
 
-CombatManager
+Certainly! I'll rewrite the "Design" section in markdown format with the information you've provided:
 
-Manages the combat loop between player and enemy
-Handles move selection and execution
-Processes status effects
-Checks for combat end conditions
+## Design
 
-CombatStatsChangePopup
+The combat system follows a turn-based approach where players select their moves, and the outcomes are displayed on screen. Stat changes are visualized using color-coded text that appears above the entities involved in combat.
 
-Displays stat changes (health and hunger) for both player and enemy
-Uses color-coded text to represent different types of stat changes:
+### CombatStatsChangePopup
 
-Red: Health decrease
-Green: Health increase
-Orange: Hunger change
-
-
-Shows status effect names with unique colors:
-
-Maroon: Bleeding
-Forest green: Poisoned
-Yellow: Shocked
-
+- Displays stat changes (health and hunger) for both player and enemy
+- Uses color-coded text to represent different types of stat changes:
+  - Red: Health decrease
+  - Green: Health increase
+  - Orange: Hunger change
+- Shows status effect names with unique colors:
+  - Maroon: Bleeding
+  - Forest green: Poisoned
+  - Yellow: Shocked
 
 <div align="center">
 
