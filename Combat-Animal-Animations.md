@@ -98,7 +98,7 @@ public class CombatAnimalFactory {
 
 ### `CombatArea` class
 
-Changes in animations (between IDLE and MOVE) are triggered from this class. Specifically, the functions `startEnemyAnimation(CombatAnimation animation)` and `startPlayerAnimation(CombatAnimation animation)`.
+Changes in animations (between IDLE and MOVE) are triggered from this class. Specifically, the functions `startEnemyAnimation(CombatAnimation animation)` and `startPlayerAnimation(CombatAnimation animation)` are called from `CombatButtonDisplay.java`.
 
 ```java
     public void startEnemyAnimation(CombatAnimation animation) {
@@ -111,6 +111,12 @@ Changes in animations (between IDLE and MOVE) are triggered from this class. Spe
                 break;
         }
     }
+```
+
+#### Example of calling the above functions from the `CombatButtonDisplay` class
+```java
+    combatArea.startEnemyAnimation(CombatArea.CombatAnimation.IDLE);
+    combatArea.startEnemyAnimation(CombatArea.CombatAnimation.MOVE);
 ```
 
 ## UML Diagrams
@@ -196,3 +202,12 @@ To use the combat animation system:
 - The `CombatAnimationController` handles flipping the entity sprite based on the direction it should face.
 - Special handling is implemented for the Bee enemy type, because it faces a different side in the sprite sheet.
 - Animation speeds and entity scaling can be adjusted in the `CombatAnimalFactory` for each specific enemy type.
+
+## Extending the System
+
+To create new types of animation sequences
+
+1. Define a new animation key in the relevant entity's texture atlas.
+2. Add the new animation to the `AnimationRenderComponent` in the `CombatAnimalFactory`.
+3. Add the new animation key to the enum in `CombatArea` and the switch case in `startPlayerAnimation()` and/or `startEnemyAnimation()` of the `CombatArea`.
+4. Call the animation start functions with the new combat animation keys from the `CombatButtonDisplay`.
