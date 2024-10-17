@@ -52,3 +52,43 @@ These tests confirm that the Kanga boss entity is properly initialized with all 
 ## Visual Testing ##
 https://youtu.be/Ny-1nAlynto?si=Xhmcj2f9uXhYmb0O&t=25
 
+
+# Testing KangaJoeyTask
+
+This section describes the tests performed for the `KangaJoeyTask`, located in `KangaJoeyTaskTest.java`. These tests ensure that the task is functioning correctly, especially with respect to prioritisation, range checking, and spawn management.
+
+## Test Breakdown
+
+### 1. `shouldReturnCorrectPriorityWhenActiveAndInRange`
+   - Verifies that the task returns the correct priority when the target is within range, and the task is active.
+   - **Assertion:** `assertEquals(5, kangaJoeyTask.getPriority());`
+
+### 2. `shouldReturnNegativePriorityWhenOutOfRange`
+   - Ensures that the task returns a negative priority when the target is out of range.
+   - **Assertion:** `assertEquals(-1, kangaJoeyTask.getPriority());`
+
+### 3. `shouldReturnNegativePriorityWhenTooFar`
+   - Verifies that the task returns negative priority when the target is too far, even if the task is active.
+   - **Assertion:** `assertEquals(-1, kangaJoeyTask.getPriority());`
+
+### 4. `shouldStopSpawningWhenOutOfRange`
+   - Ensures that no more Joeys are spawned when the target moves out of range.
+   - **Assertion:**
+     ```java
+     verify(eventHandler, times(1)).trigger(eq("spawnJoey"), eq(ownerEntity));
+     ```
+
+### 5. `shouldNotSpawnJoeyWhenMaxSpawnsReached`
+   - Verifies that no more Joeys are spawned once the maximum number of spawns is reached.
+   - **Assertion:**
+     ```java
+     verify(eventHandler, times(maxSpawns)).trigger(eq("spawnJoey"), eq(ownerEntity));
+     ```
+
+### 6. `shouldReturnPriorityWhenWithinRange`
+   - Ensures that the task returns the correct priority when the target is within range, even when the task is inactive.
+   - **Assertion:** `assertEquals(5, kangaJoeyTask.getPriority());`
+
+---
+
+These tests confirm that the `KangaJoeyTask` handles spawning, prioritisation, and range checking as expected.
