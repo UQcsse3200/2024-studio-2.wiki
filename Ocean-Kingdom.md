@@ -3,7 +3,7 @@
 
 
 ## Description
-Ocean Kingdom is the second level after the First Final Boss is defeated. Likewise, players will explore different areas, interact with ocean creatures, and collect items. The main goal is to complete quests and lead to combat the second Final Boss.
+Ocean Kingdom is the second level after defeating the First Final Boss is defeated. Likewise, players will explore different areas, interact with ocean creatures, and collect items. The main goal is to complete quests and lead to combat the second Final Boss.
 
 Once the Final Boss has been defeated, the fog will disappear and players will be able to travel from Ocean Kingdom to either Land Kingdom or Air Kingdom.
 
