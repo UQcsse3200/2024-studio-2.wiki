@@ -48,7 +48,7 @@ Pixel Art can be found [here:](https://github.com/UQcsse3200/2024-studio-2/wiki/
 
 ## Testing
 
-**Check if Game Area is initialised
+**Check if Game Area is initialised**
 ```java
 @Test
 void testInitialisation() {
@@ -57,7 +57,7 @@ void testInitialisation() {
 
 ```
 
-**Check if Entities Spawn
+**Check if Entities Spawn**
 ```java
 @Test
   void shouldSpawnEntities() {
