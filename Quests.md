@@ -237,6 +237,14 @@ The testing plan is as follow:
 
 The display, overlays and achievements were visually tested in the form of YouTube videos (p.s. if you are a tutor, please see team 5's sprint achievement forms)
 
+For sprint 4:
+1. Final quest progression testing https://youtu.be/DDDbIbeuz94 - event driven in game of:
+* Mini game quest progression triggers (upon ‘play game’ button press while talking to snake NPC)
+* Final boss summoning after mini game completion
+* Final boss defeat triggering quest progression to next biome (if applicable)
+2. new QuestPopup https://youtu.be/Me5CHrAsVWw
+3. new AchievementPopup https://youtu.be/TbgDi1lY1uE
+
 # UML Diagram:
 
 
