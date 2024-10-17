@@ -1,5 +1,7 @@
 # Unit Tests for Bosses Projectiles
 
+This document describes the unit tests implemented for projectiles created by the `ProjectileFactory`, specifically focusing on the Water Spiral from Leviathan and Wind Gust from Griffin. These tests ensure that the projectiles are correctly instantiated with the necessary components, animations, and AI tasks.
+
 ## In `ProjectileFactoryTest`
 
 ### Water Spiral from Leviathan
