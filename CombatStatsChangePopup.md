@@ -15,6 +15,25 @@ After players have selected their moves, the change in stats for both the player
 
 </div>
 
+# Usage
+The `CombatStatsChangePopup` `UIComponent` is added to the entity in the `CombatManager` class, which handles calling combinations of player and enemy moves:
+```java
+    entity.addComponent(new CombatStatsChangePopup());
+```
+This allows the display of `CombatStatsChangePopup`s to be triggered from the `CombatManager` as follows, passing in the stats change:
+
+```java
+    entity.getEvents().trigger("enemyHungerStatsChangePopup", statsChange.getHungerChange());
+    entity.getEvents().trigger("enemyHealthStatsChangePopup", statsChange.getHealthChange());
+    entity.getEvents().trigger("playerHungerStatsChangePopup", statsChange.getHungerChange());
+    entity.getEvents().trigger("playerHealthStatsChangePopup", statsChange.getHealthChange());
+```
+
+For special moves, the change in health, hunger, and `playerStats` are passed in. The `playerStats` is used to determine the type of status effects (i.e. BLEEDING, POISONED, or SHOCKED) applied, so that they can be displayed along with their corresponding popup text color:
+```java
+    entity.getEvents().trigger("statusEffectStatsChangePopup", -healthReduction, -hungerReduction, playerStats);
+```
+
 # UML Diagrams
 ## Class Diagram
 ![image](https://github.com/user-attachments/assets/b68487fb-acb2-40ef-b592-4e8033ada700)
