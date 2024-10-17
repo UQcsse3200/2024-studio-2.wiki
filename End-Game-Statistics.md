@@ -24,3 +24,7 @@ Each stat type has some sub-types. This aims to further categorise stats for the
 ![lb-stats-air-tab](https://github.com/user-attachments/assets/2fd6c487-a5f6-44c8-8d1a-bcc57f5749dd)
 
 ![lb-stats-combat-tab](https://github.com/user-attachments/assets/51448ade-163b-4049-b8ad-ad4e9cf67cf8)
+
+# Programming Guide 
+
+For specifics about how to develop and use Enemy NPCs in game see [Enemy NPCs Programming Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Enemy-NPCs-Programming-Guide)
