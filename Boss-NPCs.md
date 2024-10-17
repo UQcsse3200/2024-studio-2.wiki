@@ -20,8 +20,6 @@ Each entity has unique behaviours, abilities, combat moves, and animations. Thei
 
 Once each boss is defeated, the gate to the new area in unlocked, with an exception for the final boss of the Air area (Griffin) which finishes the game and goes into the [End Game Statistics](https://github.com/UQcsse3200/2024-studio-2/wiki/End-Game-Statistics) screen.
 
-[End Game Statistics Programming Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/End-Game-Statistics-Programming-Guide)
-
 ### Pixel-Art Design ### 
 The NPCs are designed with a pixel-art aesthetic that matches the game's visual style, making them visually cohesive with the rest of the world.
 
