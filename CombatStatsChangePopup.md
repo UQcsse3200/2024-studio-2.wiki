@@ -1,5 +1,5 @@
 # Overview
-The `CombatStatsChangePopup` class provides a visual representation of changes in stats (health and hunger) for both the player and animal during combat, covering all stats changes caused by combat moves. 
+The `CombatStatsChangePopup` class provides a visual representation of changes in stats (health and hunger) for both the player and animal during combat, covering all stats changes caused by combat moves. The stats changes are displayed briefly as an entity is affected by individual combat moves, before they are animated and fade out of the screen. A demonstration of how it works can be seen from the [video testing](https://drive.google.com/file/d/1np6zF1KxJ32hjFa7ZHqQDesYXmvArc_I/view?usp=sharing).
 
 # Design
 
@@ -95,7 +95,3 @@ sequenceDiagram
     CombatStatsChangePopup->>Player: Display status effect changes
     CombatManager->>CombatManager: checkCombatEnd()
 ```
-
-# Visual Testing
-
-[Visual Testing of Combat Stats Change Popups](https://drive.google.com/file/d/1np6zF1KxJ32hjFa7ZHqQDesYXmvArc_I/view?usp=sharing)
