@@ -104,6 +104,9 @@ Handle the event triggers and event listeners which spawn the boss into the main
 
 Visual testing, with captioning to explain: https://youtu.be/Ny-1nAlynto
 
+https://github.com/user-attachments/assets/a0d78e65-9267-49a6-926c-17d8d36f4856
+
+
 # UML Diagrams
 
 ## Sequence Diagram
