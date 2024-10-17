@@ -103,7 +103,7 @@ Welcome to the 2024-studio-2 wiki!
 
 
 * ## Combat
-  * [Combat Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Guide)
+  **[Combat Guide](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Guide)**
   
   **[Combat Screen](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Screen) & Associated Visual Elements**
     * [CombatArea](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatArea)
@@ -118,7 +118,8 @@ Welcome to the 2024-studio-2 wiki!
   **Animations in Combat**
     * [Combat Animation Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animations)
     * [Combat Animal Animations](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
-  
+    * [CombatStatsChangePopup](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsChangePopup)
+
   **Testing Animations**
     * [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets)
   
