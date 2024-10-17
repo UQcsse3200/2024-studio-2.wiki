@@ -106,5 +106,46 @@ void testInitialisation() {
     verify(entity).dispose();
   }
 ```
+**Testing Tiles**
+```java
+    @Test
+    public void testGetName() {
+        assertEquals("TestTile", tile.getName());
+    }
 
+    @Test
+    public void testGetTexture() {
+        assertNotNull(tile.getTexture());
+    }
+
+    @Test
+    public void testGetEdgeTiles() {
+        assertEquals(2, tile.getEdgeTiles().size());
+    }
+
+    @Test
+    public void testGetCentre() {
+        assertEquals("CentreTile", tile.getCentre());
+    }
+}
+```
+
+**Testing Tile Config**
+```java
+ @Test
+    void testForestMapTilesInitialization() {
+        // ensure the number of forestMapTiles is not null and greater than 0
+        assertNotNull(ForestTileConfig.getForestMapTiles(), "forestMapTiles should not be null");
+        assertTrue(ForestTileConfig.getForestMapTiles().length > 0, "forestMapTiles should contain at least one tile configuration");
+
+        // check the property of each tile
+        for (TileConfig tile : ForestTileConfig.getForestMapTiles()) {
+            assertNotNull(tile.id, "Tile ID should not be null");
+            assertNotNull(tile.fp, "File path should not be null");
+            assertNotNull(tile.edges, "Edges should not be null");
+            assertNotNull(tile.centre, "Centre should not be null");
+        }
+    }
+}
+```
 
