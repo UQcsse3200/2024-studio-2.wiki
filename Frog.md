@@ -9,13 +9,13 @@ The Frog NPC possesses a unique Pull Attack, which allows it to drag players wit
 ![image](https://github.com/user-attachments/assets/1565b2be-467f-4f1d-ac8d-7450359a425b)
 
 ### Special Attack Mechanics ###
-Pull Range: 3 units
+* Pull Range: 3 units
 
-Effect: If the player is within the pull range, the Frog's attack initiates, pulling the player directly towards the Frog's position
+* Effect: If the player is within the pull range, the Frog's attack initiates, pulling the player directly towards the Frog's position
 
-Cooldown: No cooldown, but the frog's pull attempt is almost always successful
+* Cooldown: No cooldown, but the frog's pull attempt is almost always successful
 
-Counterplay: Players must stay outside the pull range or use defensive abilities to break free if pulled... Good luck with the latter!
+* Counterplay: Players must stay outside the pull range or use defensive abilities to break free if pulled... Good luck with the latter!
 
 ## Enemy Stats ##
 Enemy frog NPC stats are defined in an NPC.json file which are loaded into the game using the FileLoader class. 
