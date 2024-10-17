@@ -72,7 +72,6 @@ To test the functionality of saves, we have a step by step process described bel
 * Ensure that saving and loading JSON files with large amounts of data does not lag the game.
 
 # UML Diagram
-
- <img width="699" alt="uml" src="https://github.com/user-attachments/assets/2ef42b49-2edf-4c26-b691-2dc828e4b0bd">
+ <img width="699" alt="uml" src="https://github.com/user-attachments/assets/06617f1b-a557-47ac-9ab6-5669551f30f8">
 
 > Note: the green unlock symbol means public, the orange key means protected and the red lock means private. the little hats on the (f) means final variable and, the star on the (f) means static variable
