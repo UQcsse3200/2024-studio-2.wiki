@@ -84,10 +84,21 @@ display.updatePlayerHungerUI(playerStats, enemyStats);
 
 The following status effect images are used in the game:
 
-- Confusion: ![confusion_stat](https://github.com/user-attachments/assets/7068eb44-2582-418d-8036-2fcfde3ad434)
-- Shocked: ![shock_stat](https://github.com/user-attachments/assets/27958cf3-a09e-4db7-ac8c-fd25f9c0cae9)
-- Poisoned: ![poison_stat](https://github.com/user-attachments/assets/a9e30663-9b48-4060-b832-4e3604b4d400)
-- Bleeding: ![bleeding_stat](https://github.com/user-attachments/assets/09a5f3f5-0eab-4a06-a0ae-676012de8fd0)
+- Confusion `source/core/assets/images/confused_stat.png`: 
+
+![confusion_stat](https://github.com/user-attachments/assets/7068eb44-2582-418d-8036-2fcfde3ad434)
+
+- Shocked `source/core/assets/images/shocked_stat.png`: 
+
+![shock_stat](https://github.com/user-attachments/assets/27958cf3-a09e-4db7-ac8c-fd25f9c0cae9)
+
+- Poisoned `source/core/assets/images/poisoned_stat.png`: 
+
+![poison_stat](https://github.com/user-attachments/assets/a9e30663-9b48-4060-b832-4e3604b4d400)
+
+- Bleeding `source/core/assets/images/bleeding_stat.png`: 
+
+![bleeding_stat](https://github.com/user-attachments/assets/09a5f3f5-0eab-4a06-a0ae-676012de8fd0)
 
 ## Class Diagram
 
