@@ -46,6 +46,12 @@ Since this was a UI component testing was completed visually. The tests were:
 - Night mode display works the same but with background changed.
 
 
+https://github.com/user-attachments/assets/d51c81ba-7a6d-4805-a8bc-b55507b722d1
+
+
+https://github.com/user-attachments/assets/47447caa-3365-49c1-89bb-4c17b5808c87
+
+
 
 
 
