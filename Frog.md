@@ -4,9 +4,9 @@ The Frog NPC is a slower enemy NPC that inhabits the Land Kingdom, that is easie
 ![image](https://github.com/user-attachments/assets/61e3c35f-0080-4c00-aebb-9a6184275ad6)
 
 ## Special Attack ## 
-![image](https://github.com/user-attachments/assets/1565b2be-467f-4f1d-ac8d-7450359a425b)
-
 The Frog NPC possesses a unique Pull Attack, which allows it to drag players within its range closer to initiate combat and disrupting positioning. This attack is particularly dangerous for players who get too close and are trying to avoid combat or maneuver around obstacles. When a player enters the frog's Pull Range, the Frog quickly extends its tongue to latch onto the player and pull them towards it. This ability makes it more challenging to maintain distance from the Frog, especially in tight spaces, forcing players into combat.
+
+![image](https://github.com/user-attachments/assets/1565b2be-467f-4f1d-ac8d-7450359a425b)
 
 ### Special Attack Mechanics ###
 Pull Range: 3 units
