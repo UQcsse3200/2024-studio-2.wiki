@@ -119,7 +119,7 @@ Welcome to the 2024-studio-2 wiki!
     * [Combat Animation Display](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animations)
     * [Combat Animal Animations](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Animal-Animations)
   
-  **Testing**
+  **Testing Animations**
     * [Testing Plan: Visual Assets](https://github.com/UQcsse3200/2024-studio-2/wiki/Testing-Plan:-Combat-Visual-Assets)
   
    **Combat Logic**
@@ -129,8 +129,9 @@ Welcome to the 2024-studio-2 wiki!
     * [Quick-Time Events](https://github.com/UQcsse3200/2024-studio-2/wiki/Quick%E2%80%90Time-Events)
     * [Combat Actions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions)
 
-  **Testing**
+  **Testing Combat System**
     * [Testing Plan: Combat Logic User Test](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Logic-User-Tests)
+    * [Testing Plan: Quick Time Event User Test](https://github.com/UQcsse3200/2024-studio-2/wiki/Quick-Time-Event-User-Tests)
 
 * ## [Mini-Games](https://github.com/UQcsse3200/2024-studio-2/wiki/Mini%E2%80%90Games)
   * [BirdieDash Mini-Game](https://github.com/UQcsse3200/2024-studio-2/wiki/BirdieDash-MiniGame)
