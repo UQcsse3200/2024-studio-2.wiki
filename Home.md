@@ -152,4 +152,4 @@ Welcome to the 2024-studio-2 wiki!
 
 * ## UI
   * [Custom Button](https://github.com/UQcsse3200/2024-studio-2/wiki/Custom-Buttons): Custom button used in the game
-  * [Boss Cutscenes](https://github.com/UQcsse3200/2024-studio-2/wiki/Boss Cutscenes): Boss Cutscenes in the game
+  * [Boss Cutscenes](https://github.com/UQcsse3200/2024-studio-2/wiki/Boss-Cutscenes): Boss Cutscenes in the game
