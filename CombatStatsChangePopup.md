@@ -57,6 +57,44 @@ For special moves, the change in health, hunger, and `playerStats` are passed in
     entity.getEvents().trigger("statusEffectStatsChangePopup", -healthReduction, -hungerReduction, playerStats);
 ```
 
+# Key methods
+
+## createStatsChangePopup()
+This method creates and animates the popups, according to the `popupText` and `textColor` specified. It also takes an `isPlayer` argument to determine the boundaries in which to randomly display the popups (either on the Player or Enemy side of the screen).
+
+```java
+    private void createStatsChangePopup(CharSequence popupText, Color textColor, boolean isPlayer) {
+        // Create the label
+        Label statsChangePopup = new Label(popupText, skin, "title", textColor);
+        statsChangePopup.setFontScale(Math.max(Gdx.graphics.getHeight() / 1000f, 1f));
+        statsChangePopups.add(statsChangePopup);
+        stage.addActor(statsChangePopup);
+
+        // Randomize position within defined boundaries
+        float randomX, randomY;
+        randomY = MathUtils.random(MIN_Y, MAX_Y);
+        if (isPlayer) {
+            randomX = MathUtils.random(PLAYER_MIN_X, PLAYER_MAX_X);
+        } else {
+            randomX = MathUtils.random(ENEMY_MIN_X, ENEMY_MAX_X);
+        }
+        statsChangePopup.setPosition(randomX * Gdx.graphics.getWidth(), randomY * Gdx.graphics.getHeight());
+
+        float staggerDelay = 0.5f * statsChangePopups.size();
+
+        // Label animations
+        statsChangePopup.addAction(Actions.sequence(
+                Actions.hide(),
+                Actions.delay(staggerDelay),
+                Actions.show(),
+                Actions.moveBy(0, 50, 1f),
+                Actions.fadeOut(1f),
+                Actions.run(() -> disposePopup(statsChangePopup))
+        ));
+    }
+```
+
+
 # UML Diagrams
 ## Class Diagram
 
