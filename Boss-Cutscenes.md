@@ -1,6 +1,6 @@
 # Introduction
 
-Multiple end screen cutscenes will be designed and implemented to the displayed story boards. 
+Multiple end screen cutscenes have been designed and implemented to the displayed story boards. 
 Each of the land, water, and air boss will have different scenes.
 
 # Implementation
