@@ -94,6 +94,25 @@ This method creates and animates the popups, according to the `popupText` and `t
     }
 ```
 
+## createHealthStatsChangePopup() and createHungerStatsChangePopup()
+These functions process the numeric changes in stats and calls `createStatsChangePopup()` to display the formatted string in the pre-defined text color based on stats type.
+
+```java
+    public void createHealthStatsChangePopup(int statsDiff, boolean isPlayer) {
+        if (statsDiff == 0 || Math.abs(statsDiff) > 10000) return;
+        String statsDiffText = (statsDiff > 0) ? "+" + statsDiff : Integer.toString(statsDiff);
+        CharSequence popupText = String.format("HP%s", statsDiffText);
+        // Swap health change isPlayer because target applies damage to itself
+        createStatsChangePopup(popupText, (statsDiff > 0) ? Color.GREEN : Color.RED, (statsDiff > 0) == isPlayer);
+    }
+
+    private void createHungerStatsChangePopup(int statsDiff, boolean isPlayer) {
+        if (statsDiff == 0) return;
+        String statsDiffText = (statsDiff > 0) ? "+" + statsDiff : Integer.toString(statsDiff);
+        CharSequence popupText = String.format("HGR%s", statsDiffText);
+        createStatsChangePopup(popupText, Color.ORANGE, isPlayer);
+    }
+```
 
 # UML Diagrams
 ## Class Diagram
