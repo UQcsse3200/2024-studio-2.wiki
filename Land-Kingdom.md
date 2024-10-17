@@ -6,29 +6,29 @@ Once the Final Boss has been defeated, the fog will disappear and players will b
 In Land Kingdom, Gameareas represent areas in the game, such as levels or different map scenes. Different types of maps (e.g., forest, sea, sky, etc.) are managed and switched through MapHandler. MapHandler is also responsible for handling the storage and switching of map states, as well as unlocking logic for specific areas such as "water" or "air".
 
 
-## APIs, code, feature & design used
-* APIs
+## APIs, code, features & design used
+**APIs**
 
-**LibGDX:** Game framework used for graphics, input handling, and sound.
+* LibGDX: Game framework used for graphics, input handling, and sound.
 
-**JSON:** Used to load and configure levels such as terrain types and spawn points.
+* JSON: Used to load and configure levels such as terrain types and spawn points.
 
-* Code
+**Code**
 
-**Game Logic:** Written in Java using object-oriented principles.
+* Game Logic: Written in Java using object-oriented principles.
 
-**Modular Architecture:** Terrain, player, and item components are managed using independent classes to improve scalability.
+* Modular Architecture: Terrain, player, and item components are managed using independent classes to improve scalability.
 
-**MapHandler：** responsible for map switching and map state management, decoupling the dependencies between different maps.
+* MapHandler: responsible for map switching and map state management, decoupling the dependencies between different maps.
 
-* Feature
+**Features**
 
-Map switching: Support for free switching between multiple maps, such as forest, sea and sky areas.
+* Map switching: Support for free switching between multiple maps, such as forest, sea and sky areas.
 
-*Entity Management: 
+* Entity Management: 
 The GameArea supports generating entities by tile and absolute coordinates (Vector2).
 
-Map status saving: 
+* Map status saving: 
 Use the switchMapTo() method to determine whether to save the current map status for future restoration.
 The resetMapHandler() method resets all map states.
 
@@ -37,6 +37,8 @@ The resetMapHandler() method resets all map states.
 **Pixel Art Design:** Custom-made tiles that fit 3x3 grids to create visually consistent maps.
 
 **Seamless Map Transitions:** Ensures smooth movement between different terrain types.
+
+Pixel Art can be found [here:](https://github.com/UQcsse3200/2024-studio-2/wiki/Map-Tiles):
 
 
 
@@ -47,12 +49,61 @@ The resetMapHandler() method resets all map states.
 
 ## Testing
 
-**Player Movement Test:** Ensure the player moves correctly across all terrain types.
+**Check if Game Area is initialised
 ```java
+@Test
+void testInitialisation() {
+        assertNotNull(forestGameArea, "ForestGameArea should be initialised");
+    }
 
 ```
 
-**Inventory Management Test:** Validate that collected items are stored properly and quantities update correctly.
+**Check if Entities Spawn
 ```java
+@Test
+  void shouldSpawnEntities() {
+    TerrainFactory factory = mock(TerrainFactory.class);
 
+    GameArea gameArea =
+        new GameArea() {
+          @Override
+          public void create() {}
+
+          @Override
+          public Entity getPlayer() {
+            return null;
+          }
+
+          @Override
+          public void unloadAssets() {
+          }
+
+          @Override
+          public void pauseMusic() {
+            // TODO Auto-generated method stub
+            throw new UnsupportedOperationException("Unimplemented method 'pauseMusic'");
+          }
+
+          @Override
+          public void playMusic() {
+            // TODO Auto-generated method stub
+            throw new UnsupportedOperationException("Unimplemented method 'playMusic'");
+          }
+
+          @Override
+          public List<Entity> getEnemies() {
+            // TODO Auto-generated method stub
+            throw new UnsupportedOperationException("Unimplemented method 'getEnemies'");
+          }
+        };
+
+    ServiceLocator.registerEntityService(new EntityService());
+    Entity entity = mock(Entity.class);
+
+    gameArea.spawnEntity(entity);
+    verify(entity).create();
+
+    gameArea.dispose();
+    verify(entity).dispose();
+  }
 ```
