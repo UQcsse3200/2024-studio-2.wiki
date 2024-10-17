@@ -1,5 +1,3 @@
-# Combat Logic User Tests
-
 ## Overview
 
 The Combat Manager is a critical component of the game's battle system, responsible for orchestrating turn-based combat between player and enemy entities. This test suite aims to verify the reliability, accuracy, and performance of all combat-related functionality while ensuring a seamless player experience.
