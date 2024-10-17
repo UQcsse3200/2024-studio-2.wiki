@@ -28,3 +28,5 @@ Combat Animations](https://drive.google.com/file/d/1_6TfW4M6GET8LL0NFdIgj3nhzOTd
 * [Visual Testing for Loss Condition Against Enemy NPCs (Bug Fix)](https://drive.google.com/file/d/1P7NCxysqF7dAjSL1maOb3Jzm2KqHB4an/view?usp=sharing)  
 
 * [Visual Testing for Updating Stats Bars Correctly in Combat (Bug Fix)](https://drive.google.com/file/d/1Xpk5mokQ8CWxjtdqLsfb3nMDbbCNP-Er/view?usp=sharing)  
+
+* [Visual Testing for Combat Stats Change Popups](https://drive.google.com/file/d/1np6zF1KxJ32hjFa7ZHqQDesYXmvArc_I/view?usp=sharing)
