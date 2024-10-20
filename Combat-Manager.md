@@ -8,9 +8,37 @@ Executes 16 unique player-enemy move combinations, ensuring all interactions—s
 
 ### Enemy Move Generation
 Dynamically selects enemy actions by mixing randomness and strategy, adjusting behaviour based on the combat situation (e.g., healing when health is low).
+- **Default Probabilities**:
+  - Attack: 30%
+  - Guard: 20%
+  - Sleep: 10%
+
+- **Special Move** (20% chance if):
+  - Enemy has a special move.
+  - Player has no status effect.
+  - Player didn’t use an item.
+
+- **No Sleep**: Enemy will not Sleep if its health and hunger are maxed.
+
+- **Low Health/Hunger** (below 30%):
+  - Guard: 40%
+  - Sleep: 60% (if available).
+
+- **Low Player Health** (below 30%): Chance of enemy attack increases to 70%.
+
+- **Probabilities**: Adjusted to sum up to 100%.
+
+- **Move Selection**: Chosen based on weighted probabilities, with a random fallback.
 
 ### Status Effects
 Manages and applies Bleed, Poisoned, and Shocked effects, tracking their duration and impact each round. These effects persist, draining health or causing other penalties, and CombatManager keeps track of all of these.
+
+The effects of each Boss' Status Effect can be seen from the following *wiki pages by Team 9*: 
+
+- **[Kanga Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Kangaroo-Boss-Special-Move)**
+- **[Water Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Water-Boss-Special-Move)**
+- **[Air Boss Special Move](https://github.com/UQcsse3200/2024-studio-2/wiki/Air-Boss-Special-Move)**
+
 
 ### Confusion Move Handling
 If Confusion status is active, the player’s chosen move is replaced with a random one mid-turn, forcing unexpected actions and disrupting their strategy.
