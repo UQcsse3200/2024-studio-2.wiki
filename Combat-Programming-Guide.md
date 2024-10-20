@@ -12,7 +12,7 @@ The `CombatScreen` class is the entry point for the combat functionality. When a
 
 ---
 
-### [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager)
+### [Combat Manager](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Manager)
 This section explains the logic of the `CombatManager` class, responsible for controlling the turn-based combat system between two entities: the player and the enemy. It highlights:
 - **Initialisation and Construction**
 - **Significant Methods**
