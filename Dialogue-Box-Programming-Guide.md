@@ -1,6 +1,6 @@
 # Dialogue Box Design
 
-The Dialogue Box is a sophisticated feature, involving multiple assets that must be dynamically updated to maintain a visually appealing experience. To manage this complexity, the Dialogue Box follows the **Facade** design pattern in conjunction with the [Dialogue Box Service](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box-Service). While it's highly recommended to use this service for efficient interaction, this guide will also outline how to use the Dialogue Box independently.
+The Dialogue Box is a sophisticated feature, involving multiple assets that must be dynamically updated to maintain a visually appealing experience. To manage this complexity, the Dialogue Box follows the **Facade** design pattern in conjunction with the [Dialogue Box Service](https://github.com/UQcsse3200/2024-studio-2/wiki/Dialogue-Box-Service-Programming-Guide). While it's highly recommended to use this service for efficient interaction, this guide will also outline how to use the Dialogue Box independently.
 
 ## Creation of a Dialogue Box
 
