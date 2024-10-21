@@ -59,3 +59,9 @@ Enemy Chicken NPCs are spawned in `ForestGameTerrain` class through randomisatio
     }
   }
 ```
+
+### Sequence Diagram
+<img width="1177" alt="image" src="https://github.com/user-attachments/assets/eb613499-1a3d-4b66-8a6a-d5dd8561a52e">
+<img width="1152" alt="image" src="https://github.com/user-attachments/assets/42313f70-1881-49b4-b415-0c480e2ccf19">
+
+
