@@ -3,7 +3,7 @@ Upon collision with an enemy, a new instance of `CombatScreen` is created in the
 An instance of `CombatScreen` is created with the following essential components:
 * `CombatArea` (extends `GameArea`)
 * [CombatActions](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatActions): central event listener and handler.
-* [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatManager): manages combat logic.
+* [CombatManager](https://github.com/UQcsse3200/2024-studio-2/wiki/Combat-Manager): manages combat logic.
 * `CombatExitDisplay`: exit buttons to return to the main game.
 * [CombatStatsDisplay](https://github.com/UQcsse3200/2024-studio-2/wiki/CombatStatsDisplay): UI for player and enemy's stats.
 * `CombatButtonDisplay`: Buttons used to select player's combat move.
