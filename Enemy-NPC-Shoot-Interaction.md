@@ -41,3 +41,8 @@ ShootTask shootTask = new ShootTask(waitTime, targetEntity, shootingRange);
 shootTask.start();
 ```
 This example creates a new instance of ShootTask, setting its wait time, target entity, and shooting range. It then starts the task, allowing the entity to shoot at the specified target after waiting the defined duration.
+
+### Sequence Diagram
+<img width="1218" alt="image" src="https://github.com/user-attachments/assets/fde83ee9-1571-478c-8094-bde096937249">
+<img width="1229" alt="image" src="https://github.com/user-attachments/assets/d9f332f6-1ba5-4530-a1d7-c99a3d8e6b0b">
+
