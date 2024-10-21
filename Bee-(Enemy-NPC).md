@@ -57,3 +57,8 @@ private void spawnRandomEnemy(Supplier<Entity> creator, int numItems, double pro
 ```
 Bee NPCs spawn from the hive
  * [Hive (Enemy NPC)](https://github.com/UQcsse3200/2024-studio-2/wiki/Hive-NPC)
+
+
+### Sequence Diagram
+<img width="1277" alt="image" src="https://github.com/user-attachments/assets/db6a9891-0806-4a13-9072-1418a83012f5">
+<img width="1269" alt="image" src="https://github.com/user-attachments/assets/1363799b-e3cd-4af4-b89f-28eb2a7a8a03">
