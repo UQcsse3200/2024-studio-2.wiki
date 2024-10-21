@@ -49,3 +49,7 @@ case EnemyType.PIGEON -> {
     aiComponent.addTask(new StealTask(((ForestGameArea)MapHandler.getCurrentMap()).getDynamicItems(), 2f));
 }
 ```
+
+### Sequence Diagram
+<img width="1097" alt="image" src="https://github.com/user-attachments/assets/def36afa-e857-45e1-aab2-f1fd9e55c607">
+<img width="1097" alt="image" src="https://github.com/user-attachments/assets/c82bbfff-ef38-4110-b609-72dc7dd93ea4">
