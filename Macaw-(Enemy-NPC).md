@@ -62,3 +62,6 @@ Enemy macau NPCs are spawned in `ForestGameTerrain` class through randomisation 
   }
 ```
 
+### Sequence Diagram
+<img width="1271" alt="image" src="https://github.com/user-attachments/assets/12b7daee-bc49-4cca-b28f-19e6866a593b">
+<img width="1273" alt="image" src="https://github.com/user-attachments/assets/8c10c032-a177-4c27-bb6a-cf99000e2a08">
