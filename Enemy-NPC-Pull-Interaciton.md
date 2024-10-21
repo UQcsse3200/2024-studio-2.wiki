@@ -41,3 +41,7 @@ PullTask pullTask = new PullTask(priority, targetEntity, viewDistance, pullDista
 pullTask.start();
 ```
 This example creates a new instance of PullTask, setting its priority, target player, view distance, and pull distance.
+
+### Sequence Diagram
+<img width="1082" alt="image" src="https://github.com/user-attachments/assets/175c7be6-a8d8-4ccc-816a-a4d54cbfda56">
+<img width="1082" alt="image" src="https://github.com/user-attachments/assets/e218f893-3d31-47ae-a234-a75e67450e18">
