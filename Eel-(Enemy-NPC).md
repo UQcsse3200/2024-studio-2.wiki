@@ -56,3 +56,7 @@ case EnemyType.EEL -> {
 }
 ```
  
+### Sequence Diagram
+<img width="1104" alt="image" src="https://github.com/user-attachments/assets/a0ec2e55-e2a9-432b-bfbf-67e3a89da023">
+<img width="1102" alt="image" src="https://github.com/user-attachments/assets/6eb099ad-a622-4b21-bc2e-483c22abd921">
+
