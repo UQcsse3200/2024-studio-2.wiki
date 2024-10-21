@@ -100,6 +100,10 @@ airAnimalSoundPlayer.playScreechSound();
 ## Testing
 - [Future testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Future-dog-audio-test-plans)
 
+## UML 
+![image](https://github.com/user-attachments/assets/ec43941e-16f6-4208-86ba-cdd9ba04dfd8)
+
+
 
 [Back](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
 
