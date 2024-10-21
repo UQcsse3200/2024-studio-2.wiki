@@ -5,7 +5,7 @@ This special enemy npc interaction is used by enemy NPCs:
 * Frog 
 * Octopus
 
-##Inheritance##
+## Inheritance
 
 PullTask extends the DefaultTask class and implements the PriorityTask interface
 
