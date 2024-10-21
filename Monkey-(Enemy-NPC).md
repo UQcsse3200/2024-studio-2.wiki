@@ -65,4 +65,8 @@ Enemy monkey NPCs are spawned in `ForestGameTerrain` class through randomisation
     }
   }
 ```
+### Sequence Diagram
+<img width="1101" alt="image" src="https://github.com/user-attachments/assets/1bebc76b-3a7b-415f-9fd2-189528e600a4">
+<img width="1098" alt="image" src="https://github.com/user-attachments/assets/d5ad5f79-07ea-431d-a93b-b21fa9c60c57">
+
 
