@@ -121,3 +121,7 @@ Once the cutscene finishes or the "Continue" button is pressed, the game transit
 
 ## Video
 Video Link for Testing purpose ( it does not include background music ) : https://youtu.be/THPp7MdA00Q
+
+## UML 
+![image](https://github.com/user-attachments/assets/ef9f3bcc-a9b2-47d2-bbe1-4d985502bdf4)
+
