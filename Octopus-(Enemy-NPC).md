@@ -47,3 +47,7 @@ Enemy octopusEnemy NPCs are spawned in `ForestGameTerrain` class through randomi
   }
 ```
 
+### Sequence Diagram
+<img width="1238" alt="image" src="https://github.com/user-attachments/assets/05fb5529-1ead-4978-810b-862f8f4bb0bd">
+<img width="1230" alt="image" src="https://github.com/user-attachments/assets/20de08d6-7f44-4e10-8405-3a426528f530">
+
