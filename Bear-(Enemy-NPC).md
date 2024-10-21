@@ -77,3 +77,8 @@ The number of bear spawns is determined by the "NUM_BEARS" variable, in the enti
 ```java
   "NUM_BEARS" : 4,
 ```
+
+
+### Sequence Diagram
+<img width="1110" alt="image" src="https://github.com/user-attachments/assets/f5134a50-1fe9-4d08-953c-5aa50b00e8ef">
+<img width="1104" alt="image" src="https://github.com/user-attachments/assets/832aaf82-4220-4813-8293-0d6eae08fdd5">
