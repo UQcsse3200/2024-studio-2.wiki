@@ -84,5 +84,9 @@ waterAnimalSoundPlayer.updateSwimmingSound(isFishSwimming);
 - [Future testing](https://github.com/UQcsse3200/2024-studio-2/wiki/Future-dog-audio-test-plans)
 
 
+## UML 
+![image](https://github.com/user-attachments/assets/3a49695e-57a8-4dde-b5ea-aff9fa7bcdd8)
+
+
 [Back](https://github.com/UQcsse3200/2024-studio-2/wiki/Player)
 
