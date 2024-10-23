@@ -31,3 +31,15 @@ The spawn animation for enemy NPCs is designed to enhance the realism of the gam
     return chicken;
   }
 ```
+
+### Sequence Diagram
+```mermaid
+sequenceDiagram
+Player              -> ProximityComponent    : Player enters proximity range
+ProximityComponent  -> Entity                : Trigger proximityTriggered event
+ProximityComponent  -> Entity                : Enable entity
+ProximityComponent  -> AnimationRenderComponent : Start spawn animation
+
+AnimationRenderComponent -> Entity           : Notify on animationEnd (spawn)
+Entity               -> AnimationRenderComponent : Start walk animation
+```
