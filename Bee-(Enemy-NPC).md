@@ -60,5 +60,13 @@ Bee NPCs spawn from the hive
 
 
 ### Sequence Diagram
-<img width="1277" alt="image" src="https://github.com/user-attachments/assets/db6a9891-0806-4a13-9072-1418a83012f5">
-<img width="1269" alt="image" src="https://github.com/user-attachments/assets/1363799b-e3cd-4af4-b89f-28eb2a7a8a03">
+```mermaid
+sequenceDiagram
+Player        -> EnemyFactory      : Player within proximity
+EnemyFactory  -> Bee Entity        : createBee(target)
+Bee Entity    -> AnimationRenderComponent : Add bee animations (WAIT, RUNLEFT)
+Bee Entity    -> AI Task Component : Add attack task (AttackTask)
+Player        -> Bee Entity        : Within attack range
+Bee Entity    -> AnimationRenderComponent : Start RUNLEFT or attack animation
+Bee Entity    -> Player            : Attack player
+```
