@@ -48,5 +48,14 @@ Enemy big saw fish NPCs are spawned in `ForestGameTerrain` class through randomi
 ```
 
 ### Sequence Diagram
-<img width="1433" alt="image" src="https://github.com/user-attachments/assets/502c57cd-4c10-4855-859c-caf8fd67a221">
-<img width="1394" alt="image" src="https://github.com/user-attachments/assets/afb7905b-a4c4-4d95-8e04-f28207c9c593">
+```mermaid
+sequenceDiagram
+Player        -> EnemyFactory            : Player within proximity
+EnemyFactory  -> BigSawfish Entity       : createBigSawfish(target)
+BigSawfish    -> AnimationRenderComponent: Add sawfish animations (IDLE, SWIM)
+BigSawfish    -> AI Task Component       : Add chase and attack tasks (ChaseTask, AttackTask)
+Player        -> BigSawfish Entity       : Within attack range
+BigSawfish    -> AnimationRenderComponent: Start SWIM or attack animation
+BigSawfish    -> Player                  : Attack player
+BigSawfish    -> ItemDropSystem          : Drop item on defeat
+```
