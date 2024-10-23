@@ -110,3 +110,18 @@ game.setScreen(new EnemyCutsceneScreen(game, previousScreen, previousScreenServi
 ```java
 game.addEnemyCutsceneScreen(player, enemy);
 ```
+
+
+## Sequence Diagram
+
+```mermaid
+sequenceDiagram
+Player        -> GameController          : Player enters combat area
+GameController -> CutsceneManager        : Trigger precombat cutscene
+CutsceneManager -> Enemy Entity          : Load enemy animations (Idle, Taunt)
+CutsceneManager -> CameraController      : Focus on enemy and player
+Enemy Entity  -> AnimationRenderComponent : Play taunt animation
+CutsceneManager -> DialogueComponent     : Display enemy dialogue
+Player        -> CameraController        : Start combat scene
+CameraController -> GameController       : Transition to combat phase
+```
