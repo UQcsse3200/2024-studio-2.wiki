@@ -2,7 +2,7 @@
 
 The transition to the combat scene involves a cutscene that plays before the player enters the combat phase with an enemy NPC. This cutscene serves to introduce the enemy, display relevant stats, and set the stage for the upcoming battle. The following class, `EnemyCutsceneScreen`, manages the cutscene and handles the transition to the combat screen.
 
-The implementation and definition for the enemy combat cut scene screen can be found at [EnemyCutsceneScreen](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/main/com/csse3200/game/screens/EnemyCutsceneScreen.java).
+The implementation and definition for the enemy combat cut scene screen can be found at [EnemyCutsceneScreen](https://github.com/UQcsse3200/2024-studio-2/blob/main/source/core/src/main/com/csse3200/game/screens/PreCombatCutsceneScreen.java).
 
 
 ### For Land enemy NPCs:
