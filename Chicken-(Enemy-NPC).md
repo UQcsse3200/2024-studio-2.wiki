@@ -61,7 +61,13 @@ Enemy Chicken NPCs are spawned in `ForestGameTerrain` class through randomisatio
 ```
 
 ### Sequence Diagram
-<img width="1177" alt="image" src="https://github.com/user-attachments/assets/eb613499-1a3d-4b66-8a6a-d5dd8561a52e">
-<img width="1152" alt="image" src="https://github.com/user-attachments/assets/42313f70-1881-49b4-b415-0c480e2ccf19">
-
-
+```mermaid
+sequenceDiagram
+Player        -> EnemyFactory      : Player within proximity
+EnemyFactory  -> Chicken Entity    : createChicken(target)
+Chicken Entity -> AnimationRenderComponent : Add chicken animations (WAIT, RUNRIGHT)
+Chicken Entity -> AI Task Component: Add chase task (ChaseTask)
+Player        -> Chicken Entity    : Within chase range
+Chicken Entity -> AnimationRenderComponent : Start RUNRIGHT animation
+Chicken Entity -> Player           : Attack or chase player
+```
