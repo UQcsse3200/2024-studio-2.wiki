@@ -80,5 +80,14 @@ The number of bear spawns is determined by the "NUM_BEARS" variable, in the enti
 
 
 ### Sequence Diagram
-<img width="1110" alt="image" src="https://github.com/user-attachments/assets/f5134a50-1fe9-4d08-953c-5aa50b00e8ef">
-<img width="1104" alt="image" src="https://github.com/user-attachments/assets/832aaf82-4220-4813-8293-0d6eae08fdd5">
+
+```mermaid
+sequenceDiagram
+Player        -> EnemyFactory      : Player within proximity
+EnemyFactory  -> Bear Entity       : createBear(target)
+Bear Entity   -> AnimationRenderComponent : Add bear animations (WAIT, RUNRIGHT)
+Bear Entity   -> AI Task Component : Add wander task (WanderTask)
+Player        -> Bear Entity       : Within interaction range
+Bear Entity   -> AnimationRenderComponent : Start RUNRIGHT animation
+Bear Entity   -> Player            : Attack or avoid based on game logic
+```
