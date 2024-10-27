@@ -21,7 +21,7 @@ We have also decided to ask a few questions to the participants just for some ex
 * mix of genders (3 women and 4 men)
 
 ### Heirarchy Task Analysis
-Thisdiagram shows the ideal flow of each of the user test cases.
+This diagram shows the ideal flow of each of the user test cases.
 
 ![HirachyTaskAnalysis](https://github.com/user-attachments/assets/a6c3b5c5-2b16-4f37-9f8c-3d3c1e414bec)
 
